@@ -17461,7 +17461,7 @@ impl App {
         // Files Download Manager: a search box at the command bar's end, as File Explorer has,
         // filtering the list by name (the File Name column's text filter). Only when the window
         // has room for it beside the buttons.
-        let search_w = if w >= 1100.0 { 240.0 } else { 0.0 };
+        let search_w = if w >= 820.0 { 220.0 } else { 0.0 };
         if search_w > 0.0 {
             let id = egui::Id::unique("fdm-search-box");
             let mut q: String = match &self.list.filters[0] {

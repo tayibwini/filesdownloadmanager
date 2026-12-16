@@ -739,8 +739,11 @@ pub fn show(
         outer.right() - 1.0,
         outer.bottom() - 1.0,
     );
-    winui::solid(&p, screen(outer), FRAME());
-    fill(&p, l + 1.0, t + 1.0, r - 1.0, b - 1.0, BG());
+    // Files Download Manager: the list in a rounded panel, as Windows 11's (its corners show the
+    // window's ground).
+    winui::solid(&p, screen(outer), winui::BG());
+    p.rect_filled(screen(outer), 8.0, BG());
+    p.rect_stroke(screen(outer), 8.0, egui::Stroke::new(1.0, FRAME()), egui::StrokeKind::Inside);
     let (cl, ct, cr, cb) = (l + 2.0, t + 2.0, r - 2.0, b - 2.0);
     let font = winui::tahoma();
     // Status at its default width follows the font and the language (#736): a few words to
@@ -950,7 +953,8 @@ pub fn show(
         let filtered = st.filters[*c].is_some();
         let open = st.filter_open.is_some_and(|(fc, _)| fc == *c);
         let roomy = x1 - x0 >= 44.0;
-        if roomy || filtered || hovered || open {
+        // Files Download Manager: only under the pointer, while open or while filtering.
+        if filtered || hovered || open {
             let fr = funnel_rect(st, *c, *x0, *x1, ct);
             let color = if filtered {
                 FILTER_ON()
@@ -1358,11 +1362,8 @@ pub fn show(
         resp.clone().on_hover_text_at_pointer(full);
     }
     filter_box(ui, st);
-    for (_, _, x1) in cols.iter().filter(|_| !rows.is_empty()) {
-        // On the column's last pixel, under its header's divider: one straight line from the
-        // header down (#924: it sat a pixel to the right, on the next column's first).
-        fill(&bp, *x1, body_top, *x1, rb, GRID_V_RIGHT());
-    }
+    // Files Download Manager: no lines between the columns (Windows 11's lists have none).
+    let _ = (&bp, body_top, rb);
     // While a column is dragged: a translucent copy of its header follows the pointer, and a
     // 2 px mark shows where it will land.
     if let (Some(HeaderDrag::Move { col, grab }), Some(pp)) = (st.drag, pointer) {
