@@ -2673,7 +2673,14 @@ pub fn toolbar(
         let icon_rect = Rect::from_min_size(pos2(x + 10.0, mid - 8.0), vec2(16.0, 16.0));
         let label: &str = if iconic { "" } else { label };
         // Placed, not mirrored: an icon keeps its look.
-        icon.image(*enabled).paint_at(ui, winui::rect(icon_rect));
+        // On the accent (Add URL) the icon takes the accent's text colour, to be seen on it.
+        let img = icon.image(*enabled);
+        let img = if accent_button {
+            img.tint(c.button_accent_text)
+        } else {
+            img
+        };
+        img.paint_at(ui, winui::rect(icon_rect));
         let lx = x + 32.0;
         let ink = if accent_button {
             c.button_accent_text
@@ -2859,6 +2866,8 @@ fn count_text(n: usize) -> String {
 
 /// The Categories pane's row height (Windows 11's navigation items; the classic tree's was 16).
 const TREE_ROW: f32 = 30.0;
+/// The room for the Categories pane's "Status" heading.
+const HEADING: f32 = 28.0;
 
 pub enum TreeEvent {
     Select(usize),
@@ -2955,11 +2964,15 @@ pub fn categories(
 
     // Scroll bars (notes/ui-spec/scrollbars.md "Categories tree"): by rows vertically, by
     // pixels horizontally; each shows when the content overflows (Win32 rule).
-    let content_h = rows.len() as f32 * TREE_ROW;
+    // Files Download Manager: a "Status" heading over the second group (Unfinished, Finished,
+    // Queues): the first top-level row after All Downloads.
+    let status_at = rows.iter().enumerate().skip(1).find(|(_, r)| r.level == 0).map(|(k, _)| k);
+    let content_h = rows.len() as f32 * TREE_ROW + if status_at.is_some() { HEADING } else { 0.0 };
     let content_w = rows
         .iter()
         .map(|r| {
-            let text_x = if r.level == 0 { 51.0 } else { 70.0 };
+            let text_x = 38.0;
+            let _ = r.level;
             let count = r.count.map_or(0.0, |n| {
                 5.0 + text_width_font(&p, winui::tahoma(), &count_text(n))
             });
@@ -3012,7 +3025,11 @@ pub fn categories(
     // Everything below is laid out from a horizontally scrolled origin.
     let o = pos2(o.x - hpos, o.y);
     let tp = p.with_clip_rect(winui::rect(area));
-    let row_top = |k: usize| area.top() + TREE_ROW * (k as f32 - first_row);
+    let row_top = |k: usize| {
+        area.top()
+            + TREE_ROW * (k as f32 - first_row)
+            + if status_at.is_some_and(|s| k >= s) { HEADING } else { 0.0 }
+    };
     // Blank space (registered first, so the rows sit above it): the selected node's menu, at
     // the pointer (IDM places it beside the node; user decision: at the pointer).
     let blank = ui.interact(
@@ -3058,8 +3075,14 @@ pub fn categories(
         }
         // The row's 16-point line (expander, icon, label) centred in its taller cell.
         let top = cell + ((TREE_ROW - 16.0) / 2.0).floor();
-        let icon_x = o.x + if r.level == 0 { 30.0 } else { 49.0 };
-        let text_x = o.x + if r.level == 0 { 51.0 } else { 70.0 };
+        // Flush left, every level alike (a Windows 11 navigation pane).
+        let icon_x = o.x + 17.0;
+        let text_x = o.x + 38.0;
+        if status_at == Some(k) {
+            // i18n: the Categories pane: the heading over Unfinished, Finished and Queues
+            let head = crate::i18n::t("Status");
+            text_font(&tp, winui::tahoma(), o.x + 10.0, cell - HEADING + 20.0, head, winui::MUTED());
+        }
         let ext = text_width_font(&p, winui::tahoma(), crate::i18n::t(&r.label));
         let row = winui::rect(
             Rect::from_min_size(pos2(area.left(), cell), vec2(area.width(), TREE_ROW)).intersect(area),
@@ -3094,8 +3117,8 @@ pub fn categories(
         }
         if let Some(open) = r.expander {
             if crate::theme::colors().tree_chevrons {
-                winui::fill_l(&tp, o.x + 11.0, top, o.x + 26.0, top + 15.0, TREE_BG());
-                chevron(&tp, o.x, top, open, r.selected);
+                // At the row's trailing end, where the count goes in the others.
+                chevron(&tp, area.right() - 34.0, top, open, r.selected);
             } else {
                 // Classic box; nothing opaque around it, so connectors run up to it.
                 expander_box(&tp, o.x, top, open);
@@ -3201,7 +3224,7 @@ pub fn categories(
         if resp.clicked() {
             let on_expander = resp.interact_pointer_pos().is_some_and(|q| {
                 let x = winui::mx(q.x);
-                x >= o.x + 11.0 && x <= o.x + 26.0
+                x >= area.right() - 34.0 + 11.0 && x <= area.right() - 34.0 + 26.0
             });
             event = Some(if on_expander && r.expander.is_some() {
                 TreeEvent::Toggle(k)

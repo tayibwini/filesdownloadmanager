@@ -1250,6 +1250,16 @@ pub fn show(
                     } else {
                         winui::status_icon(ui, &clip, row.status_icon, pos2(x, top), sel);
                     }
+                    // Files Download Manager: a thin bar under the status while a download is
+                    // under way (Windows 11's lists show progress so), in the accent.
+                    if let Some(f) = row.progress.filter(|f| *f < 1.0) {
+                        let w = (x1 - 8.0 - (x0 + 4.0)).max(0.0);
+                        let y = top + row_h() - 6.0;
+                        let track = Rect::from_min_size(pos2(x0 + 4.0, y), egui::vec2(w, 3.0));
+                        clip.rect_filled(screen(track), 1.5, crate::theme::colors().progress_track);
+                        let done = Rect::from_min_size(pos2(x0 + 4.0, y), egui::vec2(w * f.clamp(0.0, 1.0) as f32, 3.0));
+                        clip.rect_filled(screen(done), 1.5, crate::theme::colors().accent);
+                    }
                     x + 18.0
                 } else {
                     x0 + 6.0
