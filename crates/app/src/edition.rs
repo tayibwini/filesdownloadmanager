@@ -19,7 +19,8 @@ pub const SELF_UPDATE: bool = !PLAY;
 /// Whether MDM looks for its new versions by itself (Help → Check for updates' automatic check,
 /// which offers the desktop's installers). Not on Android yet: the full edition's own updater
 /// comes with its release build, the Play edition never has one ([`SELF_UPDATE`]).
-pub const UPDATE_CHECK: bool = SELF_UPDATE && !cfg!(target_os = "android");
+// Files Download Manager: never looks for new versions (they would be the original app's).
+pub const UPDATE_CHECK: bool = false;
 
 /// This build's edition, as the remote control tells a paired MDM (#2141): a computer sending
 /// the Play edition a YouTube download hands over its file instead.

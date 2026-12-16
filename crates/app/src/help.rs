@@ -262,6 +262,12 @@ struct Sources {
 }
 
 async fn latest(current: &str) -> Result<Found, String> {
+    // Files Download Manager: Check for updates never asks the original app's releases, whose
+    // installers would put back its name and icon. Always "this is the latest".
+    if std::env::var_os("MDM_UPDATE_FEED").is_none() {
+        let _ = current;
+        return Ok(Found::Latest);
+    }
     // MDM_UPDATE_FEED: another address for the latest release (tests of Update now, as
     // MDM_DATA_DIR is for a separate list); MDM_UPDATE_WEB and MDM_UPDATE_RAW: other addresses
     // for GitHub's pages and files (tests of the way around the API's rate limit: the lab
