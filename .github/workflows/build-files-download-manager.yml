@@ -39,6 +39,8 @@ jobs:
       - uses: actions/upload-artifact@v4
         with:
           name: Files-Download-Manager-Windows-x64
+          # The installer and the browser extension only (no portable or plain zip).
           path: |
-            target/dist/*
+            target/dist/*-setup.exe
+            target/dist/Files-Download-Manager-extension-Chrome-Edge.zip
             LICENSE
