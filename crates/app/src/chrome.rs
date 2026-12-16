@@ -2933,30 +2933,9 @@ pub fn side_pane(
     if shown != caption {
         winui::full_on_hover(ui, drawn, (key, "caption"), caption);
     }
-    let close = winui::rect(Rect::from_min_size(
-        pos2(right - 19.0, top + 2.0),
-        vec2(16.0, 15.0),
-    ));
-    let cr = ui
-        .interact(
-            close,
-            egui::Id::unique((key, "close")),
-            winui::pointer_only(),
-        )
-        // i18n: tooltip of the × that closes the Categories pane
-        .on_hover_text(crate::i18n::t("Close"));
-    if let Some(c) = winui::subtle_fill(winui::State::of(&cr, true), crate::theme::colors()) {
-        p.rect_filled(close, crate::theme::metrics().part_radius, c);
-    }
-    text_font(
-        p,
-        winui::arial_bold(),
-        right - 15.0,
-        top + 13.0,
-        crate::i18n::t("x"),
-        TEXT(),
-    );
-    cr.clicked()
+    // Files Download Manager: no × beside the caption (View → Categories hides the pane).
+    let _ = (ui, key, bottom);
+    false
 }
 
 /// The Categories pane: frame x 6 .. `right` (IDM: 148, resizable by the splitter), caption, close "x", tree (rows 16 px, indent 19).
