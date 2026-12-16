@@ -14518,3 +14518,41 @@ pub fn set_app_id() {
         windows_sys::Win32::UI::Shell::SetCurrentProcessExplicitAppUserModelID(id.as_ptr());
     }
 }
+
+thread_local! {
+    /// The main window's focus at the last frame ([`refresh_frame_on_focus`]).
+    static HAD_FOCUS: std::cell::Cell<bool> = const { std::cell::Cell::new(true) };
+}
+
+/// The main window `hwnd` (as `App::main_hwnd` keeps it) measured and painted afresh as it gets
+/// the focus back: what a theme change does, which cleared a ring a stale frame left round the
+/// window after it was shown again from the notification area.
+pub fn refresh_frame_on_focus(hwnd: isize, focused: bool) {
+    let was = HAD_FOCUS.with(|f| f.replace(focused));
+    if !focused || was {
+        return;
+    }
+    use windows_sys::Win32::Graphics::Gdi::{RDW_ALLCHILDREN, RDW_FRAME, RDW_INVALIDATE, RedrawWindow};
+    use windows_sys::Win32::UI::WindowsAndMessaging::{
+        SWP_FRAMECHANGED, SWP_NOACTIVATE, SWP_NOMOVE, SWP_NOSIZE, SWP_NOZORDER, SetWindowPos,
+    };
+    let _ = FRAMES.with(|m| m.try_borrow_mut().map(|mut m| m.remove(&hwnd)));
+    // SAFETY: our own window, on its thread: the system measures and paints its frame again.
+    unsafe {
+        SetWindowPos(
+            hwnd as HWND,
+            std::ptr::null_mut(),
+            0,
+            0,
+            0,
+            0,
+            SWP_FRAMECHANGED | SWP_NOMOVE | SWP_NOSIZE | SWP_NOZORDER | SWP_NOACTIVATE,
+        );
+        RedrawWindow(
+            hwnd as HWND,
+            std::ptr::null(),
+            std::ptr::null_mut(),
+            RDW_FRAME | RDW_INVALIDATE | RDW_ALLCHILDREN,
+        );
+    }
+}

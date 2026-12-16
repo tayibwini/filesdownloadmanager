@@ -16999,6 +16999,13 @@ impl App {
             ];
             let bar = caption::title_bar(ui, rect, crate::MAIN_TITLE, &buttons);
             if let Some(h) = self.main_hwnd {
+                // Files Download Manager: shown again from the tray, the window sometimes kept a
+                // stale frame (a light ring round it until the theme changed): measured and
+                // painted afresh each time it gets the focus back.
+                crate::win32::refresh_frame_on_focus(
+                    h,
+                    ui.ctx().input(|i| i.viewport().focused) == Some(true),
+                );
                 // The frame's caption colour the bar's (Windows 11): the bar itself reaches the
                 // window's top edge (win32::sizable_client).
                 crate::win32::caption_colour(h, [bar.top.r(), bar.top.g(), bar.top.b()]);

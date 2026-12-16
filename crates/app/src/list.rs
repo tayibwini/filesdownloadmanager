@@ -989,11 +989,12 @@ pub fn show(
             *x0..=*x1,
             ct..=ct + header_h(),
         )));
+        // Centred in a taller header; File Name's title over its names (Files Download Manager).
         text_font(
             &clip,
             font.clone(),
-            x0 + 6.0,
-            ct + columns::TITLE_BASELINE,
+            if *c == 0 { x0 + 14.0 } else { x0 + 6.0 },
+            ct + ((header_h() - 24.0) / 2.0).floor() + columns::TITLE_BASELINE,
             &label,
             TEXT(),
         );
@@ -1221,8 +1222,9 @@ pub fn show(
             for (c, x0, x1) in &cols {
                 // The file-type icon sits in the File Name column, wherever it is.
                 let tx = if *c == 0 {
-                    icons.paint_in(ui, &bp, row.icon.clone(), pos2(x0 + 4.0, ct));
-                    x0 + 22.0
+                    // Inset from the panel's rounded edge (Files Download Manager).
+                    icons.paint_in(ui, &bp, row.icon.clone(), pos2(x0 + 14.0, ct));
+                    x0 + 36.0
                 } else if *c == STATUS {
                     let cell = Rect::from_min_max(pos2(*x0, top), pos2(*x1 - 1.0, top + row_h()));
                     let clip = bp.with_clip_rect(screen(cell.intersect(body)));
