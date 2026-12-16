@@ -1,4 +1,4 @@
-﻿; Mister Download Manager's installer in Quechua: tools/installer/languages.py
+﻿; Files Download Manager's installer in Quechua: tools/installer/languages.py
 ; (machine-translated; a native speaker may correct any line).
 
 [LangOptions]
@@ -303,13 +303,13 @@ AutoStartProgramGroupDescription=Qallariy:
 AutoStartProgram=%1 nisqata kikinmanta qallariychiy
 AddonHostProgramNotFound=Akllasqayki khipu waqaychanapiqa manam %1 tarikuyta atirqanchu.%n%n¿Hinallatachu puririyta munanki?
 TaskBrowser=Wamp'aq &mask'ay (Chrome, Edge, Brave, Firefox) t'ikrayta churay
-TaskTorrents=.&torrent willkakunatawan magnet t'inkikunata Mister Download Managerwan kichay
-TaskStartup=&Windows qallariptin Mister Download Managerta qallariy
+TaskTorrents=.&torrent willkakunatawan magnet t'inkikunata Files Download Managerwan kichay
+TaskStartup=&Windows qallariptin Files Download Managerta qallariy
 TaskGroupOther=Huk:
-Launch=Mister Download Managerta qallariy
+Launch=Files Download Managerta qallariy
 KeepData=Chaymanta urayk'uchisqa willk'ana listaykita chaymanta churaykunata pichayta munankichu?%n%nUrayk'uchisqa willk'anakunaqa manam imatapas llamk'achisqachu.
 NeedRuntimeTitle=Huk Microsoft kaqninmi chinkasqa kachkan
-NeedRuntime=Mister Download Manager programam Microsoft Visual C++ Redistributable nisqata munan, chayqa Windows nisqapa mana qullqillapaq kaqninmi, kay PC nisqapitaq mana kanchu utaq waqllichisqam kachkan.%n%nSetup kunanqa Microsoftmanta uraykachispa churayta atinmi. Windowsraqmi ñawpaqta saqillayta mañakusunki.
+NeedRuntime=Files Download Manager programam Microsoft Visual C++ Redistributable nisqata munan, chayqa Windows nisqapa mana qullqillapaq kaqninmi, kay PC nisqapitaq mana kanchu utaq waqllichisqam kachkan.%n%nSetup kunanqa Microsoftmanta uraykachispa churayta atinmi. Windowsraqmi ñawpaqta saqillayta mañakusunki.
 NeedStillMissing=Chinkasqallaraqmi kachkan.
 NeedDownload=&Uraykachiy hinaspa churay
 NeedContinue=&Hinallata puririy
@@ -319,5 +319,5 @@ NeedDownloadFailed=Uraykachiyqa manam atikurchu:%n%n%1
 NeedNotFromMicrosoft=Setupqa manam uraykachisqa khipu Microsoftmanta hamusqanta takyachiyta atirqanchu, chayraykum mana purichirqanchu.
 NeedInstallFailed=Microsoft kaqninta churaqqa manam tukurqanchu (pantay khipu %1).
 NeedRendererTitle=Siq'ikuna churaqiykiqa chinkasqachá utaq ancha mawk'achá kachkan
-NeedRenderer=Mister Download Manager kay PC nisqapi Direct3D 12 nisqawan bentananankuna siq'iyta mana atirqanchu. Qallarispanqa OpenGL nisqawanmi tupanachiyta munanqa, ichaqa bentananqa manapaschá kicharikunqachu.%n%nSiq'ikuna churaqiykita musuqyachiy, Windows Update nisqanta utaq PC-yki ruraqmanta utaq siq'i tarhitayki ruraqmanta (Intel, AMD utaq NVIDIA). Mister Download Manager kikinpaqqa manam imapas uraykachinapaq kanchu.
+NeedRenderer=Files Download Manager kay PC nisqapi Direct3D 12 nisqawan bentananankuna siq'iyta mana atirqanchu. Qallarispanqa OpenGL nisqawanmi tupanachiyta munanqa, ichaqa bentananqa manapaschá kicharikunqachu.%n%nSiq'ikuna churaqiykita musuqyachiy, Windows Update nisqanta utaq PC-yki ruraqmanta utaq siq'i tarhitayki ruraqmanta (Intel, AMD utaq NVIDIA). Files Download Manager kikinpaqqa manam imapas uraykachinapaq kanchu.
 NeedHelp=&Yanapakuyta kichariy

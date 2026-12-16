@@ -1,4 +1,4 @@
-﻿; Mister Download Manager's installer in Georgian: tools/installer/languages.py
+﻿; Files Download Manager's installer in Georgian: tools/installer/languages.py
 ; (machine-translated; a native speaker may correct any line).
 
 [LangOptions]
@@ -303,13 +303,13 @@ AutoStartProgramGroupDescription=ავტოგაშვება:
 AutoStartProgram=%1-ის ავტომატურად გაშვება
 AddonHostProgramNotFound=%1 ვერ მოიძებნა თქვენ მიერ არჩეულ საქაღალდეში.%n%nგსურთ მაინც გაგრძელება?
 TaskBrowser=დააყენეთ &ბრაუზერის ინტეგრაცია (Chrome, Edge, Brave, Firefox)
-TaskTorrents=.&torrent ფაილების და მაგნიტური ბმულების გახსნა Mister Download Manager-ით
-TaskStartup=Mister Download Manager-ის გაშვება &Windows-ის გაშვებისას
+TaskTorrents=.&torrent ფაილების და მაგნიტური ბმულების გახსნა Files Download Manager-ით
+TaskStartup=Files Download Manager-ის გაშვება &Windows-ის გაშვებისას
 TaskGroupOther=სხვა:
-Launch=გაუშვით Mister Download Manager
+Launch=გაუშვით Files Download Manager
 KeepData=ასევე წაიშალოს თქვენი ჩამოტვირთვების სია და პარამეტრები?%n%nთქვენს ჩამოტვირთულ ფაილებს არ შეეხება არც ერთი გზით.
 NeedRuntimeTitle=აკლია Microsoft-ის კომპონენტი
-NeedRuntime=Mister Download Manager-ს სჭირდება Microsoft-ის Visual C++ Redistributable, Windows-ის უფასო კომპონენტი, რომელიც ამ კომპიუტერზე არ არის ან დაზიანებულია.%n%nდაყენების პროგრამას შეუძლია მისი ჩამოტვირთვა Microsoft-იდან და ახლავე დაყენება. Windows ჯერ ნებართვას მოგთხოვთ.
+NeedRuntime=Files Download Manager-ს სჭირდება Microsoft-ის Visual C++ Redistributable, Windows-ის უფასო კომპონენტი, რომელიც ამ კომპიუტერზე არ არის ან დაზიანებულია.%n%nდაყენების პროგრამას შეუძლია მისი ჩამოტვირთვა Microsoft-იდან და ახლავე დაყენება. Windows ჯერ ნებართვას მოგთხოვთ.
 NeedStillMissing=ის კვლავ აკლია.
 NeedDownload=&ჩამოტვირთვა და დაყენება
 NeedContinue=&მაინც გაგრძელება
@@ -319,5 +319,5 @@ NeedDownloadFailed=ჩამოტვირთვა ვერ მოხერ�
 NeedNotFromMicrosoft=დაყენების პროგრამამ ვერ დაადასტურა, რომ ჩამოტვირთული ფაილი Microsoft-ისგან არის, ამიტომ ის არ გაუშვა.
 NeedInstallFailed=Microsoft-ის კომპონენტის დაყენება ვერ დასრულდა (კოდი %1).
 NeedRendererTitle=გრაფიკული დრაივერი შეიძლება აკლია ან მოძველებულია
-NeedRenderer=Mister Download Manager-მა ვერ შეძლო Direct3D 12-ის გამოყენებით ფანჯრების გამოჩენა ამ კომპიუტერზე. გაშვებისას ის ცდის OpenGL-ს, მაგრამ შესაძლოა ფანჯარა არ გაიხსნას.%n%nგანაახლეთ გრაფიკული დრაივერი Windows Update-ის მეშვეობით ან თქვენი კომპიუტერის ან ვიდეობარათის მწარმოებლისგან (Intel, AMD ან NVIDIA). უშუალოდ Mister Download Manager-სთვის ჩამოსატვირთი არაფერია.
+NeedRenderer=Files Download Manager-მა ვერ შეძლო Direct3D 12-ის გამოყენებით ფანჯრების გამოჩენა ამ კომპიუტერზე. გაშვებისას ის ცდის OpenGL-ს, მაგრამ შესაძლოა ფანჯარა არ გაიხსნას.%n%nგანაახლეთ გრაფიკული დრაივერი Windows Update-ის მეშვეობით ან თქვენი კომპიუტერის ან ვიდეობარათის მწარმოებლისგან (Intel, AMD ან NVIDIA). უშუალოდ Files Download Manager-სთვის ჩამოსატვირთი არაფერია.
 NeedHelp=&დახმარების გახსნა

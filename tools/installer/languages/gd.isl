@@ -1,4 +1,4 @@
-﻿; Mister Download Manager's installer in Scottish Gaelic: tools/installer/languages.py
+﻿; Files Download Manager's installer in Scottish Gaelic: tools/installer/languages.py
 ; (machine-translated; a native speaker may correct any line).
 
 [LangOptions]
@@ -303,13 +303,13 @@ AutoStartProgramGroupDescription=Toiseach tòiseachaidh:
 AutoStartProgram=Tòisich %1 gu fèin-obrachail
 AddonHostProgramNotFound=Cha b’ urrainnear %1 a lorg sa phasgan a thagh thu.%n%nA bheil thu airson leantainn air adhart co-dhiù?
 TaskBrowser=Suidhich amalachadh a' bhrabhsair (&browser integration) (Chrome, Edge, Brave, Firefox)
-TaskTorrents=Fosgail faidhlichean .&torrent agus ceanglaichean magnet le Mister Download Manager
-TaskStartup=Tòisich Mister Download Manager nuair a thòisicheas &Windows
+TaskTorrents=Fosgail faidhlichean .&torrent agus ceanglaichean magnet le Files Download Manager
+TaskStartup=Tòisich Files Download Manager nuair a thòisicheas &Windows
 TaskGroupOther=Eile:
-Launch=Tòisich Mister Download Manager
+Launch=Tòisich Files Download Manager
 KeepData=Sguab às an liosta luchdachadh sìos agus na roghainnean agad cuideachd?%n%nCha tèid suathadh air na faidhlichean a luchdaich thu sìos co-dhiù.
 NeedRuntimeTitle=Tha co-phàirt Microsoft a dhìth
-NeedRuntime=Tha feum aig Mister Download Manager air Visual C++ Redistributable aig Microsoft, pàirt an-asgaidh de Windows nach eil air a’ PC seo, no a tha millte.%n%n’S urrainn dhan stèidheachadh a luchdadh a-nuas o Microsoft agus a stàladh an-dràsta. Iarraidh Windows do chead an toiseach.
+NeedRuntime=Tha feum aig Files Download Manager air Visual C++ Redistributable aig Microsoft, pàirt an-asgaidh de Windows nach eil air a’ PC seo, no a tha millte.%n%n’S urrainn dhan stèidheachadh a luchdadh a-nuas o Microsoft agus a stàladh an-dràsta. Iarraidh Windows do chead an toiseach.
 NeedStillMissing=Tha e fhathast a dhìth.
 NeedDownload=&Luchdaich a-nuas agus stàlaich
 NeedContinue=&Lean air adhart co-dhiù
@@ -319,5 +319,5 @@ NeedDownloadFailed=Dh’fhàillig an luchdadh a-nuas:%n%n%1
 NeedNotFromMicrosoft=Cha b’ urrainn dhan stèidheachadh dearbhadh gun tàinig am faidhle a chaidh a luchdadh a-nuas o Microsoft, mar sin cha do ruith e e.
 NeedInstallFailed=Cha do chrìochnaich stàlaichear co-phàirt Microsoft (còd %1).
 NeedRendererTitle=Dh’fhaodadh gu bheil an draibhear grafaiceachd agad a dhìth no ro shean
-NeedRenderer=Cha b’ urrainn do Mister Download Manager dòigh a lorg gus na h-uinneagan aige a tharraing le Direct3D 12 air a’ PC seo. Feuchaidh e OpenGL nuair a thòisicheas e, ach dh’fhaodadh nach fhosgail an uinneag aige.%n%nÙraich an draibhear grafaiceachd agad, tro Windows Update no o neach-dèanaimh a’ PC no a’ chairt-ghrafaiceachd agad (Intel, AMD no NVIDIA). Chan eil càil ri luchdadh a-nuas airson Mister Download Manager fhèin.
+NeedRenderer=Cha b’ urrainn do Files Download Manager dòigh a lorg gus na h-uinneagan aige a tharraing le Direct3D 12 air a’ PC seo. Feuchaidh e OpenGL nuair a thòisicheas e, ach dh’fhaodadh nach fhosgail an uinneag aige.%n%nÙraich an draibhear grafaiceachd agad, tro Windows Update no o neach-dèanaimh a’ PC no a’ chairt-ghrafaiceachd agad (Intel, AMD no NVIDIA). Chan eil càil ri luchdadh a-nuas airson Files Download Manager fhèin.
 NeedHelp=Fosgail a’ &chobhair

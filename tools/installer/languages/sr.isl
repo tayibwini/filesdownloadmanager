@@ -1,4 +1,4 @@
-﻿; Mister Download Manager's installer in Serbian (Cyrillic): tools/installer/languages.py
+﻿; Files Download Manager's installer in Serbian (Cyrillic): tools/installer/languages.py
 ; (machine-translated; a native speaker may correct any line).
 
 [LangOptions]
@@ -303,13 +303,13 @@ AutoStartProgramGroupDescription=Покретање:
 AutoStartProgram=Аутоматски покрени %1
 AddonHostProgramNotFound=Програм %1 није пронађен у изабраној фасцикли.%n%nЖелите ли ипак да наставите?
 TaskBrowser=Подесите интеграцију &прегледача (Chrome, Edge, Brave, Firefox)
-TaskTorrents=Отвори .&torrent датотеке и магнетне везе помоћу програма Mister Download Manager
-TaskStartup=Покрени Mister Download Manager када се покрене &Windows
+TaskTorrents=Отвори .&torrent датотеке и магнетне везе помоћу програма Files Download Manager
+TaskStartup=Покрени Files Download Manager када се покрене &Windows
 TaskGroupOther=Остало:
-Launch=Покрени Mister Download Manager
+Launch=Покрени Files Download Manager
 KeepData=Желите ли да избришете и листу преузимања и подешавања?%n%nПреузете датотеке се не дирају ни у једном случају.
 NeedRuntimeTitle=Недостаје Microsoft компонента
-NeedRuntime=Програму Mister Download Manager је потребан Microsoft Visual C++ Redistributable, бесплатан део оперативног система Windows који овај рачунар нема или је оштећен.%n%nИнсталациони програм може да га преузме са Microsoft локације и сада инсталира. Windows ће прво затражити вашу дозволу.
+NeedRuntime=Програму Files Download Manager је потребан Microsoft Visual C++ Redistributable, бесплатан део оперативног система Windows који овај рачунар нема или је оштећен.%n%nИнсталациони програм може да га преузме са Microsoft локације и сада инсталира. Windows ће прво затражити вашу дозволу.
 NeedStillMissing=И даље недостаје.
 NeedDownload=&Преузми и инсталирај
 NeedContinue=&Ипак настави
@@ -319,5 +319,5 @@ NeedDownloadFailed=Преузимање није успело:%n%n%1
 NeedNotFromMicrosoft=Инсталациони програм није могао да потврди да преузета датотека потиче од корпорације Microsoft, па је није покренуо.
 NeedInstallFailed=Инсталациони програм за Microsoft компоненту није довршио инсталацију (кôд %1).
 NeedRendererTitle=Графички управљачки програм можда недостаје или је застарео
-NeedRenderer=Mister Download Manager не може да исцртава своје прозоре помоћу Direct3D 12 на овом рачунару. При покретању ће покушати да користи OpenGL, али се његов прозор можда неће отворити.%n%nАжурирајте графички управљачки програм преко услуге Windows Update или са веб-локације произвођача рачунара или графичке картице (Intel, AMD или NVIDIA). Нема додатних датотека за преузимање за сам Mister Download Manager.
+NeedRenderer=Files Download Manager не може да исцртава своје прозоре помоћу Direct3D 12 на овом рачунару. При покретању ће покушати да користи OpenGL, али се његов прозор можда неће отворити.%n%nАжурирајте графички управљачки програм преко услуге Windows Update или са веб-локације произвођача рачунара или графичке картице (Intel, AMD или NVIDIA). Нема додатних датотека за преузимање за сам Files Download Manager.
 NeedHelp=Отвори &помоћ

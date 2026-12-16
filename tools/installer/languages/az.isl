@@ -1,4 +1,4 @@
-﻿; Mister Download Manager's installer in Azerbaijani: tools/installer/languages.py
+﻿; Files Download Manager's installer in Azerbaijani: tools/installer/languages.py
 ; (machine-translated; a native speaker may correct any line).
 
 [LangOptions]
@@ -303,13 +303,13 @@ AutoStartProgramGroupDescription=Başlanğıc:
 AutoStartProgram=%1 avtomatik başladılsın
 AddonHostProgramNotFound=%1 seçdiyiniz qovluqda tapılmadı.%n%nHər halda davam etmək istəyirsiniz?
 TaskBrowser=Brauzer inteqrasiyasını quraşdırın (&Chrome, Edge, Brave, Firefox)
-TaskTorrents=.&torrent fayllarını və maqnit keçidlərini Mister Download Manager ilə açın
-TaskStartup=&Windows işə düşəndə Mister Download Manager proqramını başladın
+TaskTorrents=.&torrent fayllarını və maqnit keçidlərini Files Download Manager ilə açın
+TaskStartup=&Windows işə düşəndə Files Download Manager proqramını başladın
 TaskGroupOther=Digər:
-Launch=Mister Download Manager işə salınsın
+Launch=Files Download Manager işə salınsın
 KeepData=Yükləmə siyahınızı və parametrlərinizi də silmək istəyirsiniz?%n%nYüklənmiş fayllarınıza hər iki halda toxunulmayacaq.
 NeedRuntimeTitle=Microsoft komponenti çatışmır
-NeedRuntime=Mister Download Manager proqramı üçün Windows-un bu kompüterdə olmayan və ya zədələnmiş pulsuz hissəsi — Microsoft Visual C++ Redistributable tələb olunur.%n%nQuraşdırma proqramı onu indi Microsoft-dan endirib quraşdıra bilər. Windows əvvəlcə icazənizi istəyəcək.
+NeedRuntime=Files Download Manager proqramı üçün Windows-un bu kompüterdə olmayan və ya zədələnmiş pulsuz hissəsi — Microsoft Visual C++ Redistributable tələb olunur.%n%nQuraşdırma proqramı onu indi Microsoft-dan endirib quraşdıra bilər. Windows əvvəlcə icazənizi istəyəcək.
 NeedStillMissing=Hələ də çatışmır.
 NeedDownload=&Endir və quraşdır
 NeedContinue=Hər halda &davam et
@@ -319,5 +319,5 @@ NeedDownloadFailed=Endirmə baş tutmadı:%n%n%1
 NeedNotFromMicrosoft=Quraşdırma proqramı endirilmiş faylın Microsoft-dan olduğunu təsdiqləyə bilmədi, buna görə də onu başlatmadı.
 NeedInstallFailed=Microsoft komponentinin quraşdırıcısı tamamlanmadı (kod: %1).
 NeedRendererTitle=Qrafika drayveriniz çatışmır və ya çox köhnədir
-NeedRenderer=Mister Download Manager bu kompüterdə pəncərələrini Direct3D 12 ilə göstərə bilmədi. Proqram başladıqda OpenGL-dən istifadə etməyə çalışacaq, lakin pəncərəsi açılmaya bilər.%n%nQrafika drayverinizi Windows Update vasitəsilə və ya kompüterinizin, yaxud qrafika kartınızın istehsalçısından (Intel, AMD və ya NVIDIA) yeniləyin. Mister Download Manager üçün ayrıca heç nə endirmək lazım deyil.
+NeedRenderer=Files Download Manager bu kompüterdə pəncərələrini Direct3D 12 ilə göstərə bilmədi. Proqram başladıqda OpenGL-dən istifadə etməyə çalışacaq, lakin pəncərəsi açılmaya bilər.%n%nQrafika drayverinizi Windows Update vasitəsilə və ya kompüterinizin, yaxud qrafika kartınızın istehsalçısından (Intel, AMD və ya NVIDIA) yeniləyin. Files Download Manager üçün ayrıca heç nə endirmək lazım deyil.
 NeedHelp=&Köməyi aç

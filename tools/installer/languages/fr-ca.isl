@@ -1,4 +1,4 @@
-﻿; Mister Download Manager's installer in French (Canada): tools/installer/languages.py
+﻿; Files Download Manager's installer in French (Canada): tools/installer/languages.py
 ; (machine-translated; a native speaker may correct any line).
 
 [LangOptions]
@@ -303,13 +303,13 @@ AutoStartProgramGroupDescription=Démarrage :
 AutoStartProgram=Démarrer automatiquement %1
 AddonHostProgramNotFound=%1 est introuvable dans le dossier sélectionné.%n%nVoulez-vous continuer quand même?
 TaskBrowser=Configurer l'intégration au &navigateur (Chrome, Edge, Brave, Firefox)
-TaskTorrents=Ouvrir les fichiers .&torrent et les liens magnet avec Mister Download Manager
-TaskStartup=Démarrer Mister Download Manager au démarrage de &Windows
+TaskTorrents=Ouvrir les fichiers .&torrent et les liens magnet avec Files Download Manager
+TaskStartup=Démarrer Files Download Manager au démarrage de &Windows
 TaskGroupOther=Autre :
-Launch=Démarrer Mister Download Manager
+Launch=Démarrer Files Download Manager
 KeepData=Supprimer également votre liste de téléchargements et vos paramètres?%n%nVos fichiers téléchargés ne sont pas affectés dans tous les cas.
 NeedRuntimeTitle=Un composant Microsoft est manquant
-NeedRuntime=Mister Download Manager a besoin du composant Visual C++ Redistributable de Microsoft, un composant gratuit de Windows qui est absent ou endommagé sur ce PC.%n%nLe programme d'installation peut le télécharger auprès de Microsoft et l'installer maintenant. Windows vous demandera d'abord votre autorisation.
+NeedRuntime=Files Download Manager a besoin du composant Visual C++ Redistributable de Microsoft, un composant gratuit de Windows qui est absent ou endommagé sur ce PC.%n%nLe programme d'installation peut le télécharger auprès de Microsoft et l'installer maintenant. Windows vous demandera d'abord votre autorisation.
 NeedStillMissing=Il est toujours manquant.
 NeedDownload=&Télécharger et installer
 NeedContinue=&Continuer quand même
@@ -319,5 +319,5 @@ NeedDownloadFailed=Le téléchargement a échoué :%n%n%1
 NeedNotFromMicrosoft=Le programme d'installation n'a pas pu vérifier que le fichier téléchargé provient de Microsoft et ne l'a donc pas exécuté.
 NeedInstallFailed=Le programme d'installation du composant Microsoft ne s'est pas terminé correctement (code %1).
 NeedRendererTitle=Votre pilote graphique est peut-être manquant ou obsolète
-NeedRenderer=Mister Download Manager n'a pas pu afficher ses fenêtres avec Direct3D 12 sur ce PC. Il essaiera avec OpenGL lors de son démarrage, mais sa fenêtre pourrait ne pas s'ouvrir.%n%nMettez à jour votre pilote graphique au moyen de Windows Update ou sur le site du fabricant de votre PC ou de votre carte graphique (Intel, AMD ou NVIDIA). Il n'y a rien à télécharger pour Mister Download Manager lui-même.
+NeedRenderer=Files Download Manager n'a pas pu afficher ses fenêtres avec Direct3D 12 sur ce PC. Il essaiera avec OpenGL lors de son démarrage, mais sa fenêtre pourrait ne pas s'ouvrir.%n%nMettez à jour votre pilote graphique au moyen de Windows Update ou sur le site du fabricant de votre PC ou de votre carte graphique (Intel, AMD ou NVIDIA). Il n'y a rien à télécharger pour Files Download Manager lui-même.
 NeedHelp=Ouvrir l'&aide

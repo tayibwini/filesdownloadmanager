@@ -68,7 +68,7 @@ echo "the programs need glibc $glibc or newer"
 cp -r "$root/target/extension/chromium" "$tree/usr/share/misterdownloadmanager/extension-chromium"
 cp "$root/target/extension/mdm-firefox.xpi" "$tree/usr/share/misterdownloadmanager/"
 cp "$root/LICENSE" "$root/ATTRIBUTION.md" "$tree/usr/share/doc/misterdownloadmanager/"
-python3 - "$root/art/Mister Download Manager.png" \
+python3 - "$root/art/Files Download Manager.png" \
   "$tree/usr/share/icons/hicolor/256x256/apps/misterdownloadmanager.png" <<'EOF'
 import sys
 from PIL import Image
@@ -84,7 +84,7 @@ install -D -m 644 "$root/crates/app/assets/icons/app/mdm-symbolic.svg" \
 cat > "$tree/usr/share/applications/misterdownloadmanager.desktop" <<EOF
 [Desktop Entry]
 Type=Application
-Name=Mister Download Manager
+Name=Files Download Manager
 Comment=Download manager
 Exec=misterdownloadmanager %U
 Icon=misterdownloadmanager
@@ -128,7 +128,7 @@ cat > "$deb/DEBIAN/control" <<EOF
 Package: misterdownloadmanager
 Version: $version_deb
 Architecture: $deb_arch
-Maintainer: Mister Download Manager <https://github.com/anefzaoui/misterdownloadmanager>
+Maintainer: Files Download Manager <https://github.com/anefzaoui/misterdownloadmanager>
 Depends: libc6 (>= $glibc), libgtk-3-0, libgl1, libegl1, libxkbcommon0, libxkbcommon-x11-0, ca-certificates
 Section: net
 Priority: optional

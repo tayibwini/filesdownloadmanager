@@ -1,4 +1,4 @@
-﻿; Mister Download Manager's installer in Romanian: tools/installer/languages.py
+﻿; Files Download Manager's installer in Romanian: tools/installer/languages.py
 ; (machine-translated; a native speaker may correct any line).
 
 [LangOptions]
@@ -303,13 +303,13 @@ AutoStartProgramGroupDescription=Pornire:
 AutoStartProgram=Pornește automat %1
 AddonHostProgramNotFound=%1 nu a putut fi găsit în folderul selectat.%n%nDoriți să continuați oricum?
 TaskBrowser=Configurați integrarea cu &browserul (Chrome, Edge, Brave, Firefox)
-TaskTorrents=Deschideți fișierele .&torrent și linkurile magnet cu Mister Download Manager
-TaskStartup=Porniți Mister Download Manager la pornirea &Windows
+TaskTorrents=Deschideți fișierele .&torrent și linkurile magnet cu Files Download Manager
+TaskStartup=Porniți Files Download Manager la pornirea &Windows
 TaskGroupOther=Altele:
-Launch=Porniți Mister Download Manager
+Launch=Porniți Files Download Manager
 KeepData=Ștergeți și lista de descărcări și setările?%n%nFișierele descărcate nu sunt afectate în niciun fel.
 NeedRuntimeTitle=Lipsește o componentă Microsoft
-NeedRuntime=Mister Download Manager are nevoie de Microsoft Visual C++ Redistributable, o componentă gratuită pentru Windows care lipsește sau este deteriorată pe acest PC.%n%nProgramul de instalare o poate descărca de la Microsoft și instala acum. Windows vă va solicita mai întâi permisiunea.
+NeedRuntime=Files Download Manager are nevoie de Microsoft Visual C++ Redistributable, o componentă gratuită pentru Windows care lipsește sau este deteriorată pe acest PC.%n%nProgramul de instalare o poate descărca de la Microsoft și instala acum. Windows vă va solicita mai întâi permisiunea.
 NeedStillMissing=Componenta lipsește în continuare.
 NeedDownload=&Descărcare și instalare
 NeedContinue=&Continuă oricum
@@ -319,5 +319,5 @@ NeedDownloadFailed=Descărcarea nu a reușit:%n%n%1
 NeedNotFromMicrosoft=Programul de instalare nu a putut confirma că fișierul descărcat provine de la Microsoft, așa că nu l-a executat.
 NeedInstallFailed=Programul de instalare al componentei Microsoft nu s-a finalizat (cod %1).
 NeedRendererTitle=Driverul plăcii video poate lipsi sau este prea vechi
-NeedRenderer=Mister Download Manager nu a putut afișa ferestrele folosind Direct3D 12 pe acest PC. Va încerca OpenGL la pornire, dar este posibil ca fereastra să nu se deschidă.%n%nActualizați driverul plăcii video prin Windows Update sau de la producătorul PC-ului ori al plăcii video (Intel, AMD sau NVIDIA). Nu este necesară nicio descărcare pentru Mister Download Manager.
+NeedRenderer=Files Download Manager nu a putut afișa ferestrele folosind Direct3D 12 pe acest PC. Va încerca OpenGL la pornire, dar este posibil ca fereastra să nu se deschidă.%n%nActualizați driverul plăcii video prin Windows Update sau de la producătorul PC-ului ori al plăcii video (Intel, AMD sau NVIDIA). Nu este necesară nicio descărcare pentru Files Download Manager.
 NeedHelp=Deschide &ajutorul

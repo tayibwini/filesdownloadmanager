@@ -1,4 +1,4 @@
-﻿; Mister Download Manager's installer in Lithuanian: tools/installer/languages.py
+﻿; Files Download Manager's installer in Lithuanian: tools/installer/languages.py
 ; (machine-translated; a native speaker may correct any line).
 
 [LangOptions]
@@ -303,13 +303,13 @@ AutoStartProgramGroupDescription=Paleistis:
 AutoStartProgram=Automatiškai paleisti %1
 AddonHostProgramNotFound=Pasirinktame aplanke nepavyko rasti %1.%n%nAr vis tiek norite tęsti?
 TaskBrowser=Nustatyti naršyklės integravimą (&Chrome, Edge, Brave, Firefox)
-TaskTorrents=Atidaryti .&torrent failus ir magnet nuorodas naudojant „Mister Download Manager“
-TaskStartup=Paleisti „Mister Download Manager“, kai paleidžiama „&Windows“
+TaskTorrents=Atidaryti .&torrent failus ir magnet nuorodas naudojant „Files Download Manager“
+TaskStartup=Paleisti „Files Download Manager“, kai paleidžiama „&Windows“
 TaskGroupOther=Kita:
-Launch=Paleisti „Mister Download Manager“
+Launch=Paleisti „Files Download Manager“
 KeepData=Ar taip pat ištrinti atsisiuntimų sąrašą ir nustatymus?%n%nJūsų atsisiųsti failai nebus paliesti.
 NeedRuntimeTitle=Trūksta „Microsoft“ komponento
-NeedRuntime=Programai „Mister Download Manager“ reikalingas „Microsoft Visual C++ Redistributable“ – nemokamas „Windows“ komponentas, kurio šiame kompiuteryje nėra arba jis pažeistas.%n%nSąranka gali jį atsisiųsti iš „Microsoft“ ir įdiegti dabar. Pirmiausia „Windows“ paprašys jūsų leidimo.
+NeedRuntime=Programai „Files Download Manager“ reikalingas „Microsoft Visual C++ Redistributable“ – nemokamas „Windows“ komponentas, kurio šiame kompiuteryje nėra arba jis pažeistas.%n%nSąranka gali jį atsisiųsti iš „Microsoft“ ir įdiegti dabar. Pirmiausia „Windows“ paprašys jūsų leidimo.
 NeedStillMissing=Vis dar trūksta.
 NeedDownload=&Atsisiųsti ir įdiegti
 NeedContinue=&Tęsti vis tiek
@@ -319,5 +319,5 @@ NeedDownloadFailed=Atsisiuntimas nepavyko:%n%n%1
 NeedNotFromMicrosoft=Sąrankai nepavyko patvirtinti, kad atsisiųstas failas yra iš „Microsoft“, todėl jis nebuvo paleistas.
 NeedInstallFailed=„Microsoft“ komponento diegimo programa nebaigė darbo (kodas %1).
 NeedRendererTitle=Gali trūkti vaizdo tvarkyklės arba ji per sena
-NeedRenderer=Programai „Mister Download Manager“ šiame kompiuteryje nepavyko atvaizduoti langų naudojant „Direct3D 12“. Paleidžiant bus bandoma naudoti „OpenGL“, tačiau langas gali neatsidaryti.%n%nAtnaujinkite vaizdo tvarkyklę per „Windows Update“ arba atsisiųskite ją iš savo kompiuterio ar vaizdo plokštės gamintojo („Intel“, AMD arba NVIDIA). Pačiai programai „Mister Download Manager“ nieko atsisiųsti nereikia.
+NeedRenderer=Programai „Files Download Manager“ šiame kompiuteryje nepavyko atvaizduoti langų naudojant „Direct3D 12“. Paleidžiant bus bandoma naudoti „OpenGL“, tačiau langas gali neatsidaryti.%n%nAtnaujinkite vaizdo tvarkyklę per „Windows Update“ arba atsisiųskite ją iš savo kompiuterio ar vaizdo plokštės gamintojo („Intel“, AMD arba NVIDIA). Pačiai programai „Files Download Manager“ nieko atsisiųsti nereikia.
 NeedHelp=Atidaryti &žinyną

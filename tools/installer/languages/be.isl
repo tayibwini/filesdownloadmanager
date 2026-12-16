@@ -1,4 +1,4 @@
-﻿; Mister Download Manager's installer in Belarusian: tools/installer/languages.py
+﻿; Files Download Manager's installer in Belarusian: tools/installer/languages.py
 ; (machine-translated; a native speaker may correct any line).
 
 [LangOptions]
@@ -303,13 +303,13 @@ AutoStartProgramGroupDescription=Аўтазапуск:
 AutoStartProgram=Аўтаматычна запускаць %1
 AddonHostProgramNotFound=Не ўдалося знайсці %1 у выбранай папцы.%n%nУсё адно працягнуць?
 TaskBrowser=Наладзіць інтэграцыю з &браўзерам (Chrome, Edge, Brave, Firefox)
-TaskTorrents=Адкрываць файлы .&torrent і магнітныя спасылкі з дапамогай Mister Download Manager
-TaskStartup=Запускаць Mister Download Manager пры запуску &Windows
+TaskTorrents=Адкрываць файлы .&torrent і магнітныя спасылкі з дапамогай Files Download Manager
+TaskStartup=Запускаць Files Download Manager пры запуску &Windows
 TaskGroupOther=Іншае:
-Launch=Запусціць Mister Download Manager
+Launch=Запусціць Files Download Manager
 KeepData=Выдаліць таксама спіс загрузак і налады?%n%nВашы загружаныя файлы не будуць закрануты ў любым выпадку.
 NeedRuntimeTitle=Адсутнічае кампанент Microsoft
-NeedRuntime=Для Mister Download Manager патрэбны Microsoft Visual C++ Redistributable — бясплатны кампанент Windows, які адсутнічае на гэтым камп'ютары або пашкоджаны.%n%nПраграма ўсталявання можа спампаваць яго з сайта Microsoft і ўсталяваць зараз. Спачатку Windows папросіць дазвол.
+NeedRuntime=Для Files Download Manager патрэбны Microsoft Visual C++ Redistributable — бясплатны кампанент Windows, які адсутнічае на гэтым камп'ютары або пашкоджаны.%n%nПраграма ўсталявання можа спампаваць яго з сайта Microsoft і ўсталяваць зараз. Спачатку Windows папросіць дазвол.
 NeedStillMissing=Ён усё яшчэ адсутнічае.
 NeedDownload=&Спампаваць і ўсталяваць
 NeedContinue=&Усё адно працягнуць
@@ -319,5 +319,5 @@ NeedDownloadFailed=Не ўдалося спампаваць:%n%n%1
 NeedNotFromMicrosoft=Праграма ўсталявання не змагла пацвердзіць, што спампаваны файл атрыманы ад Microsoft, таму ён не быў запушчаны.
 NeedInstallFailed=Праграме ўсталявання кампанента Microsoft не ўдалося завяршыць працу (код %1).
 NeedRendererTitle=Графічны драйвер можа адсутнічаць або састарэць
-NeedRenderer=Mister Download Manager не ўдалося адлюстраваць свае вокны праз Direct3D 12 на гэтым камп'ютары. Пры запуску будзе зроблена спроба выкарыстаць OpenGL, але акно можа не адкрыцца.%n%nАбнавіце графічны драйвер праз Цэнтр абнаўлення Windows або з сайта вытворцы вашага камп'ютара ці відэакарты (Intel, AMD або NVIDIA). Для самой праграмы Mister Download Manager спампоўваць нічога не трэба.
+NeedRenderer=Files Download Manager не ўдалося адлюстраваць свае вокны праз Direct3D 12 на гэтым камп'ютары. Пры запуску будзе зроблена спроба выкарыстаць OpenGL, але акно можа не адкрыцца.%n%nАбнавіце графічны драйвер праз Цэнтр абнаўлення Windows або з сайта вытворцы вашага камп'ютара ці відэакарты (Intel, AMD або NVIDIA). Для самой праграмы Files Download Manager спампоўваць нічога не трэба.
 NeedHelp=Адкрыць &даведку

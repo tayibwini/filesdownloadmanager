@@ -1,4 +1,4 @@
-﻿; Mister Download Manager's installer in Marathi: tools/installer/languages.py
+﻿; Files Download Manager's installer in Marathi: tools/installer/languages.py
 ; (machine-translated; a native speaker may correct any line).
 
 [LangOptions]
@@ -303,13 +303,13 @@ AutoStartProgramGroupDescription=स्टार्टअप:
 AutoStartProgram=%1 स्वयंचलितपणे सुरू करा
 AddonHostProgramNotFound=तुम्ही निवडलेल्या फोल्डरमध्ये %1 आढळले नाही.%n%nतुम्हाला तरीही पुढे सुरू ठेवायचे आहे का?
 TaskBrowser=ब्राउझर इंटिग्रेशन सेट अप करा (&B) (Chrome, Edge, Brave, Firefox)
-TaskTorrents=.&torrent फाइल्स आणि मॅग्नेट लिंक्स Mister Download Manager सह उघडा
-TaskStartup=जेव्हा &Windows सुरू होते तेव्हा Mister Download Manager सुरू करा
+TaskTorrents=.&torrent फाइल्स आणि मॅग्नेट लिंक्स Files Download Manager सह उघडा
+TaskStartup=जेव्हा &Windows सुरू होते तेव्हा Files Download Manager सुरू करा
 TaskGroupOther=इतर:
-Launch=Mister Download Manager सुरू करा
+Launch=Files Download Manager सुरू करा
 KeepData=तुमची डाउनलोड सूची आणि सेटिंग्ज देखील हटवायची आहेत का?%n%nतुमच्या डाउनलोड केलेल्या फाइल्सला काहीही होणार नाही.
 NeedRuntimeTitle=Microsoft चा घटक गहाळ आहे
-NeedRuntime=Mister Download Manager साठी Microsoft चे Visual C++ Redistributable आवश्यक आहे, जो Windows चा एक विनामूल्य घटक आहे व या PC वर उपलब्ध नाही, किंवा खराब झाला आहे.%n%nSetup हा घटक आता Microsoft कडून डाउनलोड करून इन्स्टॉल करू शकतो. Windows आधी तुमची परवानगी मागेल.
+NeedRuntime=Files Download Manager साठी Microsoft चे Visual C++ Redistributable आवश्यक आहे, जो Windows चा एक विनामूल्य घटक आहे व या PC वर उपलब्ध नाही, किंवा खराब झाला आहे.%n%nSetup हा घटक आता Microsoft कडून डाउनलोड करून इन्स्टॉल करू शकतो. Windows आधी तुमची परवानगी मागेल.
 NeedStillMissing=हा घटक अजूनही गहाळ आहे.
 NeedDownload=&डाउनलोड आणि इन्स्टॉल करा
 NeedContinue=तरीही पुढे &सुरू ठेवा
@@ -319,5 +319,5 @@ NeedDownloadFailed=डाउनलोड यशस्वी झाले ना�
 NeedNotFromMicrosoft=डाउनलोड केलेली फाइल Microsoft कडून आली आहे याची पुष्टी Setup करू शकला नाही, म्हणून ती चालवली नाही.
 NeedInstallFailed=Microsoft घटकाचा इन्स्टॉलर पूर्ण झाला नाही (कोड %1).
 NeedRendererTitle=तुमचा ग्राफिक्स ड्राइव्हर गहाळ किंवा खूप जुना असू शकतो
-NeedRenderer=Mister Download Manager ला या PC वर Direct3D 12 सह स्वतःच्या विंडो दाखवण्याचा मार्ग सापडला नाही. सुरू होताना हा OpenGL वापरून पाहील, पण कदाचित त्याची विंडो उघडणार नाही.%n%nतुमचा ग्राफिक्स ड्राइव्हर Windows Update द्वारे किंवा तुमच्या PC अथवा ग्राफिक्स कार्डच्या निर्मात्याकडून (Intel, AMD किंवा NVIDIA) अपडेट करा. स्वतः Mister Download Manager साठी काहीही डाउनलोड करण्याची आवश्यकता नाही.
+NeedRenderer=Files Download Manager ला या PC वर Direct3D 12 सह स्वतःच्या विंडो दाखवण्याचा मार्ग सापडला नाही. सुरू होताना हा OpenGL वापरून पाहील, पण कदाचित त्याची विंडो उघडणार नाही.%n%nतुमचा ग्राफिक्स ड्राइव्हर Windows Update द्वारे किंवा तुमच्या PC अथवा ग्राफिक्स कार्डच्या निर्मात्याकडून (Intel, AMD किंवा NVIDIA) अपडेट करा. स्वतः Files Download Manager साठी काहीही डाउनलोड करण्याची आवश्यकता नाही.
 NeedHelp=&मदत उघडा

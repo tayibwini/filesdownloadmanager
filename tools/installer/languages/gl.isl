@@ -1,4 +1,4 @@
-﻿; Mister Download Manager's installer in Galician: tools/installer/languages.py
+﻿; Files Download Manager's installer in Galician: tools/installer/languages.py
 ; (machine-translated; a native speaker may correct any line).
 
 [LangOptions]
@@ -303,13 +303,13 @@ AutoStartProgramGroupDescription=Inicio:
 AutoStartProgram=Iniciar %1 automaticamente
 AddonHostProgramNotFound=Non se puido atopar %1 no cartafol seleccionado.%n%nQueres continuar de todos os xeitos?
 TaskBrowser=Configurar a integración co &navegador (Chrome, Edge, Brave, Firefox)
-TaskTorrents=Abrir ficheiros .&torrent e ligazóns magnet con Mister Download Manager
-TaskStartup=Iniciar Mister Download Manager cando se inicia &Windows
+TaskTorrents=Abrir ficheiros .&torrent e ligazóns magnet con Files Download Manager
+TaskStartup=Iniciar Files Download Manager cando se inicia &Windows
 TaskGroupOther=Outros:
-Launch=Iniciar Mister Download Manager
+Launch=Iniciar Files Download Manager
 KeepData=Queres eliminar tamén a túa lista de descargas e a configuración?%n%nOs teus ficheiros descargados non se tocarán de ningún xeito.
 NeedRuntimeTitle=Falta un compoñente de Microsoft
-NeedRuntime=Mister Download Manager necesita Visual C++ Redistributable de Microsoft, un compoñente de balde de Windows que este PC non ten ou que está danado.%n%nO instalador pode descargalo desde Microsoft e instalalo agora. Windows pedirache permiso antes.
+NeedRuntime=Files Download Manager necesita Visual C++ Redistributable de Microsoft, un compoñente de balde de Windows que este PC non ten ou que está danado.%n%nO instalador pode descargalo desde Microsoft e instalalo agora. Windows pedirache permiso antes.
 NeedStillMissing=Aínda falta.
 NeedDownload=&Descargar e instalar
 NeedContinue=&Continuar de todos os xeitos
@@ -319,5 +319,5 @@ NeedDownloadFailed=A descarga fallou:%n%n%1
 NeedNotFromMicrosoft=O instalador non puido confirmar que o ficheiro descargado proceda de Microsoft, polo que non o executou.
 NeedInstallFailed=O instalador do compoñente de Microsoft non rematou (código %1).
 NeedRendererTitle=O controlador gráfico pode faltar ou ser demasiado antigo
-NeedRenderer=Mister Download Manager non puido atopar o xeito de debuxar as súas ventás con Direct3D 12 neste PC. Intentará usar OpenGL ao iniciarse, mais pode que a súa ventá non se abra.%n%nActualiza o controlador gráfico mediante Windows Update ou desde o fabricante do teu PC ou da tarxeta gráfica (Intel, AMD ou NVIDIA). Non hai nada que descargar para o propio Mister Download Manager.
+NeedRenderer=Files Download Manager non puido atopar o xeito de debuxar as súas ventás con Direct3D 12 neste PC. Intentará usar OpenGL ao iniciarse, mais pode que a súa ventá non se abra.%n%nActualiza o controlador gráfico mediante Windows Update ou desde o fabricante do teu PC ou da tarxeta gráfica (Intel, AMD ou NVIDIA). Non hai nada que descargar para o propio Files Download Manager.
 NeedHelp=Abrir a &axuda

@@ -1,4 +1,4 @@
-﻿; Mister Download Manager's installer in Tatar: tools/installer/languages.py
+﻿; Files Download Manager's installer in Tatar: tools/installer/languages.py
 ; (machine-translated; a native speaker may correct any line).
 
 [LangOptions]
@@ -303,13 +303,13 @@ AutoStartProgramGroupDescription=Автоматик эшкә җибәрү:
 AutoStartProgram=%1 кушымтасын автоматик эшләтеп җибәрү
 AddonHostProgramNotFound=Сез сайлаган папкада %1 табылмады.%n%nБарыбер дәвам итәргәме?
 TaskBrowser=Браузер интеграциясен көйләү (&B) (Chrome, Edge, Brave, Firefox)
-TaskTorrents=Mister Download Manager белән .&torrent файлларын һәм магнит сылтамаларын ачу
-TaskStartup=&Windows эшләтеп җибәрелгәндә Mister Download Managerны эшләтеп җибәрү
+TaskTorrents=Files Download Manager белән .&torrent файлларын һәм магнит сылтамаларын ачу
+TaskStartup=&Windows эшләтеп җибәрелгәндә Files Download Managerны эшләтеп җибәрү
 TaskGroupOther=Башкалар:
-Launch=Mister Download Managerны эшләтеп җибәрү
+Launch=Files Download Managerны эшләтеп җибәрү
 KeepData=Йөкләү исемлеген һәм көйләүләрне дә бетерергәме?%n%nЙөкләнгән файлларыгызга берни дә булмаячак.
 NeedRuntimeTitle=Microsoft компоненты юк
-NeedRuntime=Mister Download Manager кушымтасына Microsoft'ның бушлай Visual C++ Redistributable компоненты кирәк, ләкин ул бу санакка урнаштырылмаган яки зарарланган.%n%nУрнаштыргыч аны Microsoft сайтыннан йөкләп, хәзер үк урнаштыра ала. Моның өчен башта Windows сездән рөхсәт сораячак.
+NeedRuntime=Files Download Manager кушымтасына Microsoft'ның бушлай Visual C++ Redistributable компоненты кирәк, ләкин ул бу санакка урнаштырылмаган яки зарарланган.%n%nУрнаштыргыч аны Microsoft сайтыннан йөкләп, хәзер үк урнаштыра ала. Моның өчен башта Windows сездән рөхсәт сораячак.
 NeedStillMissing=Ул һаман да юк.
 NeedDownload=&Йөкләргә һәм урнаштырырга
 NeedContinue=Барыбер &дәвам итү
@@ -319,5 +319,5 @@ NeedDownloadFailed=Йөкләп булмады:%n%n%1
 NeedNotFromMicrosoft=Йөкләнгән файлның Microsoft тарафыннан бирелүен раслап булмады, шуңа күрә ул эшләтеп җибәрелмәде.
 NeedInstallFailed=Microsoft компонентын урнаштыру программасы эшен тәмамламады (код %1).
 NeedRendererTitle=Видеодрайвер урнаштырылмаган яки искергән булырга мөмкин
-NeedRenderer=Mister Download Manager бу санакның тәрәзәләрен Direct3D 12 белән күрсәтә алмады. Эшкә җибәргәндә программа OpenGL кулланып карар, ләкин аның тәрәзәсе ачылмаска да мөмкин.%n%nВидеодрайверны Windows Update аша яисә санак яки видеокарта җитештерүчесеннән (Intel, AMD яки NVIDIA) яңартыгыз. Mister Download Manager өчен үзенә аерым бернәрсә дә йөкләргә кирәкми.
+NeedRenderer=Files Download Manager бу санакның тәрәзәләрен Direct3D 12 белән күрсәтә алмады. Эшкә җибәргәндә программа OpenGL кулланып карар, ләкин аның тәрәзәсе ачылмаска да мөмкин.%n%nВидеодрайверны Windows Update аша яисә санак яки видеокарта җитештерүчесеннән (Intel, AMD яки NVIDIA) яңартыгыз. Files Download Manager өчен үзенә аерым бернәрсә дә йөкләргә кирәкми.
 NeedHelp=&Белешмәне ачу

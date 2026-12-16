@@ -1,4 +1,4 @@
-; Mister Download Manager's Windows installer (Inno Setup 6). Built by tools/installer/build.ps1,
+; Files Download Manager's Windows installer (Inno Setup 6). Built by tools/installer/build.ps1,
 ; which passes /DAppVersion=..., /DFileVersion=..., /DArch=... and /DBin=... and, when a
 ; certificate is set up, /DSign with /Smdmsign=...; /DWin7 for Windows 7's build (build.ps1
 ; -Windows7, docs/windows-7.md); or, for programs signed elsewhere (SignPath, release.yml),
@@ -20,7 +20,7 @@
 #ifndef FileVersion
   #error FileVersion is not set: build with tools/installer/build.ps1 (tools/release/version.py)
 #endif
-#define AppName "Mister Download Manager"
+#define AppName "Files Download Manager"
 #define AppExe "misterdownloadmanager.exe"
 #define HostExe "misterdownloadmanager-nmhost.exe"
 #define Root "..\.."

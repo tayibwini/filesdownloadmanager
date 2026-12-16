@@ -1,4 +1,4 @@
-﻿; Mister Download Manager's installer in Telugu: tools/installer/languages.py
+﻿; Files Download Manager's installer in Telugu: tools/installer/languages.py
 ; (machine-translated; a native speaker may correct any line).
 
 [LangOptions]
@@ -303,13 +303,13 @@ AutoStartProgramGroupDescription=స్టార్టప్:
 AutoStartProgram=%1ను ఆటోమేటిక్‌గా ప్రారంభించు
 AddonHostProgramNotFound=మీరు ఎంచుకున్న ఫోల్డర్‌లో %1 కనుగొనబడలేదు.%n%nమీరు ఏదేమైనా కొనసాగించాలనుకుంటున్నారా?
 TaskBrowser=బ్రౌజర్ ఇంటిగ్రేషన్ (&B) (Chrome, Edge, Brave, Firefox) సెటప్ చేయండి
-TaskTorrents=Mister Download Managerతో .&torrent ఫైల్‌లు మరియు మాగ్నెట్ లింక్‌లను తెరవండి
-TaskStartup=Windows ప్రారంభమైనప్పుడు Mister Download Managerని &ప్రారంభించండి
+TaskTorrents=Files Download Managerతో .&torrent ఫైల్‌లు మరియు మాగ్నెట్ లింక్‌లను తెరవండి
+TaskStartup=Windows ప్రారంభమైనప్పుడు Files Download Managerని &ప్రారంభించండి
 TaskGroupOther=ఇతర:
-Launch=Mister Download Managerని ప్రారంభించండి
+Launch=Files Download Managerని ప్రారంభించండి
 KeepData=మీ డౌన్‌లోడ్ జాబితా మరియు సెట్టింగ్‌లను కూడా తొలగించాలా?%n%nమీరు డౌన్‌లోడ్ చేసిన ఫైల్‌లు ఏ విధంగానూ తాకబడవు.
 NeedRuntimeTitle=ఒక Microsoft కాంపోనెంట్ కనిపించడం లేదు
-NeedRuntime=Mister Download Managerకు Microsoft's Visual C++ Redistributable అవసరం, ఇది Windowsలో ఉచిత భాగం, కానీ ఈ PCలో లేదు లేదా పాడైంది.%n%nSetup దీన్ని Microsoft నుండి డౌన్‌లోడ్ చేసి ఇప్పుడు ఇన్‌స్టాల్ చేయగలదు. ముందుగా Windows మీ అనుమతిని అడుగుతుంది.
+NeedRuntime=Files Download Managerకు Microsoft's Visual C++ Redistributable అవసరం, ఇది Windowsలో ఉచిత భాగం, కానీ ఈ PCలో లేదు లేదా పాడైంది.%n%nSetup దీన్ని Microsoft నుండి డౌన్‌లోడ్ చేసి ఇప్పుడు ఇన్‌స్టాల్ చేయగలదు. ముందుగా Windows మీ అనుమతిని అడుగుతుంది.
 NeedStillMissing=ఇది ఇప్పటికీ కనిపించడం లేదు.
 NeedDownload=&డౌన్‌లోడ్ చేసి ఇన్‌స్టాల్ చేయి
 NeedContinue=ఏదేమైనా &కొనసాగించు
@@ -319,5 +319,5 @@ NeedDownloadFailed=డౌన్‌లోడ్ విఫలమైంది:%n%n%
 NeedNotFromMicrosoft=డౌన్‌లోడ్ చేసిన ఫైల్ Microsoft నుండి వచ్చిందని Setup నిర్ధారించలేకపోయింది, కనుక దీన్ని అమలు చేయలేదు.
 NeedInstallFailed=Microsoft కాంపోనెంట్ ఇన్‌స్టాలర్ పూర్తి కాలేదు (కోడ్ %1).
 NeedRendererTitle=మీ గ్రాఫిక్స్ డ్రైవర్ కనిపించడం లేదు లేదా చాలా పాతది కావచ్చు
-NeedRenderer=ఈ PCలో Direct3D 12తో తన విండోలను చూపించడానికి Mister Download Managerకు మార్గం దొరకలేదు. ఇది ప్రారంభమైనప్పుడు OpenGLను ప్రయత్నిస్తుంది, కానీ దాని విండో తెరవబడకపోవచ్చు.%n%nWindows Update ద్వారా లేదా మీ PC లేదా గ్రాఫిక్స్ కార్డ్ తయారీదారు (Intel, AMD లేదా NVIDIA) నుండి మీ గ్రాఫిక్స్ డ్రైవర్‌ను అప్‌డేట్ చేయండి. Mister Download Manager కోసం ప్రత్యేకంగా డౌన్‌లోడ్ చేయడానికి ఏమీ లేదు.
+NeedRenderer=ఈ PCలో Direct3D 12తో తన విండోలను చూపించడానికి Files Download Managerకు మార్గం దొరకలేదు. ఇది ప్రారంభమైనప్పుడు OpenGLను ప్రయత్నిస్తుంది, కానీ దాని విండో తెరవబడకపోవచ్చు.%n%nWindows Update ద్వారా లేదా మీ PC లేదా గ్రాఫిక్స్ కార్డ్ తయారీదారు (Intel, AMD లేదా NVIDIA) నుండి మీ గ్రాఫిక్స్ డ్రైవర్‌ను అప్‌డేట్ చేయండి. Files Download Manager కోసం ప్రత్యేకంగా డౌన్‌లోడ్ చేయడానికి ఏమీ లేదు.
 NeedHelp=&సహాయాన్ని తెరువు

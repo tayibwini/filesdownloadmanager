@@ -1,4 +1,4 @@
-﻿; Mister Download Manager's installer in Macedonian: tools/installer/languages.py
+﻿; Files Download Manager's installer in Macedonian: tools/installer/languages.py
 ; (machine-translated; a native speaker may correct any line).
 
 [LangOptions]
@@ -303,13 +303,13 @@ AutoStartProgramGroupDescription=Стартување:
 AutoStartProgram=Автоматски стартувај го %1
 AddonHostProgramNotFound=%1 не можеше да се пронајде во избраната папка.%n%nДали сакате да продолжите сепак?
 TaskBrowser=Постави интеграција со &прелистувач (Chrome, Edge, Brave, Firefox)
-TaskTorrents=Отвори .&torrent-датотеки и магнетни врски со Mister Download Manager
-TaskStartup=Стартувај го Mister Download Manager кога ќе се стартува &Windows
+TaskTorrents=Отвори .&torrent-датотеки и магнетни врски со Files Download Manager
+TaskStartup=Стартувај го Files Download Manager кога ќе се стартува &Windows
 TaskGroupOther=Друго:
-Launch=Стартувај го Mister Download Manager
+Launch=Стартувај го Files Download Manager
 KeepData=Дали да се избришат и списокот за преземање и поставките?%n%nПреземените датотеки не се допираат во секој случај.
 NeedRuntimeTitle=Недостига компонента на Microsoft
-NeedRuntime=На Mister Download Manager му е потребен пакетот Microsoft Visual C++ Redistributable, бесплатен дел од Windows што недостига на овој компјутер или е оштетен.%n%nИнсталаторот може да го преземе од Microsoft и да го инсталира сега. Windows прво ќе побара Ваша дозвола.
+NeedRuntime=На Files Download Manager му е потребен пакетот Microsoft Visual C++ Redistributable, бесплатен дел од Windows што недостига на овој компјутер или е оштетен.%n%nИнсталаторот може да го преземе од Microsoft и да го инсталира сега. Windows прво ќе побара Ваша дозвола.
 NeedStillMissing=Сè уште недостига.
 NeedDownload=&Преземи и инсталирај
 NeedContinue=&Продолжи сепак
@@ -319,5 +319,5 @@ NeedDownloadFailed=Преземањето не успеа:%n%n%1
 NeedNotFromMicrosoft=Инсталаторот не можеше да потврди дека преземената датотека потекнува од Microsoft, па затоа не ја стартуваше.
 NeedInstallFailed=Инсталаторот на компонентата на Microsoft не заврши (код %1).
 NeedRendererTitle=Графичкиот двигател можеби недостига или е премногу стар
-NeedRenderer=Mister Download Manager не можеше да прикаже сопствени прозорци со Direct3D 12 на овој компјутер. Ќе се обиде со OpenGL при стартувањето, но можно е неговиот прозорец да не се отвори.%n%nАжурирајте го графичкиот двигател преку Windows Update или од производителот на Вашиот компјутер или графичка картичка (Intel, AMD или NVIDIA). Нема потреба да преземате ништо за Mister Download Manager.
+NeedRenderer=Files Download Manager не можеше да прикаже сопствени прозорци со Direct3D 12 на овој компјутер. Ќе се обиде со OpenGL при стартувањето, но можно е неговиот прозорец да не се отвори.%n%nАжурирајте го графичкиот двигател преку Windows Update или од производителот на Вашиот компјутер или графичка картичка (Intel, AMD или NVIDIA). Нема потреба да преземате ништо за Files Download Manager.
 NeedHelp=Отвори &помош

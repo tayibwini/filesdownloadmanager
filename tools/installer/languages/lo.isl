@@ -1,4 +1,4 @@
-﻿; Mister Download Manager's installer in Lao: tools/installer/languages.py
+﻿; Files Download Manager's installer in Lao: tools/installer/languages.py
 ; (machine-translated; a native speaker may correct any line).
 
 [LangOptions]
@@ -303,13 +303,13 @@ AutoStartProgramGroupDescription=ການເລີ່ມຕົ້ນ:
 AutoStartProgram=ເລີ່ມ %1 ໂດຍອັດຕະໂນມັດ
 AddonHostProgramNotFound=ບໍ່ພົບ %1 ໃນໂຟນເດີທີ່ທ່ານເລືອກ.%n%nທ່ານຕ້ອງການສືບຕໍ່ຕໍ່ໄປບໍ?
 TaskBrowser=ຕັ້ງຄ່າການເຊື່ອມໂຍງກັບໂປຣແກຣມທ່ອງເວັບ (&browser integration) (Chrome, Edge, Brave, Firefox)
-TaskTorrents=ເປີດໄຟລ໌ .&torrent ແລະລິ້ງແມັກເນັດດ້ວຍ Mister Download Manager
-TaskStartup=ເລີ່ມ Mister Download Manager ເມື່ອ &Windows ເລີ່ມຕົ້ນ
+TaskTorrents=ເປີດໄຟລ໌ .&torrent ແລະລິ້ງແມັກເນັດດ້ວຍ Files Download Manager
+TaskStartup=ເລີ່ມ Files Download Manager ເມື່ອ &Windows ເລີ່ມຕົ້ນ
 TaskGroupOther=ອື່ນໆ:
-Launch=ເລີ່ມ Mister Download Manager
+Launch=ເລີ່ມ Files Download Manager
 KeepData=ລຶບລາຍການດາວໂຫຼດ ແລະການຕັ້ງຄ່າຂອງທ່ານນຳບໍ່?%n%nໄຟລ໌ທີ່ດາວໂຫຼດແລ້ວຂອງທ່ານຈະບໍ່ຖືກແຕະຕ້ອງບໍ່ວ່າທາງໃດກໍຕາມ.
 NeedRuntimeTitle=ຄອມໂພເນນ Microsoft ຫາຍໄປ
-NeedRuntime=Mister Download Manager ຕ້ອງການ Visual C++ Redistributable ຂອງ Microsoft, ເຊິ່ງເປັນສ່ວນຟຣີຂອງ Windows ທີ່ PC ນີ້ບໍ່ມີ ຫຼື ເສຍຫາຍ.%n%nໂປຣແກຣມຕິດຕັ້ງສາມາດດາວໂຫຼດຈາກ Microsoft ແລະ ຕິດຕັ້ງດຽວນີ້ໄດ້. Windows ຈະຖາມການອະນຸຍາດຈາກທ່ານກ່ອນ.
+NeedRuntime=Files Download Manager ຕ້ອງການ Visual C++ Redistributable ຂອງ Microsoft, ເຊິ່ງເປັນສ່ວນຟຣີຂອງ Windows ທີ່ PC ນີ້ບໍ່ມີ ຫຼື ເສຍຫາຍ.%n%nໂປຣແກຣມຕິດຕັ້ງສາມາດດາວໂຫຼດຈາກ Microsoft ແລະ ຕິດຕັ້ງດຽວນີ້ໄດ້. Windows ຈະຖາມການອະນຸຍາດຈາກທ່ານກ່ອນ.
 NeedStillMissing=ຍັງຂາດຢູ່.
 NeedDownload=&ດາວໂຫຼດ ແລະ ຕິດຕັ້ງ
 NeedContinue=&ສືບຕໍ່ຕໍ່ໄປ
@@ -319,5 +319,5 @@ NeedDownloadFailed=ການດາວໂຫຼດບໍ່ສຳເລັດ:%n%
 NeedNotFromMicrosoft=ໂປຣແກຣມຕິດຕັ້ງບໍ່ສາມາດຢືນຢັນໄດ້ວ່າໄຟລ໌ທີ່ດາວໂຫຼດມານັ້ນມາຈາກ Microsoft ຫຼື ບໍ່, ສະນັ້ນຈຶ່ງບໍ່ໄດ້ເປີດໃຊ້ງານມັນ.
 NeedInstallFailed=ໂປຣແກຣມຕິດຕັ້ງຄອມໂພເນນ Microsoft ບໍ່ສຳເລັດ (ລະຫັດ %1).
 NeedRendererTitle=ໄດຣເວີກຣາຟິກຂອງທ່ານອາດຫາຍໄປ ຫຼື ເກົ່າເກີນໄປ
-NeedRenderer=Mister Download Manager ບໍ່ສາມາດຊອກຫາວິທີສະແດງຜົນໜ້າຕ່າງດ້ວຍ Direct3D 12 ເທິງ PC ນີ້ໄດ້. ໂປຣແກຣມຈະລອງໃຊ້ OpenGL ເມື່ອເລີ່ມຕົ້ນ, ແຕ່ໜ້າຕ່າງອາດຈະບໍ່ເປີດ.%n%nກະລຸນາອັບເດດໄດຣເວີກຣາຟິກຂອງທ່ານ, ຜ່ານ Windows Update ຫຼື ຈາກຜູ້ຜະລິດ PC ຫຼື ກາດຈໍຂອງທ່ານ (Intel, AMD ຫຼື NVIDIA). ບໍ່ມີສິ່ງໃດທີ່ຕ້ອງດາວໂຫຼດສຳລັບ Mister Download Manager ເອງ.
+NeedRenderer=Files Download Manager ບໍ່ສາມາດຊອກຫາວິທີສະແດງຜົນໜ້າຕ່າງດ້ວຍ Direct3D 12 ເທິງ PC ນີ້ໄດ້. ໂປຣແກຣມຈະລອງໃຊ້ OpenGL ເມື່ອເລີ່ມຕົ້ນ, ແຕ່ໜ້າຕ່າງອາດຈະບໍ່ເປີດ.%n%nກະລຸນາອັບເດດໄດຣເວີກຣາຟິກຂອງທ່ານ, ຜ່ານ Windows Update ຫຼື ຈາກຜູ້ຜະລິດ PC ຫຼື ກາດຈໍຂອງທ່ານ (Intel, AMD ຫຼື NVIDIA). ບໍ່ມີສິ່ງໃດທີ່ຕ້ອງດາວໂຫຼດສຳລັບ Files Download Manager ເອງ.
 NeedHelp=ເປີດວິທີ&ໃຊ້

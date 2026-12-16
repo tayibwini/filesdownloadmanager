@@ -1,4 +1,4 @@
-﻿; Mister Download Manager's installer in Konkani: tools/installer/languages.py
+﻿; Files Download Manager's installer in Konkani: tools/installer/languages.py
 ; (machine-translated; a native speaker may correct any line).
 
 [LangOptions]
@@ -303,13 +303,13 @@ AutoStartProgramGroupDescription=स्टार्टअप:
 AutoStartProgram=%1 आपशींच चालू करात
 AddonHostProgramNotFound=तुमी निवडिल्ल्या फोल्डरांत %1 सोदून काडूंक शकलें ना.%n%nतरीकूय फुडें वचपाची तुमची खात्री आसा?
 TaskBrowser=ब्रावझर एकीकरण सेट करा (&B) (Chrome, Edge, Brave, Firefox)
-TaskTorrents=.&torrent फायली आनी मॅग्नेट लिंक्स Mister Download Manager वापरून उगडा
-TaskStartup=जेन्ना &Windows सुरू जाता तेन्ना Mister Download Manager सुरू करात
+TaskTorrents=.&torrent फायली आनी मॅग्नेट लिंक्स Files Download Manager वापरून उगडा
+TaskStartup=जेन्ना &Windows सुरू जाता तेन्ना Files Download Manager सुरू करात
 TaskGroupOther=हेर:
-Launch=Mister Download Manager सुरू करात
+Launch=Files Download Manager सुरू करात
 KeepData=तुमची डाउनलोड वळेरी आनी सेटिंग्स लेगीत काडून उडोवची?%n%nतुमच्यो डाउनलोड केल्ल्यो फायली खंयच्याच पद्दतीन हात लावच्यो न्हय.
 NeedRuntimeTitle=एक Microsoft घटक ना
-NeedRuntime=Mister Download Manager क Microsoft चे Visual C++ Redistributable जाय, Windows चो एक मोफत भाग जो ह्या PC चेर ना, वा इबाडला.%n%nSetup तें Microsoft कडल्यान डाउनलोड करून आतांच इन्स्टॉल करूंक शकता. Windows पयलीं तुमची परवानगी मागतलें.
+NeedRuntime=Files Download Manager क Microsoft चे Visual C++ Redistributable जाय, Windows चो एक मोफत भाग जो ह्या PC चेर ना, वा इबाडला.%n%nSetup तें Microsoft कडल्यान डाउनलोड करून आतांच इन्स्टॉल करूंक शकता. Windows पयलीं तुमची परवानगी मागतलें.
 NeedStillMissing=तें अजूनय ना.
 NeedDownload=&डाउनलोड करात आनी इन्स्टॉल करात
 NeedContinue=&तरीकूय फुडें वचात
@@ -319,5 +319,5 @@ NeedDownloadFailed=डाउनलोड जावंक ना:%n%n%1
 NeedNotFromMicrosoft=डाउनलोड केल्ली फायल Microsoft कडल्यान आयल्या हाची खात्री Setup करूंक शकलें ना, देखून तें चलयलें ना.
 NeedInstallFailed=Microsoft घटकाचो इन्स्टॉलर पुराय जावंक ना (कोड %1).
 NeedRendererTitle=तुमचो ग्राफिक्स ड्रायव्हर ना वा खुब पुर्विल्लो आसूं येता
-NeedRenderer=Mister Download Manager क ह्या PC चेर Direct3D 12 वापरून आपल्या विंडोंक रंगोवपाची वाट मेळूंक ना. चालू जावचेन्ना तें OpenGL चो यत्न करता, पूण ताची विंडो उगडूंक फावना जावंक शकता.%n%nWindows Update वरवीं वा तुमच्या PC वा ग्राफिक्स कार्डाच्या निर्मात्याकडल्यान (Intel, AMD वा NVIDIA) तुमचो ग्राफिक्स ड्रायव्हर अपडेट करात. Mister Download Manager खातीर वेगळें कितेंच डाउनलोड करपाचें ना.
+NeedRenderer=Files Download Manager क ह्या PC चेर Direct3D 12 वापरून आपल्या विंडोंक रंगोवपाची वाट मेळूंक ना. चालू जावचेन्ना तें OpenGL चो यत्न करता, पूण ताची विंडो उगडूंक फावना जावंक शकता.%n%nWindows Update वरवीं वा तुमच्या PC वा ग्राफिक्स कार्डाच्या निर्मात्याकडल्यान (Intel, AMD वा NVIDIA) तुमचो ग्राफिक्स ड्रायव्हर अपडेट करात. Files Download Manager खातीर वेगळें कितेंच डाउनलोड करपाचें ना.
 NeedHelp=&मदत उगडात

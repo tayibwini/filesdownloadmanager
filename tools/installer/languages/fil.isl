@@ -1,4 +1,4 @@
-﻿; Mister Download Manager's installer in Filipino: tools/installer/languages.py
+﻿; Files Download Manager's installer in Filipino: tools/installer/languages.py
 ; (machine-translated; a native speaker may correct any line).
 
 [LangOptions]
@@ -303,13 +303,13 @@ AutoStartProgramGroupDescription=Startup:
 AutoStartProgram=Awtomatikong simulan ang %1
 AddonHostProgramNotFound=Hindi mahanap ang %1 sa pinili mong folder.%n%nGusto mo pa ring magpatuloy?
 TaskBrowser=I-set up ang pagsasama ng &browser (Chrome, Edge, Brave, Firefox)
-TaskTorrents=Buksan ang mga .&torrent file at magnet link gamit ang Mister Download Manager
-TaskStartup=Simulan ang Mister Download Manager kapag nagsimula ang &Windows
+TaskTorrents=Buksan ang mga .&torrent file at magnet link gamit ang Files Download Manager
+TaskStartup=Simulan ang Files Download Manager kapag nagsimula ang &Windows
 TaskGroupOther=Iba pa:
-Launch=Simulan ang Mister Download Manager
+Launch=Simulan ang Files Download Manager
 KeepData=Burahin din ang iyong listahan ng download at mga setting?%n%nAng iyong mga na-download na file ay hindi maaapektuhan.
 NeedRuntimeTitle=May nawawalang bahagi ng Microsoft
-NeedRuntime=Kailangan ng Mister Download Manager ang Visual C++ Redistributable ng Microsoft, isang libreng bahagi ng Windows na wala sa PC na ito, o kaya ay sira.%n%nMaaari itong i-download ng Setup mula sa Microsoft at i-install ngayon. Hihingi muna ng pahintulot ang Windows.
+NeedRuntime=Kailangan ng Files Download Manager ang Visual C++ Redistributable ng Microsoft, isang libreng bahagi ng Windows na wala sa PC na ito, o kaya ay sira.%n%nMaaari itong i-download ng Setup mula sa Microsoft at i-install ngayon. Hihingi muna ng pahintulot ang Windows.
 NeedStillMissing=Nawawala pa rin ito.
 NeedDownload=&I-download at i-install
 NeedContinue=&Magpatuloy pa rin
@@ -319,5 +319,5 @@ NeedDownloadFailed=Hindi gumana ang pag-download:%n%n%1
 NeedNotFromMicrosoft=Hindi makumpirma ng Setup na galing sa Microsoft ang na-download na file, kaya hindi nito ito pinatakbo.
 NeedInstallFailed=Hindi natapos ang installer ng bahagi ng Microsoft (code %1).
 NeedRendererTitle=Maaaring nawawala o napakaluma na ng iyong graphics driver
-NeedRenderer=Hindi mahanap ng Mister Download Manager ang paraan para maiguhit ang mga window nito gamit ang Direct3D 12 sa PC na ito. Susubukan nito ang OpenGL kapag nagsimula ito, ngunit maaaring hindi bumukas ang window nito.%n%nI-update ang iyong graphics driver, sa pamamagitan ng Windows Update o mula sa gumawa ng iyong PC o graphics card (Intel, AMD o NVIDIA). Walang kailangang i-download para sa Mister Download Manager mismo.
+NeedRenderer=Hindi mahanap ng Files Download Manager ang paraan para maiguhit ang mga window nito gamit ang Direct3D 12 sa PC na ito. Susubukan nito ang OpenGL kapag nagsimula ito, ngunit maaaring hindi bumukas ang window nito.%n%nI-update ang iyong graphics driver, sa pamamagitan ng Windows Update o mula sa gumawa ng iyong PC o graphics card (Intel, AMD o NVIDIA). Walang kailangang i-download para sa Files Download Manager mismo.
 NeedHelp=Buksan ang &tulong

@@ -1,4 +1,4 @@
-﻿; Mister Download Manager's installer in Albanian: tools/installer/languages.py
+﻿; Files Download Manager's installer in Albanian: tools/installer/languages.py
 ; (machine-translated; a native speaker may correct any line).
 
 [LangOptions]
@@ -303,13 +303,13 @@ AutoStartProgramGroupDescription=Nisja:
 AutoStartProgram=Nis automatikisht %1
 AddonHostProgramNotFound=%1 nuk u gjet dot në dosjen që zgjodhe.%n%nA dëshiron të vazhdosh gjithsesi?
 TaskBrowser=Konfiguro integrimin e &shfletuesit (Chrome, Edge, Brave, Firefox)
-TaskTorrents=Hapni skedarët .&torrent dhe lidhjet magnet me Mister Download Manager
-TaskStartup=Nisni Mister Download Manager kur niset &Windows
+TaskTorrents=Hapni skedarët .&torrent dhe lidhjet magnet me Files Download Manager
+TaskStartup=Nisni Files Download Manager kur niset &Windows
 TaskGroupOther=Të tjera:
-Launch=Nisni Mister Download Manager
+Launch=Nisni Files Download Manager
 KeepData=Të fshihet edhe lista e shkarkimeve dhe cilësimet?%n%nSkedarët tuaj të shkarkuar nuk preken në asnjë mënyrë.
 NeedRuntimeTitle=Mungon një përbërës i Microsoft
-NeedRuntime=Mister Download Manager ka nevojë për Visual C++ Redistributable nga Microsoft, një pjesë pa pagesë e Windows që ky kompjuter nuk e ka ose e ka të dëmtuar.%n%nInstaluesi mund ta shkarkojë nga Microsoft dhe ta instalojë tani. Windows kërkon fillimisht lejen tënde.
+NeedRuntime=Files Download Manager ka nevojë për Visual C++ Redistributable nga Microsoft, një pjesë pa pagesë e Windows që ky kompjuter nuk e ka ose e ka të dëmtuar.%n%nInstaluesi mund ta shkarkojë nga Microsoft dhe ta instalojë tani. Windows kërkon fillimisht lejen tënde.
 NeedStillMissing=Ende mungon.
 NeedDownload=&Shkarko dhe instalo
 NeedContinue=&Vazhdo gjithsesi
@@ -319,5 +319,5 @@ NeedDownloadFailed=Shkarkimi nuk funksionoi:%n%n%1
 NeedNotFromMicrosoft=Instaluesi nuk mundi të konfirmonte se skedari i shkarkuar vjen nga Microsoft, prandaj nuk e ekzekutoi.
 NeedInstallFailed=Instaluesi i përbërësit të Microsoft nuk përfundoi (kodi %1).
 NeedRendererTitle=Drajveri yt grafik mund të mungojë ose të jetë shumë i vjetër
-NeedRenderer=Mister Download Manager nuk mundi të gjente një mënyrë për të vizatuar dritaret e veta me Direct3D 12 në këtë kompjuter. Prograni provon OpenGL kur niset, por dritarja mund të mos hapet.%n%nPërditëso drajverin tënd grafik përmes Windows Update ose nga prodhuesi i kompjuterit apo i kartës grafike (Intel, AMD ose NVIDIA). Nuk ka asgjë për të shkarkuar për vetë Mister Download Manager.
+NeedRenderer=Files Download Manager nuk mundi të gjente një mënyrë për të vizatuar dritaret e veta me Direct3D 12 në këtë kompjuter. Prograni provon OpenGL kur niset, por dritarja mund të mos hapet.%n%nPërditëso drajverin tënd grafik përmes Windows Update ose nga prodhuesi i kompjuterit apo i kartës grafike (Intel, AMD ose NVIDIA). Nuk ka asgjë për të shkarkuar për vetë Files Download Manager.
 NeedHelp=Hap &ndihmën

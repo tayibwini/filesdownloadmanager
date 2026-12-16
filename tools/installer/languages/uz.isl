@@ -1,4 +1,4 @@
-﻿; Mister Download Manager's installer in Uzbek: tools/installer/languages.py
+﻿; Files Download Manager's installer in Uzbek: tools/installer/languages.py
 ; (machine-translated; a native speaker may correct any line).
 
 [LangOptions]
@@ -303,13 +303,13 @@ AutoStartProgramGroupDescription=Avto-ishga tushirish:
 AutoStartProgram=%1 dasturini avtomatik ishga tushirish
 AddonHostProgramNotFound=Tanlangan jildda %1 topilmadi.%n%nBaribir davom etishni xohlaysizmi?
 TaskBrowser=Brauzer integratsiyasini sozlash (&Chrome, Edge, Brave, Firefox)
-TaskTorrents=.&torrent fayllarini va magnit havolalarni Mister Download Manager bilan ochish
-TaskStartup=&Windows ishga tushganda Mister Download Managerni ishga tushirish
+TaskTorrents=.&torrent fayllarini va magnit havolalarni Files Download Manager bilan ochish
+TaskStartup=&Windows ishga tushganda Files Download Managerni ishga tushirish
 TaskGroupOther=Boshqa:
-Launch=Mister Download Managerni ishga tushirish
+Launch=Files Download Managerni ishga tushirish
 KeepData=Yuklab olish roʻyxati va sozlamalaringizni ham oʻchirib tashlaysizmi?%n%nYuklab olingan fayllaringizga hech qanday holatda tegmaydi.
 NeedRuntimeTitle=Microsoft komponenti yetishmayapti
-NeedRuntime=Mister Download Manager ishlashi uchun Microsoft Visual C++ Redistributable talab qilinadi. Bu Windows’ning bepul qismi bo‘lib, ushbu kompyuterda mavjud emas yoki zararlangan.%n%nO‘rnatish dasturi uni hozir Microsoft saytidan yuklab olib, o‘rnatishi mumkin. Avval Windows sizdan ruxsat so‘raydi.
+NeedRuntime=Files Download Manager ishlashi uchun Microsoft Visual C++ Redistributable talab qilinadi. Bu Windows’ning bepul qismi bo‘lib, ushbu kompyuterda mavjud emas yoki zararlangan.%n%nO‘rnatish dasturi uni hozir Microsoft saytidan yuklab olib, o‘rnatishi mumkin. Avval Windows sizdan ruxsat so‘raydi.
 NeedStillMissing=U hanuz yetishmayapti.
 NeedDownload=&Yuklab olish va o‘rnatish
 NeedContinue=Baribir &davom etish
@@ -319,5 +319,5 @@ NeedDownloadFailed=Yuklab olinmadi:%n%n%1
 NeedNotFromMicrosoft=O‘rnatish dasturi yuklab olingan fayl Microsoft’ga tegishli ekanini tasdiqlay olmadi, shuning uchun uni ishga tushirmadi.
 NeedInstallFailed=Microsoft komponentini o‘rnatuvchi yakunlanmadi (%1-kod).
 NeedRendererTitle=Grafik drayveri mavjud emas yoki eskirgan bo‘lishi mumkin
-NeedRenderer=Mister Download Manager ushbu kompyuterda Direct3D 12 yordamida o‘z oynalarini chizish usulini topa olmadi. U ishga tushganda OpenGL’dan foydalanib ko‘radi, lekin oynasi ochilmasligi mumkin.%n%nGrafik drayverini Windows Update orqali yoki kompyuteringiz yoxud videokartangiz ishlab chiqaruvchisidan (Intel, AMD yoki NVIDIA) yangilang. Mister Download Manager dasturining o‘zi uchun yuklab olinadigan narsa yo‘q.
+NeedRenderer=Files Download Manager ushbu kompyuterda Direct3D 12 yordamida o‘z oynalarini chizish usulini topa olmadi. U ishga tushganda OpenGL’dan foydalanib ko‘radi, lekin oynasi ochilmasligi mumkin.%n%nGrafik drayverini Windows Update orqali yoki kompyuteringiz yoxud videokartangiz ishlab chiqaruvchisidan (Intel, AMD yoki NVIDIA) yangilang. Files Download Manager dasturining o‘zi uchun yuklab olinadigan narsa yo‘q.
 NeedHelp=&Yordamni ochish

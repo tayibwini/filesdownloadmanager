@@ -1,4 +1,4 @@
-﻿; Mister Download Manager's installer in Malayalam: tools/installer/languages.py
+﻿; Files Download Manager's installer in Malayalam: tools/installer/languages.py
 ; (machine-translated; a native speaker may correct any line).
 
 [LangOptions]
@@ -303,13 +303,13 @@ AutoStartProgramGroupDescription=സ്റ്റാർട്ടപ്പ്:
 AutoStartProgram=%1 സ്വയമേവ ആരംഭിക്കുക
 AddonHostProgramNotFound=നിങ്ങൾ തിരഞ്ഞെടുത്ത ഫോൾഡറിൽ %1 കണ്ടെത്താനായില്ല.%n%nനിങ്ങൾക്ക് എന്തായാലും തുടരണോ?
 TaskBrowser=ബ്രൗസർ സംയോജനം (&B) സജ്ജീകരിക്കുക (Chrome, Edge, Brave, Firefox)
-TaskTorrents=.&torrent ഫയലുകളും മാഗ്നറ്റ് ലിങ്കുകളും Mister Download Manager ഉപയോഗിച്ച് തുറക്കുക
-TaskStartup=&Windows ആരംഭിക്കുമ്പോൾ Mister Download Manager ആരംഭിക്കുക
+TaskTorrents=.&torrent ഫയലുകളും മാഗ്നറ്റ് ലിങ്കുകളും Files Download Manager ഉപയോഗിച്ച് തുറക്കുക
+TaskStartup=&Windows ആരംഭിക്കുമ്പോൾ Files Download Manager ആരംഭിക്കുക
 TaskGroupOther=മറ്റുള്ളവ:
-Launch=Mister Download Manager ആരംഭിക്കുക
+Launch=Files Download Manager ആരംഭിക്കുക
 KeepData=നിങ്ങളുടെ ഡൗൺലോഡ് ലിസ്റ്റും ക്രമീകരണങ്ങളും ഇല്ലാതാക്കണോ?%n%nനിങ്ങൾ ഡൗൺലോഡ് ചെയ്ത ഫയലുകൾ ഒരു തരത്തിലും സ്പർശിക്കില്ല.
 NeedRuntimeTitle=ഒരു Microsoft ഘടകം ലഭ്യമല്ല
-NeedRuntime=Mister Download Manager-ന് Microsoft-ന്റെ Visual C++ Redistributable ആവശ്യമാണ്. Windows-ന്റെ സൗജന്യ ഭാഗമായ ഇത് ഈ PC-യിൽ ലഭ്യമല്ല, അല്ലെങ്കിൽ കേടായിരിക്കുന്നു.%n%nസജ്ജീകരണത്തിന് ഇത് ഇപ്പോൾ Microsoft-ൽ നിന്ന് ഡൗൺലോഡ് ചെയ്ത് ഇൻസ്റ്റാൾ ചെയ്യാനാകും. Windows ആദ്യം നിങ്ങളുടെ അനുമതി ചോദിക്കുന്നതാണ്.
+NeedRuntime=Files Download Manager-ന് Microsoft-ന്റെ Visual C++ Redistributable ആവശ്യമാണ്. Windows-ന്റെ സൗജന്യ ഭാഗമായ ഇത് ഈ PC-യിൽ ലഭ്യമല്ല, അല്ലെങ്കിൽ കേടായിരിക്കുന്നു.%n%nസജ്ജീകരണത്തിന് ഇത് ഇപ്പോൾ Microsoft-ൽ നിന്ന് ഡൗൺലോഡ് ചെയ്ത് ഇൻസ്റ്റാൾ ചെയ്യാനാകും. Windows ആദ്യം നിങ്ങളുടെ അനുമതി ചോദിക്കുന്നതാണ്.
 NeedStillMissing=ഇത് ഇപ്പോഴും ലഭ്യമല്ല.
 NeedDownload=ഡൗൺലോഡ് ചെയ്ത് ഇൻസ്റ്റാൾ &ചെയ്യുക
 NeedContinue=എന്തായാലും &തുടരുക
@@ -319,5 +319,5 @@ NeedDownloadFailed=ഡൗൺലോഡ് ചെയ്യുന്നത് പ�
 NeedNotFromMicrosoft=ഡൗൺലോഡ് ചെയ്ത ഫയൽ Microsoft-ൽ നിന്നുള്ളതാണെന്ന് സജ്ജീകരണത്തിന് സ്ഥിരീകരിക്കാനായില്ല, അതിനാൽ ഇത് പ്രവർത്തിപ്പിച്ചില്ല.
 NeedInstallFailed=Microsoft ഘടകത്തിന്റെ ഇൻസ്റ്റാളർ പൂർത്തിയായില്ല (കോഡ് %1).
 NeedRendererTitle=നിങ്ങളുടെ ഗ്രാഫിക്സ് ഡ്രൈവർ ലഭ്യമല്ലായിരിക്കാം അല്ലെങ്കിൽ വളരെ പഴയതായിരിക്കാം
-NeedRenderer=ഈ PC-യിൽ Direct3D 12 ഉപയോഗിച്ച് വിൻഡോകൾ പ്രദർശിപ്പിക്കാൻ Mister Download Manager-ന് കഴിഞ്ഞില്ല. ആരംഭിക്കുമ്പോൾ ഇത് OpenGL പരീക്ഷിക്കുന്നു, എന്നാൽ ഇതിന്റെ വിൻഡോ തുറന്നേക്കില്ല.%n%nWindows Update വഴിയോ നിങ്ങളുടെ PC-യുടെയോ ഗ്രാഫിക്സ് കാർഡിന്റെയോ നിർമ്മാതാവിൽ നിന്നോ (Intel, AMD അല്ലെങ്കിൽ NVIDIA) ഗ്രാഫിക്സ് ഡ്രൈവർ അപ്‌ഡേറ്റ് ചെയ്യുക. Mister Download Manager-നായി മാത്രമായി ഒന്നും ഡൗൺലോഡ് ചെയ്യാനില്ല.
+NeedRenderer=ഈ PC-യിൽ Direct3D 12 ഉപയോഗിച്ച് വിൻഡോകൾ പ്രദർശിപ്പിക്കാൻ Files Download Manager-ന് കഴിഞ്ഞില്ല. ആരംഭിക്കുമ്പോൾ ഇത് OpenGL പരീക്ഷിക്കുന്നു, എന്നാൽ ഇതിന്റെ വിൻഡോ തുറന്നേക്കില്ല.%n%nWindows Update വഴിയോ നിങ്ങളുടെ PC-യുടെയോ ഗ്രാഫിക്സ് കാർഡിന്റെയോ നിർമ്മാതാവിൽ നിന്നോ (Intel, AMD അല്ലെങ്കിൽ NVIDIA) ഗ്രാഫിക്സ് ഡ്രൈവർ അപ്‌ഡേറ്റ് ചെയ്യുക. Files Download Manager-നായി മാത്രമായി ഒന്നും ഡൗൺലോഡ് ചെയ്യാനില്ല.
 NeedHelp=സഹായം &തുറക്കുക

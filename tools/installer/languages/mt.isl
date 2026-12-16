@@ -1,4 +1,4 @@
-﻿; Mister Download Manager's installer in Maltese: tools/installer/languages.py
+﻿; Files Download Manager's installer in Maltese: tools/installer/languages.py
 ; (machine-translated; a native speaker may correct any line).
 
 [LangOptions]
@@ -303,13 +303,13 @@ AutoStartProgramGroupDescription=Istartjar:
 AutoStartProgram=Ibda awtomatikament lil %1
 AddonHostProgramNotFound=%1 ma setax jinstab fil-folder li għażilt.%n%nTrid tkompli xorta waħda?
 TaskBrowser=Issettja l-integrazzjoni tal-&brawżer (Chrome, Edge, Brave, Firefox)
-TaskTorrents=Iftaħ fajls .&torrent u links manjetiċi b'Mister Download Manager
-TaskStartup=Ibda Mister Download Manager meta tibda l-&Windows
+TaskTorrents=Iftaħ fajls .&torrent u links manjetiċi b'Files Download Manager
+TaskStartup=Ibda Files Download Manager meta tibda l-&Windows
 TaskGroupOther=Oħrajn:
-Launch=Ibda Mister Download Manager
+Launch=Ibda Files Download Manager
 KeepData=Tħassar ukoll il-lista tat-tniżżil u s-settings tiegħek?%n%nIl-fajls imniżżla tiegħek ma jintmessux fi kwalunkwe każ.
 NeedRuntimeTitle=Komponent ta' Microsoft huwa nieqes
-NeedRuntime=Mister Download Manager jeħtieġ il-Visual C++ Redistributable ta' Microsoft, parti b'xejn ta' Windows li dan il-PC m'għandux, jew li għandha l-ħsara.%n%nIs-Setup jista' jniżżlu minn Microsoft u jinstallah issa. Windows jitlob il-permess tiegħek l-ewwel.
+NeedRuntime=Files Download Manager jeħtieġ il-Visual C++ Redistributable ta' Microsoft, parti b'xejn ta' Windows li dan il-PC m'għandux, jew li għandha l-ħsara.%n%nIs-Setup jista' jniżżlu minn Microsoft u jinstallah issa. Windows jitlob il-permess tiegħek l-ewwel.
 NeedStillMissing=Għadu nieqes.
 NeedDownload=&Niżżel u installa
 NeedContinue=&Kompli xorta waħda
@@ -319,5 +319,5 @@ NeedDownloadFailed=It-tniżżil ma rnexxiex:%n%n%1
 NeedNotFromMicrosoft=Is-Setup ma setax jikkonferma li l-fajl imniżżel ġej minn Microsoft, għalhekk ma ħaddmux.
 NeedInstallFailed=L-installatur tal-komponent ta' Microsoft ma lestiex (kodiċi %1).
 NeedRendererTitle=Id-driver tal-grafika jista' jkun nieqes jew antik wisq
-NeedRenderer=Mister Download Manager ma setax isib mod kif ipinġi t-twieqi tiegħu b'Direct3D 12 fuq dan il-PC. Jipprova b'OpenGL meta jibda, iżda t-tieqa tiegħu tista' ma tinfetaħx.%n%nAġġorna d-driver tal-grafika tiegħek, permezz ta' Windows Update jew mingħand min għamel il-PC jew il-kard tal-grafika tiegħek (Intel, AMD jew NVIDIA). M'hemm xejn x'titniżżel għal Mister Download Manager innifsu.
+NeedRenderer=Files Download Manager ma setax isib mod kif ipinġi t-twieqi tiegħu b'Direct3D 12 fuq dan il-PC. Jipprova b'OpenGL meta jibda, iżda t-tieqa tiegħu tista' ma tinfetaħx.%n%nAġġorna d-driver tal-grafika tiegħek, permezz ta' Windows Update jew mingħand min għamel il-PC jew il-kard tal-grafika tiegħek (Intel, AMD jew NVIDIA). M'hemm xejn x'titniżżel għal Files Download Manager innifsu.
 NeedHelp=Iftaħ l-&għajnuna

@@ -1,4 +1,4 @@
-﻿; Mister Download Manager's installer in Uyghur: tools/installer/languages.py
+﻿; Files Download Manager's installer in Uyghur: tools/installer/languages.py
 ; (machine-translated; a native speaker may correct any line).
 
 [LangOptions]
@@ -304,13 +304,13 @@ AutoStartProgramGroupDescription=قوزغىلىش:
 AutoStartProgram=%1 ئۆزلۈكىدىن قوزغالسۇن
 AddonHostProgramNotFound=سىز تاللىغان قىسقۇچتىن %1 تېپىلمىدى.%n%nيەنىلا داۋاملاشتۇرامسىز؟
 TaskBrowser=كۆ&رسەتكۈچ بىر گەۋدىلەشتۈرۈش (Chrome, Edge, Brave, Firefox) تەڭشەش
-TaskTorrents=Mister Download Manager ئارقىلىق .&torrent ھۆججەتلىرى ۋە ماگنىت ئۇلىنىشلىرىنى ئېچىڭ
-TaskStartup=Windows ئى&جرا بولغاندا Mister Download Manager نى قوزغىتىڭ
+TaskTorrents=Files Download Manager ئارقىلىق .&torrent ھۆججەتلىرى ۋە ماگنىت ئۇلىنىشلىرىنى ئېچىڭ
+TaskStartup=Windows ئى&جرا بولغاندا Files Download Manager نى قوزغىتىڭ
 TaskGroupOther=باشقىلار:
-Launch=Mister Download Manager نى قوزغىتىش
+Launch=Files Download Manager نى قوزغىتىش
 KeepData=چۈشۈرۈش تىزىملىكىڭىز ۋە تەڭشەكلىرىڭىزنىمۇ ئۆچۈرەمسىز؟%n%nچۈشۈرۈلگەن ھۆججەتلىرىڭىزگە ھېچقانداق تەسىر يەتمەيدۇ.
 NeedRuntimeTitle=بىر Microsoft بۆلىكى كەمچىل
-NeedRuntime=Mister Download Manager ئىجرا بولۇشى ئۈچۈن Microsoft نىڭ Visual C++ Redistributable بۆلىكى كېرەك. بۇ Windows نىڭ ھەقسىز بىر قىسمى بولۇپ، بۇ كومپيۇتېردا يوق ياكى بۇزۇلغان.%n%nئورناتقۇچ ئۇنى ھازىر Microsoft تىن چۈشۈرۈپ ئورنىتالايدۇ. Windows ئاۋۋال رۇخسىتىڭىزنى سورايدۇ.
+NeedRuntime=Files Download Manager ئىجرا بولۇشى ئۈچۈن Microsoft نىڭ Visual C++ Redistributable بۆلىكى كېرەك. بۇ Windows نىڭ ھەقسىز بىر قىسمى بولۇپ، بۇ كومپيۇتېردا يوق ياكى بۇزۇلغان.%n%nئورناتقۇچ ئۇنى ھازىر Microsoft تىن چۈشۈرۈپ ئورنىتالايدۇ. Windows ئاۋۋال رۇخسىتىڭىزنى سورايدۇ.
 NeedStillMissing=ئۇ يەنىلا كەمچىل.
 NeedDownload=&چۈشۈرۈپ ئورنىتىش
 NeedContinue=يەنىلا &داۋاملاشتۇرۇش
@@ -320,5 +320,5 @@ NeedDownloadFailed=چۈشۈرۈش مەغلۇپ بولدى:%n%n%1
 NeedNotFromMicrosoft=ئورناتقۇچ چۈشۈرۈلگەن ھۆججەتنىڭ Microsoft تىن كەلگەنلىكىنى جەزملەشتۈرەلمىدى، شۇڭا ئۇنى ئىجرا قىلمىدى.
 NeedInstallFailed=Microsoft بۆلىكىنى ئورناتقۇچ تاماملانمىدى (كود: %1).
 NeedRendererTitle=سىنكارتا قوزغاتقۇچىڭىز كەمچىل ياكى بەك كونا بولۇشى مۇمكىن
-NeedRenderer=Mister Download Manager بۇ كومپيۇتېردا Direct3D 12 ئارقىلىق كۆزنەكلىرىنى سىزىش ئۇسۇلىنى تاپالمىدى. ئۇ قوزغالغاندا OpenGL نى سىنايدۇ، ئەمما كۆزنىكى ئېچىلماسلىقى مۇمكىن.%n%nWindows Update ئارقىلىق ياكى كومپيۇتېرىڭىز ياكى سىنكارتىڭىزنى ئىشلەپچىقارغۇچىدىن (Intel، AMD ياكى NVIDIA) سىنكارتا قوزغاتقۇچىڭىزنى يېڭىلاڭ. Mister Download Manager نىڭ ئۆزى ئۈچۈن چۈشۈرىدىغان نەرسە يوق.
+NeedRenderer=Files Download Manager بۇ كومپيۇتېردا Direct3D 12 ئارقىلىق كۆزنەكلىرىنى سىزىش ئۇسۇلىنى تاپالمىدى. ئۇ قوزغالغاندا OpenGL نى سىنايدۇ، ئەمما كۆزنىكى ئېچىلماسلىقى مۇمكىن.%n%nWindows Update ئارقىلىق ياكى كومپيۇتېرىڭىز ياكى سىنكارتىڭىزنى ئىشلەپچىقارغۇچىدىن (Intel، AMD ياكى NVIDIA) سىنكارتا قوزغاتقۇچىڭىزنى يېڭىلاڭ. Files Download Manager نىڭ ئۆزى ئۈچۈن چۈشۈرىدىغان نەرسە يوق.
 NeedHelp=&ياردەمنى ئېچىش

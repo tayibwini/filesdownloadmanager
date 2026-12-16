@@ -1,4 +1,4 @@
-﻿; Mister Download Manager's installer in Kazakh: tools/installer/languages.py
+﻿; Files Download Manager's installer in Kazakh: tools/installer/languages.py
 ; (machine-translated; a native speaker may correct any line).
 
 [LangOptions]
@@ -303,13 +303,13 @@ AutoStartProgramGroupDescription=Автоіске қосу:
 AutoStartProgram=%1 бағдарламасын автоматты түрде іске қосу
 AddonHostProgramNotFound=Сіз таңдаған қалтадан %1 табылмады.%n%nБәрібір жалғастырғыңыз келе ме?
 TaskBrowser=Шолушы интеграциясын орнату (&Chrome, Edge, Brave, Firefox)
-TaskTorrents=.&torrent файлдарын және магниттік сілтемелерді Mister Download Manager арқылы ашу
-TaskStartup=&Windows іске қосылғанда Mister Download Manager іске қосу
+TaskTorrents=.&torrent файлдарын және магниттік сілтемелерді Files Download Manager арқылы ашу
+TaskStartup=&Windows іске қосылғанда Files Download Manager іске қосу
 TaskGroupOther=Басқа:
-Launch=Mister Download Manager іске қосу
+Launch=Files Download Manager іске қосу
 KeepData=Жүктеп алу тізіміңіз бен параметрлеріңізді де жою керек пе?%n%nЖүктеп алынған файлдарыңызға ешқандай жағдайда қол тигізілмейді.
 NeedRuntimeTitle=Microsoft құрамдасы жоқ
-NeedRuntime=Mister Download Manager бағдарламасына Microsoft Visual C++ Redistributable қажет. Бұл — осы компьютерде жоқ немесе зақымдалған тегін Windows құрамдасы.%n%nОрнату бағдарламасы оны қазір Microsoft торабынан жүктеп алып, орната алады. Алдымен Windows сізден рұқсат сұрайды.
+NeedRuntime=Files Download Manager бағдарламасына Microsoft Visual C++ Redistributable қажет. Бұл — осы компьютерде жоқ немесе зақымдалған тегін Windows құрамдасы.%n%nОрнату бағдарламасы оны қазір Microsoft торабынан жүктеп алып, орната алады. Алдымен Windows сізден рұқсат сұрайды.
 NeedStillMissing=Ол әлі де жоқ.
 NeedDownload=&Жүктеп алып, орнату
 NeedContinue=Бәрібір &жалғастыру
@@ -319,5 +319,5 @@ NeedDownloadFailed=Жүктеп алынбады:%n%n%1
 NeedNotFromMicrosoft=Орнату бағдарламасы жүктеп алынған файлдың Microsoft ұсынғанын растай алмады, сондықтан оны іске қоспады.
 NeedInstallFailed=Microsoft құрамдасын орнатушы аяқталмады (код: %1).
 NeedRendererTitle=Бейнекарта драйвері жоқ немесе тым ескі болуы мүмкін
-NeedRenderer=Mister Download Manager бағдарламасы осы компьютерде Direct3D 12 арқылы өз терезелерін көрсету мүмкіндігін таппады. Ол іске қосылғанда OpenGL пайдаланып көреді, бірақ терезесі ашылмауы мүмкін.%n%nБейнекарта драйверін Windows Update арқылы немесе компьютеріңіздің я бейнекартаңыздың өндірушісінен (Intel, AMD немесе NVIDIA) жаңартыңыз. Mister Download Manager бағдарламасының өзіне қатысты ештеңе жүктеп алу қажет емес.
+NeedRenderer=Files Download Manager бағдарламасы осы компьютерде Direct3D 12 арқылы өз терезелерін көрсету мүмкіндігін таппады. Ол іске қосылғанда OpenGL пайдаланып көреді, бірақ терезесі ашылмауы мүмкін.%n%nБейнекарта драйверін Windows Update арқылы немесе компьютеріңіздің я бейнекартаңыздың өндірушісінен (Intel, AMD немесе NVIDIA) жаңартыңыз. Files Download Manager бағдарламасының өзіне қатысты ештеңе жүктеп алу қажет емес.
 NeedHelp=&Анықтаманы ашу

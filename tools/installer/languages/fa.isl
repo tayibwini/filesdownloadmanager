@@ -1,4 +1,4 @@
-﻿; Mister Download Manager's installer in Persian: tools/installer/languages.py
+﻿; Files Download Manager's installer in Persian: tools/installer/languages.py
 ; (machine-translated; a native speaker may correct any line).
 
 [LangOptions]
@@ -304,13 +304,13 @@ AutoStartProgramGroupDescription=راه‌اندازی:
 AutoStartProgram=شروع خودکار %1
 AddonHostProgramNotFound=%1 در پوشه انتخابی شما پیدا نشد.%n%nآیا با این حال می‌خواهید ادامه دهید؟
 TaskBrowser=ادغام &مرورگر را تنظیم کنید (Chrome, Edge, Brave, Firefox)
-TaskTorrents=باز کردن فایل‌های &torrent. و پیوندهای آهنربایی با Mister Download Manager
-TaskStartup=اجرای Mister Download Manager هنگام راه‌اندازی &Windows
+TaskTorrents=باز کردن فایل‌های &torrent. و پیوندهای آهنربایی با Files Download Manager
+TaskStartup=اجرای Files Download Manager هنگام راه‌اندازی &Windows
 TaskGroupOther=سایر:
-Launch=اجرای Mister Download Manager
+Launch=اجرای Files Download Manager
 KeepData=آیا فهرست دانلود و تنظیمات شما نیز حذف شود؟%n%nفایل‌های دانلود شده شما در هر صورت دست‌نخورده باقی می‌مانند.
 NeedRuntimeTitle=یکی از مؤلفه‌های Microsoft یافت نشد
-NeedRuntime=برنامه Mister Download Manager به Visual C++ Redistributable از Microsoft نیاز دارد؛ بخش رایگانی از Windows که در این رایانه وجود ندارد یا آسیب دیده است.%n%nبرنامه نصب می‌تواند آن را از Microsoft بارگیری کرده و اکنون نصب کند. Windows ابتدا اجازه شما را می‌خواهد.
+NeedRuntime=برنامه Files Download Manager به Visual C++ Redistributable از Microsoft نیاز دارد؛ بخش رایگانی از Windows که در این رایانه وجود ندارد یا آسیب دیده است.%n%nبرنامه نصب می‌تواند آن را از Microsoft بارگیری کرده و اکنون نصب کند. Windows ابتدا اجازه شما را می‌خواهد.
 NeedStillMissing=هنوز وجود ندارد.
 NeedDownload=&بارگیری و نصب
 NeedContinue=&ادامه در هر صورت
@@ -320,5 +320,5 @@ NeedDownloadFailed=بارگیری انجام نشد:%n%n%1
 NeedNotFromMicrosoft=برنامه نصب نتوانست تأیید کند که فایل بارگیری‌شده از سوی Microsoft است، بنابراین آن را اجرا نکرد.
 NeedInstallFailed=نصب‌کننده مؤلفه Microsoft کامل نشد (کد %1).
 NeedRendererTitle=درایور گرافیک شما ممکن است نصب نباشد یا خیلی قدیمی باشد
-NeedRenderer=برنامه Mister Download Manager نتوانست روشی برای رسم پنجره‌های خود با Direct3D 12 در این رایانه پیدا کند. هنگام شروع با OpenGL تلاش می‌کند، اما ممکن است پنجره آن باز نشود.%n%nدرایور گرافیک خود را از طریق Windows Update یا از سازنده رایانه یا کارت گرافیک (Intel، AMD یا NVIDIA) به‌روزرسانی کنید. چیزی برای بارگیری برای خود Mister Download Manager وجود ندارد.
+NeedRenderer=برنامه Files Download Manager نتوانست روشی برای رسم پنجره‌های خود با Direct3D 12 در این رایانه پیدا کند. هنگام شروع با OpenGL تلاش می‌کند، اما ممکن است پنجره آن باز نشود.%n%nدرایور گرافیک خود را از طریق Windows Update یا از سازنده رایانه یا کارت گرافیک (Intel، AMD یا NVIDIA) به‌روزرسانی کنید. چیزی برای بارگیری برای خود Files Download Manager وجود ندارد.
 NeedHelp=باز کردن &راهنما

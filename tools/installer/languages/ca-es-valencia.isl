@@ -1,4 +1,4 @@
-﻿; Mister Download Manager's installer in Valencian: tools/installer/languages.py
+﻿; Files Download Manager's installer in Valencian: tools/installer/languages.py
 ; (machine-translated; a native speaker may correct any line).
 
 [LangOptions]
@@ -303,13 +303,13 @@ AutoStartProgramGroupDescription=Inici:
 AutoStartProgram=Inicia %1 automàticament
 AddonHostProgramNotFound=No s'ha pogut localitzar %1 a la carpeta que has seleccionat.%n%nVols continuar de totes maneres?
 TaskBrowser=Configura la integració del &navegador (Chrome, Edge, Brave, Firefox)
-TaskTorrents=Obri fitxers .&torrent i enllaços magnet amb Mister Download Manager
-TaskStartup=Inicia Mister Download Manager quan s'inicia &Windows
+TaskTorrents=Obri fitxers .&torrent i enllaços magnet amb Files Download Manager
+TaskStartup=Inicia Files Download Manager quan s'inicia &Windows
 TaskGroupOther=Altres:
-Launch=Inicia Mister Download Manager
+Launch=Inicia Files Download Manager
 KeepData=Vols esborrar també la llista de descàrregues i la configuració?%n%nEls fitxers descarregats no es toquen de cap manera.
 NeedRuntimeTitle=Falta un component de Microsoft
-NeedRuntime=Mister Download Manager necessita el paquet redistribuïble de Microsoft Visual C++, una part gratuïta de Windows que este PC no té o té danyada.%n%nEl programa d'instal·lació pot baixar-lo de Microsoft i instal·lar-lo ara. Windows et demanarà permís primer.
+NeedRuntime=Files Download Manager necessita el paquet redistribuïble de Microsoft Visual C++, una part gratuïta de Windows que este PC no té o té danyada.%n%nEl programa d'instal·lació pot baixar-lo de Microsoft i instal·lar-lo ara. Windows et demanarà permís primer.
 NeedStillMissing=Encara falta.
 NeedDownload=&Baixa i instal·la
 NeedContinue=&Continua de totes maneres
@@ -319,5 +319,5 @@ NeedDownloadFailed=La baixada ha fallat:%n%n%1
 NeedNotFromMicrosoft=El programa d'instal·lació no ha pogut confirmar que el fitxer baixat provinga de Microsoft, per la qual cosa no l'ha executat.
 NeedInstallFailed=L'instal·lador del component de Microsoft no ha finalitzat (codi %1).
 NeedRendererTitle=És possible que el controlador gràfic falte o siga massa antic
-NeedRenderer=Mister Download Manager no ha pogut trobar cap manera de dibuixar les seues finestres amb Direct3D 12 en este PC. Intentarà usar OpenGL quan s'inicie, però és possible que la seua finestra no s'òpria.%n%nActualitza el controlador gràfic a través de Windows Update o des del fabricant del teu PC o targeta gràfica (Intel, AMD o NVIDIA). No hi ha res a baixar per a Mister Download Manager.
+NeedRenderer=Files Download Manager no ha pogut trobar cap manera de dibuixar les seues finestres amb Direct3D 12 en este PC. Intentarà usar OpenGL quan s'inicie, però és possible que la seua finestra no s'òpria.%n%nActualitza el controlador gràfic a través de Windows Update o des del fabricant del teu PC o targeta gràfica (Intel, AMD o NVIDIA). No hi ha res a baixar per a Files Download Manager.
 NeedHelp=Obri l'&ajuda

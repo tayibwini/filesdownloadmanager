@@ -1,4 +1,5 @@
-# Builds Files Download Manager for 64-bit Windows and attaches the .exe to the run
+# Builds Files Download Manager for 64-bit Windows: the installer (setup.exe, which also sets up
+# the browser helper and ffmpeg) and the portable zip, attached to the run
 # (Actions > this workflow > the run > Artifacts).
 name: Build Files Download Manager (Windows)
 
@@ -10,7 +11,7 @@ on:
 jobs:
   windows-x64:
     runs-on: windows-latest
-    timeout-minutes: 120
+    timeout-minutes: 150
     steps:
       - uses: actions/checkout@v4
 
@@ -18,18 +19,20 @@ jobs:
       - name: Install NASM
         uses: ./.github/actions/nasm
 
-      - name: Build
-        shell: pwsh
-        run: cargo build --release -p mdm-app --bin misterdownloadmanager
-
-      - name: Package
+      - name: Inno Setup
         shell: pwsh
         run: |
-          New-Item -ItemType Directory -Force out | Out-Null
-          Copy-Item target/release/misterdownloadmanager.exe "out/Files Download Manager.exe"
-          Copy-Item LICENSE out/LICENSE.txt
+          if (-not (Test-Path "${env:ProgramFiles(x86)}\Inno Setup 6\ISCC.exe")) { choco install innosetup -y --no-progress }
+
+      - name: Installer and portable zip
+        shell: pwsh
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: ./tools/installer/build.ps1 -Arch x64
 
       - uses: actions/upload-artifact@v4
         with:
           name: Files-Download-Manager-Windows-x64
-          path: out/
+          path: |
+            target/dist/*
+            LICENSE

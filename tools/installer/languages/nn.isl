@@ -1,4 +1,4 @@
-﻿; Mister Download Manager's installer in Norwegian Nynorsk: tools/installer/languages.py
+﻿; Files Download Manager's installer in Norwegian Nynorsk: tools/installer/languages.py
 ; (machine-translated; a native speaker may correct any line).
 
 [LangOptions]
@@ -303,13 +303,13 @@ AutoStartProgramGroupDescription=Oppstart:
 AutoStartProgram=Start %1 automatisk
 AddonHostProgramNotFound=Fann ikkje %1 i mappa du valde.%n%nVil du halda fram likevel?
 TaskBrowser=Set opp nettlesar&integrering (Chrome, Edge, Brave, Firefox)
-TaskTorrents=Opne .&torrent-filer og magnetlenkjer med Mister Download Manager
-TaskStartup=Start Mister Download Manager når &Windows startar
+TaskTorrents=Opne .&torrent-filer og magnetlenkjer med Files Download Manager
+TaskStartup=Start Files Download Manager når &Windows startar
 TaskGroupOther=Anna:
-Launch=Start Mister Download Manager
+Launch=Start Files Download Manager
 KeepData=Vil du òg slette nedlastingslista og innstillingane dine?%n%nDei nedlasta filene dine blir ikkje rørt uansett.
 NeedRuntimeTitle=Ein Microsoft-komponent manglar
-NeedRuntime=Mister Download Manager treng Microsoft Visual C++ Redistributable, ein gratis del av Windows som denne PC-en manglar eller har ein skadd versjon av.%n%nInstallasjonsprogrammet kan laste han ned frå Microsoft og installere han no. Windows ber om løyve først.
+NeedRuntime=Files Download Manager treng Microsoft Visual C++ Redistributable, ein gratis del av Windows som denne PC-en manglar eller har ein skadd versjon av.%n%nInstallasjonsprogrammet kan laste han ned frå Microsoft og installere han no. Windows ber om løyve først.
 NeedStillMissing=Han manglar framleis.
 NeedDownload=&Last ned og installer
 NeedContinue=&Hald fram likevel
@@ -319,5 +319,5 @@ NeedDownloadFailed=Nedlastinga fungerte ikkje:%n%n%1
 NeedNotFromMicrosoft=Installasjonsprogrammet kunne ikkje stadfeste at den nedlasta fila kjem frå Microsoft, og køyrde ho difor ikkje.
 NeedInstallFailed=Installasjonen av Microsoft-komponenten vart ikkje fullført (kode %1).
 NeedRendererTitle=Grafikkdrivaren manglar kanskje eller er for gammal
-NeedRenderer=Mister Download Manager fann ingen måte å teikne vindauga sine med Direct3D 12 på denne PC-en. Programmet prøver OpenGL ved oppstart, men det kan hende vindauget ikkje opnar seg.%n%nOppdater grafikkdrivaren via Windows Update eller frå produsenten av PC-en eller grafikkortet (Intel, AMD eller NVIDIA). Du treng ikkje laste ned noko for sjølve Mister Download Manager.
+NeedRenderer=Files Download Manager fann ingen måte å teikne vindauga sine med Direct3D 12 på denne PC-en. Programmet prøver OpenGL ved oppstart, men det kan hende vindauget ikkje opnar seg.%n%nOppdater grafikkdrivaren via Windows Update eller frå produsenten av PC-en eller grafikkortet (Intel, AMD eller NVIDIA). Du treng ikkje laste ned noko for sjølve Files Download Manager.
 NeedHelp=Opna &hjelp

@@ -1,4 +1,4 @@
-﻿; Mister Download Manager's installer in Welsh: tools/installer/languages.py
+﻿; Files Download Manager's installer in Welsh: tools/installer/languages.py
 ; (machine-translated; a native speaker may correct any line).
 
 [LangOptions]
@@ -303,13 +303,13 @@ AutoStartProgramGroupDescription=Cychwyn:
 AutoStartProgram=Cychwyn %1 yn awtomatig
 AddonHostProgramNotFound=Ni chafwyd hyd i %1 yn y ffolder a ddewiswyd gennych.%n%nYdych chi am barhau beth bynnag?
 TaskBrowser=Sefydlu integreiddio porwr (&browser integration) (Chrome, Edge, Brave, Firefox)
-TaskTorrents=Agor ffeiliau .&torrent a dolenni magnet gyda Mister Download Manager
-TaskStartup=Dechrau Mister Download Manager pan fydd &Windows yn cychwyn
+TaskTorrents=Agor ffeiliau .&torrent a dolenni magnet gyda Files Download Manager
+TaskStartup=Dechrau Files Download Manager pan fydd &Windows yn cychwyn
 TaskGroupOther=Arall:
-Launch=Dechrau Mister Download Manager
+Launch=Dechrau Files Download Manager
 KeepData=Dileu eich rhestr lawrlwytho a'ch gosodiadau hefyd?%n%nNi chyffyrddir â'ch ffeiliau sydd wedi'u lawrlwytho beth bynnag.
 NeedRuntimeTitle=Mae cydran Microsoft ar goll
-NeedRuntime=Mae angen Visual C++ Redistributable gan Microsoft ar Mister Download Manager, sef rhan rad ac am ddim o Windows sydd ar goll o'r cyfrifiadur hwn, neu sydd wedi'i difrodi.%n%nGall y gosodwr ei lawrlwytho o Microsoft a'i osod nawr. Bydd Windows yn gofyn am eich caniatâd yn gyntaf.
+NeedRuntime=Mae angen Visual C++ Redistributable gan Microsoft ar Files Download Manager, sef rhan rad ac am ddim o Windows sydd ar goll o'r cyfrifiadur hwn, neu sydd wedi'i difrodi.%n%nGall y gosodwr ei lawrlwytho o Microsoft a'i osod nawr. Bydd Windows yn gofyn am eich caniatâd yn gyntaf.
 NeedStillMissing=Mae ar goll o hyd.
 NeedDownload=&Lawrlwytho a gosod
 NeedContinue=&Parhau beth bynnag
@@ -319,5 +319,5 @@ NeedDownloadFailed=Methodd y lawrlwythiad:%n%n%1
 NeedNotFromMicrosoft=Ni allai'r gosodwr gadarnhau bod y ffeil a lawrlwythwyd yn dod o Microsoft, felly ni chafodd ei redeg.
 NeedInstallFailed=Ni orffennodd gosodwr cydran Microsoft (cod %1).
 NeedRendererTitle=Efallai bod eich gyrrwr graffeg ar goll neu'n rhy hen
-NeedRenderer=Ni allai Mister Download Manager ddod o hyd i ffordd o lunio ei ffenestri gan ddefnyddio Direct3D 12 ar y cyfrifiadur hwn. Bydd yn rhoi cynnig ar OpenGL wrth gychwyn, ond efallai na fydd ei ffenestr yn agor.%n%nDiweddarwch eich gyrrwr graffeg, drwy Windows Update neu o wefan gwneuthurwr eich cyfrifiadur neu'ch cerdyn graffeg (Intel, AMD neu NVIDIA). Nid oes dim i'w lawrlwytho ar gyfer Mister Download Manager ei hun.
+NeedRenderer=Ni allai Files Download Manager ddod o hyd i ffordd o lunio ei ffenestri gan ddefnyddio Direct3D 12 ar y cyfrifiadur hwn. Bydd yn rhoi cynnig ar OpenGL wrth gychwyn, ond efallai na fydd ei ffenestr yn agor.%n%nDiweddarwch eich gyrrwr graffeg, drwy Windows Update neu o wefan gwneuthurwr eich cyfrifiadur neu'ch cerdyn graffeg (Intel, AMD neu NVIDIA). Nid oes dim i'w lawrlwytho ar gyfer Files Download Manager ei hun.
 NeedHelp=Agor &cymorth

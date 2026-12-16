@@ -1,4 +1,4 @@
-﻿; Mister Download Manager's installer in Greek: tools/installer/languages.py
+﻿; Files Download Manager's installer in Greek: tools/installer/languages.py
 ; (machine-translated; a native speaker may correct any line).
 
 [LangOptions]
@@ -303,13 +303,13 @@ AutoStartProgramGroupDescription=Εκκίνηση:
 AutoStartProgram=Αυτόματη εκκίνηση του %1
 AddonHostProgramNotFound=Το %1 δεν ήταν δυνατό να εντοπιστεί στον φάκελο που επιλέξατε.%n%nΘέλετε να συνεχίσετε οπωσδήποτε;
 TaskBrowser=Ρύθμιση ενσωμάτωσης &προγράμματος περιήγησης (Chrome, Edge, Brave, Firefox)
-TaskTorrents=Άνοιγμα αρχείων .&torrent και συνδέσεων magnet με το Mister Download Manager
-TaskStartup=Εκκίνηση του Mister Download Manager όταν ξεκινά το &Windows
+TaskTorrents=Άνοιγμα αρχείων .&torrent και συνδέσεων magnet με το Files Download Manager
+TaskStartup=Εκκίνηση του Files Download Manager όταν ξεκινά το &Windows
 TaskGroupOther=Άλλα:
-Launch=Εκκίνηση του Mister Download Manager
+Launch=Εκκίνηση του Files Download Manager
 KeepData=Να διαγραφεί επίσης η λίστα λήψεων και οι ρυθμίσεις σας;%n%nΤα αρχεία που έχετε κατεβάσει δεν επηρεάζονται σε καμία περίπτωση.
 NeedRuntimeTitle=Λείπει ένα στοιχείο της Microsoft
-NeedRuntime=Η εφαρμογή Mister Download Manager χρειάζεται το Microsoft Visual C++ Redistributable, ένα δωρεάν στοιχείο των Windows που δεν υπάρχει ή έχει καταστραφεί σε αυτόν τον υπολογιστή.%n%nΤο πρόγραμμα εγκατάστασης μπορεί να το λάβει από τη Microsoft και να το εγκαταστήσει τώρα. Τα Windows θα ζητήσουν πρώτα την άδειά σας.
+NeedRuntime=Η εφαρμογή Files Download Manager χρειάζεται το Microsoft Visual C++ Redistributable, ένα δωρεάν στοιχείο των Windows που δεν υπάρχει ή έχει καταστραφεί σε αυτόν τον υπολογιστή.%n%nΤο πρόγραμμα εγκατάστασης μπορεί να το λάβει από τη Microsoft και να το εγκαταστήσει τώρα. Τα Windows θα ζητήσουν πρώτα την άδειά σας.
 NeedStillMissing=Εξακολουθεί να λείπει.
 NeedDownload=&Λήψη και εγκατάσταση
 NeedContinue=&Συνέχεια οπωσδήποτε
@@ -319,5 +319,5 @@ NeedDownloadFailed=Η λήψη απέτυχε:%n%n%1
 NeedNotFromMicrosoft=Δεν ήταν δυνατή η επιβεβαίωση ότι το ληφθέν αρχείο προέρχεται από τη Microsoft, επομένως το πρόγραμμα εγκατάστασης δεν το εκτέλεσε.
 NeedInstallFailed=Το πρόγραμμα εγκατάστασης του στοιχείου της Microsoft δεν ολοκληρώθηκε (κωδικός %1).
 NeedRendererTitle=Το πρόγραμμα οδήγησης γραφικών λείπει ή είναι παλιό
-NeedRenderer=Η εφαρμογή Mister Download Manager δεν μπόρεσε να σχεδιάσει τα παράθυρά της με το Direct3D 12 σε αυτόν τον υπολογιστή. Θα δοκιμάσει το OpenGL κατά την εκκίνηση, αλλά το παράθυρό της ενδέχεται να μην ανοίξει.%n%nΕνημερώστε το πρόγραμμα οδήγησης γραφικών μέσω του Windows Update ή από τον κατασκευαστή του υπολογιστή ή της κάρτας γραφικών σας (Intel, AMD ή NVIDIA). Δεν απαιτείται λήψη για την ίδια την εφαρμογή Mister Download Manager.
+NeedRenderer=Η εφαρμογή Files Download Manager δεν μπόρεσε να σχεδιάσει τα παράθυρά της με το Direct3D 12 σε αυτόν τον υπολογιστή. Θα δοκιμάσει το OpenGL κατά την εκκίνηση, αλλά το παράθυρό της ενδέχεται να μην ανοίξει.%n%nΕνημερώστε το πρόγραμμα οδήγησης γραφικών μέσω του Windows Update ή από τον κατασκευαστή του υπολογιστή ή της κάρτας γραφικών σας (Intel, AMD ή NVIDIA). Δεν απαιτείται λήψη για την ίδια την εφαρμογή Files Download Manager.
 NeedHelp=Άνοιγμα &βοήθειας

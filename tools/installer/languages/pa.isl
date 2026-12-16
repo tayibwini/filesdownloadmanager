@@ -1,4 +1,4 @@
-﻿; Mister Download Manager's installer in Punjabi: tools/installer/languages.py
+﻿; Files Download Manager's installer in Punjabi: tools/installer/languages.py
 ; (machine-translated; a native speaker may correct any line).
 
 [LangOptions]
@@ -303,13 +303,13 @@ AutoStartProgramGroupDescription=ਸਟਾਰਟਅੱਪ:
 AutoStartProgram=%1 ਆਪਣੇ-ਆਪ ਸ਼ੁਰੂ ਕਰੋ
 AddonHostProgramNotFound=ਤੁਹਾਡੇ ਵੱਲੋਂ ਚੁਣੇ ਗਏ ਫੋਲਡਰ ਵਿੱਚ %1 ਨਹੀਂ ਮਿਲਿਆ।%n%nਕੀ ਤੁਸੀਂ ਫਿਰ ਵੀ ਜਾਰੀ ਰੱਖਣਾ ਚਾਹੁੰਦੇ ਹੋ?
 TaskBrowser=ਬ੍ਰਾਊਜ਼ਰ ਏਕੀਕਰਨ ਸੈੱਟਅੱਪ ਕਰੋ (&b) (Chrome, Edge, Brave, Firefox)
-TaskTorrents=Mister Download Manager ਨਾਲ .&torrent ਫਾਈਲਾਂ ਅਤੇ ਮੈਗਨੈੱਟ ਲਿੰਕ ਖੋਲ੍ਹੋ
-TaskStartup=ਜਦੋਂ &Windows ਸ਼ੁਰੂ ਹੋਵੇ ਤਾਂ Mister Download Manager ਸ਼ੁਰੂ ਕਰੋ
+TaskTorrents=Files Download Manager ਨਾਲ .&torrent ਫਾਈਲਾਂ ਅਤੇ ਮੈਗਨੈੱਟ ਲਿੰਕ ਖੋਲ੍ਹੋ
+TaskStartup=ਜਦੋਂ &Windows ਸ਼ੁਰੂ ਹੋਵੇ ਤਾਂ Files Download Manager ਸ਼ੁਰੂ ਕਰੋ
 TaskGroupOther=ਹੋਰ:
-Launch=Mister Download Manager ਸ਼ੁਰੂ ਕਰੋ
+Launch=Files Download Manager ਸ਼ੁਰੂ ਕਰੋ
 KeepData=ਕੀ ਤੁਹਾਡੀ ਡਾਊਨਲੋਡ ਸੂਚੀ ਅਤੇ ਸੈਟਿੰਗਾਂ ਨੂੰ ਵੀ ਮਿਟਾਉਣਾ ਹੈ?%n%nਤੁਹਾਡੀਆਂ ਡਾਊਨਲੋਡ ਕੀਤੀਆਂ ਫਾਈਲਾਂ ਨੂੰ ਕਿਸੇ ਵੀ ਤਰ੍ਹਾਂ ਛੂਹਿਆ ਨਹੀਂ ਜਾਂਦਾ।
 NeedRuntimeTitle=ਇੱਕ Microsoft ਕੰਪੋਨੈਂਟ ਗੁੰਮ ਹੈ
-NeedRuntime=Mister Download Manager ਨੂੰ Microsoft ਦਾ Visual C++ Redistributable ਚਾਹੀਦਾ ਹੈ, ਜੋ ਕਿ Windows ਦਾ ਇੱਕ ਮੁਫ਼ਤ ਹਿੱਸਾ ਹੈ ਅਤੇ ਇਸ PC ਵਿੱਚ ਮੌਜੂਦ ਨਹੀਂ ਹੈ ਜਾਂ ਖ਼ਰਾਬ ਹੋ ਗਿਆ ਹੈ।%n%nSetup ਇਸਨੂੰ Microsoft ਤੋਂ ਡਾਊਨਲੋਡ ਕਰਕੇ ਹੁਣੇ ਇੰਸਟਾਲ ਕਰ ਸਕਦਾ ਹੈ। Windows ਪਹਿਲਾਂ ਤੁਹਾਡੀ ਇਜਾਜ਼ਤ ਮੰਗੇਗਾ।
+NeedRuntime=Files Download Manager ਨੂੰ Microsoft ਦਾ Visual C++ Redistributable ਚਾਹੀਦਾ ਹੈ, ਜੋ ਕਿ Windows ਦਾ ਇੱਕ ਮੁਫ਼ਤ ਹਿੱਸਾ ਹੈ ਅਤੇ ਇਸ PC ਵਿੱਚ ਮੌਜੂਦ ਨਹੀਂ ਹੈ ਜਾਂ ਖ਼ਰਾਬ ਹੋ ਗਿਆ ਹੈ।%n%nSetup ਇਸਨੂੰ Microsoft ਤੋਂ ਡਾਊਨਲੋਡ ਕਰਕੇ ਹੁਣੇ ਇੰਸਟਾਲ ਕਰ ਸਕਦਾ ਹੈ। Windows ਪਹਿਲਾਂ ਤੁਹਾਡੀ ਇਜਾਜ਼ਤ ਮੰਗੇਗਾ।
 NeedStillMissing=ਇਹ ਅਜੇ ਵੀ ਗੁੰਮ ਹੈ।
 NeedDownload=&ਡਾਊਨਲੋਡ ਕਰੋ ਅਤੇ ਇੰਸਟਾਲ ਕਰੋ
 NeedContinue=ਫਿਰ ਵੀ &ਜਾਰੀ ਰੱਖੋ
@@ -319,5 +319,5 @@ NeedDownloadFailed=ਡਾਊਨਲੋਡ ਪੂਰਾ ਨਹੀਂ ਹੋ ਸਕ
 NeedNotFromMicrosoft=Setup ਇਸ ਗੱਲ ਦੀ ਪੁਸ਼ਟੀ ਨਹੀਂ ਕਰ ਸਕਿਆ ਕਿ ਡਾਊਨਲੋਡ ਕੀਤੀ ਗਈ ਫ਼ਾਈਲ Microsoft ਵੱਲੋਂ ਹੈ, ਇਸ ਲਈ ਇਸਨੂੰ ਚਲਾਇਆ ਨਹੀਂ ਗਿਆ।
 NeedInstallFailed=Microsoft ਕੰਪੋਨੈਂਟ ਦਾ ਇੰਸਟਾਲਰ ਪੂਰਾ ਨਹੀਂ ਹੋ ਸਕਿਆ (ਕੋਡ %1)।
 NeedRendererTitle=ਤੁਹਾਡਾ ਗ੍ਰਾਫ਼ਿਕਸ ਡਰਾਈਵਰ ਗੁੰਮ ਜਾਂ ਬਹੁਤ ਪੁਰਾਣਾ ਹੋ ਸਕਦਾ ਹੈ
-NeedRenderer=Mister Download Manager ਨੂੰ ਇਸ PC 'ਤੇ Direct3D 12 ਨਾਲ ਆਪਣੀਆਂ ਵਿੰਡੋਆਂ ਬਣਾਉਣ ਦਾ ਕੋਈ ਤਰੀਕਾ ਨਹੀਂ ਮਿਲਿਆ। ਸ਼ੁਰੂ ਹੋਣ 'ਤੇ ਇਹ OpenGL ਦੀ ਕੋਸ਼ਿਸ਼ ਕਰਦਾ ਹੈ, ਪਰ ਹੋ ਸਕਦਾ ਹੈ ਕਿ ਇਸਦੀ ਵਿੰਡੋ ਨਾ ਖੁੱਲ੍ਹੇ।%n%nWindows Update ਰਾਹੀਂ ਜਾਂ ਆਪਣੇ PC ਜਾਂ ਗ੍ਰਾਫ਼ਿਕਸ ਕਾਰਡ ਨਿਰਮਾਤਾ (Intel, AMD ਜਾਂ NVIDIA) ਤੋਂ ਆਪਣਾ ਗ੍ਰਾਫ਼ਿਕਸ ਡਰਾਈਵਰ ਅੱਪਡੇਟ ਕਰੋ। ਖ਼ੁਦ Mister Download Manager ਲਈ ਡਾਊਨਲੋਡ ਕਰਨ ਵਾਸਤੇ ਕੁਝ ਨਹੀਂ ਹੈ।
+NeedRenderer=Files Download Manager ਨੂੰ ਇਸ PC 'ਤੇ Direct3D 12 ਨਾਲ ਆਪਣੀਆਂ ਵਿੰਡੋਆਂ ਬਣਾਉਣ ਦਾ ਕੋਈ ਤਰੀਕਾ ਨਹੀਂ ਮਿਲਿਆ। ਸ਼ੁਰੂ ਹੋਣ 'ਤੇ ਇਹ OpenGL ਦੀ ਕੋਸ਼ਿਸ਼ ਕਰਦਾ ਹੈ, ਪਰ ਹੋ ਸਕਦਾ ਹੈ ਕਿ ਇਸਦੀ ਵਿੰਡੋ ਨਾ ਖੁੱਲ੍ਹੇ।%n%nWindows Update ਰਾਹੀਂ ਜਾਂ ਆਪਣੇ PC ਜਾਂ ਗ੍ਰਾਫ਼ਿਕਸ ਕਾਰਡ ਨਿਰਮਾਤਾ (Intel, AMD ਜਾਂ NVIDIA) ਤੋਂ ਆਪਣਾ ਗ੍ਰਾਫ਼ਿਕਸ ਡਰਾਈਵਰ ਅੱਪਡੇਟ ਕਰੋ। ਖ਼ੁਦ Files Download Manager ਲਈ ਡਾਊਨਲੋਡ ਕਰਨ ਵਾਸਤੇ ਕੁਝ ਨਹੀਂ ਹੈ।
 NeedHelp=&ਮਦਦ ਖੋਲ੍ਹੋ

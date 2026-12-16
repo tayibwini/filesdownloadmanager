@@ -1,4 +1,4 @@
-﻿; Mister Download Manager's installer in Amharic: tools/installer/languages.py
+﻿; Files Download Manager's installer in Amharic: tools/installer/languages.py
 ; (machine-translated; a native speaker may correct any line).
 
 [LangOptions]
@@ -303,13 +303,13 @@ AutoStartProgramGroupDescription=ጅማሮ፦
 AutoStartProgram=%1 በራስ-ሰር ይጀምር
 AddonHostProgramNotFound=በመረጡት አቃፊ ውስጥ %1 ሊገኝ አልቻለም።%n%nያም ሆነ ይህ መቀጠል ይፈልጋሉ፧
 TaskBrowser=የ&አሳሽ ውህደትን ያዋቅሩ (Chrome, Edge, Brave, Firefox)
-TaskTorrents=.&torrent ፋይሎችን እና ማግኔት ማገናኛዎችን በMister Download Manager ይክፈቱ
-TaskStartup=&Windows ሲጀምር Mister Download Manager ይጀምር
+TaskTorrents=.&torrent ፋይሎችን እና ማግኔት ማገናኛዎችን በFiles Download Manager ይክፈቱ
+TaskStartup=&Windows ሲጀምር Files Download Manager ይጀምር
 TaskGroupOther=ሌላ:
-Launch=Mister Download Managerን ያስጀምሩ
+Launch=Files Download Managerን ያስጀምሩ
 KeepData=የእርስዎን የማውረድ ዝርዝር እና ቅንብሮችም መሰረዝ ይፈልጋሉ?%n%nየወረዱ ፋይሎችዎ በማንኛውም መንገድ አይነኩም።
 NeedRuntimeTitle=የ Microsoft አካል ጎድሏል
-NeedRuntime=Mister Download Manager ይሄ ፒሲ የሌለው ወይም የተበላሸበት ነጻ የ Windows ክፍል የሆነውን የ Microsoft Visual C++ Redistributable ይፈልጋል።%n%nማዋቀሪያው ከ Microsoft አውርዶ አሁን ሊጭነው ይችላል። መጀመሪያ Windows ፈቃድዎን ይጠይቃል።
+NeedRuntime=Files Download Manager ይሄ ፒሲ የሌለው ወይም የተበላሸበት ነጻ የ Windows ክፍል የሆነውን የ Microsoft Visual C++ Redistributable ይፈልጋል።%n%nማዋቀሪያው ከ Microsoft አውርዶ አሁን ሊጭነው ይችላል። መጀመሪያ Windows ፈቃድዎን ይጠይቃል።
 NeedStillMissing=አሁንም አልተገኘም።
 NeedDownload=&ያውርዱ እና ይጫኑ
 NeedContinue=ያም &ሆነ ይህ ይቀጥሉ
@@ -319,5 +319,5 @@ NeedDownloadFailed=ማውረዱ አልተሳካም፦%n%n%1
 NeedNotFromMicrosoft=ማዋቀሪያው የወረደው ፋይል ከ Microsoft መምጣቱን ማረጋገጥ ስላልቻለ አላስኬደውም።
 NeedInstallFailed=የ Microsoft አካል መጫኛ አልተጠናቀቀም (ኮድ %1)።
 NeedRendererTitle=የግራፊክስ ድራይቨርዎ የጎደለ ወይም በጣም ያረጀ ሊሆን ይችላል
-NeedRenderer=Mister Download Manager በዚህ ፒሲ ላይ መስኮቶቹን በ Direct3D 12 የሚስልበት መንገድ ማግኘት አልቻለም። ሲጀምር OpenGL ይሞክራል፣ ነገር ግን መስኮቱ ላይከፈት ይችላል።%n%nየግራፊክስ ድራይቨርዎን በ Windows Update በኩል ወይም ከፒሲዎ ወይም ከግራፊክስ ካርድዎ አምራች (Intel፣ AMD ወይም NVIDIA) ያዘምኑ። ለ Mister Download Manager ራሱ የሚወርድ ምንም ነገር የለም።
+NeedRenderer=Files Download Manager በዚህ ፒሲ ላይ መስኮቶቹን በ Direct3D 12 የሚስልበት መንገድ ማግኘት አልቻለም። ሲጀምር OpenGL ይሞክራል፣ ነገር ግን መስኮቱ ላይከፈት ይችላል።%n%nየግራፊክስ ድራይቨርዎን በ Windows Update በኩል ወይም ከፒሲዎ ወይም ከግራፊክስ ካርድዎ አምራች (Intel፣ AMD ወይም NVIDIA) ያዘምኑ። ለ Files Download Manager ራሱ የሚወርድ ምንም ነገር የለም።
 NeedHelp=&እገዛን ይክፈቱ

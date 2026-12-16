@@ -1,4 +1,4 @@
-﻿; Mister Download Manager's installer in Indonesian: tools/installer/languages.py
+﻿; Files Download Manager's installer in Indonesian: tools/installer/languages.py
 ; (machine-translated; a native speaker may correct any line).
 
 [LangOptions]
@@ -303,13 +303,13 @@ AutoStartProgramGroupDescription=Pengaktifan:
 AutoStartProgram=Mulai %1 secara otomatis
 AddonHostProgramNotFound=%1 tidak dapat ditemukan di folder yang Anda pilih.%n%nApakah Anda tetap ingin melanjutkan?
 TaskBrowser=Siapkan integrasi &browser (Chrome, Edge, Brave, Firefox)
-TaskTorrents=Buka file .&torrent dan tautan magnet dengan Mister Download Manager
-TaskStartup=Mulai Mister Download Manager saat &Windows dimulai
+TaskTorrents=Buka file .&torrent dan tautan magnet dengan Files Download Manager
+TaskStartup=Mulai Files Download Manager saat &Windows dimulai
 TaskGroupOther=Lainnya:
-Launch=Mulai Mister Download Manager
+Launch=Mulai Files Download Manager
 KeepData=Hapus juga daftar unduhan dan pengaturan Anda?%n%nFile yang Anda unduh tidak akan tersentuh.
 NeedRuntimeTitle=Komponen Microsoft hilang
-NeedRuntime=Mister Download Manager memerlukan Visual C++ Redistributable dari Microsoft, bagian gratis dari Windows yang tidak ada atau rusak di PC ini.%n%nPenyiapan dapat mengunduhnya dari Microsoft dan menginstalnya sekarang. Windows akan meminta izin Anda terlebih dahulu.
+NeedRuntime=Files Download Manager memerlukan Visual C++ Redistributable dari Microsoft, bagian gratis dari Windows yang tidak ada atau rusak di PC ini.%n%nPenyiapan dapat mengunduhnya dari Microsoft dan menginstalnya sekarang. Windows akan meminta izin Anda terlebih dahulu.
 NeedStillMissing=Komponen masih belum ada.
 NeedDownload=&Unduh dan instal
 NeedContinue=&Lanjutkan saja
@@ -319,5 +319,5 @@ NeedDownloadFailed=Pengunduhan gagal:%n%n%1
 NeedNotFromMicrosoft=Penyiapan tidak dapat mengonfirmasi bahwa file yang diunduh berasal dari Microsoft, sehingga tidak menjalankannya.
 NeedInstallFailed=Penginstal komponen Microsoft tidak selesai (kode %1).
 NeedRendererTitle=Driver grafis Anda mungkin hilang atau terlalu usang
-NeedRenderer=Mister Download Manager tidak dapat menemukan cara untuk merender jendelanya dengan Direct3D 12 di PC ini. Aplikasi akan mencoba OpenGL saat dimulai, tetapi jendelanya mungkin tidak terbuka.%n%nPerbarui driver grafis Anda melalui Windows Update atau dari produsen PC atau kartu grafis Anda (Intel, AMD, atau NVIDIA). Tidak ada yang perlu diunduh untuk Mister Download Manager itu sendiri.
+NeedRenderer=Files Download Manager tidak dapat menemukan cara untuk merender jendelanya dengan Direct3D 12 di PC ini. Aplikasi akan mencoba OpenGL saat dimulai, tetapi jendelanya mungkin tidak terbuka.%n%nPerbarui driver grafis Anda melalui Windows Update atau dari produsen PC atau kartu grafis Anda (Intel, AMD, atau NVIDIA). Tidak ada yang perlu diunduh untuk Files Download Manager itu sendiri.
 NeedHelp=Buka &bantuan

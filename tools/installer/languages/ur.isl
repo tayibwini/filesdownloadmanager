@@ -1,4 +1,4 @@
-﻿; Mister Download Manager's installer in Urdu: tools/installer/languages.py
+﻿; Files Download Manager's installer in Urdu: tools/installer/languages.py
 ; (machine-translated; a native speaker may correct any line).
 
 [LangOptions]
@@ -304,13 +304,13 @@ AutoStartProgramGroupDescription=اسٹارٹ اپ:
 AutoStartProgram=%1 خودکار طور پر شروع کریں
 AddonHostProgramNotFound=آپ کے منتخب کردہ فولڈر میں %1 نہیں مل سکا۔%n%nکیا آپ بہر حال جاری رکھنا چاہتے ہیں؟
 TaskBrowser=براؤزر انٹیگریشن سیٹ اپ کریں (&B) (Chrome, Edge, Brave, Firefox)
-TaskTorrents=۔torrent فائلیں اور مقناطیسی لنکس Mister Download Manager کے ساتھ کھولیں(&T)
-TaskStartup=جب Windows شروع ہو تو Mister Download Manager شروع کریں(&W)
+TaskTorrents=۔torrent فائلیں اور مقناطیسی لنکس Files Download Manager کے ساتھ کھولیں(&T)
+TaskStartup=جب Windows شروع ہو تو Files Download Manager شروع کریں(&W)
 TaskGroupOther=دیگر:
-Launch=شروع کریں Mister Download Manager
+Launch=شروع کریں Files Download Manager
 KeepData=کیا آپ اپنی ڈاؤن لوڈ کی فہرست اور ترتیبات کو بھی حذف کرنا چاہتے ہیں؟%n%nآپ کی ڈاؤن لوڈ کردہ فائلوں کو کسی بھی صورت میں نہیں چھوا جائے گا۔
 NeedRuntimeTitle=Microsoft کا ایک جزو غائب ہے
-NeedRuntime=Mister Download Manager کو Microsoft کا Visual C++ Redistributable درکار ہے، جو Windows کا ایک مفت حصہ ہے اور اس PC پر موجود نہیں ہے یا خراب ہو چکا ہے۔%n%nسیٹ اپ اسے Microsoft سے ڈاؤن لوڈ کر کے ابھی انسٹال کر سکتا ہے۔ Windows پہلے آپ سے اجازت مانگے گی۔
+NeedRuntime=Files Download Manager کو Microsoft کا Visual C++ Redistributable درکار ہے، جو Windows کا ایک مفت حصہ ہے اور اس PC پر موجود نہیں ہے یا خراب ہو چکا ہے۔%n%nسیٹ اپ اسے Microsoft سے ڈاؤن لوڈ کر کے ابھی انسٹال کر سکتا ہے۔ Windows پہلے آپ سے اجازت مانگے گی۔
 NeedStillMissing=یہ اب بھی غائب ہے۔
 NeedDownload=ڈاؤن لوڈ اور انسٹال کریں(&D)
 NeedContinue=بہر حال جاری رکھیں(&C)
@@ -320,5 +320,5 @@ NeedDownloadFailed=ڈاؤن لوڈ نہیں ہو سکا:%n%n%1
 NeedNotFromMicrosoft=سیٹ اپ اس بات کی تصدیق نہیں کر سکا کہ ڈاؤن لوڈ کردہ فائل Microsoft کی طرف سے ہے، اس لیے اسے نہیں چلایا گیا۔
 NeedInstallFailed=Microsoft کے جزو کا انسٹالر مکمل نہیں ہو سکا (کوڈ %1)۔
 NeedRendererTitle=ہو سکتا ہے آپ کا گرافکس ڈرائیور غائب ہو یا بہت پرانا ہو
-NeedRenderer=Mister Download Manager اس PC پر Direct3D 12 کے ساتھ اپنی ونڈوز رینڈر نہیں کر سکا۔ یہ شروع ہوتے وقت OpenGL کو آزمانے کی کوشش کرتا ہے، لیکن ہو سکتا ہے اس کی ونڈو نہ کھلے۔%n%nWindows Update کے ذریعے یا اپنے PC یا گرافکس کارڈ کے مینوفیکچرر (Intel، AMD یا NVIDIA) سے اپنا گرافکس ڈرائیور اپ ڈیٹ کریں۔ خود Mister Download Manager کے لیے کچھ بھی ڈاؤن لوڈ کرنے کی ضرورت نہیں ہے۔
+NeedRenderer=Files Download Manager اس PC پر Direct3D 12 کے ساتھ اپنی ونڈوز رینڈر نہیں کر سکا۔ یہ شروع ہوتے وقت OpenGL کو آزمانے کی کوشش کرتا ہے، لیکن ہو سکتا ہے اس کی ونڈو نہ کھلے۔%n%nWindows Update کے ذریعے یا اپنے PC یا گرافکس کارڈ کے مینوفیکچرر (Intel، AMD یا NVIDIA) سے اپنا گرافکس ڈرائیور اپ ڈیٹ کریں۔ خود Files Download Manager کے لیے کچھ بھی ڈاؤن لوڈ کرنے کی ضرورت نہیں ہے۔
 NeedHelp=مدد کھولیں(&H)

@@ -1,4 +1,4 @@
-﻿; Mister Download Manager's installer in Cherokee: tools/installer/languages.py
+﻿; Files Download Manager's installer in Cherokee: tools/installer/languages.py
 ; (machine-translated; a native speaker may correct any line).
 
 [LangOptions]
@@ -303,13 +303,13 @@ AutoStartProgramGroupDescription=ᎠᎴᏂᏍᎬᎢ:
 AutoStartProgram=ᎤᏩᏒ ᎠᎴᏂᏍᏗ %1
 AddonHostProgramNotFound=%1 ᎥᏝ ᏯᏩᏛᎮ ᎾᎿ ᏗᎧᏁᏥ ᏣᏑᏰᏒᎢ.%n%nᎢᏅᎯᏛ ᏫᏨᏍᏗᏍᎪᏊᏍᎪ?
 TaskBrowser=ᎤᏓᎷᎪᏗ &ᏗᏟᎶᏍᏗ (Chrome, Edge, Brave, Firefox) ᏕᎪᏢᎾ
-TaskTorrents=Mister Download Manager &ᎠᏍᏚᎢᏍᏗ .torrent Ꮧ फाइल ᎢᏯᏓᏛᏁᎯ ᎠᎴ magnet links
-TaskStartup=&Windows ᎤᎴᏅᎲᎯ Mister Download Manager ᎤᎴᏅᏗ
+TaskTorrents=Files Download Manager &ᎠᏍᏚᎢᏍᏗ .torrent Ꮧ फाइल ᎢᏯᏓᏛᏁᎯ ᎠᎴ magnet links
+TaskStartup=&Windows ᎤᎴᏅᎲᎯ Files Download Manager ᎤᎴᏅᏗ
 TaskGroupOther=ᎤᏟᏍᏗ:
-Launch=Mister Download Manager ᎤᎴᏅᏗ
+Launch=Files Download Manager ᎤᎴᏅᏗ
 KeepData=ᎠᎴᏬ ᏕᏣᏓᎴᏔᏅᏍᎪᎢ ᏗᏟᎶᏍᏗ ᏗᏓᎴᏔᏅᏍᏗ ᎠᎴ ᏗᏟᎶᏍᏗ?%n%nᏗᏟᎶᏍᏗ ᏗᏓᎴᏔᏅᏍᏗ ᎥᏝ ᏱᏗᏓᎴᏔᏅᏍᎦ.
 NeedRuntimeTitle=Microsoft Ꭴစိတ်အပိုင်း ᎥᏝ ᏳᎭ
-NeedRuntime=Mister Download Manager Microsoft ᎤᏤᎵ Visual C++ Redistributable ᎤᏚᎵᎭ, ᎯᎠ ᏧᏓᎴᏅᏛ ᏂᏓᎬᏩᎶᏛᎾ Windows Ꭴစိတ်အပိုင်း ᎯᎠ ᎦᏅᎯᏍᏗ ᎥᏝ ᏳᎭ, ᎠᎴ ᎤᏲᏨᎯ.%n%nSetup ᎠᏰᎵ ᏯᎩ Microsoft ᎢᏗᏢ ᎠᎴ ᎿᏊ ᏰᏣᏠᏍᏓ. Windows ᎢᎬᏱ ᏣᏂᏔᏍᎦ ᏣᏓᏅᏖᏗ ᎢᏨᏁᏗᏱ.
+NeedRuntime=Files Download Manager Microsoft ᎤᏤᎵ Visual C++ Redistributable ᎤᏚᎵᎭ, ᎯᎠ ᏧᏓᎴᏅᏛ ᏂᏓᎬᏩᎶᏛᎾ Windows Ꭴစိတ်အပိုင်း ᎯᎠ ᎦᏅᎯᏍᏗ ᎥᏝ ᏳᎭ, ᎠᎴ ᎤᏲᏨᎯ.%n%nSetup ᎠᏰᎵ ᏯᎩ Microsoft ᎢᏗᏢ ᎠᎴ ᎿᏊ ᏰᏣᏠᏍᏓ. Windows ᎢᎬᏱ ᏣᏂᏔᏍᎦ ᏣᏓᏅᏖᏗ ᎢᏨᏁᏗᏱ.
 NeedStillMissing=ᎠᏏᏊ ᎥᏝ ᏳᎭ.
 NeedDownload=&ᏩᎩ ᎠᎴ ᎯᏠᏍᏓ
 NeedContinue=&ᎢᏅᎯᏛ ᏫᏨᏍᏗᏊ
@@ -319,5 +319,5 @@ NeedDownloadFailed=ᎠᎩᏍᎬᎢ ᎥᏝ ᏱᏚᎸᏫᏍᏓᏁᎴ:%n%n%1
 NeedNotFromMicrosoft=Setup ᎥᏝ ᏳᏙᎴᎰᏎ ᎯᎠ ᎦᎸᏛ ᎠᎦᏎᎯᏍᏗ ᎤᏓᏳᏓᎴᏅᎯ Microsoft ᎢᏗᏢ, ᎾᏍᎩᏃ ᎥᏝ ᏱᏚᎸᏫᏍᏓᏁᎴ.
 NeedInstallFailed=Microsoft Ꭴစိတ်အပိုင်း ᎠᏠᏍᎩ ᎥᏝ ᏳᏍᏆᏕᏁ (ᎠᏎᏍᏗ %1).
 NeedRendererTitle=ᏗᏟᎶᏍᏙᏗ ᏗᎦᎸᏫᏍᏓᏁᎯ ᎥᏝ ᏳᎭ ᎠᎴ ᎤᏪᏘ ᎨᏐᎢ
-NeedRenderer=Mister Download Manager ᎥᏝ ᏳᏩᏛᎮ ᎾᎿ Direct3D 12 ᎬᏔᏅᎯ ᏧᎸᏫᏍᏓᏁᏗᏱ ᎯᎠ ᎦᏅᎯᏍᏗ. ᏓᏏᏅ ᎯᎠ OpenGL ᎠᎴᏂᏍᎬᎢ, ᎠᏎᏃ ᎦᎶᎯᏍᏗ ᎥᏝ ᏯᎾᏍᏛᏍᎦ.%n%nᎯᏁᏟᏴᏍᏓ ᏗᏟᎶᏍᏙᏗ ᏗᎦᎸᏫᏍᏓᏁᎯ, Windows Update ᎬᏔᏅᎯ ᎠᎴ ᎦᏅᎯᏍᏗ ᎪᏢᏅᎯ ᎢᏗᏢ ᎠᎴ ᏗᏟᎶᏍᏙᏗ ᎦᎶᎯᏍᏙᏗ ᎪᏢᏅᎯ (Intel, AMD ᎠᎴ NVIDIA). ᎥᏝ ᎪᎱᏍᏗ ᏳᎭ ᎠᎩᏍᏗ ᎾᎿ Mister Download Manager ᎤᏩᏒ.
+NeedRenderer=Files Download Manager ᎥᏝ ᏳᏩᏛᎮ ᎾᎿ Direct3D 12 ᎬᏔᏅᎯ ᏧᎸᏫᏍᏓᏁᏗᏱ ᎯᎠ ᎦᏅᎯᏍᏗ. ᏓᏏᏅ ᎯᎠ OpenGL ᎠᎴᏂᏍᎬᎢ, ᎠᏎᏃ ᎦᎶᎯᏍᏗ ᎥᏝ ᏯᎾᏍᏛᏍᎦ.%n%nᎯᏁᏟᏴᏍᏓ ᏗᏟᎶᏍᏙᏗ ᏗᎦᎸᏫᏍᏓᏁᎯ, Windows Update ᎬᏔᏅᎯ ᎠᎴ ᎦᏅᎯᏍᏗ ᎪᏢᏅᎯ ᎢᏗᏢ ᎠᎴ ᏗᏟᎶᏍᏙᏗ ᎦᎶᎯᏍᏙᏗ ᎪᏢᏅᎯ (Intel, AMD ᎠᎴ NVIDIA). ᎥᏝ ᎪᎱᏍᏗ ᏳᎭ ᎠᎩᏍᏗ ᎾᎿ Files Download Manager ᎤᏩᏒ.
 NeedHelp=&ᎠᎵᏍᏕᎸᏗ ᎯᏍᏚᎢ

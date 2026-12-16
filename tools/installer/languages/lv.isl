@@ -1,4 +1,4 @@
-﻿; Mister Download Manager's installer in Latvian: tools/installer/languages.py
+﻿; Files Download Manager's installer in Latvian: tools/installer/languages.py
 ; (machine-translated; a native speaker may correct any line).
 
 [LangOptions]
@@ -303,13 +303,13 @@ AutoStartProgramGroupDescription=Startēšana:
 AutoStartProgram=Palaist %1 automātiski
 AddonHostProgramNotFound=Atlasītajā mapē nevarēja atrast programmu %1.%n%nVai tomēr vēlaties turpināt?
 TaskBrowser=Iestatīt pārlūkprogrammas &integrāciju (Chrome, Edge, Brave, Firefox)
-TaskTorrents=Atvērt .&torrent failus un magnētsaites ar Mister Download Manager
-TaskStartup=Sākt Mister Download Manager, kad startējas &Windows
+TaskTorrents=Atvērt .&torrent failus un magnētsaites ar Files Download Manager
+TaskStartup=Sākt Files Download Manager, kad startējas &Windows
 TaskGroupOther=Cits:
-Launch=Startēt Mister Download Manager
+Launch=Startēt Files Download Manager
 KeepData=Vai dzēst arī lejupielāžu sarakstu un iestatījumus?%n%nJūsu lejupielādētie faili netiek skarti.
 NeedRuntimeTitle=Trūkst Microsoft komponenta
-NeedRuntime=Programmai Mister Download Manager ir nepieciešama Microsoft Visual C++ Redistributable pakotne — bezmaksas Windows daļa, kuras šajā datorā nav vai kura ir bojāta.%n%nUzstādīšanas programma var to lejupielādēt no Microsoft un instalēt tūlīt. Windows vispirms lūgs jūsu atļauju.
+NeedRuntime=Programmai Files Download Manager ir nepieciešama Microsoft Visual C++ Redistributable pakotne — bezmaksas Windows daļa, kuras šajā datorā nav vai kura ir bojāta.%n%nUzstādīšanas programma var to lejupielādēt no Microsoft un instalēt tūlīt. Windows vispirms lūgs jūsu atļauju.
 NeedStillMissing=Tā joprojām trūkst.
 NeedDownload=&Lejupielādēt un instalēt
 NeedContinue=&Tomēr turpināt
@@ -319,5 +319,5 @@ NeedDownloadFailed=Lejupielāde neizdevās:%n%n%1
 NeedNotFromMicrosoft=Uzstādīšanas programma nevarēja pārliecināties, ka lejupielādētais fails ir no Microsoft, tāpēc tas netika palaists.
 NeedInstallFailed=Microsoft komponenta instalēšana netika pabeigta (kods %1).
 NeedRendererTitle=Grafikas draivera, iespējams, trūkst vai tas ir pārāk vecs
-NeedRenderer=Programma Mister Download Manager šajā datorā nevarēja izmantot Direct3D 12 savu logu renderēšanai. Palaižot tā mēģina izmantot OpenGL, taču tās logs var neatvērties.%n%nAtjauniniet grafikas draiveri, izmantojot pakalpojumu Windows Update vai datora vai grafikas kartes ražotāja (Intel, AMD vai NVIDIA) vietni. Pašai programmai Mister Download Manager nekas nav jālejupielādē.
+NeedRenderer=Programma Files Download Manager šajā datorā nevarēja izmantot Direct3D 12 savu logu renderēšanai. Palaižot tā mēģina izmantot OpenGL, taču tās logs var neatvērties.%n%nAtjauniniet grafikas draiveri, izmantojot pakalpojumu Windows Update vai datora vai grafikas kartes ražotāja (Intel, AMD vai NVIDIA) vietni. Pašai programmai Files Download Manager nekas nav jālejupielādē.
 NeedHelp=Atvērt &palīdzību

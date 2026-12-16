@@ -1,4 +1,4 @@
-﻿; Mister Download Manager's installer in Assamese: tools/installer/languages.py
+﻿; Files Download Manager's installer in Assamese: tools/installer/languages.py
 ; (machine-translated; a native speaker may correct any line).
 
 [LangOptions]
@@ -303,13 +303,13 @@ AutoStartProgramGroupDescription=ষ্টাৰ্টআপ:
 AutoStartProgram=%1 স্বয়ংক্ৰিয়ভাৱে আৰম্ভ কৰক
 AddonHostProgramNotFound=আপুনি বাছনি কৰা ফ'ল্ডাৰটোত %1 বিচাৰি পোৱা নগ'ল।%n%nআপুনি তথাপিও আগবাঢ়িব বিচাৰেনে?
 TaskBrowser=ব্ৰাউজাৰ ইণ্টিগ্ৰেচন ছেট আপ কৰক (&browser integration) (Chrome, Edge, Brave, Firefox)
-TaskTorrents=Mister Download Manager ৰ সৈতে .&torrent ফাইল আৰু মেগনেট লিংক খোলক
-TaskStartup=যেতিয়া &Windows আৰম্ভ হয় তেতিয়া Mister Download Manager আৰম্ভ কৰক
+TaskTorrents=Files Download Manager ৰ সৈতে .&torrent ফাইল আৰু মেগনেট লিংক খোলক
+TaskStartup=যেতিয়া &Windows আৰম্ভ হয় তেতিয়া Files Download Manager আৰম্ভ কৰক
 TaskGroupOther=অন্যান্য:
-Launch=Mister Download Manager আৰম্ভ কৰক
+Launch=Files Download Manager আৰম্ভ কৰক
 KeepData=আপোনাৰ ডাউনলোড তালিকা আৰু ছেটিংছও বিলোপ কৰিবনে?%n%nআপোনাৰ ডাউনলোড কৰা ফাইলবোৰ কোনো ধৰণে স্পৰ্শ কৰা নহ'ব।
 NeedRuntimeTitle=এটা Microsoft উপাদান নাইকিয়া হৈছে
-NeedRuntime=Mister Download Manager-ৰ বাবে Microsoft-ৰ Visual C++ Redistributable-ৰ প্ৰয়োজন, যিটো Windows-ৰ এটা বিনামূলীয়া অংশ আৰু এই PC-ত নাই, বা ক্ষতিগ্ৰস্ত হৈছে।%n%nছেটআপে ইয়াক এতিয়া Microsoft-ৰ পৰা ডাউনলোড কৰি ইনষ্টল কৰিব পাৰে। Windows-এ প্ৰথমে আপোনাৰ অনুমতি বিচাৰিব।
+NeedRuntime=Files Download Manager-ৰ বাবে Microsoft-ৰ Visual C++ Redistributable-ৰ প্ৰয়োজন, যিটো Windows-ৰ এটা বিনামূলীয়া অংশ আৰু এই PC-ত নাই, বা ক্ষতিগ্ৰস্ত হৈছে।%n%nছেটআপে ইয়াক এতিয়া Microsoft-ৰ পৰা ডাউনলোড কৰি ইনষ্টল কৰিব পাৰে। Windows-এ প্ৰথমে আপোনাৰ অনুমতি বিচাৰিব।
 NeedStillMissing=ই এতিয়াও নাইকিয়া হৈ আছে।
 NeedDownload=&ডাউনলোড কৰি ইনষ্টল কৰক
 NeedContinue=তথাপিও &আগবাঢ়ক
@@ -319,5 +319,5 @@ NeedDownloadFailed=ডাউনলোড নহ'ল:%n%n%1
 NeedNotFromMicrosoft=ডাউনলোড কৰা ফাইলটো Microsoft-ৰ পৰা অহা বুলি ছেটআপে নিশ্চিত কৰিব নোৱাৰিলে, সেয়েহে ইয়াক চলোৱা নহ'ল।
 NeedInstallFailed=Microsoft উপাদানটোৰ ইনষ্টলাৰ সমাপ্ত নহ'ল (কোড %1)।
 NeedRendererTitle=আপোনাৰ গ্ৰাফিক্স ড্ৰাইভাৰ নাইকিয়া হ'ব পাৰে বা বহুত পুৰণি হ'ব পাৰে
-NeedRenderer=Mister Download Manager-এ এই PC-ত Direct3D 12 ব্যৱহাৰ কৰি ইয়াৰ ৱিণ্ড'সমূহ প্ৰদৰ্শন কৰাৰ কোনো উপায় বিচাৰি নাপালে। আৰম্ভ হোৱাৰ সময়ত ই OpenGL চেষ্টা কৰে, কিন্তু ইয়াৰ ৱিণ্ড' নোখোল খাবও পাৰে।%n%nWindows Update-ৰ জৰিয়তে বা আপোনাৰ PC বা গ্ৰাফিক্স কাৰ্ড নিৰ্মাতা (Intel, AMD বা NVIDIA)-ৰ পৰা আপোনাৰ গ্ৰাফিক্স ড্ৰাইভাৰ আপডেট কৰক। Mister Download Manager-ৰ নিজৰ বাবে একো ডাউনলোড কৰিবলগীয়া নাই।
+NeedRenderer=Files Download Manager-এ এই PC-ত Direct3D 12 ব্যৱহাৰ কৰি ইয়াৰ ৱিণ্ড'সমূহ প্ৰদৰ্শন কৰাৰ কোনো উপায় বিচাৰি নাপালে। আৰম্ভ হোৱাৰ সময়ত ই OpenGL চেষ্টা কৰে, কিন্তু ইয়াৰ ৱিণ্ড' নোখোল খাবও পাৰে।%n%nWindows Update-ৰ জৰিয়তে বা আপোনাৰ PC বা গ্ৰাফিক্স কাৰ্ড নিৰ্মাতা (Intel, AMD বা NVIDIA)-ৰ পৰা আপোনাৰ গ্ৰাফিক্স ড্ৰাইভাৰ আপডেট কৰক। Files Download Manager-ৰ নিজৰ বাবে একো ডাউনলোড কৰিবলগীয়া নাই।
 NeedHelp=&সহায় খোলক

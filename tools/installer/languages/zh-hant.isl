@@ -1,4 +1,4 @@
-﻿; Mister Download Manager's installer in Chinese (Traditional): tools/installer/languages.py
+﻿; Files Download Manager's installer in Chinese (Traditional): tools/installer/languages.py
 ; (machine-translated; a native speaker may correct any line).
 
 [LangOptions]
@@ -303,13 +303,13 @@ AutoStartProgramGroupDescription=啟動：
 AutoStartProgram=自動啟動 %1
 AddonHostProgramNotFound=在您選取的資料夾中找不到 %1。%n%n要仍然繼續嗎？
 TaskBrowser=設定瀏覽器整合(&B) (Chrome、Edge、Brave、Firefox)
-TaskTorrents=使用 Mister Download Manager 開啟 .&torrent 檔案和磁力連結
-TaskStartup=當 &Windows 啟動時啟動 Mister Download Manager
+TaskTorrents=使用 Files Download Manager 開啟 .&torrent 檔案和磁力連結
+TaskStartup=當 &Windows 啟動時啟動 Files Download Manager
 TaskGroupOther=其他：
-Launch=啟動 Mister Download Manager
+Launch=啟動 Files Download Manager
 KeepData=也要刪除您的下載清單和設定嗎？%n%n無論如何，您的下載檔案都不會受到影響。
 NeedRuntimeTitle=遺失 Microsoft 元件
-NeedRuntime=Mister Download Manager 需要 Microsoft Visual C++ Redistributable，這是 Windows 的免費元件，但這部電腦尚未安裝或檔案已損毀。%n%n安裝程式現在可以從 Microsoft 下載並進行安裝。Windows 會先向您確認權限。
+NeedRuntime=Files Download Manager 需要 Microsoft Visual C++ Redistributable，這是 Windows 的免費元件，但這部電腦尚未安裝或檔案已損毀。%n%n安裝程式現在可以從 Microsoft 下載並進行安裝。Windows 會先向您確認權限。
 NeedStillMissing=該元件仍遺失。
 NeedDownload=下載並安裝(&D)
 NeedContinue=仍然繼續(&C)
@@ -319,5 +319,5 @@ NeedDownloadFailed=下載失敗：%n%n%1
 NeedNotFromMicrosoft=安裝程式無法確認下載的檔案是否來自 Microsoft，因此未執行該檔案。
 NeedInstallFailed=Microsoft 元件的安裝程式未完成 (代碼 %1)。
 NeedRendererTitle=您的顯示卡驅動程式可能遺失或過舊
-NeedRenderer=Mister Download Manager 無法在這部電腦上使用 Direct3D 12 繪製視窗。程式啟動時會嘗試使用 OpenGL，但視窗可能仍無法開啟。%n%n請透過 Windows Update，或向電腦或顯示卡製造商 (Intel、AMD 或 NVIDIA) 更新您的顯示卡驅動程式。Mister Download Manager 本身不需要額外下載任何元件。
+NeedRenderer=Files Download Manager 無法在這部電腦上使用 Direct3D 12 繪製視窗。程式啟動時會嘗試使用 OpenGL，但視窗可能仍無法開啟。%n%n請透過 Windows Update，或向電腦或顯示卡製造商 (Intel、AMD 或 NVIDIA) 更新您的顯示卡驅動程式。Files Download Manager 本身不需要額外下載任何元件。
 NeedHelp=開啟說明(&H)

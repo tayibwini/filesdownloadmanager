@@ -1,4 +1,4 @@
-﻿; Mister Download Manager's installer in Luxembourgish: tools/installer/languages.py
+﻿; Files Download Manager's installer in Luxembourgish: tools/installer/languages.py
 ; (machine-translated; a native speaker may correct any line).
 
 [LangOptions]
@@ -303,13 +303,13 @@ AutoStartProgramGroupDescription=Autostart:
 AutoStartProgram=%1 automatesch starten
 AddonHostProgramNotFound=%1 konnt net am ausgewielten Dossier fonnt ginn.%n%nWëllt Dir trotzdem fortfueren?
 TaskBrowser=Browserintegratioun ariichten (&B) (Chrome, Edge, Brave, Firefox)
-TaskTorrents=Maacht .&torrent-Fichieren a Magnet-Linke mat Mister Download Manager op
-TaskStartup=Start Mister Download Manager, wann &Windows start
+TaskTorrents=Maacht .&torrent-Fichieren a Magnet-Linke mat Files Download Manager op
+TaskStartup=Start Files Download Manager, wann &Windows start
 TaskGroupOther=Aneres:
-Launch=Start Mister Download Manager
+Launch=Start Files Download Manager
 KeepData=Och Är Downloadlëscht an Astellunge läschen?%n%nÄr erofgeluede Fichiere ginn souwisou net beréiert.
 NeedRuntimeTitle=Eng Microsoft-Komponent feelt
-NeedRuntime=Mister Download Manager brauch de Microsoft Visual C++ Redistributable, e gratis Deel vu Windows, deen dësem PC feelt oder beschiedegt ass.%n%nDe Setup kann en elo vu Microsoft eroflueden an installéieren. Windows freet Iech fir d'éischt no Ärer Erlabnes.
+NeedRuntime=Files Download Manager brauch de Microsoft Visual C++ Redistributable, e gratis Deel vu Windows, deen dësem PC feelt oder beschiedegt ass.%n%nDe Setup kann en elo vu Microsoft eroflueden an installéieren. Windows freet Iech fir d'éischt no Ärer Erlabnes.
 NeedStillMissing=Et feelt ëmmer nach.
 NeedDownload=&Eroflueden an installéieren
 NeedContinue=Trotzdeem &fortfueren
@@ -319,5 +319,5 @@ NeedDownloadFailed=Den Download huet net funktionéiert:%n%n%1
 NeedNotFromMicrosoft=De Setup konnt net bestätegen, datt déi erofgeluede Datei vu Microsoft kënnt, an huet se dofir net ausgefouert.
 NeedInstallFailed=D'Installatiounsprogramm vun der Microsoft-Komponent gouf net ofgeschloss (Code %1).
 NeedRendererTitle=Äre Grafikkaartentreiber feelt eventuell oder ass ze al
-NeedRenderer=Mister Download Manager konnt kee Wee fannen, fir seng Fënstere mat Direct3D 12 op dësem PC duerzestellen. Beim Start gëtt OpenGL probéiert, mee d'Fënster mécht sech eventuell net op.%n%nAktualiséiert Äre Grafikkaartentreiber iwwer Windows Update oder vum Hiersteller vun Ärem PC oder Ärer Grafikkaart (Intel, AMD oder NVIDIA). Fir Mister Download Manager selwer gëtt et näischt erofzelueden.
+NeedRenderer=Files Download Manager konnt kee Wee fannen, fir seng Fënstere mat Direct3D 12 op dësem PC duerzestellen. Beim Start gëtt OpenGL probéiert, mee d'Fënster mécht sech eventuell net op.%n%nAktualiséiert Äre Grafikkaartentreiber iwwer Windows Update oder vum Hiersteller vun Ärem PC oder Ärer Grafikkaart (Intel, AMD oder NVIDIA). Fir Files Download Manager selwer gëtt et näischt erofzelueden.
 NeedHelp=&Hëllef opmaachen

@@ -1,4 +1,4 @@
-﻿; Mister Download Manager's installer in Malay: tools/installer/languages.py
+﻿; Files Download Manager's installer in Malay: tools/installer/languages.py
 ; (machine-translated; a native speaker may correct any line).
 
 [LangOptions]
@@ -303,13 +303,13 @@ AutoStartProgramGroupDescription=Permulaan:
 AutoStartProgram=Mulakan %1 secara automatik
 AddonHostProgramNotFound=%1 tidak dapat ditemui dalam folder yang anda pilih.%n%nAdakah anda mahu meneruskan juga?
 TaskBrowser=Sediakan integrasi &pelayar (Chrome, Edge, Brave, Firefox)
-TaskTorrents=Buka fail .&torrent dan pautan magnet dengan Mister Download Manager
-TaskStartup=Mula Mister Download Manager apabila &Windows bermula
+TaskTorrents=Buka fail .&torrent dan pautan magnet dengan Files Download Manager
+TaskStartup=Mula Files Download Manager apabila &Windows bermula
 TaskGroupOther=Lain-lain:
-Launch=Mula Mister Download Manager
+Launch=Mula Files Download Manager
 KeepData=Padam juga senarai muat turun dan tetapan anda?%n%nFail yang dimuat turun tidak akan disentuh walau apa pun.
 NeedRuntimeTitle=Komponen Microsoft hilang
-NeedRuntime=Mister Download Manager memerlukan Visual C++ Redistributable daripada Microsoft, bahagian percuma Windows yang tiada pada PC ini, atau telah rosak.%n%nPenyediaan boleh memuat turunnya daripada Microsoft dan memasangnya sekarang. Windows akan meminta kebenaran anda terlebih dahulu.
+NeedRuntime=Files Download Manager memerlukan Visual C++ Redistributable daripada Microsoft, bahagian percuma Windows yang tiada pada PC ini, atau telah rosak.%n%nPenyediaan boleh memuat turunnya daripada Microsoft dan memasangnya sekarang. Windows akan meminta kebenaran anda terlebih dahulu.
 NeedStillMissing=Ia masih hilang.
 NeedDownload=&Muat turun dan pasang
 NeedContinue=&Teruskan juga
@@ -319,5 +319,5 @@ NeedDownloadFailed=Muat turun tidak berjaya:%n%n%1
 NeedNotFromMicrosoft=Penyediaan tidak dapat mengesahkan bahawa fail yang dimuat turun berasal daripada Microsoft, jadi ia tidak menjalankannya.
 NeedInstallFailed=Pemasang komponen Microsoft tidak selesai (kod %1).
 NeedRendererTitle=Pemacu grafik anda mungkin hilang atau terlalu lama
-NeedRenderer=Mister Download Manager tidak dapat mencari cara untuk memaparkan tetingkapnya dengan Direct3D 12 pada PC ini. Ia mencuba OpenGL apabila ia bermula, tetapi tetingkapnya mungkin tidak terbuka.%n%nKemas kini pemacu grafik anda melalui Windows Update atau daripada pengeluar PC atau kad grafik anda (Intel, AMD atau NVIDIA). Tiada apa-apa yang perlu dimuat turun untuk Mister Download Manager itu sendiri.
+NeedRenderer=Files Download Manager tidak dapat mencari cara untuk memaparkan tetingkapnya dengan Direct3D 12 pada PC ini. Ia mencuba OpenGL apabila ia bermula, tetapi tetingkapnya mungkin tidak terbuka.%n%nKemas kini pemacu grafik anda melalui Windows Update atau daripada pengeluar PC atau kad grafik anda (Intel, AMD atau NVIDIA). Tiada apa-apa yang perlu dimuat turun untuk Files Download Manager itu sendiri.
 NeedHelp=Buka &bantuan

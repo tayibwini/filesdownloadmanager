@@ -1,4 +1,4 @@
-﻿; Mister Download Manager's installer in Maori: tools/installer/languages.py
+﻿; Files Download Manager's installer in Maori: tools/installer/languages.py
 ; (machine-translated; a native speaker may correct any line).
 
 [LangOptions]
@@ -303,13 +303,13 @@ AutoStartProgramGroupDescription=Tīmatanga:
 AutoStartProgram=Whakatū aunoa i a %1
 AddonHostProgramNotFound=Kāore i taea te kite %1 i te kōpaki i kōwhiria e koe.%n%nMe haere tonu ahakoa tērā?
 TaskBrowser=Whakaritea te whakauru &pūtirotiro (Chrome, Edge, Brave, Firefox)
-TaskTorrents=Whakatuwheratia ngā kōnae .&torrent me ngā hononga autō ki te Mister Download Manager
-TaskStartup=Tīmatahia te Mister Download Manager ina tīmata a &Windows
+TaskTorrents=Whakatuwheratia ngā kōnae .&torrent me ngā hononga autō ki te Files Download Manager
+TaskStartup=Tīmatahia te Files Download Manager ina tīmata a &Windows
 TaskGroupOther=Ētahi atu:
-Launch=Tīmatahia te Mister Download Manager
+Launch=Tīmatahia te Files Download Manager
 KeepData=Mukua hoki tō rārangi tikiake me ngā tautuhinga?%n%nKāore ō kōnae i tikiakehia e pā ki tēnā.
 NeedRuntimeTitle=E ngaro ana tētahi wāhanga Microsoft
-NeedRuntime=E hiahia ana a Mister Download Manager ki te Visual C++ Redistributable a Microsoft, he wāhanga koreutu o Windows kāore i runga i tēnei rorohiko, kua pakaru rānei.%n%nKa taea e te Papatono Whakauru te tikiake mai i a Microsoft me te whakauru ināianei. Ka tono whakaaetanga a Windows i te tuatahi.
+NeedRuntime=E hiahia ana a Files Download Manager ki te Visual C++ Redistributable a Microsoft, he wāhanga koreutu o Windows kāore i runga i tēnei rorohiko, kua pakaru rānei.%n%nKa taea e te Papatono Whakauru te tikiake mai i a Microsoft me te whakauru ināianei. Ka tono whakaaetanga a Windows i te tuatahi.
 NeedStillMissing=Kei te ngaro tonu.
 NeedDownload=&Tikiake me te whakauru
 NeedContinue=&Haere tonu ahakoa tērā
@@ -319,5 +319,5 @@ NeedDownloadFailed=Kāore i tutuki te tikiake:%n%n%1
 NeedNotFromMicrosoft=Kāore i taea e te Papatono Whakauru te whakaū i puta mai te kōnae kua tikiakehia i a Microsoft, nō reira kāore i whakahaerehia.
 NeedInstallFailed=Kāore i oti te papatono whakauru o te wāhanga Microsoft (waehere %1).
 NeedRendererTitle=Kei te ngaro pea tō atekōkiri whakairoiro, kua tawhitotia rawa rānei
-NeedRenderer=Kāore i kitea e Mister Download Manager he huarahi hei tā i ōna matapihi mā te Direct3D 12 i tēnei rorohiko. Ka whakamātau i te OpenGL ina tīmata, engari tērā pea e kore tōna matapihi e puaki.%n%nWhakahōungia tō atekōkiri whakairoiro mā Windows Update, mai i te kaihanga rānei o tō rorohiko, kāri whakairoiro rānei (Intel, AMD, NVIDIA rānei). Kāore kau he mea hei tikiake mā Mister Download Manager tonu.
+NeedRenderer=Kāore i kitea e Files Download Manager he huarahi hei tā i ōna matapihi mā te Direct3D 12 i tēnei rorohiko. Ka whakamātau i te OpenGL ina tīmata, engari tērā pea e kore tōna matapihi e puaki.%n%nWhakahōungia tō atekōkiri whakairoiro mā Windows Update, mai i te kaihanga rānei o tō rorohiko, kāri whakairoiro rānei (Intel, AMD, NVIDIA rānei). Kāore kau he mea hei tikiake mā Files Download Manager tonu.
 NeedHelp=Whakatuwhera &āwhina

@@ -1,4 +1,4 @@
-﻿; Mister Download Manager's installer in Irish: tools/installer/languages.py
+﻿; Files Download Manager's installer in Irish: tools/installer/languages.py
 ; (machine-translated; a native speaker may correct any line).
 
 [LangOptions]
@@ -303,13 +303,13 @@ AutoStartProgramGroupDescription=Tosú:
 AutoStartProgram=Tosaigh %1 go huathoibríoch
 AddonHostProgramNotFound=Níorbh fhéidir %1 a aimsiú san fhillteán a roghnaigh tú.%n%nAn bhfuil tú cinnte gur mian leat leanúint ar aghaidh mar sin féin?
 TaskBrowser=Cumasaigh comhtháthú &brabhsálaí (Chrome, Edge, Brave, Firefox)
-TaskTorrents=Oscail comhaid .&torrent agus naisc mhaighnéadacha le Mister Download Manager
-TaskStartup=Tosaigh Mister Download Manager nuair a thosaíonn &Windows
+TaskTorrents=Oscail comhaid .&torrent agus naisc mhaighnéadacha le Files Download Manager
+TaskStartup=Tosaigh Files Download Manager nuair a thosaíonn &Windows
 TaskGroupOther=Eile:
-Launch=Tosaigh Mister Download Manager
+Launch=Tosaigh Files Download Manager
 KeepData=Scrios do liosta íoslódálacha agus socruithe freisin?%n%nNí dhéantar teagmháil le do chuid comhad íoslódáilte ar aon nós.
 NeedRuntimeTitle=Comhpháirt de chuid Microsoft ar iarraidh
-NeedRuntime=Tá gá ag Mister Download Manager le Visual C++ Redistributable de chuid Microsoft, cuid shaor in aisce de Windows nach bhfuil ar an ríomhaire seo, nó atá damáistithe.%n%nIs féidir leis an tSocrú é a íoslódáil ó Microsoft agus a shuiteáil anois. Iarrfaidh Windows do chead ar dtús.
+NeedRuntime=Tá gá ag Files Download Manager le Visual C++ Redistributable de chuid Microsoft, cuid shaor in aisce de Windows nach bhfuil ar an ríomhaire seo, nó atá damáistithe.%n%nIs féidir leis an tSocrú é a íoslódáil ó Microsoft agus a shuiteáil anois. Iarrfaidh Windows do chead ar dtús.
 NeedStillMissing=Tá sé fós ar iarraidh.
 NeedDownload=Íos&lódáil agus suiteáil
 NeedContinue=&Lean ar aghaidh mar sin féin
@@ -319,5 +319,5 @@ NeedDownloadFailed=Níor éirigh leis an íoslódáil:%n%n%1
 NeedNotFromMicrosoft=Níorbh fhéidir leis an tSocrú a dheimhniú gur ó Microsoft a tháinig an comhad íoslódáilte, mar sin níor rith sí é.
 NeedInstallFailed=Níor chríochnaigh suiteálaí na comhpháirte de chuid Microsoft (cód %1).
 NeedRendererTitle=Seans go bhfuil do thiománaí grafaice ar iarraidh nó ró-shean
-NeedRenderer=Níorbh fhéidir le Mister Download Manager bealach a fháil chun a chuid fuinneoga a tharraingt le Direct3D 12 ar an ríomhaire seo. Bainfidh sé triail as OpenGL nuair a thosóidh sé, ach b'fhéidir nach n-osclóidh a fhuinneog.%n%nNuashonraigh do thiománaí grafaice trí Windows Update nó ó dhéantóir do ríomhaire nó do chárta grafaice (Intel, AMD nó NVIDIA). Níl aon rud le híoslódáil le haghaidh Mister Download Manager féin.
+NeedRenderer=Níorbh fhéidir le Files Download Manager bealach a fháil chun a chuid fuinneoga a tharraingt le Direct3D 12 ar an ríomhaire seo. Bainfidh sé triail as OpenGL nuair a thosóidh sé, ach b'fhéidir nach n-osclóidh a fhuinneog.%n%nNuashonraigh do thiománaí grafaice trí Windows Update nó ó dhéantóir do ríomhaire nó do chárta grafaice (Intel, AMD nó NVIDIA). Níl aon rud le híoslódáil le haghaidh Files Download Manager féin.
 NeedHelp=Oscail &cabhair

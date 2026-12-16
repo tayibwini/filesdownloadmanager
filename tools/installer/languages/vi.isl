@@ -1,4 +1,4 @@
-﻿; Mister Download Manager's installer in Vietnamese: tools/installer/languages.py
+﻿; Files Download Manager's installer in Vietnamese: tools/installer/languages.py
 ; (machine-translated; a native speaker may correct any line).
 
 [LangOptions]
@@ -303,13 +303,13 @@ AutoStartProgramGroupDescription=Khởi động:
 AutoStartProgram=Tự động khởi động %1
 AddonHostProgramNotFound=Không thể tìm thấy %1 trong thư mục bạn đã chọn.%n%nBạn vẫn muốn tiếp tục?
 TaskBrowser=Thiết lập tích hợp &trình duyệt (Chrome, Edge, Brave, Firefox)
-TaskTorrents=Mở tệp .&torrent và liên kết magnet bằng Mister Download Manager
-TaskStartup=Khởi động Mister Download Manager khi &Windows khởi động
+TaskTorrents=Mở tệp .&torrent và liên kết magnet bằng Files Download Manager
+TaskStartup=Khởi động Files Download Manager khi &Windows khởi động
 TaskGroupOther=Khác:
-Launch=Khởi động Mister Download Manager
+Launch=Khởi động Files Download Manager
 KeepData=Bạn cũng muốn xóa danh sách tải xuống và cài đặt của mình không?%n%nCác tệp đã tải xuống của bạn sẽ không bị ảnh hưởng.
 NeedRuntimeTitle=Thiếu một thành phần Microsoft
-NeedRuntime=Mister Download Manager cần có Microsoft Visual C++ Redistributable, một thành phần miễn phí của Windows mà PC này chưa có hoặc đã bị hỏng.%n%nBộ cài đặt có thể tải xuống từ Microsoft và cài đặt ngay bây giờ. Trước tiên Windows sẽ hỏi quyền của bạn.
+NeedRuntime=Files Download Manager cần có Microsoft Visual C++ Redistributable, một thành phần miễn phí của Windows mà PC này chưa có hoặc đã bị hỏng.%n%nBộ cài đặt có thể tải xuống từ Microsoft và cài đặt ngay bây giờ. Trước tiên Windows sẽ hỏi quyền của bạn.
 NeedStillMissing=Thành phần này vẫn còn thiếu.
 NeedDownload=&Tải xuống và cài đặt
 NeedContinue=&Vẫn tiếp tục
@@ -319,5 +319,5 @@ NeedDownloadFailed=Không thể tải xuống:%n%n%1
 NeedNotFromMicrosoft=Bộ cài đặt không thể xác nhận tệp đã tải xuống đến từ Microsoft, nên đã không chạy tệp này.
 NeedInstallFailed=Bộ cài đặt thành phần Microsoft chưa hoàn tất (mã %1).
 NeedRendererTitle=Trình điều khiển đồ họa của bạn có thể bị thiếu hoặc quá cũ
-NeedRenderer=Mister Download Manager không thể dựng cửa sổ bằng Direct3D 12 trên PC này. Ứng dụng sẽ thử dùng OpenGL khi khởi động, nhưng cửa sổ có thể không mở được.%n%nHãy cập nhật trình điều khiển đồ họa thông qua Windows Update hoặc từ nhà sản xuất PC hay cạc đồ họa của bạn (Intel, AMD hoặc NVIDIA). Bản thân Mister Download Manager không có gì cần tải xuống.
+NeedRenderer=Files Download Manager không thể dựng cửa sổ bằng Direct3D 12 trên PC này. Ứng dụng sẽ thử dùng OpenGL khi khởi động, nhưng cửa sổ có thể không mở được.%n%nHãy cập nhật trình điều khiển đồ họa thông qua Windows Update hoặc từ nhà sản xuất PC hay cạc đồ họa của bạn (Intel, AMD hoặc NVIDIA). Bản thân Files Download Manager không có gì cần tải xuống.
 NeedHelp=Mở &trợ giúp

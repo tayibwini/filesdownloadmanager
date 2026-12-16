@@ -1,4 +1,4 @@
-﻿; Mister Download Manager's installer in Afrikaans: tools/installer/languages.py
+﻿; Files Download Manager's installer in Afrikaans: tools/installer/languages.py
 ; (machine-translated; a native speaker may correct any line).
 
 [LangOptions]
@@ -303,13 +303,13 @@ AutoStartProgramGroupDescription=Opstart:
 AutoStartProgram=Begin %1 outomaties
 AddonHostProgramNotFound=%1 kon nie in die gekose vouer gevind word nie.%n%nWil jy in elk geval voortgaan?
 TaskBrowser=Stel &blaaierintegrasie op (Chrome, Edge, Brave, Firefox)
-TaskTorrents=Maak .&torrent-lêers en magneetskakels oop met Mister Download Manager
-TaskStartup=Begin Mister Download Manager wanneer &Windows begin
+TaskTorrents=Maak .&torrent-lêers en magneetskakels oop met Files Download Manager
+TaskStartup=Begin Files Download Manager wanneer &Windows begin
 TaskGroupOther=Ander:
-Launch=Begin Mister Download Manager
+Launch=Begin Files Download Manager
 KeepData=Vee ook jou aflaailys en instellings uit?%n%nJou afgelaaide lêers word in elk geval nie aangeraak nie.
 NeedRuntimeTitle='n Microsoft-komponent ontbreek
-NeedRuntime=Mister Download Manager benodig Microsoft se Visual C++ Redistributable, 'n gratis deel van Windows wat hierdie rekenaar nie het nie, of wat beskadig is.%n%nDie opstelling kan dit van Microsoft aflaai en nou installeer. Windows sal eers jou toestemming vra.
+NeedRuntime=Files Download Manager benodig Microsoft se Visual C++ Redistributable, 'n gratis deel van Windows wat hierdie rekenaar nie het nie, of wat beskadig is.%n%nDie opstelling kan dit van Microsoft aflaai en nou installeer. Windows sal eers jou toestemming vra.
 NeedStillMissing=Dit ontbreek steeds.
 NeedDownload=&Laai af en installeer
 NeedContinue=&Gaan in elk geval voort
@@ -319,5 +319,5 @@ NeedDownloadFailed=Die aflaai het misluk:%n%n%1
 NeedNotFromMicrosoft=Die opstelling kon nie bevestig dat die afgelaaide lêer van Microsoft afkomstig is nie, en het dit daarom nie laat loop nie.
 NeedInstallFailed=Die installeerder van die Microsoft-komponent kon nie voltooi nie (kode %1).
 NeedRendererTitle=Jou grafika-aandrywer ontbreek dalk of is te oud
-NeedRenderer=Mister Download Manager kon nie 'n manier vind om sy vensters met Direct3D 12 op hierdie rekenaar te teken nie. Dit probeer OpenGL wanneer dit begin, maar sy venster sal dalk nie oopmaak nie.%n%nDateer jou grafika-aandrywer op via Windows Update of vanaf die vervaardiger van jou rekenaar of grafika-kaart (Intel, AMD of NVIDIA). Daar is niks om vir Mister Download Manager self af te laai nie.
+NeedRenderer=Files Download Manager kon nie 'n manier vind om sy vensters met Direct3D 12 op hierdie rekenaar te teken nie. Dit probeer OpenGL wanneer dit begin, maar sy venster sal dalk nie oopmaak nie.%n%nDateer jou grafika-aandrywer op via Windows Update of vanaf die vervaardiger van jou rekenaar of grafika-kaart (Intel, AMD of NVIDIA). Daar is niks om vir Files Download Manager self af te laai nie.
 NeedHelp=Maak &hulp oop
