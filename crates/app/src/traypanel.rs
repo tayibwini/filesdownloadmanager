@@ -216,7 +216,7 @@ fn height(rows: usize) -> f32 {
     } else {
         listed as f32 * (CARD + CARD_GAP) + if rows > MOST { NOTE } else { 0.0 }
     };
-    TOP + body + PAD + BOTTOM
+    TOP + body + PAD + if rows == 0 { 0.0 } else { BOTTOM }
 }
 
 /// The Windows 11 panel's parts, in points.
@@ -326,7 +326,13 @@ fn draw(ui: &mut egui::Ui, p: &egui::Painter, o: Pos2, rows: &[Row], events: &mu
     let card_fill = c.field;
     let card_line = c.field_border;
     // Its head: the title, and how many run.
-    winui::fit(ui, p, o.x + 16.0, o.y + 26.0, title(), text, o.x + W - 48.0, "tray-panel-title");
+    p.text(
+        winui::rect(r(o, 16.0, 14.0, W - 64.0, 20.0)).left_top(),
+        egui::Align2::LEFT_TOP,
+        title(),
+        egui::FontId::proportional(15.0),
+        text,
+    );
     let running = rows.iter().filter(|r| r.status == Status::Downloading).count();
     let count = if rows.is_empty() {
         // i18n: the notification-area icon's panel, under its title when nothing runs
@@ -335,10 +341,16 @@ fn draw(ui: &mut egui::Ui, p: &egui::Painter, o: Pos2, rows: &[Row], events: &mu
         // i18n: the notification-area icon's panel, under its title: how many downloads run; {n} a number
         crate::i18n::tn(running as u64, "{n} active", "{n} active")
     };
-    winui::fit(ui, p, o.x + 16.0, o.y + 44.0, &count, muted, o.x + W - 48.0, "tray-panel-count");
+    p.text(
+        winui::rect(r(o, 16.0, 36.0, W - 64.0, 16.0)).left_top(),
+        egui::Align2::LEFT_TOP,
+        &count,
+        egui::FontId::proportional(12.0),
+        muted,
+    );
     // Its ×: the way to close it that never needs the focus (see the module's comment).
-    let close = r(o, W - 12.0 - 28.0, 12.0, 28.0, 28.0);
-    if winui::close_button(ui, close, "tray-panel-close", "Close").clicked() {
+    let close = r(o, W - 12.0 - 32.0, 10.0, 32.0, 32.0);
+    if icon_button(ui, p, close, ("tray-panel", "close"), Glyph::Close, "Close").clicked() {
         events.push(Event::Close);
     }
     let mut y = TOP;
@@ -346,8 +358,10 @@ fn draw(ui: &mut egui::Ui, p: &egui::Painter, o: Pos2, rows: &[Row], events: &mu
         // The empty state: a cloud in a circle, a line, and the way to the main window.
         let mid = r(o, 0.0, y, W, EMPTY).center_top();
         let disc = egui::pos2(mid.x, mid.y + 34.0);
-        p.circle_filled(disc, 28.0, card_fill);
-        cloud(p, disc, accent);
+        p.circle_filled(disc, 30.0, card_fill);
+        egui::Image::new(egui::include_image!("../assets/icons/app/mdm-64.png"))
+            .paint_at(ui, Rect::from_center_size(disc, vec2(34.0, 34.0)));
+        let _ = accent;
         // i18n: the notification-area icon's panel (#1365) when no download is running
         let none = crate::i18n::t("No downloads are running");
         p.text(
@@ -377,6 +391,9 @@ fn draw(ui: &mut egui::Ui, p: &egui::Painter, o: Pos2, rows: &[Row], events: &mu
         }
     }
     y += PAD;
+    if rows.is_empty() {
+        return;
+    }
     // Its foot: a darker strip with the total speed and the button to the main window.
     let foot = r(o, 0.0, y, W, BOTTOM);
     p.rect_filled(foot.shrink(1.0), 0.0, c.window);
@@ -402,17 +419,6 @@ fn draw(ui: &mut egui::Ui, p: &egui::Painter, o: Pos2, rows: &[Row], events: &mu
             events.push(Event::OpenMain);
         }
     }
-}
-
-/// A cloud with a down arrow, the app's mark, in `ink`, centred on `at`.
-fn cloud(p: &egui::Painter, at: Pos2, ink: egui::Color32) {
-    let s = egui::Stroke::new(1.8, ink);
-    p.circle_stroke(egui::pos2(at.x - 6.0, at.y + 1.0), 6.0, s);
-    p.circle_stroke(egui::pos2(at.x + 2.0, at.y - 3.0), 8.0, s);
-    p.circle_stroke(egui::pos2(at.x + 9.0, at.y + 3.0), 4.5, s);
-    p.line_segment([egui::pos2(at.x + 1.0, at.y - 2.0), egui::pos2(at.x + 1.0, at.y + 11.0)], s);
-    p.line_segment([egui::pos2(at.x - 3.0, at.y + 7.0), egui::pos2(at.x + 1.0, at.y + 11.0)], s);
-    p.line_segment([egui::pos2(at.x + 5.0, at.y + 7.0), egui::pos2(at.x + 1.0, at.y + 11.0)], s);
 }
 
 /// A Windows 11 button drawn by hand: the accent's fill (`accent`) or a quiet one that shows
@@ -454,7 +460,11 @@ fn icon_button(
     let c = crate::theme::colors();
     let resp = ui.interact(rc, ui.make_persistent_id(id), egui::Sense::click());
     let accent = matches!(glyph, Glyph::Pause);
-    let (fill, ink) = if accent {
+    let quiet = matches!(glyph, Glyph::Close);
+    let (fill, ink) = if quiet {
+        let f = if resp.hovered() { c.button_hot } else { egui::Color32::TRANSPARENT };
+        (f, c.text)
+    } else if accent {
         let f = if resp.hovered() { c.button_accent.gamma_multiply(0.9) } else { c.button_accent };
         (f, c.button_accent_text)
     } else if resp.hovered() {
@@ -473,7 +483,7 @@ fn icon_button(
             let pts = vec![egui::pos2(m.x - 4.0, m.y - 6.0), egui::pos2(m.x + 6.0, m.y), egui::pos2(m.x - 4.0, m.y + 6.0)];
             p.add(egui::Shape::convex_polygon(pts, ink, egui::Stroke::NONE));
         }
-        Glyph::Cancel => {
+        Glyph::Cancel | Glyph::Close => {
             let s = egui::Stroke::new(1.5, ink);
             p.line_segment([egui::pos2(m.x - 4.5, m.y - 4.5), egui::pos2(m.x + 4.5, m.y + 4.5)], s);
             p.line_segment([egui::pos2(m.x + 4.5, m.y - 4.5), egui::pos2(m.x - 4.5, m.y + 4.5)], s);
@@ -488,6 +498,8 @@ enum Glyph {
     Pause,
     Play,
     Cancel,
+    /// The panel's own ×: no face until the pointer is over it.
+    Close,
 }
 
 /// One download as a card from `y`: its file's icon and name, a thin bar with a knob, the line
@@ -811,7 +823,7 @@ mod tests {
     /// Room for the downloads listed (five at most), and a line when none runs or more do.
     #[test]
     fn the_panel_grows_with_its_downloads_up_to_five() {
-        assert_eq!(height(0), TOP + EMPTY + PAD + BOTTOM);
+        assert_eq!(height(0), TOP + EMPTY + PAD);
         assert_eq!(height(1), TOP + CARD + CARD_GAP + PAD + BOTTOM);
         assert_eq!(height(9), TOP + 5.0 * (CARD + CARD_GAP) + NOTE + PAD + BOTTOM);
     }

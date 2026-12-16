@@ -2886,17 +2886,11 @@ pub fn side_pane(
     key: &str,
 ) -> bool {
     let p = ui.painter();
-    let frame = winui::rect(Rect::from_min_max(pos2(left, top), pos2(right, bottom)));
-    p.rect_stroke(
-        frame,
-        0.0,
-        Stroke::new(1.0, CAT_FRAME()),
-        egui::StrokeKind::Inside,
-    );
-    winui::fill_l(p, left, top + 18.0, right - 1.0, top + 18.0, CAT_FRAME()); // caption underline
+    // Files Download Manager: no frame and no rule under the caption; the caption a quiet
+    // heading over the navigation items, as Windows 11's panes have one.
     // Short of the close box: in a narrow pane or a long translation, "..." and whole on hover.
     let shown = winui::ellipsize(p, &winui::tahoma(), caption, right - 21.0 - (left + 6.0));
-    let drawn = text_font(p, winui::tahoma(), left + 6.0, top + 13.0, &shown, TEXT());
+    let drawn = text_font(p, winui::tahoma(), left + 6.0, top + 13.0, &shown, winui::MUTED());
     if shown != caption {
         winui::full_on_hover(ui, drawn, (key, "caption"), caption);
     }
@@ -2957,7 +2951,7 @@ pub fn categories(
         event = Some(TreeEvent::Close);
     }
     let tree = Rect::from_min_max(pos2(o.x + 8.0, y0 + 18.0), pos2(right - 3.0, bottom - 9.0));
-    p.rect_filled(winui::rect(tree), 0.0, TREE_BG());
+    p.rect_filled(winui::rect(tree), 0.0, winui::BG());
 
     // Scroll bars (notes/ui-spec/scrollbars.md "Categories tree"): by rows vertically, by
     // pixels horizontally; each shows when the content overflows (Win32 rule).

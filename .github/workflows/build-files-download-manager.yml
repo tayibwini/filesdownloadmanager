@@ -43,4 +43,3 @@ jobs:
           path: |
             target/dist/*-setup.exe
             target/dist/Files-Download-Manager-extension-Chrome-Edge.zip
-            LICENSE
