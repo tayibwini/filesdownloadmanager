@@ -14520,25 +14520,38 @@ pub fn set_app_id() {
 }
 
 thread_local! {
-    /// The main window's focus at the last frame ([`refresh_frame_on_focus`]).
-    static HAD_FOCUS: std::cell::Cell<bool> = const { std::cell::Cell::new(true) };
+    /// The main window's state at the last frame ([`refresh_frame_on_focus`]): focused, shown.
+    static HAD_FOCUS: std::cell::Cell<(bool, bool)> = const { std::cell::Cell::new((false, false)) };
 }
 
-/// The main window `hwnd` (as `App::main_hwnd` keeps it) measured and painted afresh as it gets
-/// the focus back: what a theme change does, which cleared a ring a stale frame left round the
-/// window after it was shown again from the notification area.
+/// The main window `hwnd` (as `App::main_hwnd` keeps it) given its dark or light frame again,
+/// measured and painted afresh, as it comes back on screen (from the notification area, the
+/// Start menu, a minimize) or gets the focus back: what a theme change does, which cleared a
+/// light ring the system's frame left round the window (DWM forgets the window's dark mode).
 pub fn refresh_frame_on_focus(hwnd: isize, focused: bool) {
-    let was = HAD_FOCUS.with(|f| f.replace(focused));
-    if !focused || was {
-        return;
-    }
+    use windows_sys::Win32::Graphics::Dwm::{DWMWA_USE_IMMERSIVE_DARK_MODE, DwmSetWindowAttribute};
     use windows_sys::Win32::Graphics::Gdi::{RDW_ALLCHILDREN, RDW_FRAME, RDW_INVALIDATE, RedrawWindow};
     use windows_sys::Win32::UI::WindowsAndMessaging::{
-        SWP_FRAMECHANGED, SWP_NOACTIVATE, SWP_NOMOVE, SWP_NOSIZE, SWP_NOZORDER, SetWindowPos,
+        IsIconic, IsWindowVisible, SWP_FRAMECHANGED, SWP_NOACTIVATE, SWP_NOMOVE, SWP_NOSIZE,
+        SWP_NOZORDER, SetWindowPos,
     };
+    // SAFETY: plain queries on our own window.
+    let shown = unsafe { IsWindowVisible(hwnd as HWND) != 0 && IsIconic(hwnd as HWND) == 0 };
+    let (was_focused, was_shown) = HAD_FOCUS.with(|f| f.replace((focused, shown)));
+    if !((shown && !was_shown) || (focused && !was_focused)) {
+        return;
+    }
     let _ = FRAMES.with(|m| m.try_borrow_mut().map(|mut m| m.remove(&hwnd)));
-    // SAFETY: our own window, on its thread: the system measures and paints its frame again.
+    let dark: i32 = crate::theme::colors().dark.into();
+    // SAFETY: our own window, on its thread: its dark mode told again, then the system measures
+    // and paints its frame again.
     unsafe {
+        DwmSetWindowAttribute(
+            hwnd as HWND,
+            DWMWA_USE_IMMERSIVE_DARK_MODE as u32,
+            &dark as *const i32 as *const c_void,
+            size_of::<i32>() as u32,
+        );
         SetWindowPos(
             hwnd as HWND,
             std::ptr::null_mut(),
