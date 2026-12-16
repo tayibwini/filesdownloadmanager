@@ -1,6 +1,6 @@
 # Weblate (https://hosted.weblate.org/projects/mister-download-manager/) pushes its translators'
 # work to a branch here and opens a pull request from it: `weblate-<project>-<component>` (Weblate's
-# GitHub app; today weblate-mister-download-manager-interface), or `weblate` as first planned. This
+# GitHub app; today weblate-files-download-manager-interface), or `weblate` as first planned. This
 # job listened only on `weblate`, so it never ran on the app's branch and each of its pull requests
 # waited for the import by hand. Weblate reads and writes
 # gettext PO files, not our catalogs, so its commits change i18n/po/*.po only. This job puts those

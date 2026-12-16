@@ -3,15 +3,15 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Download Mister Download Manager {{VERSION}} — free for Windows, macOS and Linux</title>
-  <meta name="description" content="Download Mister Download Manager {{VERSION}}, the free, open-source download manager: Windows installer and portable zip, macOS .dmg and Linux AppImage, .deb and .rpm, plus the browser extension. No ads, no bundled software.">
+  <title>Download Files Download Manager {{VERSION}} — free for Windows, macOS and Linux</title>
+  <meta name="description" content="Download Files Download Manager {{VERSION}}, the free, open-source download manager: Windows installer and portable zip, macOS .dmg and Linux AppImage, .deb and .rpm, plus the browser extension. No ads, no bundled software.">
   <meta name="theme-color" content="#1f63d6" media="(prefers-color-scheme: light)">
   <meta name="theme-color" content="#0c1a33" media="(prefers-color-scheme: dark)">
   <meta name="color-scheme" content="light dark">
   <link rel="canonical" href="{{SITE}}/download.html">
   <meta property="og:type" content="website">
-  <meta property="og:site_name" content="Mister Download Manager">
-  <meta property="og:title" content="Download Mister Download Manager {{VERSION}}">
+  <meta property="og:site_name" content="Files Download Manager">
+  <meta property="og:title" content="Download Files Download Manager {{VERSION}}">
   <meta property="og:description" content="Free for Windows, Linux and macOS. Installer, portable zip and the browser extension.">
   <meta property="og:url" content="{{SITE}}/download.html">
   <meta property="og:image" content="{{SITE}}/assets/social.png">
@@ -37,7 +37,7 @@
     <section class="page-head">
       <div class="wrap">
         <ol class="crumbs" aria-label="Breadcrumb"><li><a href="/">Home</a></li><li aria-current="page">Download</li></ol>
-        <h1>Download Mister Download Manager</h1>
+        <h1>Download Files Download Manager</h1>
         <p class="lede small">Version {{VERSION}} · free and open source · no ads, no spyware, nothing bundled. <a href="/news.html">What's new</a> · <a href="#get-it-safely">Get it safely</a></p>
       </div>
     </section>
@@ -101,7 +101,7 @@
 
     <div class="wrap narrow prose page-body">
       <h2 id="extension">The browser extension</h2>
-      <p>It hands your browser's downloads to MDM with their cookies, adds <b>Download with Mister Download Manager</b> to the right-click menu and puts a <b>Download video</b> button over videos.</p>
+      <p>It hands your browser's downloads to MDM with their cookies, adds <b>Download with Files Download Manager</b> to the right-click menu and puts a <b>Download video</b> button over videos.</p>
       <p><b>Firefox</b> (and Zen, LibreWolf): one click from its add-ons store, and Firefox keeps it up to date.</p>
       <div class="store-act"><!--@amo--></div>
       <p><b>Chrome, Edge, Brave, Opera and Vivaldi</b>: one click from the Chrome Web Store, and the browser keeps it up to date. Edge first asks to allow extensions from other stores.</p>
@@ -113,16 +113,16 @@
       <ol>
         <li>Download <b>setup.exe</b> above and run it. Windows may ask whether to allow it: the installer isn't code-signed yet, so choose <b>More info → Run anyway</b>.</li>
         <li>Pick your language and keep <b>Set up browser integration</b> ticked.</li>
-        <li>Start Mister Download Manager from the Start menu, then <a href="/help/guide-first-download.html">download your first file</a>.</li>
+        <li>Start Files Download Manager from the Start menu, then <a href="/help/guide-first-download.html">download your first file</a>.</li>
       </ol>
       <p id="winget"><b>With WinGet</b>, Windows' package manager: in a terminal, the first line installs MDM and the second updates it.</p>
-      <pre><code>winget install AhmedNefzaoui.MisterDownloadManager
-winget upgrade AhmedNefzaoui.MisterDownloadManager</code></pre>
+      <pre><code>winget install AhmedNefzaoui.FilesDownloadManager
+winget upgrade AhmedNefzaoui.FilesDownloadManager</code></pre>
 
       <h2 id="linux-mac">On Linux or a Mac</h2>
       <p><b>Linux</b>: install the <b>.deb</b> with <code>sudo apt install ./&lt;file&gt;.deb</code> (Debian, Ubuntu, Mint) or the <b>.rpm</b> with <code>sudo dnf install ./&lt;file&gt;.rpm</code> (Fedora), and the packages bring what MDM needs. Or make the <b>AppImage</b> executable (<code>chmod +x</code>) and run it. MDM connects itself to your browsers at each start; then add the extension from your browser's store, above. <a href="/help/getting-started.html#on-linux">More in the help</a>.</p>
-      <figure class="shot"><img class="for-light" src="/assets/screens/main-linux-light.webp" width="930" height="507" alt="Mister Download Manager's main window on Ubuntu's GNOME desktop: the categories and a list of downloads." loading="lazy" decoding="async"><img class="for-dark" src="/assets/screens/main-linux-dark.webp" width="930" height="507" alt="Mister Download Manager's main window on Ubuntu's GNOME desktop, in night mode." loading="lazy" decoding="async"><figcaption>MDM on Ubuntu's GNOME desktop.</figcaption></figure>
-      <p><b>macOS</b>: open the <b>.dmg</b> and drag Mister Download Manager to Applications, then right-click it and choose <b>Open</b> the first time.</p>
+      <figure class="shot"><img class="for-light" src="/assets/screens/main-linux-light.webp" width="930" height="507" alt="Files Download Manager's main window on Ubuntu's GNOME desktop: the categories and a list of downloads." loading="lazy" decoding="async"><img class="for-dark" src="/assets/screens/main-linux-dark.webp" width="930" height="507" alt="Files Download Manager's main window on Ubuntu's GNOME desktop, in night mode." loading="lazy" decoding="async"><figcaption>MDM on Ubuntu's GNOME desktop.</figcaption></figure>
+      <p><b>macOS</b>: open the <b>.dmg</b> and drag Files Download Manager to Applications, then right-click it and choose <b>Open</b> the first time.</p>
       <p>Linux isn't experimental any more, since version 0.5.0. GNOME, KDE Plasma, Xfce and Cinnamon are checked window by window, with the tray and Dark Mode support, in Wayland sessions too, and the <b>.deb</b> and <b>.rpm</b> in clean Ubuntu 24.04, Debian 12 and Fedora 45 systems. What's left: the Flatpak Firefox isn't checked yet, and screen readers (Orca) don't read MDM's windows on Linux yet. macOS stays experimental. <a href="/features/systems.html">Windows, Mac and Linux</a></p>
 
       <h2>What you need</h2>
@@ -156,7 +156,7 @@ winget upgrade AhmedNefzaoui.MisterDownloadManager</code></pre>
       <p>Every file is built from the public source by GitHub Actions; the build logs are on <a href="{{REPO}}/actions">GitHub</a>.</p>
 
       <h3 id="if-windows-warns">If Windows or an antivirus warns</h3>
-      <p>The installer isn't code-signed, and each new version is new to Windows, so SmartScreen may show <b>Windows protected your PC</b> until enough people have run it. Choose <b>More info</b>, check that the file is <code>MisterDownloadManager-{{VERSION}}-setup.exe</code>, then <b>Run anyway</b>.</p>
+      <p>The installer isn't code-signed, and each new version is new to Windows, so SmartScreen may show <b>Windows protected your PC</b> until enough people have run it. Choose <b>More info</b>, check that the file is <code>FilesDownloadManager-{{VERSION}}-setup.exe</code>, then <b>Run anyway</b>.</p>
       <p>A few antivirus programs, mostly machine-learning engines, flag new installers they have rarely seen. On VirusTotal, a handful of small engines flagging the setup while the big ones stay clean is usually a false positive. If the checksum matches, it is the file we published; if something still looks wrong, <a href="{{REPO}}/issues">tell us on GitHub</a>. More in <a href="/help/troubleshooting.html#antivirus">Troubleshooting</a>.</p>
 
       <h2>Older versions and source code</h2>

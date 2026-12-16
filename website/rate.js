@@ -1,4 +1,4 @@
-// Mister Download Manager — the site's own star ratings (build.py rate_sheet; the Worker that
+// Files Download Manager — the site's own star ratings (build.py rate_sheet; the Worker that
 // keeps them is website/ratings/). The sheet shows this build's numbers; once it comes near, they
 // are read again, with the visitor's own rating. A visitor picks one to five stars: a click sends
 // at once, the keyboard moves along the stars (a radio group) and Enter or Space sends. Sending

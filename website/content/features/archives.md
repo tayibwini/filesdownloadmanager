@@ -4,7 +4,7 @@ title: Extract ZIP, 7z and RAR archives automatically, test them, open passworde
 headline: Downloaded, then unpacked. No extra step.
 line: ZIP, TAR and more extracted as they arrive, 7z and RAR with 7-Zip, split archives once complete.
 lede: MDM can unpack an archive as soon as its download completes, or when you ask. A split archive waits for its last part, and nothing already on your disk is overwritten.
-description: Mister Download Manager tests every ZIP, 7z and RAR when its download completes, extracts it, remembers your archive passwords and can extract in place on a nearly full disk.
+description: Files Download Manager tests every ZIP, 7z and RAR when its download completes, extracts it, remembers your archive passwords and can extract in place on a nearly full disk.
 group: organising
 order: 140
 since: 0.5

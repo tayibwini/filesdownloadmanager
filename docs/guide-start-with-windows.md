@@ -2,15 +2,15 @@
 
 [← Back to docs index](README.md)
 
-Open **Options**, and on the **General** page untick **Launch Mister Download Manager on startup**, then click **OK**. MDM then starts only when you open it, or when the browser hands it a download. Tick it again to have MDM start, hidden in the notification area, each time you sign in.
+Open **Options**, and on the **General** page untick **Launch Files Download Manager on startup**, then click **OK**. MDM then starts only when you open it, or when the browser hands it a download. Tick it again to have MDM start, hidden in the notification area, each time you sign in.
 
 ## Steps
 
 1. Open **Downloads → Options** (or **Options** on the toolbar). The **General** page opens.
-2. Untick **Launch Mister Download Manager on startup** to stop it, or tick it to start MDM with Windows.
+2. Untick **Launch Files Download Manager on startup** to stop it, or tick it to start MDM with Windows.
 3. Click **OK**.
 
-![Options, General, with Launch Mister Download Manager on startup ringed](images/help/howto-startup.webp)
+![Options, General, with Launch Files Download Manager on startup ringed](images/help/howto-startup.webp)
 *Ticked, MDM starts with Windows; unticked, only when you open it.*
 
 ## What it does when ticked

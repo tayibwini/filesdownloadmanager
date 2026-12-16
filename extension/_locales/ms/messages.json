@@ -1,12 +1,12 @@
 {
   "name": {
-    "message": "Mister Download Manager"
+    "message": "Files Download Manager"
   },
   "description": {
-    "message": "Menyerahkan muat turun daripada pelayar kepada Mister Download Manager."
+    "message": "Menyerahkan muat turun daripada pelayar kepada Files Download Manager."
   },
   "menu": {
-    "message": "Muat turun dengan Mister Download Manager"
+    "message": "Muat turun dengan Files Download Manager"
   },
   "video_download": {
     "message": "Muat turun video"
@@ -30,19 +30,19 @@
     "message": "Tetapan butang..."
   },
   "video_sent": {
-    "message": "Dihantar ke Mister Download Manager"
+    "message": "Dihantar ke Files Download Manager"
   },
   "menu_selected": {
-    "message": "Muat turun pautan terpilih dengan Mister Download Manager"
+    "message": "Muat turun pautan terpilih dengan Files Download Manager"
   },
   "menu_all": {
-    "message": "Muat turun semua pautan dengan Mister Download Manager"
+    "message": "Muat turun semua pautan dengan Files Download Manager"
   },
   "status_connected": {
-    "message": "Bersambung ke Mister Download Manager"
+    "message": "Bersambung ke Files Download Manager"
   },
   "status_connected_version": {
-    "message": "Bersambung ke Mister Download Manager $version$",
+    "message": "Bersambung ke Files Download Manager $version$",
     "placeholders": {
       "version": {
         "content": "$1",
@@ -57,22 +57,22 @@
     "message": "Dijeda di laman ini: muat turunnya kekal bersama penyemak imbas"
   },
   "status_not_installed": {
-    "message": "Mister Download Manager tidak dipasang, atau penyepaduan penyemak imbasnya tidak disediakan"
+    "message": "Files Download Manager tidak dipasang, atau penyepaduan penyemak imbasnya tidak disediakan"
   },
   "status_forbidden": {
-    "message": "Mister Download Manager tidak menerima salinan sambungan ini"
+    "message": "Files Download Manager tidak menerima salinan sambungan ini"
   },
   "status_not_running": {
-    "message": "Mister Download Manager tidak bermula tepat pada masanya"
+    "message": "Files Download Manager tidak bermula tepat pada masanya"
   },
   "status_host_failed": {
-    "message": "Sambungan ke Mister Download Manager gagal"
+    "message": "Sambungan ke Files Download Manager gagal"
   },
   "status_too_large": {
     "message": "Butiran muat turun ini terlalu besar untuk diserahkan"
   },
   "status_update_app": {
-    "message": "Kemas kini Mister Download Manager untuk menggunakan semua yang ditawarkan oleh sambungan ini"
+    "message": "Kemas kini Files Download Manager untuk menggunakan semua yang ditawarkan oleh sambungan ini"
   },
   "popup_take": {
     "message": "Ambil muat turun daripada penyemak imbas ini"
@@ -81,10 +81,10 @@
     "message": "Hantar muat turun melalui proksi atau sambungan VPN pelayar ini"
   },
   "popup_proxy_title": {
-    "message": "Mister Download Manager kemudian memuat turun melalui proksi yang sama seperti pelayar ini. Pelayar meminta anda sekali untuk membenarkannya; mematikan ini akan menarik balik kebenaran itu."
+    "message": "Files Download Manager kemudian memuat turun melalui proksi yang sama seperti pelayar ini. Pelayar meminta anda sekali untuk membenarkannya; mematikan ini akan menarik balik kebenaran itu."
   },
   "popup_proxy_title_chromium": {
-    "message": "Mister Download Manager kemudian memuat turun melalui proksi yang sama dengan pelayar ini. Apabila pilihan ini dimatikan, sambungan tidak membaca proksi pelayar."
+    "message": "Files Download Manager kemudian memuat turun melalui proksi yang sama dengan pelayar ini. Apabila pilihan ini dimatikan, sambungan tidak membaca proksi pelayar."
   },
   "popup_exclude_site": {
     "message": "Jangan sekali-kali mengambil muat turun daripada $site$",
@@ -117,7 +117,7 @@
     "message": "Muat turunnya pergi ke penyemak imbas sehingga anda mematikan ini atau menutup penyemak imbas"
   },
   "popup_open": {
-    "message": "Buka Mister Download Manager"
+    "message": "Buka Files Download Manager"
   },
   "popup_options": {
     "message": "Pilihan..."
@@ -141,7 +141,7 @@
     "message": "Tambahkannya daripada Chrome Web Store"
   },
   "popup_access": {
-    "message": "Pelayar ini belum membenarkan Mister Download Manager membaca tapak web, jadi muat turunnya kekal dalam pelayar."
+    "message": "Pelayar ini belum membenarkan Files Download Manager membaca tapak web, jadi muat turunnya kekal dalam pelayar."
   },
   "popup_access_allow": {
     "message": "Benarkan di semua tapak"
@@ -180,7 +180,7 @@
     "message": "Guna penyepaduan penyemak imbas lanjutan dimatikan dalam Pilihan → Umum."
   },
   "declined_torrents": {
-    "message": "Ia adalah torrent, dan Buka pautan magnet dan fail .torrent dengan Mister Download Manager dimatikan dalam Tetapan Torrent."
+    "message": "Ia adalah torrent, dan Buka pautan magnet dan fail .torrent dengan Files Download Manager dimatikan dalam Tetapan Torrent."
   },
   "declined_site_access": {
     "message": "Sambungan tidak dibenarkan membaca tapak ini (akses tapak penyemak imbas)."
@@ -225,16 +225,16 @@
     "message": "Tiada video untuk dimuat turun di sini"
   },
   "video_playlist": {
-    "message": "Senarai video: pilih video dalam Mister Download Manager"
+    "message": "Senarai video: pilih video dalam Files Download Manager"
   },
   "video_no_ytdlp": {
-    "message": "Mister Download Manager memerlukan yt-dlp untuk video ini"
+    "message": "Files Download Manager memerlukan yt-dlp untuk video ini"
   },
   "video_too_long": {
     "message": "Pencarian mengambil masa terlalu lama"
   },
   "video_busy": {
-    "message": "Mister Download Manager sedang sibuk dengan video lain"
+    "message": "Files Download Manager sedang sibuk dengan video lain"
   },
   "video_queued": {
     "message": "Ditambah pada baris gilir"
@@ -258,7 +258,7 @@
     "message": "Komputer ini"
   },
   "popup_send_remote": {
-    "message": "Mister Download Manager lain (pelayan)"
+    "message": "Files Download Manager lain (pelayan)"
   },
   "popup_remote_code": {
     "message": "Kod pasangan"
@@ -270,7 +270,7 @@
     "message": "Pasangkan"
   },
   "popup_remote_help": {
-    "message": "Buka alamatnya sekali dan terima sijilnya, kemudian masukkan kod dari Pilihannya, Jauh, Pasangkan peranti (atau misterdownloadmanager-cli pair)."
+    "message": "Buka alamatnya sekali dan terima sijilnya, kemudian masukkan kod dari Pilihannya, Jauh, Pasangkan peranti (atau filesdownloadmanager-cli pair)."
   },
   "status_remote": {
     "message": "Muat turun pergi ke $address$",
@@ -415,7 +415,7 @@
     "message": "Muat turun sebahagian dari sini..."
   },
   "video_failed": {
-    "message": "Mister Download Manager tidak dipasang atau tidak bermula"
+    "message": "Files Download Manager tidak dipasang atau tidak bermula"
   },
   "video_download_best": {
     "message": "Muat turun terbaik"
@@ -442,7 +442,7 @@
     "message": "Lupakan"
   },
   "popup_gear": {
-    "message": "Pilihan dalam Mister Download Manager"
+    "message": "Pilihan dalam Files Download Manager"
   },
   "popup_tabs": {
     "message": "Bahagian tetingkap timbul"
@@ -475,7 +475,7 @@
     "message": "Dijeda"
   },
   "popup_conn_update": {
-    "message": "Kemas kini Mister Download Manager"
+    "message": "Kemas kini Files Download Manager"
   },
   "popup_conn_remote": {
     "message": "Menghantar ke $server$",
@@ -526,7 +526,7 @@
     }
   },
   "popup_dl_remote": {
-    "message": "Ini ialah muat turun Mister Download Manager di $server$. Buka failnya di sana.",
+    "message": "Ini ialah muat turun Files Download Manager di $server$. Buka failnya di sana.",
     "placeholders": {
       "server": {
         "content": "$1",
@@ -535,7 +535,7 @@
     }
   },
   "popup_dl_more": {
-    "message": "$shown$ yang terbaharu daripada $total$. Mister Download Manager menyenaraikan kesemuanya.",
+    "message": "$shown$ yang terbaharu daripada $total$. Files Download Manager menyenaraikan kesemuanya.",
     "placeholders": {
       "shown": {
         "content": "$1",
@@ -606,7 +606,7 @@
     "message": "Belum ada muat turun"
   },
   "popup_dl_none_text": {
-    "message": "Apa-apa yang anda muat turun dengan Mister Download Manager akan muncul di sini."
+    "message": "Apa-apa yang anda muat turun dengan Files Download Manager akan muncul di sini."
   },
   "popup_dl_no_match": {
     "message": "Tiada padanan"
@@ -624,28 +624,28 @@
     "message": "Tunjukkan semua muat turun"
   },
   "popup_list_off": {
-    "message": "Mister Download Manager tidak berjalan"
+    "message": "Files Download Manager tidak berjalan"
   },
   "popup_list_off_text": {
     "message": "Mulakan aplikasi untuk melihat muat turun anda di sini."
   },
   "popup_list_start": {
-    "message": "Mulakan Mister Download Manager"
+    "message": "Mulakan Files Download Manager"
   },
   "popup_list_old": {
-    "message": "Kemas kini Mister Download Manager"
+    "message": "Kemas kini Files Download Manager"
   },
   "popup_list_old_text": {
     "message": "Versi ini belum dapat menyenaraikan muat turunnya di sini."
   },
   "popup_list_busy": {
-    "message": "Mister Download Manager sibuk. Mencuba lagi..."
+    "message": "Files Download Manager sibuk. Mencuba lagi..."
   },
   "popup_list_unreached": {
-    "message": "Tidak dapat mencapai Mister Download Manager"
+    "message": "Tidak dapat mencapai Files Download Manager"
   },
   "popup_list_remote_unreachable": {
-    "message": "Tidak dapat mencapai Mister Download Manager di $server$",
+    "message": "Tidak dapat mencapai Files Download Manager di $server$",
     "placeholders": {
       "server": {
         "content": "$1",
@@ -828,10 +828,10 @@
     "message": "Sistem ini tidak dapat melakukan itu."
   },
   "popup_act_off": {
-    "message": "Mister Download Manager tidak berjalan."
+    "message": "Files Download Manager tidak berjalan."
   },
   "popup_act_busy": {
-    "message": "Mister Download Manager tidak menjawab tepat pada masanya. Cuba lagi."
+    "message": "Files Download Manager tidak menjawab tepat pada masanya. Cuba lagi."
   },
   "popup_act_failed": {
     "message": "Itu tidak berjaya. Cuba lagi."

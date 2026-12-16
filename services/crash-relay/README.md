@@ -15,7 +15,7 @@ MDM ──HTTPS POST /v1/report──▶ Worker ──checks──▶ GitHub App
 1. **Checks it** (`src/validate.js`): only the known fields, each with a strict shape and length;
    no free text, URLs, paths, e-mail or IP addresses. Anything else is refused (400).
 2. **Checks the stack against the release** (`src/symbols.js`): CI publishes, beside each
-   release's symbols, `MisterDownloadManager-<version>-functions-<platform>.json`
+   release's symbols, `FilesDownloadManager-<version>-functions-<platform>.json`
    (`tools/installer/symbols.py`). A frame in one of MDM's programs must fall inside one of its
    functions and name one of them; the signature must come from the stack. A version without
    that file is no release: the answer is **held** (202), and nothing of it is kept, not even
@@ -56,12 +56,12 @@ again later).
   "schema": 1,
   "id": "32 hex digits, random per report",
   "kind": "crash | freeze | panic",
-  "signature": "freeze in misterdownloadmanager::winui::combo_edit",
+  "signature": "freeze in filesdownloadmanager::winui::combo_edit",
   "mdm": { "version": "0.6.0", "build": "181b4027f" },
   "os": { "name": "Windows | Linux | macOS | Android", "version": "Windows 11 Pro 24H2 (26100)", "arch": "x86_64 | aarch64 | x86 | arm" },
   "renderer": "Direct3D 12 on NVIDIA GeForce RTX 3060",
   "freeze": { "seconds": 9, "verdict": "running | waiting | starved | over | unknown" },
-  "frames": [{ "module": "misterdownloadmanager.exe", "offset": 4660, "function": "misterdownloadmanager::winui::combo_edit" }],
+  "frames": [{ "module": "filesdownloadmanager.exe", "offset": 4660, "function": "filesdownloadmanager::winui::combo_edit" }],
   "note": "optional, the user's own words: private"
 }
 ```
@@ -89,7 +89,7 @@ that owns the repository).
   no account permissions, no events.
 - *Where can this GitHub App be installed?* **Only on this account.**
 - Create it, note its **App ID**, then **Generate a private key** (a `.pem` file downloads).
-- **Install App** → only select repositories → `misterdownloadmanager`.
+- **Install App** → only select repositories → `filesdownloadmanager`.
 
 ### 2. Labels
 

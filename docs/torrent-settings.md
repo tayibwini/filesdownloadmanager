@@ -40,9 +40,9 @@ A torrent with its own limits (right-click → **Torrent** → **Share limits...
 
 ## Open magnet links with MDM {#open-magnets}
 
-**Open magnet links and .torrent files with Mister Download Manager** makes your system open magnet links (from the browser) and `.torrent` files (from Explorer, Finder or your file manager) with MDM, for your account only. It also decides whether the browser extension hands `.torrent` downloads and plain clicks on `magnet:` links to MDM: off, they stay with the browser for your own torrent program, even with `TORRENT` in [File types](options-file-types.md#file-types). Right-click → **Download with Mister Download Manager** sends them either way.
+**Open magnet links and .torrent files with Files Download Manager** makes your system open magnet links (from the browser) and `.torrent` files (from Explorer, Finder or your file manager) with MDM, for your account only. It also decides whether the browser extension hands `.torrent` downloads and plain clicks on `magnet:` links to MDM: off, they stay with the browser for your own torrent program, even with `TORRENT` in [File types](options-file-types.md#file-types). Right-click → **Download with Files Download Manager** sends them either way.
 
-On Windows a program already chosen in **Settings → Apps → Default apps** stays first, because Windows lets only you change that choice: when Windows still opens them with another program, MDM says which and opens its own **Default apps** page, where you set **MAGNET** and **.torrent** to Mister Download Manager. Firefox can keep a choice of its own for magnet links in **Settings → General → Applications**. Every case is in [Torrent settings](torrents.md#torrent-settings).
+On Windows a program already chosen in **Settings → Apps → Default apps** stays first, because Windows lets only you change that choice: when Windows still opens them with another program, MDM says which and opens its own **Default apps** page, where you set **MAGNET** and **.torrent** to Files Download Manager. Firefox can keep a choice of its own for magnet links in **Settings → General → Applications**. Every case is in [Torrent settings](torrents.md#torrent-settings).
 
 ## Stop MDM from taking magnet links {#leave-magnets}
 
@@ -52,14 +52,14 @@ On Windows a program already chosen in **Settings → Apps → Default apps** st
 2. Tick **Leave magnet links to another program**.
 3. Click **OK**.
 
-![Torrent settings: Open magnet links and .torrent files with Mister Download Manager, Save .torrent links as a normal download, and Leave magnet links to another program](images/help/torrent-settings-magnets.webp)
+![Torrent settings: Open magnet links and .torrent files with Files Download Manager, Save .torrent links as a normal download, and Leave magnet links to another program](images/help/torrent-settings-magnets.webp)
 *Tick Leave magnet links to another program, then OK.*
 
-From then on the browser extension leaves plain clicks on `magnet:` links to the browser, which opens them in your other program, and MDM stops being what your system opens magnet links with (on Windows its magnet registration for your account and its **MAGNET** line in **Default apps** go; on Linux it is taken out of magnet links' apps in your `mimeapps.list`). `.torrent` files stay as **Open magnet links and .torrent files with Mister Download Manager** has them. A magnet link you paste into **Add URL**, or send with right-click → **Download with Mister Download Manager**, still opens in MDM. Untick it and MDM takes magnet links again.
+From then on the browser extension leaves plain clicks on `magnet:` links to the browser, which opens them in your other program, and MDM stops being what your system opens magnet links with (on Windows its magnet registration for your account and its **MAGNET** line in **Default apps** go; on Linux it is taken out of magnet links' apps in your `mimeapps.list`). `.torrent` files stay as **Open magnet links and .torrent files with Files Download Manager** has them. A magnet link you paste into **Add URL**, or send with right-click → **Download with Files Download Manager**, still opens in MDM. Untick it and MDM takes magnet links again.
 
 On macOS the system can't take a default app away, only give it to another: MDM no longer makes itself the default for magnet links, and the program you chose keeps them. An all-users install's registration needs an administrator to change; your other program, chosen in **Default apps**, still comes first.
 
-To keep `.torrent` files away from MDM as well, untick **Open magnet links and .torrent files with Mister Download Manager** too. To stop the browser from handing MDM any download at all, see [Options: General](options-general.md#advanced-integration).
+To keep `.torrent` files away from MDM as well, untick **Open magnet links and .torrent files with Files Download Manager** too. To stop the browser from handing MDM any download at all, see [Options: General](options-general.md#advanced-integration).
 
 ## Download .torrent links as files {#save-torrent-files}
 

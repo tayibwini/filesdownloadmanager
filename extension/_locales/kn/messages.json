@@ -1,12 +1,12 @@
 {
   "name": {
-    "message": "Mister Download Manager"
+    "message": "Files Download Manager"
   },
   "description": {
-    "message": "ಬ್ರೌಸರ್‌ನಿಂದ Mister Download Manager ಗೆ ಡೌನ್‌ಲೋಡ್‌ಗಳನ್ನು ಹಸ್ತಾಂತರಿಸುತ್ತದೆ."
+    "message": "ಬ್ರೌಸರ್‌ನಿಂದ Files Download Manager ಗೆ ಡೌನ್‌ಲೋಡ್‌ಗಳನ್ನು ಹಸ್ತಾಂತರಿಸುತ್ತದೆ."
   },
   "menu": {
-    "message": "Mister Download Manager ನೊಂದಿಗೆ ಡೌನ್‌ಲೋಡ್ ಮಾಡಿ"
+    "message": "Files Download Manager ನೊಂದಿಗೆ ಡೌನ್‌ಲೋಡ್ ಮಾಡಿ"
   },
   "video_download": {
     "message": "ವೀಡಿಯೊ ಡೌನ್‌ಲೋಡ್ ಮಾಡಿ"
@@ -30,19 +30,19 @@
     "message": "ಬಟನ್ ಸೆಟ್ಟಿಂಗ್‌ಗಳು..."
   },
   "video_sent": {
-    "message": "Mister Download Manager ಗೆ ಕಳುಹಿಸಲಾಗಿದೆ"
+    "message": "Files Download Manager ಗೆ ಕಳುಹಿಸಲಾಗಿದೆ"
   },
   "menu_selected": {
-    "message": "Mister Download Manager ನೊಂದಿಗೆ ಆಯ್ದ ಲಿಂಕ್‌ಗಳನ್ನು ಡೌನ್‌ಲೋಡ್ ಮಾಡಿ"
+    "message": "Files Download Manager ನೊಂದಿಗೆ ಆಯ್ದ ಲಿಂಕ್‌ಗಳನ್ನು ಡೌನ್‌ಲೋಡ್ ಮಾಡಿ"
   },
   "menu_all": {
-    "message": "Mister Download Manager ನೊಂದಿಗೆ ಎಲ್ಲಾ ಲಿಂಕ್‌ಗಳನ್ನು ಡೌನ್‌ಲೋಡ್ ಮಾಡಿ"
+    "message": "Files Download Manager ನೊಂದಿಗೆ ಎಲ್ಲಾ ಲಿಂಕ್‌ಗಳನ್ನು ಡೌನ್‌ಲೋಡ್ ಮಾಡಿ"
   },
   "status_connected": {
-    "message": "Mister Download Manager ಗೆ ಸಂಪರ್ಕಿಸಲಾಗಿದೆ"
+    "message": "Files Download Manager ಗೆ ಸಂಪರ್ಕಿಸಲಾಗಿದೆ"
   },
   "status_connected_version": {
-    "message": "Mister Download Manager $version$ ಗೆ ಸಂಪರ್ಕಿಸಲಾಗಿದೆ",
+    "message": "Files Download Manager $version$ ಗೆ ಸಂಪರ್ಕಿಸಲಾಗಿದೆ",
     "placeholders": {
       "version": {
         "content": "$1",
@@ -57,22 +57,22 @@
     "message": "ಈ ಸೈಟ್‌ನಲ್ಲಿ ವಿರಾಮಗೊಳಿಸಲಾಗಿದೆ: ಅದರ ಡೌನ್‌ಲೋಡ್‌ಗಳು ಬ್ರೌಸರ್‌ನಲ್ಲಿ ಉಳಿಯುತ್ತವೆ"
   },
   "status_not_installed": {
-    "message": "Mister Download Manager ಅನ್ನು ಸ್ಥಾಪಿಸಲಾಗಿಲ್ಲ, ಅಥವಾ ಅದರ ಬ್ರೌಸರ್ ಏಕೀಕರಣವನ್ನು ಹೊಂದಿಸಲಾಗಿಲ್ಲ"
+    "message": "Files Download Manager ಅನ್ನು ಸ್ಥಾಪಿಸಲಾಗಿಲ್ಲ, ಅಥವಾ ಅದರ ಬ್ರೌಸರ್ ಏಕೀಕರಣವನ್ನು ಹೊಂದಿಸಲಾಗಿಲ್ಲ"
   },
   "status_forbidden": {
-    "message": "Mister Download Manager ವಿಸ್ತರಣೆಯ ಈ ನಕಲನ್ನು ಸ್ವೀಕರಿಸುವುದಿಲ್ಲ"
+    "message": "Files Download Manager ವಿಸ್ತರಣೆಯ ಈ ನಕಲನ್ನು ಸ್ವೀಕರಿಸುವುದಿಲ್ಲ"
   },
   "status_not_running": {
-    "message": "Mister Download Manager ಸಮಯಕ್ಕೆ ಪ್ರಾರಂಭವಾಗಲಿಲ್ಲ"
+    "message": "Files Download Manager ಸಮಯಕ್ಕೆ ಪ್ರಾರಂಭವಾಗಲಿಲ್ಲ"
   },
   "status_host_failed": {
-    "message": "Mister Download Manager ಗೆ ಸಂಪರ್ಕ ವಿಫಲವಾಗಿದೆ"
+    "message": "Files Download Manager ಗೆ ಸಂಪರ್ಕ ವಿಫಲವಾಗಿದೆ"
   },
   "status_too_large": {
     "message": "ಈ ಡೌನ್‌ಲೋಡ್‌ನ ವಿವರಗಳು ಹಸ್ತಾಂತರಿಸಲು ತುಂಬಾ ದೊಡ್ಡದಾಗಿದೆ"
   },
   "status_update_app": {
-    "message": "ಈ ವಿಸ್ತರಣೆಯು ನೀಡುವ ಎಲ್ಲವನ್ನೂ ಬಳಸಲು Mister Download Manager ಅನ್ನು ನವೀಕರಿಸಿ"
+    "message": "ಈ ವಿಸ್ತರಣೆಯು ನೀಡುವ ಎಲ್ಲವನ್ನೂ ಬಳಸಲು Files Download Manager ಅನ್ನು ನವೀಕರಿಸಿ"
   },
   "popup_take": {
     "message": "ಈ ಬ್ರೌಸರ್‌ನಿಂದ ಡೌನ್‌ಲೋಡ್‌ಗಳನ್ನು ತೆಗೆದುಕೊಳ್ಳಿ"
@@ -81,10 +81,10 @@
     "message": "ಈ ಬ್ರೌಸರ್‌ನ ಪ್ರಾಕ್ಸಿ ಅಥವಾ VPN ವಿಸ್ತರಣೆಯ ಮೂಲಕ ಡೌನ್‌ಲೋಡ್‌ಗಳನ್ನು ಕಳುಹಿಸಿ"
   },
   "popup_proxy_title": {
-    "message": "Mister Download Manager ನಂತರ ಈ ಬ್ರೌಸರ್‌ನಂತೆಯೇ ಅದೇ ಪ್ರಾಕ್ಸಿ ಮೂಲಕ ಡೌನ್‌ಲೋಡ್ ಮಾಡುತ್ತದೆ. ಅದನ್ನು ಅನುಮತಿಸಲು ಬ್ರೌಸರ್ ಒಮ್ಮೆ ನಿಮ್ಮನ್ನು ಕೇಳುತ್ತದೆ; ಇದನ್ನು ಆಫ್ ಮಾಡುವುದರಿಂದ ಅದನ್ನು ಹಿಂಪಡೆಯುತ್ತದೆ."
+    "message": "Files Download Manager ನಂತರ ಈ ಬ್ರೌಸರ್‌ನಂತೆಯೇ ಅದೇ ಪ್ರಾಕ್ಸಿ ಮೂಲಕ ಡೌನ್‌ಲೋಡ್ ಮಾಡುತ್ತದೆ. ಅದನ್ನು ಅನುಮತಿಸಲು ಬ್ರೌಸರ್ ಒಮ್ಮೆ ನಿಮ್ಮನ್ನು ಕೇಳುತ್ತದೆ; ಇದನ್ನು ಆಫ್ ಮಾಡುವುದರಿಂದ ಅದನ್ನು ಹಿಂಪಡೆಯುತ್ತದೆ."
   },
   "popup_proxy_title_chromium": {
-    "message": "Mister Download Manager ನಂತರ ಈ ಬ್ರೌಸರ್‌ನಂತೆಯೇ ಅದೇ ಪ್ರಾಕ್ಸಿ ಮೂಲಕ ಡೌನ್‌ಲೋಡ್ ಮಾಡುತ್ತದೆ. ಇದು ಆಫ್ ಆಗಿರುವಾಗ, ವಿಸ್ತರಣೆಯು ಬ್ರೌಸರ್‌ನ ಪ್ರಾಕ್ಸಿಯನ್ನು ಓದುವುದಿಲ್ಲ."
+    "message": "Files Download Manager ನಂತರ ಈ ಬ್ರೌಸರ್‌ನಂತೆಯೇ ಅದೇ ಪ್ರಾಕ್ಸಿ ಮೂಲಕ ಡೌನ್‌ಲೋಡ್ ಮಾಡುತ್ತದೆ. ಇದು ಆಫ್ ಆಗಿರುವಾಗ, ವಿಸ್ತರಣೆಯು ಬ್ರೌಸರ್‌ನ ಪ್ರಾಕ್ಸಿಯನ್ನು ಓದುವುದಿಲ್ಲ."
   },
   "popup_exclude_site": {
     "message": "$site$ ನಿಂದ ಡೌನ್‌ಲೋಡ್‌ಗಳನ್ನು ಎಂದಿಗೂ ತೆಗೆದುಕೊಳ್ಳಬೇಡಿ",
@@ -117,7 +117,7 @@
     "message": "ನೀವು ಇದನ್ನು ಆಫ್ ಮಾಡುವವರೆಗೆ ಅಥವಾ ಬ್ರೌಸರ್ ಮುಚ್ಚುವವರೆಗೆ ಅದರ ಡೌನ್‌ಲೋಡ್‌ಗಳು ಬ್ರೌಸರ್‌ಗೆ ಹೋಗುತ್ತವೆ"
   },
   "popup_open": {
-    "message": "Mister Download Manager ತೆರೆಯಿರಿ"
+    "message": "Files Download Manager ತೆರೆಯಿರಿ"
   },
   "popup_options": {
     "message": "ಆಯ್ಕೆಗಳು..."
@@ -141,7 +141,7 @@
     "message": "Chrome Web Store ನಿಂದ ಸೇರಿಸಿ"
   },
   "popup_access": {
-    "message": "ಈ ಬ್ರೌಸರ್ ಇನ್ನೂ Mister Download Manager ಗೆ ವೆಬ್‌ಸೈಟ್‌ಗಳನ್ನು ಓದಲು ಬಿಡುವುದಿಲ್ಲ, ಆದ್ದರಿಂದ ಅವುಗಳ ಡೌನ್‌ಲೋಡ್‌ಗಳು ಬ್ರೌಸರ್‌ನಲ್ಲೇ ಉಳಿಯುತ್ತವೆ."
+    "message": "ಈ ಬ್ರೌಸರ್ ಇನ್ನೂ Files Download Manager ಗೆ ವೆಬ್‌ಸೈಟ್‌ಗಳನ್ನು ಓದಲು ಬಿಡುವುದಿಲ್ಲ, ಆದ್ದರಿಂದ ಅವುಗಳ ಡೌನ್‌ಲೋಡ್‌ಗಳು ಬ್ರೌಸರ್‌ನಲ್ಲೇ ಉಳಿಯುತ್ತವೆ."
   },
   "popup_access_allow": {
     "message": "ಎಲ್ಲಾ ಸೈಟ್‌ಗಳಲ್ಲಿ ಅನುಮತಿಸಿ"
@@ -180,7 +180,7 @@
     "message": "ಆಯ್ಕೆಗಳು → ಸಾಮಾನ್ಯದಲ್ಲಿ ಸುಧಾರಿತ ಬ್ರೌಸರ್ ಇಂಟಿಗ್ರೇಷನ್ ಬಳಸಿ ಆಫ್ ಆಗಿದೆ."
   },
   "declined_torrents": {
-    "message": "ಇದು ಟೊರೆಂಟ್ ಆಗಿದೆ, ಮತ್ತು ಟೊರೆಂಟ್ ಸೆಟ್ಟಿಂಗ್‌ಗಳಲ್ಲಿ Mister Download Manager ನೊಂದಿಗೆ ಮ್ಯಾಗ್ನೆಟ್ ಲಿಂಕ್‌ಗಳು ಮತ್ತು .torrent ಫೈಲ್‌ಗಳನ್ನು ತೆರೆಯಿರಿ ಆಫ್ ಆಗಿದೆ."
+    "message": "ಇದು ಟೊರೆಂಟ್ ಆಗಿದೆ, ಮತ್ತು ಟೊರೆಂಟ್ ಸೆಟ್ಟಿಂಗ್‌ಗಳಲ್ಲಿ Files Download Manager ನೊಂದಿಗೆ ಮ್ಯಾಗ್ನೆಟ್ ಲಿಂಕ್‌ಗಳು ಮತ್ತು .torrent ಫೈಲ್‌ಗಳನ್ನು ತೆರೆಯಿರಿ ಆಫ್ ಆಗಿದೆ."
   },
   "declined_site_access": {
     "message": "ಈ ಸೈಟ್ ಅನ್ನು ಓದಲು ವಿಸ್ತರಣೆಗೆ ಅನುಮತಿ ಇಲ್ಲ (ಬ್ರೌಸರ್‌ನ ಸೈಟ್ ಪ್ರವೇಶ)."
@@ -225,16 +225,16 @@
     "message": "ಇಲ್ಲಿ ಡೌನ್‌ಲೋಡ್ ಮಾಡಲು ವೀಡಿಯೊ ಇಲ್ಲ"
   },
   "video_playlist": {
-    "message": "ವೀಡಿಯೊಗಳ ಪಟ್ಟಿ: ಅವುಗಳನ್ನು Mister Download Manager ನಲ್ಲಿ ಆಯ್ಕೆಮಾಡಿ"
+    "message": "ವೀಡಿಯೊಗಳ ಪಟ್ಟಿ: ಅವುಗಳನ್ನು Files Download Manager ನಲ್ಲಿ ಆಯ್ಕೆಮಾಡಿ"
   },
   "video_no_ytdlp": {
-    "message": "ಈ ವೀಡಿಯೊಗೆ Mister Download Manager ಗೆ yt-dlp ಬೇಕು"
+    "message": "ಈ ವೀಡಿಯೊಗೆ Files Download Manager ಗೆ yt-dlp ಬೇಕು"
   },
   "video_too_long": {
     "message": "ಹುಡುಕಲು ತುಂಬಾ ಸಮಯ ತೆಗೆದುಕೊಂಡಿತು"
   },
   "video_busy": {
-    "message": "Mister Download Manager ಇತರ ವೀಡಿಯೊಗಳಲ್ಲಿ ನಿರತವಾಗಿದೆ"
+    "message": "Files Download Manager ಇತರ ವೀಡಿಯೊಗಳಲ್ಲಿ ನಿರತವಾಗಿದೆ"
   },
   "video_queued": {
     "message": "ಕ್ಯೂಗೆ ಸೇರಿಸಲಾಗಿದೆ"
@@ -258,7 +258,7 @@
     "message": "ಈ ಕಂಪ್ಯೂಟರ್"
   },
   "popup_send_remote": {
-    "message": "ಇನ್ನೊಂದು Mister Download Manager (ಸರ್ವರ್)"
+    "message": "ಇನ್ನೊಂದು Files Download Manager (ಸರ್ವರ್)"
   },
   "popup_remote_code": {
     "message": "ಜೋಡಿಸುವ ಕೋಡ್"
@@ -270,7 +270,7 @@
     "message": "ಜೋಡಿಸಿ"
   },
   "popup_remote_help": {
-    "message": "ಅದರ ವಿಳಾಸವನ್ನು ಒಮ್ಮೆ ತೆರೆಯಿರಿ ಮತ್ತು ಅದರ ಪ್ರಮಾಣಪತ್ರವನ್ನು ಸ್ವೀಕರಿಸಿ, ನಂತರ ಅದರ ಆಯ್ಕೆಗಳು, ರಿಮೋಟ್, ಸಾಧನವನ್ನು ಜೋಡಿಸಿ (ಅಥವಾ misterdownloadmanager-cli pair) ನಿಂದ ಕೋಡ್ ಅನ್ನು ನಮೂದಿಸಿ."
+    "message": "ಅದರ ವಿಳಾಸವನ್ನು ಒಮ್ಮೆ ತೆರೆಯಿರಿ ಮತ್ತು ಅದರ ಪ್ರಮಾಣಪತ್ರವನ್ನು ಸ್ವೀಕರಿಸಿ, ನಂತರ ಅದರ ಆಯ್ಕೆಗಳು, ರಿಮೋಟ್, ಸಾಧನವನ್ನು ಜೋಡಿಸಿ (ಅಥವಾ filesdownloadmanager-cli pair) ನಿಂದ ಕೋಡ್ ಅನ್ನು ನಮೂದಿಸಿ."
   },
   "status_remote": {
     "message": "ಡೌನ್‌ಲೋಡ್‌ಗಳು $address$ ಗೆ ಹೋಗುತ್ತವೆ",
@@ -415,7 +415,7 @@
     "message": "ಇಲ್ಲಿಂದ ಒಂದು ಭಾಗವನ್ನು ಡೌನ್‌ಲೋಡ್ ಮಾಡಿ..."
   },
   "video_failed": {
-    "message": "Mister Download Manager ಅನ್ನು ಸ್ಥಾಪಿಸಲಾಗಿಲ್ಲ ಅಥವಾ ಪ್ರಾರಂಭವಾಗಲಿಲ್ಲ"
+    "message": "Files Download Manager ಅನ್ನು ಸ್ಥಾಪಿಸಲಾಗಿಲ್ಲ ಅಥವಾ ಪ್ರಾರಂಭವಾಗಲಿಲ್ಲ"
   },
   "video_download_best": {
     "message": "ಉತ್ತಮ ಗುಣಮಟ್ಟವನ್ನು ಡೌನ್‌ಲೋಡ್ ಮಾಡಿ"
@@ -442,7 +442,7 @@
     "message": "ಮರೆತುಬಿಡಿ"
   },
   "popup_gear": {
-    "message": "Mister Download Manager ನಲ್ಲಿ ಆಯ್ಕೆಗಳು"
+    "message": "Files Download Manager ನಲ್ಲಿ ಆಯ್ಕೆಗಳು"
   },
   "popup_tabs": {
     "message": "ಪಾಪ್‌ಅಪ್ ವಿಭಾಗಗಳು"
@@ -475,7 +475,7 @@
     "message": "ವಿರಾಮಗೊಳಿಸಲಾಗಿದೆ"
   },
   "popup_conn_update": {
-    "message": "Mister Download Manager ನವೀಕರಿಸಿ"
+    "message": "Files Download Manager ನವೀಕರಿಸಿ"
   },
   "popup_conn_remote": {
     "message": "$server$ ಗೆ ಕಳುಹಿಸಲಾಗುತ್ತಿದೆ",
@@ -526,7 +526,7 @@
     }
   },
   "popup_dl_remote": {
-    "message": "ಇವು $server$ ನಲ್ಲಿರುವ Mister Download Manager ನ ಡೌನ್‌ಲೋಡ್‌ಗಳು. ಅವುಗಳ ಫೈಲ್‌ಗಳನ್ನು ಅಲ್ಲಿ ತೆರೆಯಿರಿ.",
+    "message": "ಇವು $server$ ನಲ್ಲಿರುವ Files Download Manager ನ ಡೌನ್‌ಲೋಡ್‌ಗಳು. ಅವುಗಳ ಫೈಲ್‌ಗಳನ್ನು ಅಲ್ಲಿ ತೆರೆಯಿರಿ.",
     "placeholders": {
       "server": {
         "content": "$1",
@@ -535,7 +535,7 @@
     }
   },
   "popup_dl_more": {
-    "message": "$total$ ರಲ್ಲಿ ಹೊಸ $shown$. Mister Download Manager ಎಲ್ಲವನ್ನೂ ಪಟ್ಟಿ ಮಾಡುತ್ತದೆ.",
+    "message": "$total$ ರಲ್ಲಿ ಹೊಸ $shown$. Files Download Manager ಎಲ್ಲವನ್ನೂ ಪಟ್ಟಿ ಮಾಡುತ್ತದೆ.",
     "placeholders": {
       "shown": {
         "content": "$1",
@@ -606,7 +606,7 @@
     "message": "ಇನ್ನೂ ಯಾವುದೇ ಡೌನ್‌ಲೋಡ್‌ಗಳಿಲ್ಲ"
   },
   "popup_dl_none_text": {
-    "message": "Mister Download Manager ನೊಂದಿಗೆ ನೀವು ಡೌನ್‌ಲೋಡ್ ಮಾಡುವುದು ಇಲ್ಲಿ ಕಾಣಿಸುತ್ತದೆ."
+    "message": "Files Download Manager ನೊಂದಿಗೆ ನೀವು ಡೌನ್‌ಲೋಡ್ ಮಾಡುವುದು ಇಲ್ಲಿ ಕಾಣಿಸುತ್ತದೆ."
   },
   "popup_dl_no_match": {
     "message": "ಯಾವುದೂ ಹೊಂದಿಕೆಯಾಗುವುದಿಲ್ಲ"
@@ -624,28 +624,28 @@
     "message": "ಎಲ್ಲಾ ಡೌನ್‌ಲೋಡ್‌ಗಳನ್ನು ತೋರಿಸಿ"
   },
   "popup_list_off": {
-    "message": "Mister Download Manager ಚಾಲನೆಯಲ್ಲಿಲ್ಲ"
+    "message": "Files Download Manager ಚಾಲನೆಯಲ್ಲಿಲ್ಲ"
   },
   "popup_list_off_text": {
     "message": "ನಿಮ್ಮ ಡೌನ್‌ಲೋಡ್‌ಗಳನ್ನು ಇಲ್ಲಿ ನೋಡಲು ಅದನ್ನು ಪ್ರಾರಂಭಿಸಿ."
   },
   "popup_list_start": {
-    "message": "Mister Download Manager ಪ್ರಾರಂಭಿಸಿ"
+    "message": "Files Download Manager ಪ್ರಾರಂಭಿಸಿ"
   },
   "popup_list_old": {
-    "message": "Mister Download Manager ನವೀಕರಿಸಿ"
+    "message": "Files Download Manager ನವೀಕರಿಸಿ"
   },
   "popup_list_old_text": {
     "message": "ಈ ಆವೃತ್ತಿಯು ತನ್ನ ಡೌನ್‌ಲೋಡ್‌ಗಳನ್ನು ಇಲ್ಲಿ ಪಟ್ಟಿ ಮಾಡಲು ಸಾಧ್ಯವಿಲ್ಲ."
   },
   "popup_list_busy": {
-    "message": "Mister Download Manager ಕಾರ್ಯನಿರತವಾಗಿದೆ. ಮತ್ತೆ ಪ್ರಯತ್ನಿಸಲಾಗುತ್ತಿದೆ..."
+    "message": "Files Download Manager ಕಾರ್ಯನಿರತವಾಗಿದೆ. ಮತ್ತೆ ಪ್ರಯತ್ನಿಸಲಾಗುತ್ತಿದೆ..."
   },
   "popup_list_unreached": {
-    "message": "Mister Download Manager ಅನ್ನು ತಲುಪಲು ಸಾಧ್ಯವಿಲ್ಲ"
+    "message": "Files Download Manager ಅನ್ನು ತಲುಪಲು ಸಾಧ್ಯವಿಲ್ಲ"
   },
   "popup_list_remote_unreachable": {
-    "message": "$server$ ನಲ್ಲಿರುವ Mister Download Manager ಅನ್ನು ತಲುಪಲು ಸಾಧ್ಯವಿಲ್ಲ",
+    "message": "$server$ ನಲ್ಲಿರುವ Files Download Manager ಅನ್ನು ತಲುಪಲು ಸಾಧ್ಯವಿಲ್ಲ",
     "placeholders": {
       "server": {
         "content": "$1",
@@ -828,10 +828,10 @@
     "message": "ಈ ಸಿಸ್ಟಮ್ ಅದನ್ನು ಮಾಡಲು ಸಾಧ್ಯವಿಲ್ಲ."
   },
   "popup_act_off": {
-    "message": "Mister Download Manager ಚಾಲನೆಯಲ್ಲಿಲ್ಲ."
+    "message": "Files Download Manager ಚಾಲನೆಯಲ್ಲಿಲ್ಲ."
   },
   "popup_act_busy": {
-    "message": "Mister Download Manager ಸಮಯಕ್ಕೆ ಉತ್ತರಿಸಲಿಲ್ಲ. ಮತ್ತೆ ಪ್ರಯತ್ನಿಸಿ."
+    "message": "Files Download Manager ಸಮಯಕ್ಕೆ ಉತ್ತರಿಸಲಿಲ್ಲ. ಮತ್ತೆ ಪ್ರಯತ್ನಿಸಿ."
   },
   "popup_act_failed": {
     "message": "ಅದು ಕೆಲಸ ಮಾಡಲಿಲ್ಲ. ಮತ್ತೆ ಪ್ರಯತ್ನಿಸಿ."

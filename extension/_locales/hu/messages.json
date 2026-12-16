@@ -1,12 +1,12 @@
 {
   "name": {
-    "message": "Mister Download Manager"
+    "message": "Files Download Manager"
   },
   "description": {
-    "message": "Átadja a letöltéseket a böngészőből a(z) Mister Download Manager alkalmazásnak."
+    "message": "Átadja a letöltéseket a böngészőből a(z) Files Download Manager alkalmazásnak."
   },
   "menu": {
-    "message": "Letöltés a(z) Mister Download Manager alkalmazással"
+    "message": "Letöltés a(z) Files Download Manager alkalmazással"
   },
   "video_download": {
     "message": "Videó letöltése"
@@ -30,19 +30,19 @@
     "message": "Gombbeállítások..."
   },
   "video_sent": {
-    "message": "Elküldve a következőnek: Mister Download Manager"
+    "message": "Elküldve a következőnek: Files Download Manager"
   },
   "menu_selected": {
-    "message": "Kijelölt hivatkozások letöltése az Mister Download Manager alkalmazással"
+    "message": "Kijelölt hivatkozások letöltése az Files Download Manager alkalmazással"
   },
   "menu_all": {
-    "message": "Összes hivatkozás letöltése az Mister Download Manager alkalmazással"
+    "message": "Összes hivatkozás letöltése az Files Download Manager alkalmazással"
   },
   "status_connected": {
-    "message": "Csatlakoztatva az Mister Download Manager alkalmazáshoz"
+    "message": "Csatlakoztatva az Files Download Manager alkalmazáshoz"
   },
   "status_connected_version": {
-    "message": "Csatlakoztatva az Mister Download Manager $version$ alkalmazáshoz",
+    "message": "Csatlakoztatva az Files Download Manager $version$ alkalmazáshoz",
     "placeholders": {
       "version": {
         "content": "$1",
@@ -57,22 +57,22 @@
     "message": "Ezen a webhelyen szüneteltetve: a letöltései a böngészőben maradnak"
   },
   "status_not_installed": {
-    "message": "Az Mister Download Manager nincs telepítve, vagy a böngészőintegrációja nincs beállítva"
+    "message": "Az Files Download Manager nincs telepítve, vagy a böngészőintegrációja nincs beállítva"
   },
   "status_forbidden": {
-    "message": "Az Mister Download Manager nem fogadja el a bővítmény ezen másolatát"
+    "message": "Az Files Download Manager nem fogadja el a bővítmény ezen másolatát"
   },
   "status_not_running": {
-    "message": "Az Mister Download Manager nem indult el időben"
+    "message": "Az Files Download Manager nem indult el időben"
   },
   "status_host_failed": {
-    "message": "Nem sikerült csatlakozni az Mister Download Manager alkalmazáshoz"
+    "message": "Nem sikerült csatlakozni az Files Download Manager alkalmazáshoz"
   },
   "status_too_large": {
     "message": "A letöltés részletei túl nagyok voltak az átadáshoz"
   },
   "status_update_app": {
-    "message": "Frissítse a(z) Mister Download Manager alkalmazást, hogy használhassa a bővítmény összes funkcióját"
+    "message": "Frissítse a(z) Files Download Manager alkalmazást, hogy használhassa a bővítmény összes funkcióját"
   },
   "popup_take": {
     "message": "Letöltések átvétele ebből a böngészőből"
@@ -81,10 +81,10 @@
     "message": "Letöltések küldése a böngésző proxy- vagy VPN-bővítményén keresztül"
   },
   "popup_proxy_title": {
-    "message": "Az Mister Download Manager ezután ugyanazon a proxyn keresztül tölt le, mint ez a böngésző. A böngésző egyszer engedélyt kér erre; ennek kikapcsolásával visszavonhatja az engedélyt."
+    "message": "Az Files Download Manager ezután ugyanazon a proxyn keresztül tölt le, mint ez a böngésző. A böngésző egyszer engedélyt kér erre; ennek kikapcsolásával visszavonhatja az engedélyt."
   },
   "popup_proxy_title_chromium": {
-    "message": "Ekkor a(z) Mister Download Manager ugyanazon a proxyn keresztül tölt le, mint ez a böngésző. Ha ez ki van kapcsolva, a bővítmény nem olvassa be a böngésző proxyját."
+    "message": "Ekkor a(z) Files Download Manager ugyanazon a proxyn keresztül tölt le, mint ez a böngésző. Ha ez ki van kapcsolva, a bővítmény nem olvassa be a böngésző proxyját."
   },
   "popup_exclude_site": {
     "message": "Soha ne töltsön le fájlokat a(z) $site$ webhelyről",
@@ -117,7 +117,7 @@
     "message": "A letöltései a böngészőhöz kerülnek, amíg ki nem kapcsolja ezt, vagy be nem zárja a böngészőt"
   },
   "popup_open": {
-    "message": "Megnyitás: Mister Download Manager"
+    "message": "Megnyitás: Files Download Manager"
   },
   "popup_options": {
     "message": "Beállítások..."
@@ -141,7 +141,7 @@
     "message": "Hozzáadás a Chrome Web Store-ból"
   },
   "popup_access": {
-    "message": "Ez a böngésző még nem engedi, hogy a Mister Download Manager webhelyeket olvasson, ezért azok letöltései a böngészőnél maradnak."
+    "message": "Ez a böngésző még nem engedi, hogy a Files Download Manager webhelyeket olvasson, ezért azok letöltései a böngészőnél maradnak."
   },
   "popup_access_allow": {
     "message": "Engedélyezés minden webhelyen"
@@ -180,7 +180,7 @@
     "message": "A Speciális böngészőintegráció használata ki van kapcsolva a Beállítások → Általános menüpontban."
   },
   "declined_torrents": {
-    "message": "Ez egy torrent, és a „Mágneshivatkozások és .torrent fájlok megnyitása a(z) Mister Download Manager alkalmazással” beállítás ki van kapcsolva a Torrent-beállításokban."
+    "message": "Ez egy torrent, és a „Mágneshivatkozások és .torrent fájlok megnyitása a(z) Files Download Manager alkalmazással” beállítás ki van kapcsolva a Torrent-beállításokban."
   },
   "declined_site_access": {
     "message": "A bővítmény nem olvashatja ezt a webhelyet (a böngésző webhely-hozzáférése)."
@@ -225,16 +225,16 @@
     "message": "Itt nincs letölthető videó"
   },
   "video_playlist": {
-    "message": "Videók listája: válassza ki őket a Mister Download Manager alkalmazásban"
+    "message": "Videók listája: válassza ki őket a Files Download Manager alkalmazásban"
   },
   "video_no_ytdlp": {
-    "message": "A Mister Download Manager alkalmazásnak szüksége van a yt-dlp eszközre ehhez a videóhoz"
+    "message": "A Files Download Manager alkalmazásnak szüksége van a yt-dlp eszközre ehhez a videóhoz"
   },
   "video_too_long": {
     "message": "A keresés túl sokáig tartott"
   },
   "video_busy": {
-    "message": "A Mister Download Manager alkalmazás más videókkal van elfoglalva"
+    "message": "A Files Download Manager alkalmazás más videókkal van elfoglalva"
   },
   "video_queued": {
     "message": "Hozzáadva a sorhoz"
@@ -258,7 +258,7 @@
     "message": "Ez a számítógép"
   },
   "popup_send_remote": {
-    "message": "Másik Mister Download Manager (kiszolgáló)"
+    "message": "Másik Files Download Manager (kiszolgáló)"
   },
   "popup_remote_code": {
     "message": "Párosítási kód"
@@ -270,7 +270,7 @@
     "message": "Párosítás"
   },
   "popup_remote_help": {
-    "message": "Nyissa meg egyszer a címét, és fogadja el a tanúsítványát, majd adja meg a kódot a Beállítások, Távoli, Eszköz párosítása (vagy misterdownloadmanager-cli pair) menüpontból."
+    "message": "Nyissa meg egyszer a címét, és fogadja el a tanúsítványát, majd adja meg a kódot a Beállítások, Távoli, Eszköz párosítása (vagy filesdownloadmanager-cli pair) menüpontból."
   },
   "status_remote": {
     "message": "A letöltések ide mennek: $address$",
@@ -415,7 +415,7 @@
     "message": "Rész letöltése innen..."
   },
   "video_failed": {
-    "message": "Az Mister Download Manager nincs telepítve, vagy nem indult el"
+    "message": "Az Files Download Manager nincs telepítve, vagy nem indult el"
   },
   "video_download_best": {
     "message": "Legjobb letöltése"
@@ -442,7 +442,7 @@
     "message": "Elfelejtés"
   },
   "popup_gear": {
-    "message": "Beállítások – Mister Download Manager"
+    "message": "Beállítások – Files Download Manager"
   },
   "popup_tabs": {
     "message": "Előugró ablak szakaszai"
@@ -475,7 +475,7 @@
     "message": "Szünetel"
   },
   "popup_conn_update": {
-    "message": "Mister Download Manager frissítése"
+    "message": "Files Download Manager frissítése"
   },
   "popup_conn_remote": {
     "message": "Küldés a(z) $server$ szerverre",
@@ -526,7 +526,7 @@
     }
   },
   "popup_dl_remote": {
-    "message": "Ezek a(z) Mister Download Manager letöltései a(z) $server$ szerveren. Nyissa meg a fájlokat ott.",
+    "message": "Ezek a(z) Files Download Manager letöltései a(z) $server$ szerveren. Nyissa meg a fájlokat ott.",
     "placeholders": {
       "server": {
         "content": "$1",
@@ -535,7 +535,7 @@
     }
   },
   "popup_dl_more": {
-    "message": "A(z) $total$ letöltésből a(z) $shown$ legújabb. A(z) Mister Download Manager az összeset listázza.",
+    "message": "A(z) $total$ letöltésből a(z) $shown$ legújabb. A(z) Files Download Manager az összeset listázza.",
     "placeholders": {
       "shown": {
         "content": "$1",
@@ -606,7 +606,7 @@
     "message": "Még nincsenek letöltések"
   },
   "popup_dl_none_text": {
-    "message": "A(z) Mister Download Manager alkalmazással letöltött fájlok itt jelennek meg."
+    "message": "A(z) Files Download Manager alkalmazással letöltött fájlok itt jelennek meg."
   },
   "popup_dl_no_match": {
     "message": "Nincs egyezés"
@@ -624,28 +624,28 @@
     "message": "Összes letöltés megjelenítése"
   },
   "popup_list_off": {
-    "message": "A(z) Mister Download Manager nem fut"
+    "message": "A(z) Files Download Manager nem fut"
   },
   "popup_list_off_text": {
     "message": "Indítsa el, hogy itt láthassa a letöltéseket."
   },
   "popup_list_start": {
-    "message": "Mister Download Manager indítása"
+    "message": "Files Download Manager indítása"
   },
   "popup_list_old": {
-    "message": "Mister Download Manager frissítése"
+    "message": "Files Download Manager frissítése"
   },
   "popup_list_old_text": {
     "message": "Ez a verzió még nem tudja listázni a letöltéseit."
   },
   "popup_list_busy": {
-    "message": "A(z) Mister Download Manager foglalt. Újrapróbálkozás..."
+    "message": "A(z) Files Download Manager foglalt. Újrapróbálkozás..."
   },
   "popup_list_unreached": {
-    "message": "A(z) Mister Download Manager nem érhető el"
+    "message": "A(z) Files Download Manager nem érhető el"
   },
   "popup_list_remote_unreachable": {
-    "message": "A(z) Mister Download Manager nem érhető el a(z) $server$ címen",
+    "message": "A(z) Files Download Manager nem érhető el a(z) $server$ címen",
     "placeholders": {
       "server": {
         "content": "$1",
@@ -828,10 +828,10 @@
     "message": "Ez a rendszer nem tudja ezt megtenni."
   },
   "popup_act_off": {
-    "message": "A(z) Mister Download Manager nem fut."
+    "message": "A(z) Files Download Manager nem fut."
   },
   "popup_act_busy": {
-    "message": "A(z) Mister Download Manager nem válaszolt időben. Próbálja újra."
+    "message": "A(z) Files Download Manager nem válaszolt időben. Próbálja újra."
   },
   "popup_act_failed": {
     "message": "Nem sikerült. Próbálja újra."

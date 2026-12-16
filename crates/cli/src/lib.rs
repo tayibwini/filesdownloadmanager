@@ -1,6 +1,6 @@
-//! `misterdownloadmanager-cli`'s commands. The app's program carries them (#25: one download
-//! engine shipped, not two): `misterdownloadmanager-cli` (main.rs) is a small launcher that runs
-//! `misterdownloadmanager --cli <arguments>`, and the app's `main` hands those to [`main`].
+//! `filesdownloadmanager-cli`'s commands. The app's program carries them (#25: one download
+//! engine shipped, not two): `filesdownloadmanager-cli` (main.rs) is a small launcher that runs
+//! `filesdownloadmanager --cli <arguments>`, and the app's `main` hands those to [`main`].
 
 use std::ffi::OsString;
 use std::io::{Read, Write};
@@ -953,7 +953,7 @@ fn js_runtime_note() -> String {
 }
 
 /// The launcher's name, which the commands' help and messages show.
-pub const NAME: &str = "misterdownloadmanager-cli";
+pub const NAME: &str = "filesdownloadmanager-cli";
 
 /// The app's program, started for the command line.
 pub struct Launch {
@@ -999,7 +999,7 @@ pub fn launched(args: Vec<OsString>) -> Option<Launch> {
     })
 }
 
-/// Run the command line `args` (without the program's name): what `misterdownloadmanager-cli`
+/// Run the command line `args` (without the program's name): what `filesdownloadmanager-cli`
 /// does, its output, and its exit code (1 when a command fails).
 pub fn main(args: Vec<OsString>) -> ExitCode {
     main_with(args, None, Net::default())
@@ -4260,7 +4260,7 @@ mod tests {
     #[test]
     fn send_to_commands_parse() {
         let cli = Cli::try_parse_from([
-            "misterdownloadmanager-cli",
+            "filesdownloadmanager-cli",
             "send",
             "Phone",
             "3",
@@ -4276,7 +4276,7 @@ mod tests {
         assert_eq!(ids, [3, 4]);
         assert_eq!(url.as_deref(), Some("https://example.com/a.zip"));
         let cli = Cli::try_parse_from([
-            "misterdownloadmanager-cli",
+            "filesdownloadmanager-cli",
             "pair-with",
             "192.168.1.20",
             "12345678",
@@ -4289,12 +4289,12 @@ mod tests {
 
     #[test]
     fn pair_command_parses() {
-        let cli = Cli::try_parse_from(["misterdownloadmanager-cli", "pair"]).unwrap();
+        let cli = Cli::try_parse_from(["filesdownloadmanager-cli", "pair"]).unwrap();
         assert!(matches!(cli.cmd, Cmd::Pair));
         assert!(!cli.json);
 
         let cli_json =
-            Cli::try_parse_from(["misterdownloadmanager-cli", "--json", "pair"]).unwrap();
+            Cli::try_parse_from(["filesdownloadmanager-cli", "--json", "pair"]).unwrap();
         assert!(matches!(cli_json.cmd, Cmd::Pair));
         assert!(cli_json.json);
     }
@@ -4315,7 +4315,7 @@ mod tests {
         assert!(launched(args(&["mdm", "--cli=x"])).is_none());
         assert!(launched(args(&["mdm", "--client"])).is_none());
         // A link named as the launcher (Linux and macOS).
-        let named = launched(args(&["/usr/bin/misterdownloadmanager-cli", "status"]));
+        let named = launched(args(&["/usr/bin/filesdownloadmanager-cli", "status"]));
         assert_eq!(named.is_some(), cfg!(unix));
     }
 }

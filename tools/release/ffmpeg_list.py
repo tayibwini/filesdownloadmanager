@@ -132,7 +132,7 @@ MESA_BUILDS = [
     ("windows", "x86", "x86", ["x86/opengl32.dll", "x86/libgallium_wgl.dll"]),
 ]
 HEADER = (
-    "# The ffmpeg builds Mister Download Manager installs: its own (`own` lines, built by\n"
+    "# The ffmpeg builds Files Download Manager installs: its own (`own` lines, built by\n"
     "# github.com/anefzaoui/mdm-ffmpeg), else BtbN's LGPL shared builds (`build` lines, what\n"
     "# MDMs from before their own take), each hashed by tools/release/ffmpeg_list.py. MDM installs one\n"
     "# only when this list carries MDM's release key's signature (ffmpeg-builds.txt.sig) and\n"

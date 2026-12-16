@@ -77,7 +77,7 @@ RATINGS_API = os.environ.get("MDM_RATINGS_API", RATINGS_API_LIVE)
 STATS_API_LIVE = "https://ratings.misterdownloadmanager.com/api/stats"
 STATS_API = os.environ.get("MDM_STATS_API", STATS_API_LIVE)
 TURNSTILE_SITEKEY = os.environ.get("MDM_TURNSTILE_SITEKEY", TURNSTILE_SITEKEY_LIVE)
-NAME = "Mister Download Manager"
+NAME = "Files Download Manager"
 # Cargo.toml's version (tools/release/version.py), and the next release as the site announces it:
 # main between releases is a pre-release of it (0.6.0-pre.1 -> 0.6.0), a release has none. What is
 # in the source but not in a download yet says "Coming with version <this>" (coming_banner(): the
@@ -92,7 +92,7 @@ UPCOMING = CARGO.base if CARGO.pre is not None and os.environ.get("MDM_SITE_RELE
 def github(path: str):
     """GET api.github.com/<path> as JSON, or None (offline, rate-limited)."""
     req = urllib.request.Request(f"https://api.github.com/{path}", headers={
-        "Accept": "application/vnd.github+json", "User-Agent": "misterdownloadmanager-site"})
+        "Accept": "application/vnd.github+json", "User-Agent": "filesdownloadmanager-site"})
     if os.environ.get("GITHUB_TOKEN"):
         req.add_header("Authorization", f"Bearer {os.environ['GITHUB_TOKEN']}")
     try:
@@ -115,7 +115,7 @@ def latest_tag_from_web() -> dict:
     of it in busy hours, and the build must not publish wrong download links). {} when it can't
     be read; only the tag is known then (no asset sizes)."""
     req = urllib.request.Request(f"{REPO}/releases/latest", method="HEAD",
-                                 headers={"User-Agent": "misterdownloadmanager-site"})
+                                 headers={"User-Agent": "filesdownloadmanager-site"})
     try:
         urllib.request.build_opener(_NoRedirect).open(req, timeout=15)
     except urllib.error.HTTPError as e:
@@ -166,15 +166,15 @@ def published_version() -> str:
 def setup_size() -> str:
     """The x64 Windows installer's size as the label shows it ("12.4 MB"), or "" offline."""
     for a in LATEST.get("assets", []):
-        if a.get("name") == f"MisterDownloadManager-{VERSION}-setup.exe":
+        if a.get("name") == f"FilesDownloadManager-{VERSION}-setup.exe":
             return f"{a['size'] / 1_000_000:.1f} MB"
     return ""
 
 
 def published(tail: str) -> bool:
-    """Whether the latest published release has MisterDownloadManager-<version>-<tail> (the
+    """Whether the latest published release has FilesDownloadManager-<version>-<tail> (the
     Windows on ARM, 32-bit Windows and Linux on ARM files come from version 0.6.0)."""
-    name = f"MisterDownloadManager-{VERSION}-{tail}"
+    name = f"FilesDownloadManager-{VERSION}-{tail}"
     return any(a.get("name") == name for a in LATEST.get("assets", []))
 
 
@@ -184,7 +184,7 @@ def mac_file(arch: str) -> str:
     before, or the one universal .dmg of a release from before that."""
     names = {a.get("name") for a in LATEST.get("assets", [])}
     for tail in (f"macos-{arch}.dmg", f"macos-{arch}-experimental.dmg", "macos-universal-experimental.dmg"):
-        if f"MisterDownloadManager-{VERSION}-{tail}" in names:
+        if f"FilesDownloadManager-{VERSION}-{tail}" in names:
             return f"{RELEASE}-{tail}"
     # The release's list isn't known (offline): the name its version had.
     return f"{RELEASE}-macos-{arch}" + ("-experimental" if contributors.vparts(VERSION) < contributors.vparts("0.6.0") else "") + ".dmg"
@@ -194,7 +194,7 @@ def linux_file(ext: str) -> str:
     """The Linux file ending in `ext` (.AppImage, .deb, .rpm, .tar.gz): named without
     "-experimental" from the release after 0.2.4 (tools/installer/build-linux.sh), with it in a
     release from before."""
-    old = f"MisterDownloadManager-{VERSION}-linux-x86_64-experimental{ext}"
+    old = f"FilesDownloadManager-{VERSION}-linux-x86_64-experimental{ext}"
     if any(a.get("name") == old for a in LATEST.get("assets", [])):
         return f"{RELEASE}-linux-x86_64-experimental{ext}"
     return f"{RELEASE}-linux-x86_64{ext}"
@@ -203,7 +203,7 @@ def linux_file(ext: str) -> str:
 VERSION = published_version()
 SETUP_SIZE = setup_size()
 TODAY = datetime.date.today().isoformat()
-RELEASE = f"{REPO}/releases/download/v{VERSION}/MisterDownloadManager-{VERSION}"
+RELEASE = f"{REPO}/releases/download/v{VERSION}/FilesDownloadManager-{VERSION}"
 FILES = {
     "setup": f"{RELEASE}-setup.exe",
     "portable": f"{RELEASE}-portable.zip",
@@ -305,7 +305,7 @@ DOCS_MD: list[tuple[str, str, str, str]] = []
 FAQ_MD: list[tuple[str, str, str]] = []
 
 # The visit counter (privacy.md says what it records). Statcounter's own code, as given.
-STATCOUNTER = """<!-- Default Statcounter code for Mister Download Manager
+STATCOUNTER = """<!-- Default Statcounter code for Files Download Manager
 https://misterdownloadmanager.com/ -->
 <script type="text/javascript">
 var sc_project=13364153;
@@ -621,7 +621,7 @@ def gh_pill(cls: str = "gh-pill") -> str:
     """The GitHub link with its star count (when known): header, hero, open-source card."""
     stars = STATS.get("stars")
     count = f'<span class="gh-count">{stars}</span>' if stars else ""
-    return (f'<a class="{cls}" href="{REPO}" aria-label="Mister Download Manager on GitHub'
+    return (f'<a class="{cls}" href="{REPO}" aria-label="Files Download Manager on GitHub'
             f'{f", {stars} stars" if stars else ""}">'
             f'<svg aria-hidden="true"><use href="#i-github"/></svg><span class="gh-label">GitHub</span>{count}</a>')
 
@@ -972,7 +972,7 @@ GOAL_MEDIA = {
     "phone": ("b4-phone", "-540", "MDM on a phone: Add a link, with a file's address, its folder and Start download"),
     "fast": ("b5-fast", "-720", "A download's progress window: its speed, the time left, and each connection's part of the file"),
     "works": ("b6-works-your-way", "-720", "The inside of a ZIP file: its files with their sizes, three of them ticked to download"),
-    "free": ("b7-free-open", "-720", "About Mister Download Manager: its version, its licence (the GNU GPL), and links to the source code"),
+    "free": ("b7-free-open", "-720", "About Files Download Manager: its version, its licence (the GNU GPL), and links to the source code"),
 }
 
 
@@ -1179,7 +1179,7 @@ def header(section: str = "") -> str:
         <button class="icon-btn theme" type="button" aria-label="Switch between light and dark" title="Light / dark">
           <svg class="for-light-i" aria-hidden="true"><use href="#i-moon"/></svg><svg class="for-dark-i" aria-hidden="true"><use href="#i-sun"/></svg>
         </button>
-        <a class="icon-btn top-gh" href="{REPO}" aria-label="Mister Download Manager on GitHub" title="GitHub"><svg aria-hidden="true"><use href="#i-github"/></svg></a>
+        <a class="icon-btn top-gh" href="{REPO}" aria-label="Files Download Manager on GitHub" title="GitHub"><svg aria-hidden="true"><use href="#i-github"/></svg></a>
         <a class="icon-btn top-sponsor" href="{SPONSORS}" aria-label="Sponsor the creator on GitHub" title="Sponsor"><svg aria-hidden="true"><use href="#i-heart"/></svg></a>
         <a class="btn btn-go top-dl" href="/download.html">Download</a>
         <details class="menu">
@@ -2127,8 +2127,8 @@ OFFICIAL = [
     ("SourceForge mirror", SOURCEFORGE, "An automatic, exact copy of the GitHub releases; SourceForge shows ads around its downloads"),
 ]
 COMMUNITY = [
-    ("AUR: misterdownloadmanager-bin", "https://aur.archlinux.org/packages/misterdownloadmanager-bin", "Arch Linux, from the release's .tar.gz"),
-    ("AUR: mister-download-manager-bin", "https://aur.archlinux.org/packages/mister-download-manager-bin", "Arch Linux, from the release's .deb"),
+    ("AUR: filesdownloadmanager-bin", "https://aur.archlinux.org/packages/filesdownloadmanager-bin", "Arch Linux, from the release's .tar.gz"),
+    ("AUR: files-download-manager-bin", "https://aur.archlinux.org/packages/files-download-manager-bin", "Arch Linux, from the release's .deb"),
     ("Nix: misterdm-nix", "https://github.com/TamagoMasgend/misterdm-nix", "A Nix flake, for NixOS"),
     ("AM", "https://github.com/ivan-hc/AM", "A package manager for Linux AppImages: installs the release's AppImage"),
 ]
@@ -2368,8 +2368,8 @@ def build_press() -> None:
     rows = content_tsv("press.tsv")
     articles = [r for r in rows if r[0] == "article"]
     videos = [r for r in rows if r[0] == "video"]
-    locker = "https://lockergnome.com/mister-download-manager-one-second-localhost-benchmark/"
-    lede = ("What others wrote and filmed about Mister Download Manager, in their own languages, and the "
+    locker = "https://lockergnome.com/files-download-manager-one-second-localhost-benchmark/"
+    lede = ("What others wrote and filmed about Files Download Manager, in their own languages, and the "
             "places to get it. Independent pieces only: pages that re-host MDM's files are left out.")
     fine = (f'{checked_on("Every link checked on")}. Wrote about MDM, or found a mistake here? '
             f'<a href="{REPO}/issues/new?template=website.yml&amp;page={urllib.parse.quote(SITE + path)}">Tell us on GitHub</a>.')
@@ -2390,7 +2390,7 @@ def build_press() -> None:
       </section>
       <section class="page-body prose press-critique" aria-labelledby="criticism">
         <h2 id="criticism">The fair criticism</h2>
-        <p class="press-cite"><a href="{locker}"><cite lang="en" translate="no">Mister Download Manager's one-second gigabyte came from a server on the same PC</cite></a> <span>Chris Pirillo, <span translate="no">Lockergnome</span>, <time datetime="2026-11-12" translate="no">2026-11-12</time></span></p>
+        <p class="press-cite"><a href="{locker}"><cite lang="en" translate="no">Files Download Manager's one-second gigabyte came from a server on the same PC</cite></a> <span>Chris Pirillo, <span translate="no">Lockergnome</span>, <time datetime="2026-11-12" translate="no">2026-11-12</time></span></p>
         <p>He is right about the setup. Our "1 GiB in 1 second" comes from a loopback test: both programs downloaded from a test server on the same PC. It compares the two programs under the same load; it doesn't measure an internet connection, and MDM won't make yours faster than it is. We now say so wherever the figure appears.</p>
         <p><a href="/benchmark.html">The benchmark report</a> has every run, the method and the raw data, so anyone can check it or run it again.</p>
       </section>
@@ -2457,7 +2457,7 @@ def build_repo_pages() -> None:
     trail = [("Home", "/"), ("Contributing", path)]
     lede = ("Bug reports, ideas, translation fixes and pull requests are all welcome. "
             f'Everything happens in the open on <a href="{REPO}">GitHub</a>.')
-    body = f"""{page_head("Contribute to Mister Download Manager", lede, trail)}
+    body = f"""{page_head("Contribute to Files Download Manager", lede, trail)}
     <div class="wrap narrow prose page-body">
       <div class="contrib-ways">
         <a href="{REPO}/issues/new?template=bug.yml"><b>Report a bug</b><span>Something broken or odd? Tell us what you saw.</span></a>
@@ -2469,7 +2469,7 @@ def build_repo_pages() -> None:
       {page_tools("CONTRIBUTING.md", path, "Contributing")}
     </div>"""
     write(path, f"Contribute — {NAME}",
-          "How to help Mister Download Manager: report bugs, fix translations, build it from source and send pull requests. The checks CI runs and the project's rules.",
+          "How to help Files Download Manager: report bugs, fix translations, build it from source and send pull requests. The checks CI runs and the project's rules.",
           body, jsonld=[crumbs_ld(trail)], priority="0.5", src=["CONTRIBUTING.md"])
 
 
@@ -2549,7 +2549,7 @@ PROCESSORS = {
 
 def processor_out(file_key: str) -> bool:
     """Whether the latest published release has the file FILES[file_key] links to."""
-    return published(FILES[file_key].rsplit(f"MisterDownloadManager-{VERSION}-", 1)[1])
+    return published(FILES[file_key].rsplit(f"FilesDownloadManager-{VERSION}-", 1)[1])
 
 
 def processor_rows(system: str) -> str:
@@ -2789,7 +2789,7 @@ def feature_label(m: dict) -> str:
         rows.append(f'<div class="wide"><dt>Full guide</dt><dd><a href="{help_href(m["help"])}">Step by step in the help</a></dd></div>')
     return (f'<aside class="waybill feature-label" aria-label="At a glance"><div class="wb-band">'
             f'<img src="/assets/logo-64.png" width="32" height="32" alt=""><span class="wb-from"><b>{esc(m["name"])}</b>'
-            f'<small>Mister Download Manager</small></span></div><dl class="fields">{"".join(rows)}</dl></aside>')
+            f'<small>Files Download Manager</small></span></div><dl class="fields">{"".join(rows)}</dl></aside>')
 
 
 def build_features() -> None:
@@ -2944,9 +2944,9 @@ def build_themes() -> None:
         <li id="try-it"><h3>Try it, without building MDM</h3>
           <p>Put the file in MDM's themes folder. <b>View → Theme → Open themes folder</b> opens it, and makes it the first time. It is in MDM's data folder:</p>
           <dl class="fields os-paths">
-            <div><dt>Windows</dt><dd><code translate="no">%APPDATA%\\misterdownloadmanager\\themes</code></dd></div>
-            <div><dt>Linux</dt><dd><code translate="no">~/.local/share/misterdownloadmanager/themes</code></dd></div>
-            <div><dt>macOS</dt><dd><code translate="no">~/Library/Application Support/misterdownloadmanager/themes</code></dd></div>
+            <div><dt>Windows</dt><dd><code translate="no">%APPDATA%\\filesdownloadmanager\\themes</code></dd></div>
+            <div><dt>Linux</dt><dd><code translate="no">~/.local/share/filesdownloadmanager/themes</code></dd></div>
+            <div><dt>macOS</dt><dd><code translate="no">~/Library/Application Support/filesdownloadmanager/themes</code></dd></div>
             <div><dt>Portable copy</dt><dd><code translate="no">data\\themes</code> beside the program</dd></div>
           </dl>
           <p>Within two seconds it shows in <b>View → Theme</b>, under the built-in themes, by the <code>name</code> it gives itself. Pick it and the whole window changes at once. After you edit the file, pick it again in <b>View → Theme</b> to see the change. <b>View → Dark Mode support</b> and <b>Always dark</b> switch between its light and dark side.</p>

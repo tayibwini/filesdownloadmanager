@@ -1,11 +1,11 @@
 [Desktop Entry]
 Type=Application
-Name=Mister Download Manager
+Name=Files Download Manager
 Comment=Download manager
-Exec=misterdownloadmanager %U
-Icon=io.github.anefzaoui.misterdownloadmanager
+Exec=filesdownloadmanager %U
+Icon=io.github.anefzaoui.filesdownloadmanager
 Terminal=false
 Categories=Network;FileTransfer;
-StartupWMClass=misterdownloadmanager
+StartupWMClass=filesdownloadmanager
 MimeType=x-scheme-handler/magnet;application/x-bittorrent;
 Keywords=mdm;download manager;downloader;torrent;

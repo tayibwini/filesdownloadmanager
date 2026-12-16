@@ -34,7 +34,7 @@
 //!   `{"ok": true, "act": {done, why}}`. Neither starts the app: without one running, or with
 //!   one older than the list, the answer says so in `appState` (`off`, `old`, `busy`), never
 //!   in a `why` that would mark the browser as not connected.
-//! - `misterdownloadmanager-nmhost --register` / `--unregister`: writes / removes the host
+//! - `filesdownloadmanager-nmhost --register` / `--unregister`: writes / removes the host
 //!   manifests (Chromium's names the extension's origin, Firefox's its add-on ID). Windows: beside
 //!   this exe, with the per-user (HKCU) registry entries the browsers look up; with `--all-users`
 //!   (the installer, installing for everyone, elevated) under HKLM instead, where an entry in
@@ -44,18 +44,18 @@
 //!   installer step), or the system-wide ones with `--all-users`. A browser that reads a
 //!   system-wide manifest naming this same program (the .deb's or .rpm's) gets none in the home
 //!   folder: the package manager removes the package's with it (#266).
-//! - `misterdownloadmanager-nmhost --repair`: what the app runs at its start (#818): a browser's
+//! - `filesdownloadmanager-nmhost --repair`: what the app runs at its start (#818): a browser's
 //!   registration that leads nowhere (its manifest or helper gone: a copy run from inside a zip,
 //!   moved or deleted) is pointed at this copy, for this user; one that works is left alone,
 //!   whichever copy it names. Windows adds none where there was none (the setup's box); Linux
 //!   and macOS write one for a browser without it, as `--register` does.
 //! - Neither registers a copy in a temporary folder (an archive run without extracting it first,
 //!   whose tool deletes the folder afterwards), nor a portable one.
-//! - `misterdownloadmanager-nmhost --safari` (macOS): the same host for Safari, started by the
+//! - `filesdownloadmanager-nmhost --safari` (macOS): the same host for Safari, started by the
 //!   app's Safari extension (tools/safari), which passes each message on; nothing to register.
-//! - `misterdownloadmanager-nmhost --package-manifests <root>` (Linux, the .deb and .rpm build):
+//! - `filesdownloadmanager-nmhost --package-manifests <root>` (Linux, the .deb and .rpm build):
 //!   writes the system-wide manifests under `<root>`, naming the packaged helper
-//!   (`/usr/bin/misterdownloadmanager-nmhost`). Nothing else.
+//!   (`/usr/bin/filesdownloadmanager-nmhost`). Nothing else.
 
 use std::io::{self, Read, Write};
 use std::path::PathBuf;
@@ -1345,9 +1345,9 @@ fn deliver(cmd: &mdm_ipc::Command) -> Result<(), Undelivered> {
     let app = match std::fs::read_to_string(dir.join("app-path")) {
         Ok(path) if !path.trim().is_empty() => PathBuf::from(path.trim()),
         _ => dir.join(if cfg!(windows) {
-            "misterdownloadmanager.exe"
+            "filesdownloadmanager.exe"
         } else {
-            "misterdownloadmanager"
+            "filesdownloadmanager"
         }),
     };
     let safari = SAFARI.load(std::sync::atomic::Ordering::Relaxed);
@@ -1957,7 +1957,7 @@ fn unregister(all_users: bool) -> Result<(), String> {
 
 /// Linux: where the .deb and .rpm install this program, which their manifests name.
 #[cfg(target_os = "linux")]
-const PACKAGED_HOST: &str = "/usr/bin/misterdownloadmanager-nmhost";
+const PACKAGED_HOST: &str = "/usr/bin/filesdownloadmanager-nmhost";
 
 /// Linux (the .deb and .rpm build, tools/installer/build-linux.sh): the manifests for everyone,
 /// in each folder the browsers read them from (`mdm_ipc::browsers::LINUX_SYSTEM_HOST_DIRS`),
@@ -2010,7 +2010,7 @@ fn main() {
         )),
     };
     if let Err(e) = result {
-        eprintln!("misterdownloadmanager-nmhost: {e}");
+        eprintln!("filesdownloadmanager-nmhost: {e}");
         std::process::exit(1);
     }
 }
@@ -2131,7 +2131,7 @@ mod tests {
     #[test]
     fn safari_helper_finds_its_app() {
         let exe = std::path::Path::new(
-            "/Applications/Files Download Manager.app/Contents/PlugIns/Files Download Manager.appex/Contents/MacOS/misterdownloadmanager-nmhost",
+            "/Applications/Files Download Manager.app/Contents/PlugIns/Files Download Manager.appex/Contents/MacOS/filesdownloadmanager-nmhost",
         );
         assert_eq!(
             bundle_of(exe),

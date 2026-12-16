@@ -9294,7 +9294,7 @@ fn ensure_folder_with<T>(
 }
 
 /// A missing download folder made at once, without the Create folder question, when it is MDM's
-/// own: on Android, a folder in MDM's own `Download/MisterDownloadManager` (its category folders,
+/// own: on Android, a folder in MDM's own `Download/FilesDownloadManager` (its category folders,
 /// made the first time one is used). Any other (a path typed in the desktop's layout on a tablet,
 /// a picked folder gone since) is asked about. None: not tried; Some(Err): tried, and why it
 /// failed (the question shows it).

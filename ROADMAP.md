@@ -97,7 +97,7 @@ Everything below ships together, in version 0.5.0.
   reliably, even while a browser still runs the old one, and put back at each start if it went
   missing; Test browser integration says when it is missing, or why setting it up failed
   ([#253](https://github.com/anefzaoui/misterdownloadmanager/issues/253))
-- ✅ The extension's popup shows **Open Mister Download Manager** whole: it was cut to "Open Mister
+- ✅ The extension's popup shows **Open Files Download Manager** whole: it was cut to "Open Mister
   Do…" on Linux and in longer languages; Options moves below it when both don't fit on one line
   (part of [#164](https://github.com/anefzaoui/misterdownloadmanager/issues/164))
 - ✅ The crash report window's status line (such as "The symbols couldn't be fetched: …") stays
@@ -219,7 +219,7 @@ Everything below ships together, in version 0.5.0.
   the button over the video, the right-click menu and the media list, read only when asked
   ([#171](https://github.com/anefzaoui/misterdownloadmanager/issues/171))
 - ✅ The extension in the [Chrome Web Store](https://chromewebstore.google.com/detail/mister-download-manager/ejoleppdfgjdndddcjoehopknmlglojp): **Add to Chrome** beside **Add to Firefox**
-  on the website, in the help, the FAQ and the README; MDM's **Add Mister Download Manager to
+  on the website, in the help, the FAQ and the README; MDM's **Add Files Download Manager to
   your browser** window opens the store in Chrome, Edge, Brave, Opera and Vivaldi, with the
   manual install as the fallback
 - ✅ Themes, the groundwork: every colour and size the controls are drawn with comes from one
@@ -292,7 +292,7 @@ Everything below ships together, in version 0.5.0.
   [#164](https://github.com/anefzaoui/misterdownloadmanager/issues/164))
 - ✅ Firefox's add-on offered from [addons.mozilla.org](https://addons.mozilla.org/firefox/addon/mister-download-manager/)
   first: **Add to Firefox** on the website, in the help, the FAQ and the README, and in MDM's
-  **Add Mister Download Manager to your browser** window (for Zen and LibreWolf too)
+  **Add Files Download Manager to your browser** window (for Zen and LibreWolf too)
 - ✅ Support MDM: a way to support its creator on [GitHub Sponsors](https://github.com/sponsors/anefzaoui),
   asked for only (**Help → Support MDM**, a line in About, the website, the README, the
   extension's popup and GitHub's Sponsor button); MDM stays free, nothing changes or unlocks
@@ -1234,11 +1234,11 @@ Released on 2026-12-14: everything below is in version 0.6.0.
   wrong one ([#2433](https://github.com/anefzaoui/misterdownloadmanager/issues/2433))
 - ✅ Headless / Docker server: configure custom download categories via `MDM_CATEGORIES` or
   `--categories` (comma-separated names, optional file extensions and folders)
-- ✅ Magnet links clicked in the browser reach MDM's **Add torrent** window while Torrent settings take torrents, even without OS protocol association; right-click **Download with Mister Download Manager** sends a magnet link regardless of that setting ([#2025](https://github.com/anefzaoui/misterdownloadmanager/issues/2025))
+- ✅ Magnet links clicked in the browser reach MDM's **Add torrent** window while Torrent settings take torrents, even without OS protocol association; right-click **Download with Files Download Manager** sends a magnet link regardless of that setting ([#2025](https://github.com/anefzaoui/misterdownloadmanager/issues/2025))
 - ✅ **Tasks → Torrent settings... → Own trackers...** opens a window for your own trackers (one address a line, `http`,
   `https`, or `udp`), added after a new public torrent's own trackers (never to private torrents,
   and local-network trackers are refused). Existing torrents keep their trackers, it works beside
-  the public tracker list without duplicates, and `misterdownloadmanager-cli torrent-get` follows it
+  the public tracker list without duplicates, and `filesdownloadmanager-cli torrent-get` follows it
   ([#1959](https://github.com/anefzaoui/misterdownloadmanager/issues/1959), from
   [#1507](https://github.com/anefzaoui/misterdownloadmanager/discussions/1507))
 - ✅ Torrents: ticking another file on a finished torrent no longer re-checks every piece already on
@@ -1383,7 +1383,7 @@ Released on 2026-12-14: everything below is in version 0.6.0.
   ([#1958](https://github.com/anefzaoui/misterdownloadmanager/issues/1958); thanks to
   [@abdul-karim-mia](https://github.com/abdul-karim-mia)): off by default; when enabled, `http`
   and `https` `.torrent` links from the browser or **Add URL** save as regular `.torrent`
-  downloads (including when **Open magnet links and .torrent files with Mister Download Manager**
+  downloads (including when **Open magnet links and .torrent files with Files Download Manager**
   is off for another torrent program); magnet links and local `.torrent` files are unchanged
 - ✅ Each browser's logo before its name in the browser extension's window, the first start's
   browser step and Options → General's browser list, sharp at every display scale; a globe for a
@@ -2252,7 +2252,7 @@ Released on 2026-12-14: everything below is in version 0.6.0.
   ([#1110](https://github.com/anefzaoui/misterdownloadmanager/issues/1110))
 - ✅ A malformed stream playlist no longer stops the video downloader: that download fails and
   says why ([#1141](https://github.com/anefzaoui/misterdownloadmanager/issues/1141))
-- ✅ A queue (or a download) set to **Exit Mister Download Manager when done** quits MDM, as File →
+- ✅ A queue (or a download) set to **Exit Files Download Manager when done** quits MDM, as File →
   Exit does, with **Keep running when closing the window** on; it only hid MDM in the notification
   area
 - ✅ Windows and macOS: names in any script a font on the computer has show their letters, whatever
@@ -2355,7 +2355,7 @@ Released on 2026-12-14: everything below is in version 0.6.0.
   settings' switch says when another app chosen there still opens them, and opens that page
   ([#1091](https://github.com/anefzaoui/misterdownloadmanager/issues/1091))
 - ✅ A .torrent downloaded in the browser stays with the browser (and your own torrent program)
-  while Torrent settings' **Open magnet links and .torrent files with Mister Download Manager**
+  while Torrent settings' **Open magnet links and .torrent files with Files Download Manager**
   is off ([#1058](https://github.com/anefzaoui/misterdownloadmanager/issues/1058))
 - ✅ A video in a player embedded from another site (Vimeo's on a film site) is named after the
   page's title, without the site's name, instead of the player's own title
@@ -2638,7 +2638,7 @@ Released on 2026-12-14: everything below is in version 0.6.0.
   30 minutes, 1 hour, 8 hours or until MDM restarts, and Options → Downloads says until when, with
   Resume now ([#741](https://github.com/anefzaoui/misterdownloadmanager/issues/741))
 - ✅ WinGet in the install steps: the README, the help and the website's download page give
-  `winget install AhmedNefzaoui.MisterDownloadManager` and `winget upgrade`
+  `winget install AhmedNefzaoui.FilesDownloadManager` and `winget upgrade`
   ([#798](https://github.com/anefzaoui/misterdownloadmanager/issues/798))
 - ✅ The Download video button, redesigned ([#703](https://github.com/anefzaoui/misterdownloadmanager/issues/703)): MDM looks the video up as the
   button appears and the button names the best quality, which one click downloads; a plain file
@@ -2757,12 +2757,12 @@ Released on 2026-12-14: everything below is in version 0.6.0.
   video and audio in their own tabs. Picking a quality follows **Show start download dialog**:
   when enabled, Download video opens with that quality selected for confirmation; when disabled,
   the choice starts or enters the main queue according to Options. A hidden main window stays
-  hidden. "Open in Mister Download Manager…" keeps the Download video window
+  hidden. "Open in Files Download Manager…" keeps the Download video window
   ([#1114](https://github.com/anefzaoui/misterdownloadmanager/pull/1114)).
   A stream the page plays (HLS) is listed at once, the same video asked again within 10
   minutes opens at once, and the pick starts without looking the video up a second time
   video and audio in their own tabs: the one picked downloads at once with only its progress window,
-  MDM's main window staying where it is; "Open in Mister Download Manager…" keeps the Download video
+  MDM's main window staying where it is; "Open in Files Download Manager…" keeps the Download video
   window. A stream the page plays (HLS, including safe same-scheme variants on another CDN, and
   static single-period DASH `.mpd` manifests) is listed at once; opening Download video reuses a
   recent lookup only for a matching browser request context, and direct `.m3u8` or `.mpd` links
@@ -2770,12 +2770,12 @@ Released on 2026-12-14: everything below is in version 0.6.0.
   video and audio in their own tabs. Picking a quality follows **Show start download dialog**:
   when enabled, Download video opens with that quality selected for confirmation; when disabled,
   the choice starts or enters the main queue according to Options. A hidden main window stays
-  hidden. "Open in Mister Download Manager…" keeps the Download video window
+  hidden. "Open in Files Download Manager…" keeps the Download video window
   ([#1114](https://github.com/anefzaoui/misterdownloadmanager/pull/1114)).
   A stream the page plays (HLS) is listed at once, the same video asked again within 10
   minutes opens at once, and the pick starts without looking the video up a second time
   video and audio in their own tabs: the one picked downloads at once with only its progress window,
-  MDM's main window staying where it is; "Open in Mister Download Manager…" keeps the Download video
+  MDM's main window staying where it is; "Open in Files Download Manager…" keeps the Download video
   window. A stream the page plays (HLS, including safe same-scheme variants on another CDN, and
   static single-period DASH `.mpd` manifests) is listed at once; opening Download video reuses a
   recent lookup only for a matching browser request context, and direct `.m3u8` or `.mpd` links
@@ -3139,7 +3139,7 @@ Released on 2026-12-14: everything below is in version 0.6.0.
   there to read
   ([#1407](https://github.com/anefzaoui/misterdownloadmanager/issues/1407); thanks to
   [@Seyamalam](https://github.com/Seyamalam))
-- ✅ Screen readers read the **Add Mister Download Manager to your browser** window: each
+- ✅ Screen readers read the **Add Files Download Manager to your browser** window: each
   browser's name, its **Connected** mark and where the window stands were painted text a
   reader never saw, and every browser's button said the same **Add the extension**; each
   button now says its browser ("Add the extension to Firefox"), and the steps for Safari
@@ -3155,7 +3155,7 @@ Released on 2026-12-14: everything below is in version 0.6.0.
   pieces') no longer fail now and then on a busy computer: the test server times such a link from
   its first request, not from the look-up that gave it, so a slow start can't kill it before the
   download has asked for it
-- ✅ Linux and macOS: **Launch Mister Download Manager on startup** is ticked only when the startup
+- ✅ Linux and macOS: **Launch Files Download Manager on startup** is ticked only when the startup
   entry is on and starts this copy; an entry naming a program that's gone (moved, or replaced by an
   upgrade while MDM ran) is written again as MDM starts
   ([#1484](https://github.com/anefzaoui/misterdownloadmanager/issues/1484))

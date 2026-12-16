@@ -30,6 +30,12 @@ jobs:
           GH_TOKEN: ${{ github.token }}
         run: ./tools/installer/build.ps1 -Arch x64
 
+      - name: Browser extension (Chrome, Edge, Brave)
+        shell: pwsh
+        run: |
+          ./tools/extension/pack.ps1
+          Copy-Item target/extension/mdm-chromium.zip target/dist/Files-Download-Manager-extension-Chrome-Edge.zip
+
       - uses: actions/upload-artifact@v4
         with:
           name: Files-Download-Manager-Windows-x64

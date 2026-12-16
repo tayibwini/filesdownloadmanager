@@ -60,27 +60,27 @@ def mcp_card(site: str, repo: str, version: str, root: Path) -> dict:
     assistant starts on the user's computer (stdio), next to the app, that talks only to the MDM
     there. No server runs on the website, so the card names no remote endpoint."""
     return {
-        "name": "misterdownloadmanager",
-        "title": "Mister Download Manager",
-        "description": ("Lists, adds, pauses, resumes and removes downloads in the Mister Download Manager app "
+        "name": "filesdownloadmanager",
+        "title": "Files Download Manager",
+        "description": ("Lists, adds, pauses, resumes and removes downloads in the Files Download Manager app "
                         "running on the user's own computer, and starts or stops its queues. A local server: "
-                        "the assistant starts misterdownloadmanager-mcp (installed with the app) over stdio; it "
+                        "the assistant starts filesdownloadmanager-mcp (installed with the app) over stdio; it "
                         "talks only to the MDM on that computer, through its automation API, which the user "
                         "turns on first. There is no MCP server on this website."),
         "version": version,
-        "serverInfo": {"name": "misterdownloadmanager", "title": "Mister Download Manager", "version": version},
+        "serverInfo": {"name": "filesdownloadmanager", "title": "Files Download Manager", "version": version},
         "websiteUrl": site + "/",
         "documentationUrl": site + "/help/ai-assistants.html",
         "repository": {"url": repo, "source": "github", "subfolder": "crates/mcp"},
         "license": "GPL-3.0-or-later",
         "icons": [{"src": site + "/assets/logo-640.png", "sizes": ["640x640"], "mimeType": "image/png"}],
-        "transport": {"type": "stdio", "command": "misterdownloadmanager-mcp", "args": []},
+        "transport": {"type": "stdio", "command": "filesdownloadmanager-mcp", "args": []},
         "remotes": [],
         "local": {
-            "command": "misterdownloadmanager-mcp",
+            "command": "filesdownloadmanager-mcp",
             "installedWith": site + "/download.html",
-            "requires": "Mister Download Manager running on the same computer, with its automation API on "
-                        "(misterdownloadmanager-cli api on)",
+            "requires": "Files Download Manager running on the same computer, with its automation API on "
+                        "(filesdownloadmanager-cli api on)",
         },
         "capabilities": {"tools": {"listChanged": False}},
         "tools": mcp_tools(root),

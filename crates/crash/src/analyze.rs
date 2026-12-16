@@ -22,7 +22,7 @@ pub struct Frame {
     pub function: Option<String>,
     pub file: Option<String>,
     pub line: Option<u32>,
-    /// The module's file name ("misterdownloadmanager.exe", "ntdll.dll").
+    /// The module's file name ("filesdownloadmanager.exe", "ntdll.dll").
     pub module: Option<String>,
     /// The address within the module (what maps it back to the symbols later).
     pub offset: u64,
@@ -291,11 +291,11 @@ mod tests {
     fn a_module_without_its_name_finds_its_symbols_by_id() {
         let store = tempfile::tempdir().unwrap();
         let id = "DE257B5D861C3C3788B9A77E9E4B137A0";
-        let dir = store.path().join("misterdownloadmanager").join(id);
+        let dir = store.path().join("filesdownloadmanager").join(id);
         std::fs::create_dir_all(&dir).unwrap();
         std::fs::write(
-            dir.join("misterdownloadmanager.sym"),
-            format!("MODULE Mac arm64 {id} misterdownloadmanager\nFUNC 24220 6c 0 torrent_tick\n"),
+            dir.join("filesdownloadmanager.sym"),
+            format!("MODULE Mac arm64 {id} filesdownloadmanager\nFUNC 24220 6c 0 torrent_tick\n"),
         )
         .unwrap();
         let module = breakpad_symbols::SimpleModule::new("<Unknown>", id.parse().unwrap());

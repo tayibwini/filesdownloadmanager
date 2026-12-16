@@ -2,11 +2,11 @@
 
 [← Back to docs index](README.md)
 
-Usually the browser add-on isn't installed or turned on, the file's type isn't on MDM's list, or the site is on the list MDM leaves to the browser. Click MDM's button on the browser's toolbar: a red **!** there means the browser can't reach MDM, and the popup says why. Any link can still go to MDM: right-click it and choose **Download with Mister Download Manager**.
+Usually the browser add-on isn't installed or turned on, the file's type isn't on MDM's list, or the site is on the list MDM leaves to the browser. Click MDM's button on the browser's toolbar: a red **!** there means the browser can't reach MDM, and the popup says why. Any link can still go to MDM: right-click it and choose **Download with Files Download Manager**.
 
 ## Check these, in order
 
-1. **Is the add-on installed and turned on?** Look for **Mister Download Manager** on the browser's extensions page. If it isn't there, see [Catch downloads from your browser](guide-catch-browser-downloads.md).
+1. **Is the add-on installed and turned on?** Look for **Files Download Manager** on the browser's extensions page. If it isn't there, see [Catch downloads from your browser](guide-catch-browser-downloads.md).
 2. **Does its button show a red !?** Then the browser can't reach MDM. Click the button: the popup says why, and **How to fix it** opens the answer for that reason ([The browser and MDM aren't connected](browser-help.md)).
 3. **Is taking downloads paused?** **II** on the add-on's button means it is paused, everywhere or on that site. In the popup, turn **Pause on** off, or **Settings → Take downloads from this browser** on.
 4. **Is browser integration on in MDM?** In **Options → General**, **Use advanced browser integration** must be ticked, and your browser ticked under **Capture downloads from the following browsers**.

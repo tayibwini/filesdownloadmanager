@@ -244,10 +244,10 @@ def check_loopback(tree: Tree) -> Iterator[Finding]:
 # ---- #9 a started MDM has its own data folder ------------------------------------------------
 
 LAUNCH = re.compile(
-    r"CARGO_BIN_EXE_misterdownloadmanager(?:-cli)?\b(?!-)"
+    r"CARGO_BIN_EXE_filesdownloadmanager(?:-cli)?\b(?!-)"
     r"|cargo\s+run\b[^\n]*?-p\s+mdm-(?:app|cli)\b"
-    r"|[\\/](?:debug|release)[\\/]misterdownloadmanager(?:-cli)?(?:\.exe)?\b(?!-)"
-    r"|MacOS[\\/]misterdownloadmanager(?:-cli)?\b(?!-)")
+    r"|[\\/](?:debug|release)[\\/]filesdownloadmanager(?:-cli)?(?:\.exe)?\b(?!-)"
+    r"|MacOS[\\/]filesdownloadmanager(?:-cli)?\b(?!-)")
 DATA_DIR = re.compile(r"MDM_DATA_DIR|--data\b")
 LAUNCH_EXT = (".rs", ".py", ".mjs", ".js", ".cjs", ".ps1", ".psm1", ".sh")
 
@@ -689,7 +689,7 @@ PRIVATE_PATHS = [
     ("a developer key folder's absolute path",
      re.compile(r"(?i)(?:(?<![\w$%])[a-z]:|/home/[^/\s]+|/Users/[^/\s]+)[\\/][^\s\"'`]*?\.mdm-dev\b")),
     ("a file in the repository's git-ignored key folder",
-     re.compile(r"(?:^|[\s\"'`(=,])(?:\.[\\/])?k[\\/](?=[\w.-])|misterdownloadmanager[\\/]k[\\/]")),
+     re.compile(r"(?:^|[\s\"'`(=,])(?:\.[\\/])?k[\\/](?=[\w.-])|filesdownloadmanager[\\/]k[\\/]")),
 ]
 
 

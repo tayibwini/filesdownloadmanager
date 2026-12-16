@@ -1,4 +1,4 @@
-package com.misterdownloadmanager.android
+package com.filesdownloadmanager.android
 
 import android.app.Notification
 import android.app.NotificationChannel
@@ -275,10 +275,10 @@ class StopReceiver : BroadcastReceiver() {
     private external fun nativeCancel(id: Long)
 
     companion object {
-        private const val ACTION_STOP_ALL = "com.misterdownloadmanager.android.STOP_ALL"
-        private const val ACTION_STOP = "com.misterdownloadmanager.android.STOP"
-        private const val ACTION_RESUME = "com.misterdownloadmanager.android.RESUME"
-        private const val ACTION_CANCEL = "com.misterdownloadmanager.android.CANCEL"
+        private const val ACTION_STOP_ALL = "com.filesdownloadmanager.android.STOP_ALL"
+        private const val ACTION_STOP = "com.filesdownloadmanager.android.STOP"
+        private const val ACTION_RESUME = "com.filesdownloadmanager.android.RESUME"
+        private const val ACTION_CANCEL = "com.filesdownloadmanager.android.CANCEL"
         private const val EXTRA_ID = "id"
 
         fun stopAll(context: Context): PendingIntent = PendingIntent.getBroadcast(
@@ -333,14 +333,14 @@ object Notices {
 
     private fun endId(download: Long) = END_BASE + (download % 1_000_000).toInt()
 
-    const val GROUP = "com.misterdownloadmanager.android.DOWNLOADS"
+    const val GROUP = "com.filesdownloadmanager.android.DOWNLOADS"
 
     /**
      * Several downloads completed at once (a batch, a queue): their notifications are a group
      * under one that names how many, and only that one is heard (#2481). Android mutes an app
      * that sounds several times in a row, so they used to come silent.
      */
-    private const val GROUP_DONE = "com.misterdownloadmanager.android.DONE"
+    private const val GROUP_DONE = "com.filesdownloadmanager.android.DONE"
     private const val DONE_SUMMARY_ID = END_BASE - 1
 
     /** The running downloads shown now, to take away those that stop. */

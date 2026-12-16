@@ -82,7 +82,7 @@ wait_for() { # seconds, then a command that must succeed
 transfer_job() {
   local jobs
   jobs=$(adb shell dumpsys jobscheduler "$PKG")
-  grep -qE "^ *JOB #[^ ]+: [0-9a-f]+ ${PKG//./\\.}/com\\.misterdownloadmanager\\.android\\.TransferJob" <<< "$jobs"
+  grep -qE "^ *JOB #[^ ]+: [0-9a-f]+ ${PKG//./\\.}/com\\.filesdownloadmanager\\.android\\.TransferJob" <<< "$jobs"
 }
 no_transfer_job() { ! transfer_job; }
 

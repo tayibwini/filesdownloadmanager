@@ -1,12 +1,12 @@
 {
   "name": {
-    "message": "Mister Download Manager"
+    "message": "Files Download Manager"
   },
   "description": {
-    "message": "Chuyển các bản tải xuống từ trình duyệt sang Mister Download Manager."
+    "message": "Chuyển các bản tải xuống từ trình duyệt sang Files Download Manager."
   },
   "menu": {
-    "message": "Tải xuống bằng Mister Download Manager"
+    "message": "Tải xuống bằng Files Download Manager"
   },
   "video_download": {
     "message": "Tải xuống video"
@@ -30,19 +30,19 @@
     "message": "Cài đặt nút..."
   },
   "video_sent": {
-    "message": "Đã gửi đến Mister Download Manager"
+    "message": "Đã gửi đến Files Download Manager"
   },
   "menu_selected": {
-    "message": "Tải xuống các liên kết đã chọn bằng Mister Download Manager"
+    "message": "Tải xuống các liên kết đã chọn bằng Files Download Manager"
   },
   "menu_all": {
-    "message": "Tải xuống tất cả liên kết bằng Mister Download Manager"
+    "message": "Tải xuống tất cả liên kết bằng Files Download Manager"
   },
   "status_connected": {
-    "message": "Đã kết nối với Mister Download Manager"
+    "message": "Đã kết nối với Files Download Manager"
   },
   "status_connected_version": {
-    "message": "Đã kết nối với Mister Download Manager $version$",
+    "message": "Đã kết nối với Files Download Manager $version$",
     "placeholders": {
       "version": {
         "content": "$1",
@@ -57,22 +57,22 @@
     "message": "Đã tạm dừng trên trang này: các bản tải xuống của trang vẫn ở trong trình duyệt"
   },
   "status_not_installed": {
-    "message": "Mister Download Manager chưa được cài đặt hoặc tích hợp trình duyệt chưa được thiết lập"
+    "message": "Files Download Manager chưa được cài đặt hoặc tích hợp trình duyệt chưa được thiết lập"
   },
   "status_forbidden": {
-    "message": "Mister Download Manager không chấp nhận bản sao tiện ích mở rộng này"
+    "message": "Files Download Manager không chấp nhận bản sao tiện ích mở rộng này"
   },
   "status_not_running": {
-    "message": "Mister Download Manager chưa khởi động kịp"
+    "message": "Files Download Manager chưa khởi động kịp"
   },
   "status_host_failed": {
-    "message": "Kết nối với Mister Download Manager không thành công"
+    "message": "Kết nối với Files Download Manager không thành công"
   },
   "status_too_large": {
     "message": "Thông tin của lượt tải xuống này quá lớn để chuyển giao"
   },
   "status_update_app": {
-    "message": "Cập nhật Mister Download Manager để sử dụng mọi tính năng mà tiện ích mở rộng này cung cấp"
+    "message": "Cập nhật Files Download Manager để sử dụng mọi tính năng mà tiện ích mở rộng này cung cấp"
   },
   "popup_take": {
     "message": "Nhận tải xuống từ trình duyệt này"
@@ -81,10 +81,10 @@
     "message": "Gửi các bản tải xuống qua proxy hoặc tiện ích VPN của trình duyệt này"
   },
   "popup_proxy_title": {
-    "message": "Mister Download Manager sau đó tải xuống thông qua cùng một proxy với trình duyệt này. Trình duyệt sẽ hỏi bạn một lần để cho phép; tắt tùy chọn này sẽ thu hồi quyền đó."
+    "message": "Files Download Manager sau đó tải xuống thông qua cùng một proxy với trình duyệt này. Trình duyệt sẽ hỏi bạn một lần để cho phép; tắt tùy chọn này sẽ thu hồi quyền đó."
   },
   "popup_proxy_title_chromium": {
-    "message": "Mister Download Manager sau đó tải xuống qua cùng một proxy với trình duyệt này. Khi tắt tùy chọn này, tiện ích sẽ không đọc proxy của trình duyệt."
+    "message": "Files Download Manager sau đó tải xuống qua cùng một proxy với trình duyệt này. Khi tắt tùy chọn này, tiện ích sẽ không đọc proxy của trình duyệt."
   },
   "popup_exclude_site": {
     "message": "Không nhận tải xuống từ $site$ nữa",
@@ -117,7 +117,7 @@
     "message": "Các bản tải xuống của trang này sẽ do trình duyệt xử lý cho đến khi bạn tắt tùy chọn này hoặc đóng trình duyệt"
   },
   "popup_open": {
-    "message": "Mở Mister Download Manager"
+    "message": "Mở Files Download Manager"
   },
   "popup_options": {
     "message": "Tùy chọn..."
@@ -141,7 +141,7 @@
     "message": "Thêm từ Chrome Web Store"
   },
   "popup_access": {
-    "message": "Trình duyệt này chưa cho phép Mister Download Manager đọc các trang web, nên các bản tải xuống của chúng vẫn ở lại trình duyệt."
+    "message": "Trình duyệt này chưa cho phép Files Download Manager đọc các trang web, nên các bản tải xuống của chúng vẫn ở lại trình duyệt."
   },
   "popup_access_allow": {
     "message": "Cho phép trên mọi trang"
@@ -180,7 +180,7 @@
     "message": "Tích hợp trình duyệt nâng cao đang tắt trong Tùy chọn → Chung."
   },
   "declined_torrents": {
-    "message": "Đây là torrent, và tùy chọn Mở liên kết magnet và tệp .torrent bằng Mister Download Manager đang tắt trong cài đặt Torrent."
+    "message": "Đây là torrent, và tùy chọn Mở liên kết magnet và tệp .torrent bằng Files Download Manager đang tắt trong cài đặt Torrent."
   },
   "declined_site_access": {
     "message": "Tiện ích không được phép đọc trang web này (quyền truy cập trang web của trình duyệt)."
@@ -225,16 +225,16 @@
     "message": "Không có video nào để tải xuống ở đây"
   },
   "video_playlist": {
-    "message": "Danh sách video: hãy chọn chúng trong Mister Download Manager"
+    "message": "Danh sách video: hãy chọn chúng trong Files Download Manager"
   },
   "video_no_ytdlp": {
-    "message": "Mister Download Manager cần yt-dlp cho video này"
+    "message": "Files Download Manager cần yt-dlp cho video này"
   },
   "video_too_long": {
     "message": "Việc tìm kiếm mất quá nhiều thời gian"
   },
   "video_busy": {
-    "message": "Mister Download Manager đang bận với các video khác"
+    "message": "Files Download Manager đang bận với các video khác"
   },
   "video_queued": {
     "message": "Đã thêm vào hàng đợi"
@@ -258,7 +258,7 @@
     "message": "Máy tính này"
   },
   "popup_send_remote": {
-    "message": "Một Mister Download Manager khác (máy chủ)"
+    "message": "Một Files Download Manager khác (máy chủ)"
   },
   "popup_remote_code": {
     "message": "Mã ghép nối"
@@ -270,7 +270,7 @@
     "message": "Ghép nối"
   },
   "popup_remote_help": {
-    "message": "Mở địa chỉ của nó một lần và chấp nhận chứng chỉ của nó, sau đó nhập mã từ Tùy chọn, Từ xa, Ghép nối thiết bị (hoặc misterdownloadmanager-cli pair)."
+    "message": "Mở địa chỉ của nó một lần và chấp nhận chứng chỉ của nó, sau đó nhập mã từ Tùy chọn, Từ xa, Ghép nối thiết bị (hoặc filesdownloadmanager-cli pair)."
   },
   "status_remote": {
     "message": "Tải xuống chuyển đến $address$",
@@ -415,7 +415,7 @@
     "message": "Tải xuống một phần từ đây..."
   },
   "video_failed": {
-    "message": "Mister Download Manager chưa được cài đặt hoặc chưa khởi động"
+    "message": "Files Download Manager chưa được cài đặt hoặc chưa khởi động"
   },
   "video_download_best": {
     "message": "Tải xuống chất lượng tốt nhất"
@@ -442,7 +442,7 @@
     "message": "Quên"
   },
   "popup_gear": {
-    "message": "Tùy chọn trong Mister Download Manager"
+    "message": "Tùy chọn trong Files Download Manager"
   },
   "popup_tabs": {
     "message": "Các phần trong cửa sổ bật lên"
@@ -475,7 +475,7 @@
     "message": "Đã tạm dừng"
   },
   "popup_conn_update": {
-    "message": "Cập nhật Mister Download Manager"
+    "message": "Cập nhật Files Download Manager"
   },
   "popup_conn_remote": {
     "message": "Đang gửi đến $server$",
@@ -526,7 +526,7 @@
     }
   },
   "popup_dl_remote": {
-    "message": "Đây là các bản tải xuống của Mister Download Manager tại $server$. Hãy mở các tệp của chúng ở đó.",
+    "message": "Đây là các bản tải xuống của Files Download Manager tại $server$. Hãy mở các tệp của chúng ở đó.",
     "placeholders": {
       "server": {
         "content": "$1",
@@ -535,7 +535,7 @@
     }
   },
   "popup_dl_more": {
-    "message": "$shown$ bản mới nhất trong số $total$. Mister Download Manager liệt kê tất cả.",
+    "message": "$shown$ bản mới nhất trong số $total$. Files Download Manager liệt kê tất cả.",
     "placeholders": {
       "shown": {
         "content": "$1",
@@ -606,7 +606,7 @@
     "message": "Chưa có mục tải xuống nào"
   },
   "popup_dl_none_text": {
-    "message": "Những gì bạn tải xuống bằng Mister Download Manager sẽ hiển thị ở đây."
+    "message": "Những gì bạn tải xuống bằng Files Download Manager sẽ hiển thị ở đây."
   },
   "popup_dl_no_match": {
     "message": "Không có kết quả phù hợp"
@@ -624,28 +624,28 @@
     "message": "Hiển thị tất cả các bản tải xuống"
   },
   "popup_list_off": {
-    "message": "Mister Download Manager không chạy"
+    "message": "Files Download Manager không chạy"
   },
   "popup_list_off_text": {
     "message": "Hãy khởi động để xem các bản tải xuống của bạn tại đây."
   },
   "popup_list_start": {
-    "message": "Khởi động Mister Download Manager"
+    "message": "Khởi động Files Download Manager"
   },
   "popup_list_old": {
-    "message": "Cập nhật Mister Download Manager"
+    "message": "Cập nhật Files Download Manager"
   },
   "popup_list_old_text": {
     "message": "Phiên bản này chưa thể liệt kê các bản tải xuống của nó ở đây."
   },
   "popup_list_busy": {
-    "message": "Mister Download Manager đang bận. Đang thử lại..."
+    "message": "Files Download Manager đang bận. Đang thử lại..."
   },
   "popup_list_unreached": {
-    "message": "Không thể kết nối với Mister Download Manager"
+    "message": "Không thể kết nối với Files Download Manager"
   },
   "popup_list_remote_unreachable": {
-    "message": "Không thể kết nối với Mister Download Manager tại $server$",
+    "message": "Không thể kết nối với Files Download Manager tại $server$",
     "placeholders": {
       "server": {
         "content": "$1",
@@ -828,10 +828,10 @@
     "message": "Hệ thống này không thể làm điều đó."
   },
   "popup_act_off": {
-    "message": "Mister Download Manager không chạy."
+    "message": "Files Download Manager không chạy."
   },
   "popup_act_busy": {
-    "message": "Mister Download Manager không phản hồi kịp thời. Thử lại."
+    "message": "Files Download Manager không phản hồi kịp thời. Thử lại."
   },
   "popup_act_failed": {
     "message": "Thao tác đó không thành công. Hãy thử lại."

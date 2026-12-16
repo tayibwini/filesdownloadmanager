@@ -1,4 +1,4 @@
--- Mister Download Manager's star ratings (src/ratings.js).
+-- Files Download Manager's star ratings (src/ratings.js).
 
 -- One row per visitor: `voter` is HMAC-SHA256(IP_SALT, the visitor's IP address), never the
 -- address; `stars` is 1 to 5. Nothing else is kept about a rating.

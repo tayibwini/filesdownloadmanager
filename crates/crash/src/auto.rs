@@ -224,7 +224,7 @@ fn frames(stack: &[crate::analyze::Frame]) -> Vec<SentFrame> {
             .filter(|_| {
                 module
                     .to_ascii_lowercase()
-                    .starts_with("misterdownloadmanager")
+                    .starts_with("filesdownloadmanager")
             })
             .map(trimmed_function)
             .filter(|n| is_function(n));

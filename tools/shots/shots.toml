@@ -174,7 +174,7 @@ id = "browser-offer"
 page = "browser-integration.md"
 under = "Set it up"
 take = "extension"
-alt = "Add Mister Download Manager to your browser: each browser found, with a button to its store page"
+alt = "Add Files Download Manager to your browser: each browser found, with a button to its store page"
 caption = "MDM's own window opens each browser's store page for you."
 
 [[shot]]
@@ -421,7 +421,7 @@ id = "about-updates"
 page = "troubleshooting.md"
 under = "Updates"
 take = "about"
-alt = "About Mister Download Manager: its version, licence and links"
+alt = "About Files Download Manager: its version, licence and links"
 caption = "Help → About: the version you have."
 
 # ---- Options -------------------------------------------------------------------------------------
@@ -547,10 +547,10 @@ id = "general-startup"
 page = "options-general.md"
 under = "Start MDM with Windows"
 take = "options:general"
-crop = { around = ["Launch Mister Download Manager on startup"], pad = 16, full_width = true }
-arrow = [{ to = "Launch Mister Download Manager on startup", from = "end" }]
-alt = "Options, General: the arrow points at Launch Mister Download Manager on startup"
-caption = "Tick Launch Mister Download Manager on startup."
+crop = { around = ["Launch Files Download Manager on startup"], pad = 16, full_width = true }
+arrow = [{ to = "Launch Files Download Manager on startup", from = "end" }]
+alt = "Options, General: the arrow points at Launch Files Download Manager on startup"
+caption = "Tick Launch Files Download Manager on startup."
 
 [[shot]]
 id = "general-integration"
@@ -1005,7 +1005,7 @@ under = "Stop MDM from taking magnet links"
 take = "torrent-settings"
 crop = { around = ["Open magnet links and .torrent files", "Leave magnet links to another program"], pad = 16, full_width = true }
 arrow = [{ to = "Leave magnet links to another program", from = "end" }]
-alt = "Torrent settings: Open magnet links and .torrent files with Mister Download Manager, Save .torrent links as a normal download, and Leave magnet links to another program"
+alt = "Torrent settings: Open magnet links and .torrent files with Files Download Manager, Save .torrent links as a normal download, and Leave magnet links to another program"
 caption = "Tick Leave magnet links to another program, then OK."
 
 [[shot]]
@@ -1286,8 +1286,8 @@ page = "guide-stop-magnet-links.md"
 under = "How do I stop MDM from opening .torrent files too?"
 take = "torrent-settings"
 crop = [0, 0, 470, 265]
-ring = ["Open magnet links and .torrent files with Mister Download Manager"]
-alt = "Torrent settings with Open magnet links and .torrent files with Mister Download Manager ringed"
+ring = ["Open magnet links and .torrent files with Files Download Manager"]
+alt = "Torrent settings with Open magnet links and .torrent files with Files Download Manager ringed"
 caption = "Untick it to leave both magnet links and .torrent files to another program."
 
 [[shot]]
@@ -1513,8 +1513,8 @@ id = "howto-startup"
 page = "guide-start-with-windows.md"
 under = "Steps"
 take = "options:general"
-ring = ["Launch Mister Download Manager on startup"]
-alt = "Options, General, with Launch Mister Download Manager on startup ringed"
+ring = ["Launch Files Download Manager on startup"]
+alt = "Options, General, with Launch Files Download Manager on startup ringed"
 caption = "Ticked, MDM starts with Windows; unticked, only when you open it."
 
 [[shot]]

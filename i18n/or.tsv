@@ -9736,7 +9736,7 @@
 #, machine
 	the FTP server answered {code} {reply}	FTP ସର୍ଭର {code} {reply} ଉତ୍ତର ଦେଇଛି
 #. text in extension.rs
-#. a check of Test browser integration: the browsers are set up, but the small helper program they start (misterdownloadmanager-nmhost) is gone
+#. a check of Test browser integration: the browsers are set up, but the small helper program they start (filesdownloadmanager-nmhost) is gone
 #, machine
 	The helper program the browsers start is missing	ବ୍ରାଉଜର୍‌ଗୁଡ଼ିକ ଆରମ୍ଭ କରୁଥିବା ସହାୟକ ପ୍ରୋଗ୍ରାମ୍ ମିଳୁନାହିଁ
 #. message or event log entry in the main window; text in the Options window
@@ -13243,9 +13243,9 @@ extension	Open	ଖୋଲନ୍ତୁ
 #, machine
 extension	Open it	ଏହାକୁ ଖୋଲନ୍ତୁ
 #. text in the browser extension
-#. help under the pairing boxes; Options, Remote and Pair a device are the app's window, tab and button; keep misterdownloadmanager-cli pair as it is
+#. help under the pairing boxes; Options, Remote and Pair a device are the app's window, tab and button; keep filesdownloadmanager-cli pair as it is
 #, machine
-extension	Open its address once and accept its certificate, then enter a code from its Options, Remote, Pair a device (or misterdownloadmanager-cli pair).	ଏହାର ଠିକଣା ଥରେ ଖୋଲନ୍ତୁ ଏବଂ ଏହାର ସାର୍ଟିଫିକେଟ୍ ଗ୍ରହଣ କରନ୍ତୁ, ତା’ପରେ ଏହାର Options, Remote, Pair a device (କିମ୍ବା misterdownloadmanager-cli pair) ରୁ ଏକ କୋଡ୍ ପ୍ରବେଶ କରନ୍ତୁ।
+extension	Open its address once and accept its certificate, then enter a code from its Options, Remote, Pair a device (or filesdownloadmanager-cli pair).	ଏହାର ଠିକଣା ଥରେ ଖୋଲନ୍ତୁ ଏବଂ ଏହାର ସାର୍ଟିଫିକେଟ୍ ଗ୍ରହଣ କରନ୍ତୁ, ତା’ପରେ ଏହାର Options, Remote, Pair a device (କିମ୍ବା filesdownloadmanager-cli pair) ରୁ ଏକ କୋଡ୍ ପ୍ରବେଶ କରନ୍ତୁ।
 #. text in the browser extension
 #. button at the foot of the Downloads tab in the toolbar button's popup when downloads go to another Files Download Manager (a server): opens that server's own web page
 #, machine

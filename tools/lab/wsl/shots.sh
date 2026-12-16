@@ -50,7 +50,7 @@ while [ $# -gt 0 ]; do
   shift
 done
 bin=$HOME/lab/bin/$label
-app=$bin/misterdownloadmanager
+app=$bin/filesdownloadmanager
 [ -x "$app" ] || { echo "no build $label in ~/lab/bin (build.sh)"; exit 1; }
 out=${out:-$HOME/lab/shots/$label}
 work=$HOME/lab/run/$label

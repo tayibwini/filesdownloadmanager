@@ -39,5 +39,5 @@ dependencyResolutionManagement {
     }
 }
 
-rootProject.name = "MisterDownloadManager"
+rootProject.name = "FilesDownloadManager"
 include(":app")

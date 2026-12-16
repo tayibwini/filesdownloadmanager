@@ -16,20 +16,20 @@ const realNow = Date.now;
 
 // The names releases really carry (0.5.x, and the data release's): every one of them counts.
 const NAMES = [
-  "MisterDownloadManager-0.5.3-setup.exe",
-  "MisterDownloadManager-0.5.3-portable.zip",
-  "MisterDownloadManager-0.5.3-x64.zip",
-  "MisterDownloadManager-0.5.3-macos-arm64-experimental.dmg",
-  "MisterDownloadManager-0.5.3-linux-x86_64.AppImage",
-  "MisterDownloadManager-0.5.3-linux-x86_64.deb",
-  "MisterDownloadManager-0.5.3-linux-x86_64.rpm",
-  "MisterDownloadManager-0.5.3-linux-x86_64.tar.gz",
-  "MisterDownloadManager-0.5.3-symbols-windows-x64.zip",
-  "MisterDownloadManager-0.5.3-symbols-linux-x86_64.zip",
-  "MisterDownloadManager-0.5.3-extension-chromium.zip",
-  "MisterDownloadManager-0.5.3-extension-firefox.xpi",
-  "MisterDownloadManager-0.5.3-chrome-web-store.zip",
-  "MisterDownloadManager-0.5.3-linux-x86_64.AppImage.zsync",
+  "FilesDownloadManager-0.5.3-setup.exe",
+  "FilesDownloadManager-0.5.3-portable.zip",
+  "FilesDownloadManager-0.5.3-x64.zip",
+  "FilesDownloadManager-0.5.3-macos-arm64-experimental.dmg",
+  "FilesDownloadManager-0.5.3-linux-x86_64.AppImage",
+  "FilesDownloadManager-0.5.3-linux-x86_64.deb",
+  "FilesDownloadManager-0.5.3-linux-x86_64.rpm",
+  "FilesDownloadManager-0.5.3-linux-x86_64.tar.gz",
+  "FilesDownloadManager-0.5.3-symbols-windows-x64.zip",
+  "FilesDownloadManager-0.5.3-symbols-linux-x86_64.zip",
+  "FilesDownloadManager-0.5.3-extension-chromium.zip",
+  "FilesDownloadManager-0.5.3-extension-firefox.xpi",
+  "FilesDownloadManager-0.5.3-chrome-web-store.zip",
+  "FilesDownloadManager-0.5.3-linux-x86_64.AppImage.zsync",
   "SHA256SUMS.txt",
   "SHA256SUMS.txt.sig",
   "flags.png",
@@ -37,7 +37,7 @@ const NAMES = [
 ];
 
 const cwsPage = (users) =>
-  `<html><script>AF_initDataCallback({key: 'ds:0', hash: '2', data:[["${CWS_ID}","https://lh3/x","Mister Download Manager",4.94,72,"https://lh3/y","Hands downloads",null,null,null,null,null,null,null,${users},"extra"]], sideChannel: {}});</script>` +
+  `<html><script>AF_initDataCallback({key: 'ds:0', hash: '2', data:[["${CWS_ID}","https://lh3/x","Files Download Manager",4.94,72,"https://lh3/y","Hands downloads",null,null,null,null,null,null,null,${users},"extra"]], sideChannel: {}});</script>` +
   `<div>Tools</a>${Number(users).toLocaleString("en-US")} users</div></html>`;
 
 let answers; // url prefix -> () => Response
@@ -66,12 +66,12 @@ beforeEach(() => {
   };
   const releases = [
     { assets: [
-      { name: "MisterDownloadManager-0.5.3-setup.exe", download_count: 1000 },
-      { name: "MisterDownloadManager-0.5.3-linux-x86_64.deb", download_count: 20 },
-      { name: "MisterDownloadManager-0.5.3-extension-chromium.zip", download_count: 500 },
+      { name: "FilesDownloadManager-0.5.3-setup.exe", download_count: 1000 },
+      { name: "FilesDownloadManager-0.5.3-linux-x86_64.deb", download_count: 20 },
+      { name: "FilesDownloadManager-0.5.3-extension-chromium.zip", download_count: 500 },
       { name: "SHA256SUMS.txt", download_count: 300 },
     ] },
-    { assets: [{ name: "MisterDownloadManager-0.4.0-portable.zip", download_count: 5 }] },
+    { assets: [{ name: "FilesDownloadManager-0.4.0-portable.zip", download_count: 5 }] },
   ];
   answers = {
     "https://api.github.com/repos/anefzaoui/misterdownloadmanager/releases?per_page=100&page=1": () => Response.json(releases),
@@ -82,7 +82,7 @@ beforeEach(() => {
   globalThis.fetch = async (url, init) => {
     const u = String(url);
     asked.push(u);
-    assert.equal(init.headers["User-Agent"], "misterdownloadmanager-stats");
+    assert.equal(init.headers["User-Agent"], "filesdownloadmanager-stats");
     assert.ok(init.signal, "every request has a timeout");
     // The longest key the address starts with (the repository's is the start of its releases').
     const key = Object.keys(answers).filter((k) => u.startsWith(k)).sort((a, b) => b.length - a.length)[0];
@@ -125,10 +125,10 @@ describe("the live figures", () => {
   });
 
   it("reads GitHub's releases page after page", async () => {
-    const full = Array.from({ length: 100 }, () => ({ assets: [{ name: "MisterDownloadManager-0.1.0-setup.exe", download_count: 1 }] }));
+    const full = Array.from({ length: 100 }, () => ({ assets: [{ name: "FilesDownloadManager-0.1.0-setup.exe", download_count: 1 }] }));
     answers["https://api.github.com/repos/anefzaoui/misterdownloadmanager/releases?per_page=100&page=1"] = () => Response.json(full);
     answers["https://api.github.com/repos/anefzaoui/misterdownloadmanager/releases?per_page=100&page=2"] = () =>
-      Response.json([{ assets: [{ name: "MisterDownloadManager-0.0.1-x64.zip", download_count: 7 }] }]);
+      Response.json([{ assets: [{ name: "FilesDownloadManager-0.0.1-x64.zip", download_count: 7 }] }]);
     assert.equal((await (await call()).json()).downloads.value, 107);
     assert.equal(asked.filter((u) => u.includes("/releases?")).length, 2);
   });

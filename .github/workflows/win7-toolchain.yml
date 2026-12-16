@@ -104,7 +104,7 @@ jobs:
       - name: Windows 7 has every function the programs import
         shell: pwsh
         run: |
-          $programs = "misterdownloadmanager", "misterdownloadmanager-nmhost", "misterdownloadmanager-cli", "misterdownloadmanager-mcp" |
+          $programs = "filesdownloadmanager", "filesdownloadmanager-nmhost", "filesdownloadmanager-cli", "filesdownloadmanager-mcp" |
             ForEach-Object { "target/$env:TARGET/release/$_.exe" }
           python tools/win7/imports.py check @programs
           if ($LASTEXITCODE) { throw "a program imports a function Windows 7 doesn't have" }

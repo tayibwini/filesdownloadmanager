@@ -9,7 +9,7 @@ import worker from "../src/worker.js";
 const SITE = "https://misterdownloadmanager.com";
 const PAGES = {
   "/": "<html>home</html>",
-  "/index.md": "# Mister Download Manager\n\nThe home page.\n",
+  "/index.md": "# Files Download Manager\n\nThe home page.\n",
   "/download.html": "<html>download</html>",
   "/download.md": "# Download\n",
   "/help/": "<html>help</html>",

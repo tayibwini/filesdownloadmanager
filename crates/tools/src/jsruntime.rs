@@ -519,7 +519,7 @@ mod tests {
         let r = Runtime {
             kind: Kind::Node,
             exe: PathBuf::from(
-                r"C:\Users\A B\AppData\Roaming\misterdownloadmanager\tools\node\26.13.1\node.exe",
+                r"C:\Users\A B\AppData\Roaming\filesdownloadmanager\tools\node\26.13.1\node.exe",
             ),
             version: Some("26.13.1".into()),
             from: Origin::Own,

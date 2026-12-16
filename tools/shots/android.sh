@@ -25,9 +25,9 @@ for lang in $LANGS; do
 done
 mkdir -p "$OUT"
 
-PKG=com.misterdownloadmanager.android.debug
-ACTIVITY=com.misterdownloadmanager.android.MainActivity
-TEST=com.misterdownloadmanager.android.TEST_DOWNLOAD
+PKG=com.filesdownloadmanager.android.debug
+ACTIVITY=com.filesdownloadmanager.android.MainActivity
+TEST=com.filesdownloadmanager.android.TEST_DOWNLOAD
 LAB=http://10.0.2.2:8090
 # Every adb call bounded, `wait_for`, MDM's transfer job.
 . "$(dirname "$0")/../android/device.sh"
@@ -92,7 +92,7 @@ fresh_in() {
   adb shell am force-stop "$PKG" || true
   adb shell pm clear "$PKG" > /dev/null
   # The last language's files, so these keep their names (and the emulator its room).
-  adb shell rm -rf /sdcard/Download/MisterDownloadManager
+  adb shell rm -rf /sdcard/Download/FilesDownloadManager
   adb shell pm grant "$PKG" android.permission.POST_NOTIFICATIONS || true
   printf '{"next_id":1,"items":[],"settings":{"language":"%s","language_asked":true,"helpers_asked":true,"extension_never_ask":true,"show_progress":false}}' "$lang" > "$OUT/.seed.json"
   adb push "$OUT/.seed.json" /data/local/tmp/mdm-seed.json > /dev/null

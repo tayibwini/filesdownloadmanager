@@ -8397,8 +8397,8 @@ impl App {
             #[cfg(target_os = "macos")]
             t.set_panel(self.settings.tray_panel);
             let mut tip = match self.activity() {
-                Some(a) => format!("{}\n{a}", crate::MAIN_TITLE),
-                None => crate::MAIN_TITLE.to_owned(),
+                Some(a) => format!("{}\n{a}", crate::TRAY_TITLE),
+                None => crate::TRAY_TITLE.to_owned(),
             };
             // The Speed Limiter while on (#1191).
             if let Some(hint) = self.limiter_hint() {
@@ -12290,7 +12290,7 @@ impl App {
         }
         if !cmd.remote && cmd.api.is_none() && !self.settings.automation_api {
             return line(&ErrorAnswer {
-                error: "the automation API is off (misterdownloadmanager-cli api on)".into(),
+                error: "the automation API is off (filesdownloadmanager-cli api on)".into(),
                 code: Some(ipc::api::API_OFF.into()),
             });
         }
@@ -12508,7 +12508,7 @@ impl App {
         }
     }
 
-    /// `{"pair": true}` (`misterdownloadmanager-cli pair`, #157): a new pairing code, the
+    /// `{"pair": true}` (`filesdownloadmanager-cli pair`, #157): a new pairing code, the
     /// page's addresses and a QR code for a terminal; an error while the remote control is off
     /// or not listening.
     pub fn pair_answer(&mut self) -> String {
@@ -15814,7 +15814,7 @@ impl App {
         // i18n: View → Theme: a style theme's name (Mac OS X's look), a name: keep "Aqua" as written
         items.push(Radio("Aqua", Cmd::Theme("aqua"), true, on("aqua")));
         // i18n: View → Theme: a style theme's name (a white canvas, emerald fills, 6-point corners), a name: keep "Emerald" as written
-        items.push(Radio("Emerald", Cmd::Theme("emerald"), true, on("emerald")));
+        items.push(Radio("Windows 11", Cmd::Theme("emerald"), true, on("emerald")));
         let wal = crate::themefile::PYWAL;
         for e in self.theme_list.iter().filter(|e| e.path.is_some()) {
             if !files {

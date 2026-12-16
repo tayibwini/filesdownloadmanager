@@ -10,7 +10,7 @@ use std::path::Path;
 use std::process::Command;
 use std::time::{Duration, Instant};
 
-const APP: &str = env!("CARGO_BIN_EXE_misterdownloadmanager");
+const APP: &str = env!("CARGO_BIN_EXE_filesdownloadmanager");
 
 fn log(data: &Path) -> String {
     std::fs::read_to_string(data.join("logs").join("mdm.log")).unwrap_or_default()

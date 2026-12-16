@@ -32,16 +32,16 @@ if hdiutil attach -nobrowse -readonly -noautoopen -mountpoint "$mnt" "$DMG" >"$O
 else
   check FAIL "the .dmg mounts ($(tail -2 "$OUT/hdiutil.txt"))"; exit 1
 fi
-src="$mnt/Mister Download Manager.app"
+src="$mnt/Files Download Manager.app"
 [ -L "$mnt/Applications" ] && note "beside the app: a link to $(readlink "$mnt/Applications")"
-app="/Applications/Mister Download Manager.app"
+app="/Applications/Files Download Manager.app"
 sudo rm -rf "$app"
 if ditto "$src" "$app"; then check PASS "the app copies to /Applications"; else check FAIL "the app copies to /Applications"; exit 1; fi
 hdiutil detach "$mnt" -quiet || hdiutil detach "$mnt" -force -quiet
 note "quarantine on the copy before: $(xattr -p com.apple.quarantine "$app" 2>/dev/null || echo none)"
 xattr -dr com.apple.quarantine "$app" 2>/dev/null
 
-exe="$app/Contents/MacOS/misterdownloadmanager"
+exe="$app/Contents/MacOS/filesdownloadmanager"
 note "program: $(file -b "$exe" | head -1)"
 note "Info.plist: $(defaults read "$app/Contents/Info" CFBundleShortVersionString 2>/dev/null), minimum macOS $(defaults read "$app/Contents/Info" LSMinimumSystemVersion 2>/dev/null)"
 # The reason macOS shows when MDM first reaches the local network (#2735), and its Bonjour type.
@@ -58,7 +58,7 @@ codesign -dvvv "$app" >"$OUT/codesign-display.txt" 2>&1
 note "signature: $(grep -E '^(Signature|Authority|TeamIdentifier)' "$OUT/codesign-display.txt" | tr '\n' ' ')"
 spctl --assess --type execute -vv "$app" >"$OUT/spctl.txt" 2>&1
 note "Gatekeeper (spctl): $(tr '\n' ' ' <"$OUT/spctl.txt")"
-for p in misterdownloadmanager-cli misterdownloadmanager-nmhost misterdownloadmanager-mcp; do
+for p in filesdownloadmanager-cli filesdownloadmanager-nmhost filesdownloadmanager-mcp; do
   [ -x "$app/Contents/MacOS/$p" ] && note "$p: $(file -b "$app/Contents/MacOS/$p" | head -1)"
 done
 
@@ -140,7 +140,7 @@ else
 fi
 
 # ---- What the system logged about it, and any crash report.
-/usr/bin/log show --last 10m --style compact --predicate 'process == "misterdownloadmanager" AND messageType >= 16' >"$OUT/system-log.txt" 2>&1
+/usr/bin/log show --last 10m --style compact --predicate 'process == "filesdownloadmanager" AND messageType >= 16' >"$OUT/system-log.txt" 2>&1
 ls ~/Library/Logs/DiagnosticReports 2>/dev/null | grep -i misterdownload >"$OUT/crash-reports.txt" && {
   note "crash reports: $(tr '\n' ' ' <"$OUT/crash-reports.txt")"
   cp ~/Library/Logs/DiagnosticReports/*misterdownload* "$OUT/" 2>/dev/null

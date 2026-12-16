@@ -297,7 +297,7 @@ jobs:
           GH_TOKEN: ${{ github.token }} # downloads the build's helpers signed in (fetch_release.py)
         run: |
           $v = python tools/release/version.py get
-          $exes = "misterdownloadmanager", "misterdownloadmanager-nmhost", "misterdownloadmanager-cli", "misterdownloadmanager-mcp" |
+          $exes = "filesdownloadmanager", "filesdownloadmanager-nmhost", "filesdownloadmanager-cli", "filesdownloadmanager-mcp" |
             ForEach-Object { "target/${{ matrix.target }}/release/$_.exe" }
           python tools/installer/symbols.py windows-${{ matrix.arch }} $v target/dist @exes
           if ($LASTEXITCODE) { throw "symbols failed" }
@@ -315,7 +315,7 @@ jobs:
         uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
         with:
           name: windows-${{ matrix.arch }}-symbols
-          path: target/dist/MisterDownloadManager-${{ needs.signing.outputs.version }}-symbols-windows-${{ matrix.arch }}.zip
+          path: target/dist/FilesDownloadManager-${{ needs.signing.outputs.version }}-symbols-windows-${{ matrix.arch }}.zip
           if-no-files-found: error
 
       - if: needs.signing.outputs.policy != ''
@@ -323,10 +323,10 @@ jobs:
         with:
           name: signing-windows-${{ matrix.arch }}-programs
           path: |
-            target/${{ matrix.target }}/release/misterdownloadmanager.exe
-            target/${{ matrix.target }}/release/misterdownloadmanager-nmhost.exe
-            target/${{ matrix.target }}/release/misterdownloadmanager-cli.exe
-            target/${{ matrix.target }}/release/misterdownloadmanager-mcp.exe
+            target/${{ matrix.target }}/release/filesdownloadmanager.exe
+            target/${{ matrix.target }}/release/filesdownloadmanager-nmhost.exe
+            target/${{ matrix.target }}/release/filesdownloadmanager-cli.exe
+            target/${{ matrix.target }}/release/filesdownloadmanager-mcp.exe
           if-no-files-found: error
           retention-days: 1
 
@@ -431,7 +431,7 @@ jobs:
         with:
           api-token: ${{ secrets.SIGNPATH_API_TOKEN }}
           organization-id: f210c38b-b4a8-4639-8fe0-f40c7225c8a7
-          project-slug: misterdownloadmanager
+          project-slug: filesdownloadmanager
           signing-policy-slug: ${{ needs.signing.outputs.policy }}
           artifact-name: signing-windows-programs
           artifact-id: ${{ needs.windows-to-sign.outputs.artifact-id }}
@@ -505,14 +505,14 @@ jobs:
         uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
         with:
           name: signing-windows-installers
-          path: target/dist/MisterDownloadManager-${{ needs.signing.outputs.version }}-setup*.exe
+          path: target/dist/FilesDownloadManager-${{ needs.signing.outputs.version }}-setup*.exe
           if-no-files-found: error
           retention-days: 1
 
       - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
         with:
           name: windows-zips
-          path: target/dist/MisterDownloadManager-${{ needs.signing.outputs.version }}-*.zip
+          path: target/dist/FilesDownloadManager-${{ needs.signing.outputs.version }}-*.zip
           if-no-files-found: error
 
       - name: The signed programs' artifact deleted
@@ -543,7 +543,7 @@ jobs:
         with:
           api-token: ${{ secrets.SIGNPATH_API_TOKEN }}
           organization-id: f210c38b-b4a8-4639-8fe0-f40c7225c8a7
-          project-slug: misterdownloadmanager
+          project-slug: filesdownloadmanager
           signing-policy-slug: ${{ needs.signing.outputs.policy }}
           artifact-name: signing-windows-installers
           artifact-id: ${{ needs.windows-installers.outputs.artifact-id }}
@@ -653,7 +653,7 @@ jobs:
           GH_TOKEN: ${{ github.token }} # downloads the build's helpers signed in (fetch_release.py)
         run: |
           $v = python tools/release/version.py get
-          $exes = "misterdownloadmanager", "misterdownloadmanager-nmhost", "misterdownloadmanager-cli", "misterdownloadmanager-mcp" |
+          $exes = "filesdownloadmanager", "filesdownloadmanager-nmhost", "filesdownloadmanager-cli", "filesdownloadmanager-mcp" |
             ForEach-Object { "target/${{ matrix.target }}/release/$_.exe" }
           python tools/installer/symbols.py windows-win7-${{ matrix.arch }} $v target/dist @exes
           if ($LASTEXITCODE) { throw "symbols failed" }
@@ -670,7 +670,7 @@ jobs:
         uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
         with:
           name: windows7-${{ matrix.arch }}-symbols
-          path: target/dist/MisterDownloadManager-${{ needs.signing.outputs.version }}-symbols-windows-win7-${{ matrix.arch }}.zip
+          path: target/dist/FilesDownloadManager-${{ needs.signing.outputs.version }}-symbols-windows-win7-${{ matrix.arch }}.zip
           if-no-files-found: error
 
       - if: needs.signing.outputs.policy != ''
@@ -678,10 +678,10 @@ jobs:
         with:
           name: signing-windows-win7-${{ matrix.arch }}-programs
           path: |
-            target/${{ matrix.target }}/release/misterdownloadmanager.exe
-            target/${{ matrix.target }}/release/misterdownloadmanager-nmhost.exe
-            target/${{ matrix.target }}/release/misterdownloadmanager-cli.exe
-            target/${{ matrix.target }}/release/misterdownloadmanager-mcp.exe
+            target/${{ matrix.target }}/release/filesdownloadmanager.exe
+            target/${{ matrix.target }}/release/filesdownloadmanager-nmhost.exe
+            target/${{ matrix.target }}/release/filesdownloadmanager-cli.exe
+            target/${{ matrix.target }}/release/filesdownloadmanager-mcp.exe
           if-no-files-found: error
           retention-days: 1
 
@@ -722,11 +722,11 @@ jobs:
           node tools/extension/check-pack.mjs
           $v = python3 tools/release/version.py get
           New-Item -ItemType Directory -Force target/dist | Out-Null
-          Copy-Item target/extension/mdm-chromium.zip "target/dist/MisterDownloadManager-$v-extension-chromium.zip"
+          Copy-Item target/extension/mdm-chromium.zip "target/dist/FilesDownloadManager-$v-extension-chromium.zip"
           # For the Chrome Web Store (the next step, or its dashboard by hand): kept with the
           # build, not the release.
           New-Item -ItemType Directory -Force target/store | Out-Null
-          Copy-Item target/extension/mdm-chrome-store.zip "target/store/MisterDownloadManager-$v-chrome-web-store.zip"
+          Copy-Item target/extension/mdm-chrome-store.zip "target/store/FilesDownloadManager-$v-chrome-web-store.zip"
 
       # The stores' tools, at the exact versions and hashes of tools/release/package-lock.json.
       - name: Store tools
@@ -961,7 +961,7 @@ jobs:
       # (Windows, Linux, macOS and the extension: everything the release ships but the checksums.)
       - uses: actions/attest-build-provenance@4d101475d8b20a2381f78447822ac1eab6504dd8 # v4.2.2
         with:
-          subject-path: dist/MisterDownloadManager-*
+          subject-path: dist/FilesDownloadManager-*
 
       # Again, right before publishing: never a pre-release, never a tag Cargo.toml doesn't say.
       - name: A release's tag
@@ -976,7 +976,7 @@ jobs:
           # The release waits for x64 Windows (the names every copy before had): its files or none.
           $v = "${{ github.ref_name }}".TrimStart("v")
           foreach ($f in "setup.exe", "portable.zip", "x64.zip") {
-            if (-not (Test-Path "dist/MisterDownloadManager-$v-$f")) { throw "x64 Windows' $f isn't there: no release" }
+            if (-not (Test-Path "dist/FilesDownloadManager-$v-$f")) { throw "x64 Windows' $f isn't there: no release" }
           }
           # One SHA256SUMS.txt for every file (each build wrote its own).
           Remove-Item dist/SHA256SUMS*.txt -ErrorAction SilentlyContinue
@@ -1018,7 +1018,7 @@ jobs:
           # the last tag. First, the browser add-on's stores (#1613: the release has no file for
           # Firefox, and the stores' copies update themselves).
           $v = "${{ github.ref_name }}".TrimStart("v")
-          $title = "Mister Download Manager ${{ github.ref_name }}"
+          $title = "Files Download Manager ${{ github.ref_name }}"
           $stores = "**The browser add-on:** [Add to Firefox](https://addons.mozilla.org/firefox/addon/mister-download-manager/) " +
             "(Zen, LibreWolf too) · [Add to Chrome, Edge, Brave, Opera, Vivaldi](https://chromewebstore.google.com/detail/mister-download-manager/ejoleppdfgjdndddcjoehopknmlglojp). " +
             "The stores' copy updates itself; ``-extension-chromium.zip`` is only for a Chromium browser that can't use its store.`n`n"

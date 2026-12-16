@@ -23,7 +23,7 @@ use std::time::{Duration, Instant};
 
 use mdm_labserver::{Config, LabServer};
 
-const APP: &str = env!("CARGO_BIN_EXE_misterdownloadmanager");
+const APP: &str = env!("CARGO_BIN_EXE_filesdownloadmanager");
 
 /// How long each file call waits: past the slow frame the log names (500 ms), well short of a
 /// freeze (8 s), so a call on the window thread shows as a slow frame and the test ends in time.

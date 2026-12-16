@@ -4,7 +4,7 @@ title: Download accelerator that resumes: up to 32 connections, crash-safe resum
 headline: Every connection at once. Picked up where it stopped.
 line: A file split over up to 32 connections, re-split until the last byte, and resumed after any crash.
 lede: MDM splits a file into parts and downloads them side by side, then keeps every connection busy until the last byte. If the line drops or the computer restarts, the download carries on from where it was.
-description: How Mister Download Manager speeds up downloads and finishes the ones that stop: up to 32 connections per file, resume after a crash or a dropped line, expired links brought back, other addresses for one file.
+description: How Files Download Manager speeds up downloads and finishes the ones that stop: up to 32 connections per file, resume after a crash or a dropped line, expired links brought back, other addresses for one file.
 group: downloading
 order: 10
 since: 0.1.0

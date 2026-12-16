@@ -958,7 +958,7 @@ mod tests {
             ("aqua", "Aqua", include_str!("../assets/themes/aqua.toml")),
             (
                 "emerald",
-                "Emerald",
+                "Windows 11",
                 include_str!("../assets/themes/emerald.toml"),
             ),
         ] {

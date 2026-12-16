@@ -48,8 +48,8 @@ mkdir -p "$out"
 
 rows=() found=0
 # The app's program, and the command line's launcher (the app's program runs the commands itself,
-# `misterdownloadmanager --cli ...`; the launcher is there when its crate was built too).
-for pair in mdm-app:misterdownloadmanager mdm-cli:misterdownloadmanager-cli; do
+# `filesdownloadmanager --cli ...`; the launcher is there when its crate was built too).
+for pair in mdm-app:filesdownloadmanager mdm-cli:filesdownloadmanager-cli; do
   crate=${pair%%:*} program=${pair#*:}$ext
   if ! built "$crate"; then
     rows+=("| \`$program\` | not built by this run (the pull request doesn't affect $crate) | |")
@@ -82,7 +82,7 @@ done
     esac
     # Linux: built on the runner's system, it needs that system's C library or a newer one.
     case "$system" in linux*)
-      glibc=$(objdump -T "$out/misterdownloadmanager" 2>/dev/null | grep -o 'GLIBC_[0-9.]*' | sort -uV | tail -1 || true)
+      glibc=$(objdump -T "$out/filesdownloadmanager" 2>/dev/null | grep -o 'GLIBC_[0-9.]*' | sort -uV | tail -1 || true)
       if [ -n "$glibc" ]; then
         echo "It needs glibc ${glibc#GLIBC_} or newer (the runner's system): an older distribution can't start it."
       fi ;;

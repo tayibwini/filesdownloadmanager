@@ -163,7 +163,7 @@ jobs:
             for d in deps .fingerprint build; do
               [ -d "$t/$d" ] || continue
               find "$t/$d" -mindepth 1 -maxdepth 1 \
-                \( -name '*mdm*' -o -name '*misterdownloadmanager*' -o -name 'launcher-*' -o -name 'liblauncher-*' \) \
+                \( -name '*mdm*' -o -name '*filesdownloadmanager*' -o -name 'launcher-*' -o -name 'liblauncher-*' \) \
                 -exec rm -rf {} +
             done
           done
@@ -259,7 +259,7 @@ jobs:
       # this commit; sign-release.mjs checks it (gh attestation verify) before it signs.
       - uses: actions/attest-build-provenance@4d101475d8b20a2381f78447822ac1eab6504dd8 # v4.2.2
         with:
-          subject-path: ${{ runner.temp }}/release/MisterDownloadManager-*
+          subject-path: ${{ runner.temp }}/release/FilesDownloadManager-*
 
       - name: Summary
         run: |
@@ -342,8 +342,8 @@ jobs:
             -alias throwaway -keyalg RSA -keysize 2048 -validity 2 -dname "CN=MDM CI throwaway" -noprompt
           tools=$(ls -d "$ANDROID_HOME"/build-tools/* | sort -V | tail -n 1)
           echo "build-tools: $tools"
-          full=$(ls "$RUNNER_TEMP"/release/MisterDownloadManager-*-android-x86_64*.apk)
-          aab=$(ls "$RUNNER_TEMP"/release/MisterDownloadManager-*-android-play*.aab)
+          full=$(ls "$RUNNER_TEMP"/release/FilesDownloadManager-*-android-x86_64*.apk)
+          aab=$(ls "$RUNNER_TEMP"/release/FilesDownloadManager-*-android-play*.aab)
           # The full edition's APK as it was built (aligned, 16 KB pages), signed. (Unsigned, the
           # release's files are named ...-unsigned.apk and ...-unsigned.aab.)
           if ! "$tools/zipalign" -c -P 16 4 "$full" > /dev/null; then

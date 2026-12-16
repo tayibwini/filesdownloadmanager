@@ -1,6 +1,6 @@
 # The site's star ratings
 
-Visitors of misterdownloadmanager.com rate Mister Download Manager from one to five stars on the
+Visitors of misterdownloadmanager.com rate Files Download Manager from one to five stars on the
 home and download pages. This folder is the service that keeps those ratings: a Cloudflare Worker
 (`src/worker.js`, `src/ratings.js`) over a D1 database (`migrations/`). The site's side is
 `website/rate.js` (the widget), `tools/website/build.py` (`rate_sheet`, `rating_ld`) and
@@ -69,11 +69,11 @@ rows read and 100,000 written a day; Turnstile: free). Reading the numbers reads
    the one misterdownloadmanager.com's DNS is in. Note the **Account ID** (Account home, the
    **⋯** next to the account's name, or the right column of any domain's Overview).
 2. **Workers & Pages**: open it once, so the account has Workers. The Worker answers only at
-   `ratings.misterdownloadmanager.com` (`routes` in `wrangler.toml`, a Custom Domain): Cloudflare
+   `ratings.filesdownloadmanager.com` (`routes` in `wrangler.toml`, a Custom Domain): Cloudflare
    makes that host name's DNS record and certificate itself. It has no address on Cloudflare's
    shared Workers domain and no preview addresses (`workers_dev` and `preview_urls` are off).
 3. **Turnstile → Add widget**: name it "MDM ratings", add the host names
-   `misterdownloadmanager.com` and `www.misterdownloadmanager.com`, widget mode **Managed**,
+   `misterdownloadmanager.com` and `www.filesdownloadmanager.com`, widget mode **Managed**,
    no pre-clearance. Copy its **Site key** (public) and **Secret key** (secret: never in the
    repository).
 4. To deploy from the command line, either sign in with `npx wrangler login` (a browser window)
@@ -109,7 +109,7 @@ could be given again.
 
 The first deploy attaches the Custom Domain. A token with only the three permissions above may
 not be allowed to create it: then add it once in the dashboard (**Workers & Pages → mdm-ratings →
-Settings → Domains & Routes → Add → Custom domain**, `ratings.misterdownloadmanager.com`) and
+Settings → Domains & Routes → Add → Custom domain**, `ratings.filesdownloadmanager.com`) and
 deploy again. Check it:
 
 ```

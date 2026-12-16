@@ -1,6 +1,6 @@
-# Mister Download Manager — documentation
+# Files Download Manager — documentation
 
-Mister Download Manager (MDM) is a free download manager for Windows, Linux, macOS and Android. It is laid out the way Internet Download Manager users expect: a toolbar, categories on the left, one list of downloads and a browser extension that hands downloads to it.
+Files Download Manager (MDM) is a free download manager for Windows, Linux, macOS and Android. It is laid out the way Internet Download Manager users expect: a toolbar, categories on the left, one list of downloads and a browser extension that hands downloads to it.
 
 These pages explain each part of the program. The tutorials walk through the things people do most, one task each.
 
@@ -58,7 +58,7 @@ These pages explain each part of the program. The tutorials walk through the thi
 - **[Portable mode](portable.md)** — run MDM from a folder or a USB stick without installing it.
 - **[Windows 7](windows-7.md)** — the build for Windows 7 SP1: its files, what it needs and what differs there.
 - **[Keyboard shortcuts](keyboard-shortcuts.md)** — every key the main window answers, and screen readers.
-- **[Command line and automation](command-line.md)** — IDM's command-line switches, the `misterdownloadmanager-cli` tool, and the automation API other programs can use.
+- **[Command line and automation](command-line.md)** — IDM's command-line switches, the `filesdownloadmanager-cli` tool, and the automation API other programs can use.
 - **[Use MDM as an aria2 RPC server](aria2-rpc.md)** — AriaNg, browser add-ons made for aria2, NAS tools and scripts send their downloads to MDM over aria2's JSON-RPC.
 - **[AI assistants (MCP)](ai-assistants.md)** — let Claude, Cursor, VS Code or another MCP assistant list, add, pause and remove your downloads.
 

@@ -4,11 +4,11 @@ title: Control your downloads from an AI assistant (MCP server)
 headline: Ask your assistant. MDM does the downloading.
 line: Claude, Cursor, VS Code and other MCP assistants can list, add, pause and resume your downloads.
 lede: MDM comes with an MCP server, so an AI assistant that supports MCP can work with the downloads in your running MDM. You ask in your own words, and it lists, adds, pauses or resumes them.
-description: Mister Download Manager's MCP server lets Claude, Cursor, VS Code and other AI assistants list, add, pause and resume downloads, on this PC only.
+description: Files Download Manager's MCP server lets Claude, Cursor, VS Code and other AI assistants list, add, pause and resume downloads, on this PC only.
 group: app
 order: 370
 since: 0.2.0
-where: `misterdownloadmanager-mcp`, beside the app
+where: `filesdownloadmanager-mcp`, beside the app
 help: ai-assistants.md
 ---
 
@@ -35,9 +35,9 @@ has to be running: the server can't start it for you.
 
 ## Set up once
 
-The server, `misterdownloadmanager-mcp`, sits next to the app on Windows, macOS and Linux (on
+The server, `filesdownloadmanager-mcp`, sits next to the app on Windows, macOS and Linux (on
 Linux use the `.deb`, `.rpm` or `.tar.gz`: the AppImage doesn't expose it). You turn on the
-automation API once with `misterdownloadmanager-cli api on`, then tell your assistant where the
+automation API once with `filesdownloadmanager-cli api on`, then tell your assistant where the
 server is. The assistant starts it by itself from then on. The [set-up
 guide](ai-assistants.md#set-it-up) has the path for each kind of install and the exact entry for
 Claude Desktop, Claude Code, Cursor and VS Code.
@@ -50,7 +50,7 @@ line](/features/command-line.html) can.
 MDM itself still sends nothing anywhere: the server talks only to the MDM on this computer, over
 a token-protected local channel. But what the assistant reads, it passes on to its own AI
 service. When it lists your downloads, their file names, addresses and folders go to that
-service, under that service's privacy terms. Turn the API off with `misterdownloadmanager-cli
+service, under that service's privacy terms. Turn the API off with `filesdownloadmanager-cli
 api off`, or remove the server from the assistant, when you don't want that.
 
 <!--@coming 0.6.0-->

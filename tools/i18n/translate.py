@@ -72,7 +72,7 @@ BATCH = 40
 REASONING = {"effort": "low"}
 
 # Names that stay as they are in every language.
-KEEP = ["Mister Download Manager", "MDM", "IDM", "Internet Download Manager", "Windows",
+KEEP = ["Files Download Manager", "MDM", "IDM", "Internet Download Manager", "Windows",
         "Chrome", "Edge", "Firefox", "Brave", "Opera", "yt-dlp", "ffmpeg", "BitTorrent",
         "GitHub", "librqbit", "URL", "HTTP", "HTTPS", "FTP", "SOCKS", "MD5", "SHA-1", "SHA-256",
         "DNS", "TLS", "TCP", "UDP", "IP", "Cloudflare", "Google", "Quad9", "AdGuard", "NextDNS",
@@ -100,7 +100,7 @@ JOINERS = "\u200c\u200d"
 PLACEHOLDER = re.compile(r"\{[^{}]*\}")
 ACCESS = re.compile(r"&(?!&)(\S)")
 
-RULES = """You translate the user interface of Mister Download Manager, a Windows desktop download
+RULES = """You translate the user interface of Files Download Manager, a Windows desktop download
 manager, from English into {english} ({native}, language code {code}). Write exactly what a
 professional Microsoft localizer would ship in Windows 11 in this language.
 
@@ -163,7 +163,7 @@ Rules:
 
 # The second pass: a native reviewer reads every draft beside the English (--review).
 REVIEW = """You are a native {english} ({native}) software localizer reviewing machine translations
-of Mister Download Manager, a Windows download manager, before they ship. For each row you get the
+of Files Download Manager, a Windows download manager, before they ship. For each row you get the
 English, where it is used ("context", "notes"), this language's settled "terms", and the "draft".
 "reviewed" (when present) are rows a native speaker of this language already reviewed: they set
 the standard.
@@ -466,7 +466,7 @@ def call(key, model, system, items, spend, max_tokens=8192, reasoning=None):
     for attempt in range(8):
         req = urllib.request.Request(URL, data=body, headers={
             "Authorization": f"Bearer {key}", "Content-Type": "application/json",
-            "X-Title": "Mister Download Manager i18n"})
+            "X-Title": "Files Download Manager i18n"})
         try:
             with urllib.request.urlopen(req, timeout=180) as r:
                 data = json.loads(r.read().decode("utf-8"))
@@ -533,7 +533,7 @@ def glossary_terms():
 
 # The product name goes to the model as a placeholder and comes back as the name: some models
 # transliterate it however firmly rule 5 asks them not to.
-APP = "Mister Download Manager"
+APP = "Files Download Manager"
 
 
 def hide(s):
@@ -643,7 +643,7 @@ def write_catalog(lang, rows, done, machine):
     old = po.Catalog(path.read_text(encoding="utf-8")).rows if path.exists() else {}
     flagged = {k: r["text"] for k, r in old.items() if r["flag"] == "fuzzy"}
     lines = [
-        f"# Mister Download Manager in {lang['english']} ({lang['native']}): tools/i18n/translate.py",
+        f"# Files Download Manager in {lang['english']} ({lang['native']}): tools/i18n/translate.py",
         "# writes the rows marked '#, machine'; a native speaker deletes that line after checking.",
         "# context\tsource\ttranslation (craft-i18n format, rows as in en.tsv)",
         f"@id\tlanguage.name\t{esc(lang['native'])}",

@@ -1,4 +1,4 @@
-# Mister Download Manager for Android
+# Files Download Manager for Android
 
 The Android app: MDM's own engine and interface (crates/app) in a GameActivity, laid out for a
 phone. `crates/android` is the native library the activity loads (`libmdm.so`); this folder is
@@ -93,7 +93,7 @@ the browser add-on asks them): its picture and sound merged into an MP4 and its 
 MP3 by the APK's own ffmpeg, each checked with ffprobe. Every command line MDM and yt-dlp run
 with that ffmpeg is tested in the emulator too, whenever its recipe changes
 (`.github/workflows/ffmpeg-android.yml`, `tools/ffmpeg/test.py --adb`). Its screenshots, notifications and logs are the run's artifacts. A debug build takes three
-test extras for this, `com.misterdownloadmanager.android.TEST_DOWNLOAD` (an address downloaded
+test extras for this, `com.filesdownloadmanager.android.TEST_DOWNLOAD` (an address downloaded
 at once), `...TEST_QUEUE` (addresses added to the main queue, which starts) and
 `...TEST_RELAUNCH` (the screen started again, as Android does for a change it doesn't hand
 over); a release build ignores them. The release build runs in an emulator too, in the release
@@ -132,7 +132,7 @@ orientation or resizing, on every release ([RELEASING.md](RELEASING.md)).
       the computer awake for sharing either). So no `specialUse` service, and nothing to declare
       for it. If one is added for sharing in the background, its `<service>` must declare the
       `android.app.PROPERTY_SPECIAL_USE_FGS_SUBTYPE` property, and the Play Console declaration
-      would say: *"Mister Download Manager shares the BitTorrent downloads the user chose to keep
+      would say: *"Files Download Manager shares the BitTorrent downloads the user chose to keep
       sharing after they complete (seeding), as BitTorrent asks of every peer. The service runs
       only while such a torrent is being shared, shows an ongoing notification naming it with a
       Stop button, and ends when the user stops sharing or the share ratio or time limit the
@@ -190,7 +190,7 @@ orientation or resizing, on every release ([RELEASING.md](RELEASING.md)).
   with big buttons at the bottom (a few rarely used ones, such as Torrent settings, are drawn a
   little smaller to fit); pages slide in, menus rise from the bottom; **Back** closes the page,
   menu or selection in front, and on the list sends the app to the background
-- Downloads in `Download/MisterDownloadManager`, each type in its category's folder (made when
+- Downloads in `Download/FilesDownloadManager`, each type in its category's folder (made when
   a download first needs it, without asking; a folder elsewhere that isn't there is asked about);
   what a download needs to go on (its resume state) in the app's own storage, not beside the file
   (the phone's media database keeps a row for each file there and fought each save of it; one

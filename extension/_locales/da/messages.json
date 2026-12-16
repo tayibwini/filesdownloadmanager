@@ -1,12 +1,12 @@
 {
   "name": {
-    "message": "Mister Download Manager"
+    "message": "Files Download Manager"
   },
   "description": {
-    "message": "Overfører downloads fra browseren til Mister Download Manager."
+    "message": "Overfører downloads fra browseren til Files Download Manager."
   },
   "menu": {
-    "message": "Download med Mister Download Manager"
+    "message": "Download med Files Download Manager"
   },
   "video_download": {
     "message": "Download video"
@@ -30,19 +30,19 @@
     "message": "Knapindstillinger..."
   },
   "video_sent": {
-    "message": "Sendt til Mister Download Manager"
+    "message": "Sendt til Files Download Manager"
   },
   "menu_selected": {
-    "message": "Download valgte links med Mister Download Manager"
+    "message": "Download valgte links med Files Download Manager"
   },
   "menu_all": {
-    "message": "Download alle links med Mister Download Manager"
+    "message": "Download alle links med Files Download Manager"
   },
   "status_connected": {
-    "message": "Forbundet til Mister Download Manager"
+    "message": "Forbundet til Files Download Manager"
   },
   "status_connected_version": {
-    "message": "Forbundet til Mister Download Manager $version$",
+    "message": "Forbundet til Files Download Manager $version$",
     "placeholders": {
       "version": {
         "content": "$1",
@@ -57,22 +57,22 @@
     "message": "Sat på pause på dette websted: dets downloads forbliver i browseren"
   },
   "status_not_installed": {
-    "message": "Mister Download Manager er ikke installeret, eller dens browserintegration er ikke konfigureret"
+    "message": "Files Download Manager er ikke installeret, eller dens browserintegration er ikke konfigureret"
   },
   "status_forbidden": {
-    "message": "Mister Download Manager accepterer ikke denne kopi af udvidelsen"
+    "message": "Files Download Manager accepterer ikke denne kopi af udvidelsen"
   },
   "status_not_running": {
-    "message": "Mister Download Manager startede ikke til tiden"
+    "message": "Files Download Manager startede ikke til tiden"
   },
   "status_host_failed": {
-    "message": "Forbindelsen til Mister Download Manager mislykkedes"
+    "message": "Forbindelsen til Files Download Manager mislykkedes"
   },
   "status_too_large": {
     "message": "Oplysningerne om denne download var for store til at overføre"
   },
   "status_update_app": {
-    "message": "Opdater Mister Download Manager for at bruge alt, hvad denne udvidelse tilbyder"
+    "message": "Opdater Files Download Manager for at bruge alt, hvad denne udvidelse tilbyder"
   },
   "popup_take": {
     "message": "Overfør downloads fra denne browser"
@@ -81,10 +81,10 @@
     "message": "Send downloads gennem denne browsers proxy- eller VPN-udvidelse"
   },
   "popup_proxy_title": {
-    "message": "Mister Download Manager downloader derefter gennem den samme proxy som denne browser. Browseren spørger dig én gang, om du vil tillade det; hvis du slår dette fra, trækkes tilladelsen tilbage."
+    "message": "Files Download Manager downloader derefter gennem den samme proxy som denne browser. Browseren spørger dig én gang, om du vil tillade det; hvis du slår dette fra, trækkes tilladelsen tilbage."
   },
   "popup_proxy_title_chromium": {
-    "message": "Mister Download Manager downloader derefter via den samme proxy som denne browser. Når dette er slået fra, læser udvidelsen ikke browserens proxy."
+    "message": "Files Download Manager downloader derefter via den samme proxy som denne browser. Når dette er slået fra, læser udvidelsen ikke browserens proxy."
   },
   "popup_exclude_site": {
     "message": "Overfør aldrig downloads fra $site$",
@@ -117,7 +117,7 @@
     "message": "Dens downloads går til browseren, indtil du slår dette fra eller lukker browseren"
   },
   "popup_open": {
-    "message": "Åbn Mister Download Manager"
+    "message": "Åbn Files Download Manager"
   },
   "popup_options": {
     "message": "Indstillinger..."
@@ -141,7 +141,7 @@
     "message": "Tilføj den fra Chrome Web Store"
   },
   "popup_access": {
-    "message": "Denne browser lader endnu ikke Mister Download Manager læse websteder, så deres downloads bliver i browseren."
+    "message": "Denne browser lader endnu ikke Files Download Manager læse websteder, så deres downloads bliver i browseren."
   },
   "popup_access_allow": {
     "message": "Tillad på alle websteder"
@@ -180,7 +180,7 @@
     "message": "Brug avanceret browserintegration er slået fra i Indstillinger → Generelt."
   },
   "declined_torrents": {
-    "message": "Det er en torrent, og Åbn magnetlinks og .torrent-filer med Mister Download Manager er slået fra i Torrent-indstillinger."
+    "message": "Det er en torrent, og Åbn magnetlinks og .torrent-filer med Files Download Manager er slået fra i Torrent-indstillinger."
   },
   "declined_site_access": {
     "message": "Udvidelsen har ikke tilladelse til at læse dette websted (browserens webstedsadgang)."
@@ -225,16 +225,16 @@
     "message": "Ingen video at downloade her"
   },
   "video_playlist": {
-    "message": "En liste med videoer: vælg dem i Mister Download Manager"
+    "message": "En liste med videoer: vælg dem i Files Download Manager"
   },
   "video_no_ytdlp": {
-    "message": "Mister Download Manager skal bruge yt-dlp til denne video"
+    "message": "Files Download Manager skal bruge yt-dlp til denne video"
   },
   "video_too_long": {
     "message": "Opslaget tog for lang tid"
   },
   "video_busy": {
-    "message": "Mister Download Manager er optaget af andre videoer"
+    "message": "Files Download Manager er optaget af andre videoer"
   },
   "video_queued": {
     "message": "Føjet til køen"
@@ -258,7 +258,7 @@
     "message": "Denne computer"
   },
   "popup_send_remote": {
-    "message": "En anden Mister Download Manager (en server)"
+    "message": "En anden Files Download Manager (en server)"
   },
   "popup_remote_code": {
     "message": "Parringskode"
@@ -270,7 +270,7 @@
     "message": "Par"
   },
   "popup_remote_help": {
-    "message": "Åbn dens adresse én gang, og acceptér dens certifikat, og angiv derefter en kode fra dens Indstillinger, Fjernbetjening, Par en enhed (eller misterdownloadmanager-cli pair)."
+    "message": "Åbn dens adresse én gang, og acceptér dens certifikat, og angiv derefter en kode fra dens Indstillinger, Fjernbetjening, Par en enhed (eller filesdownloadmanager-cli pair)."
   },
   "status_remote": {
     "message": "Downloads sendes til $address$",
@@ -415,7 +415,7 @@
     "message": "Hent en del herfra..."
   },
   "video_failed": {
-    "message": "Mister Download Manager er ikke installeret eller blev ikke startet"
+    "message": "Files Download Manager er ikke installeret eller blev ikke startet"
   },
   "video_download_best": {
     "message": "Hent bedste kvalitet"
@@ -442,7 +442,7 @@
     "message": "Glem"
   },
   "popup_gear": {
-    "message": "Indstillinger i Mister Download Manager"
+    "message": "Indstillinger i Files Download Manager"
   },
   "popup_tabs": {
     "message": "Pop op-sektioner"
@@ -475,7 +475,7 @@
     "message": "Sat på pause"
   },
   "popup_conn_update": {
-    "message": "Opdater Mister Download Manager"
+    "message": "Opdater Files Download Manager"
   },
   "popup_conn_remote": {
     "message": "Sender til $server$",
@@ -526,7 +526,7 @@
     }
   },
   "popup_dl_remote": {
-    "message": "Dette er downloads fra Mister Download Manager på $server$. Åbn deres filer der.",
+    "message": "Dette er downloads fra Files Download Manager på $server$. Åbn deres filer der.",
     "placeholders": {
       "server": {
         "content": "$1",
@@ -535,7 +535,7 @@
     }
   },
   "popup_dl_more": {
-    "message": "De nyeste $shown$ af $total$. Mister Download Manager viser dem alle.",
+    "message": "De nyeste $shown$ af $total$. Files Download Manager viser dem alle.",
     "placeholders": {
       "shown": {
         "content": "$1",
@@ -606,7 +606,7 @@
     "message": "Ingen downloads endnu"
   },
   "popup_dl_none_text": {
-    "message": "Det, du henter med Mister Download Manager, vises her."
+    "message": "Det, du henter med Files Download Manager, vises her."
   },
   "popup_dl_no_match": {
     "message": "Intet matcher"
@@ -624,28 +624,28 @@
     "message": "Vis alle downloads"
   },
   "popup_list_off": {
-    "message": "Mister Download Manager kører ikke"
+    "message": "Files Download Manager kører ikke"
   },
   "popup_list_off_text": {
     "message": "Start den for at se dine downloads her."
   },
   "popup_list_start": {
-    "message": "Start Mister Download Manager"
+    "message": "Start Files Download Manager"
   },
   "popup_list_old": {
-    "message": "Opdater Mister Download Manager"
+    "message": "Opdater Files Download Manager"
   },
   "popup_list_old_text": {
     "message": "Denne version kan endnu ikke vise sine downloads her."
   },
   "popup_list_busy": {
-    "message": "Mister Download Manager har travlt. Prøver igen..."
+    "message": "Files Download Manager har travlt. Prøver igen..."
   },
   "popup_list_unreached": {
-    "message": "Kan ikke nå Mister Download Manager"
+    "message": "Kan ikke nå Files Download Manager"
   },
   "popup_list_remote_unreachable": {
-    "message": "Kan ikke nå Mister Download Manager på $server$",
+    "message": "Kan ikke nå Files Download Manager på $server$",
     "placeholders": {
       "server": {
         "content": "$1",
@@ -828,10 +828,10 @@
     "message": "Dette system kan ikke gøre det."
   },
   "popup_act_off": {
-    "message": "Mister Download Manager kører ikke."
+    "message": "Files Download Manager kører ikke."
   },
   "popup_act_busy": {
-    "message": "Mister Download Manager svarede ikke i tide. Prøv igen."
+    "message": "Files Download Manager svarede ikke i tide. Prøv igen."
   },
   "popup_act_failed": {
     "message": "Det virkede ikke. Prøv igen."

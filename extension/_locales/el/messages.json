@@ -1,12 +1,12 @@
 {
   "name": {
-    "message": "Mister Download Manager"
+    "message": "Files Download Manager"
   },
   "description": {
-    "message": "Παραδίδει λήψεις από το πρόγραμμα περιήγησης στο Mister Download Manager."
+    "message": "Παραδίδει λήψεις από το πρόγραμμα περιήγησης στο Files Download Manager."
   },
   "menu": {
-    "message": "Λήψη με το Mister Download Manager"
+    "message": "Λήψη με το Files Download Manager"
   },
   "video_download": {
     "message": "Λήψη βίντεο"
@@ -30,19 +30,19 @@
     "message": "Ρυθμίσεις κουμπιού..."
   },
   "video_sent": {
-    "message": "Στάλθηκε στο Mister Download Manager"
+    "message": "Στάλθηκε στο Files Download Manager"
   },
   "menu_selected": {
-    "message": "Λήψη επιλεγμένων συνδέσμων με το Mister Download Manager"
+    "message": "Λήψη επιλεγμένων συνδέσμων με το Files Download Manager"
   },
   "menu_all": {
-    "message": "Λήψη όλων των συνδέσμων με το Mister Download Manager"
+    "message": "Λήψη όλων των συνδέσμων με το Files Download Manager"
   },
   "status_connected": {
-    "message": "Συνδεδεμένο στο Mister Download Manager"
+    "message": "Συνδεδεμένο στο Files Download Manager"
   },
   "status_connected_version": {
-    "message": "Συνδεδεμένο στο Mister Download Manager $version$",
+    "message": "Συνδεδεμένο στο Files Download Manager $version$",
     "placeholders": {
       "version": {
         "content": "$1",
@@ -57,22 +57,22 @@
     "message": "Σε παύση σε αυτόν τον ιστότοπο: οι λήψεις του παραμένουν στο πρόγραμμα περιήγησης"
   },
   "status_not_installed": {
-    "message": "Το Mister Download Manager δεν είναι εγκατεστημένο ή η ενσωμάτωση του προγράμματος περιήγησης δεν έχει ρυθμιστεί"
+    "message": "Το Files Download Manager δεν είναι εγκατεστημένο ή η ενσωμάτωση του προγράμματος περιήγησης δεν έχει ρυθμιστεί"
   },
   "status_forbidden": {
-    "message": "Το Mister Download Manager δεν δέχεται αυτό το αντίγραφο της επέκτασης"
+    "message": "Το Files Download Manager δεν δέχεται αυτό το αντίγραφο της επέκτασης"
   },
   "status_not_running": {
-    "message": "Το Mister Download Manager δεν ξεκίνησε εγκαίρως"
+    "message": "Το Files Download Manager δεν ξεκίνησε εγκαίρως"
   },
   "status_host_failed": {
-    "message": "Η σύνδεση με το Mister Download Manager απέτυχε"
+    "message": "Η σύνδεση με το Files Download Manager απέτυχε"
   },
   "status_too_large": {
     "message": "Οι λεπτομέρειες αυτής της λήψης ήταν πολύ μεγάλες για να παραδοθούν"
   },
   "status_update_app": {
-    "message": "Ενημερώστε το Mister Download Manager για να χρησιμοποιήσετε όλα όσα προσφέρει αυτή η επέκταση"
+    "message": "Ενημερώστε το Files Download Manager για να χρησιμοποιήσετε όλα όσα προσφέρει αυτή η επέκταση"
   },
   "popup_take": {
     "message": "Λήψη λήψεων από αυτό το πρόγραμμα περιήγησης"
@@ -81,10 +81,10 @@
     "message": "Αποστολή λήψεων μέσω του διακομιστή μεσολάβησης ή της επέκτασης VPN αυτού του προγράμματος περιήγησης"
   },
   "popup_proxy_title": {
-    "message": "Στη συνέχεια, το Mister Download Manager πραγματοποιεί λήψεις μέσω του ίδιου διακομιστή μεσολάβησης με αυτό το πρόγραμμα περιήγησης. Το πρόγραμμα περιήγησης θα σας ζητήσει μία φορά να το επιτρέψετε. Η απενεργοποίηση αυτής της ρύθμισης ανακαλεί την άδεια."
+    "message": "Στη συνέχεια, το Files Download Manager πραγματοποιεί λήψεις μέσω του ίδιου διακομιστή μεσολάβησης με αυτό το πρόγραμμα περιήγησης. Το πρόγραμμα περιήγησης θα σας ζητήσει μία φορά να το επιτρέψετε. Η απενεργοποίηση αυτής της ρύθμισης ανακαλεί την άδεια."
   },
   "popup_proxy_title_chromium": {
-    "message": "Στη συνέχεια, το Mister Download Manager πραγματοποιεί λήψεις μέσω του ίδιου διακομιστή μεσολάβησης με αυτό το πρόγραμμα περιήγησης. Όταν αυτή η επιλογή είναι απενεργοποιημένη, η επέκταση δεν διαβάζει τον διακομιστή μεσολάβησης του προγράμματος περιήγησης."
+    "message": "Στη συνέχεια, το Files Download Manager πραγματοποιεί λήψεις μέσω του ίδιου διακομιστή μεσολάβησης με αυτό το πρόγραμμα περιήγησης. Όταν αυτή η επιλογή είναι απενεργοποιημένη, η επέκταση δεν διαβάζει τον διακομιστή μεσολάβησης του προγράμματος περιήγησης."
   },
   "popup_exclude_site": {
     "message": "Να μην λαμβάνονται ποτέ λήψεις από το $site$",
@@ -117,7 +117,7 @@
     "message": "Οι λήψεις του πηγαίνουν στο πρόγραμμα περιήγησης μέχρι να το απενεργοποιήσετε ή να κλείσετε το πρόγραμμα περιήγησης"
   },
   "popup_open": {
-    "message": "Άνοιγμα Mister Download Manager"
+    "message": "Άνοιγμα Files Download Manager"
   },
   "popup_options": {
     "message": "Επιλογές..."
@@ -141,7 +141,7 @@
     "message": "Προσθήκη από το Chrome Web Store"
   },
   "popup_access": {
-    "message": "Αυτό το πρόγραμμα περιήγησης δεν επιτρέπει ακόμα στο Mister Download Manager να διαβάζει ιστότοπους, οπότε οι λήψεις τους μένουν στο πρόγραμμα περιήγησης."
+    "message": "Αυτό το πρόγραμμα περιήγησης δεν επιτρέπει ακόμα στο Files Download Manager να διαβάζει ιστότοπους, οπότε οι λήψεις τους μένουν στο πρόγραμμα περιήγησης."
   },
   "popup_access_allow": {
     "message": "Να επιτρέπεται σε όλους τους ιστότοπους"
@@ -180,7 +180,7 @@
     "message": "Η επιλογή «Χρήση προηγμένης ενσωμάτωσης προγράμματος περιήγησης» είναι απενεργοποιημένη στις Επιλογές → Γενικά."
   },
   "declined_torrents": {
-    "message": "Είναι ένα torrent και η επιλογή Άνοιγμα συνδέσμων magnet και αρχείων .torrent με Mister Download Manager είναι απενεργοποιημένη στις ρυθμίσεις Torrent."
+    "message": "Είναι ένα torrent και η επιλογή Άνοιγμα συνδέσμων magnet και αρχείων .torrent με Files Download Manager είναι απενεργοποιημένη στις ρυθμίσεις Torrent."
   },
   "declined_site_access": {
     "message": "Η επέκταση δεν επιτρέπεται να διαβάσει αυτόν τον ιστότοπο (πρόσβαση στον ιστότοπο του προγράμματος περιήγησης)."
@@ -225,16 +225,16 @@
     "message": "Δεν υπάρχει βίντεο για λήψη εδώ"
   },
   "video_playlist": {
-    "message": "Μια λίστα βίντεο: επιλέξτε τα στο Mister Download Manager"
+    "message": "Μια λίστα βίντεο: επιλέξτε τα στο Files Download Manager"
   },
   "video_no_ytdlp": {
-    "message": "Το Mister Download Manager χρειάζεται το yt-dlp για αυτό το βίντεο"
+    "message": "Το Files Download Manager χρειάζεται το yt-dlp για αυτό το βίντεο"
   },
   "video_too_long": {
     "message": "Η αναζήτηση άργησε υπερβολικά"
   },
   "video_busy": {
-    "message": "Το Mister Download Manager είναι απασχολημένο με άλλα βίντεο"
+    "message": "Το Files Download Manager είναι απασχολημένο με άλλα βίντεο"
   },
   "video_queued": {
     "message": "Προστέθηκε στην ουρά"
@@ -258,7 +258,7 @@
     "message": "Αυτός ο υπολογιστής"
   },
   "popup_send_remote": {
-    "message": "Άλλο Mister Download Manager (διακομιστής)"
+    "message": "Άλλο Files Download Manager (διακομιστής)"
   },
   "popup_remote_code": {
     "message": "Κωδικός σύζευξης"
@@ -270,7 +270,7 @@
     "message": "Σύζευξη"
   },
   "popup_remote_help": {
-    "message": "Ανοίξτε τη διεύθυνσή του μία φορά και αποδεχτείτε το πιστοποιητικό του, μετά εισαγάγετε έναν κωδικό από τις επιλογές του, Απομακρυσμένη, Σύζευξη συσκευής (ή misterdownloadmanager-cli pair)."
+    "message": "Ανοίξτε τη διεύθυνσή του μία φορά και αποδεχτείτε το πιστοποιητικό του, μετά εισαγάγετε έναν κωδικό από τις επιλογές του, Απομακρυσμένη, Σύζευξη συσκευής (ή filesdownloadmanager-cli pair)."
   },
   "status_remote": {
     "message": "Οι λήψεις μεταβαίνουν στη διεύθυνση $address$",
@@ -415,7 +415,7 @@
     "message": "Λήψη ενός τμήματος από εδώ..."
   },
   "video_failed": {
-    "message": "Το Mister Download Manager δεν είναι εγκατεστημένο ή δεν ξεκίνησε"
+    "message": "Το Files Download Manager δεν είναι εγκατεστημένο ή δεν ξεκίνησε"
   },
   "video_download_best": {
     "message": "Λήψη καλύτερης"
@@ -442,7 +442,7 @@
     "message": "Ξεχάστε"
   },
   "popup_gear": {
-    "message": "Επιλογές στο Mister Download Manager"
+    "message": "Επιλογές στο Files Download Manager"
   },
   "popup_tabs": {
     "message": "Ενότητες αναδυόμενου παραθύρου"
@@ -475,7 +475,7 @@
     "message": "Σε παύση"
   },
   "popup_conn_update": {
-    "message": "Ενημέρωση Mister Download Manager"
+    "message": "Ενημέρωση Files Download Manager"
   },
   "popup_conn_remote": {
     "message": "Αποστολή σε $server$",
@@ -526,7 +526,7 @@
     }
   },
   "popup_dl_remote": {
-    "message": "Αυτές είναι οι λήψεις του Mister Download Manager στο $server$. Ανοίξτε τα αρχεία τους εκεί.",
+    "message": "Αυτές είναι οι λήψεις του Files Download Manager στο $server$. Ανοίξτε τα αρχεία τους εκεί.",
     "placeholders": {
       "server": {
         "content": "$1",
@@ -535,7 +535,7 @@
     }
   },
   "popup_dl_more": {
-    "message": "Οι νεότερες $shown$ από $total$. Το Mister Download Manager τις παραθέτει όλες.",
+    "message": "Οι νεότερες $shown$ από $total$. Το Files Download Manager τις παραθέτει όλες.",
     "placeholders": {
       "shown": {
         "content": "$1",
@@ -606,7 +606,7 @@
     "message": "Δεν υπάρχουν λήψεις ακόμα"
   },
   "popup_dl_none_text": {
-    "message": "Ό,τι κατεβάζετε με το Mister Download Manager εμφανίζεται εδώ."
+    "message": "Ό,τι κατεβάζετε με το Files Download Manager εμφανίζεται εδώ."
   },
   "popup_dl_no_match": {
     "message": "Τίποτα δεν ταιριάζει"
@@ -624,28 +624,28 @@
     "message": "Εμφάνιση όλων των λήψεων"
   },
   "popup_list_off": {
-    "message": "Το Mister Download Manager δεν εκτελείται"
+    "message": "Το Files Download Manager δεν εκτελείται"
   },
   "popup_list_off_text": {
     "message": "Εκκινήστε το για να δείτε τις λήψεις σας εδώ."
   },
   "popup_list_start": {
-    "message": "Εκκίνηση Mister Download Manager"
+    "message": "Εκκίνηση Files Download Manager"
   },
   "popup_list_old": {
-    "message": "Ενημέρωση Mister Download Manager"
+    "message": "Ενημέρωση Files Download Manager"
   },
   "popup_list_old_text": {
     "message": "Αυτή η έκδοση δεν μπορεί να παραθέσει τις λήψεις της εδώ ακόμα."
   },
   "popup_list_busy": {
-    "message": "Το Mister Download Manager είναι απασχολημένο. Γίνεται νέα προσπάθεια..."
+    "message": "Το Files Download Manager είναι απασχολημένο. Γίνεται νέα προσπάθεια..."
   },
   "popup_list_unreached": {
-    "message": "Δεν είναι δυνατή η σύνδεση με το Mister Download Manager"
+    "message": "Δεν είναι δυνατή η σύνδεση με το Files Download Manager"
   },
   "popup_list_remote_unreachable": {
-    "message": "Δεν είναι δυνατή η σύνδεση με το Mister Download Manager στον διακομιστή $server$",
+    "message": "Δεν είναι δυνατή η σύνδεση με το Files Download Manager στον διακομιστή $server$",
     "placeholders": {
       "server": {
         "content": "$1",
@@ -828,10 +828,10 @@
     "message": "Αυτό το σύστημα δεν μπορεί να το κάνει."
   },
   "popup_act_off": {
-    "message": "Το Mister Download Manager δεν εκτελείται."
+    "message": "Το Files Download Manager δεν εκτελείται."
   },
   "popup_act_busy": {
-    "message": "Το Mister Download Manager δεν απάντησε εγκαίρως. Δοκιμάστε ξανά."
+    "message": "Το Files Download Manager δεν απάντησε εγκαίρως. Δοκιμάστε ξανά."
   },
   "popup_act_failed": {
     "message": "Αυτό δεν λειτούργησε. Δοκιμάστε ξανά."

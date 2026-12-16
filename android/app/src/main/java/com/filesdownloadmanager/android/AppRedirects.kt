@@ -1,4 +1,4 @@
-package com.misterdownloadmanager.android
+package com.filesdownloadmanager.android
 
 /**
  * The "open in app" redirect services (#2608): the link services apps use to send a phone from

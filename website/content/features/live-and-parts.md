@@ -4,7 +4,7 @@ title: Record a live stream, download only part of a video, keep chapters
 headline: Just the part you want. Live, too.
 line: Stop and keep a live stream, cut a stretch out of a video, and keep its chapters or split them into files.
 lede: Not every video needs downloading whole. Type where the part starts and ends and MDM brings just that. A live stream is recorded as it plays and kept when you stop. A video's chapters go into the file, or into files of their own.
-description: Record a live stream and stop when you like, download only a part of a video or a song, keep a video's chapters or split it into one file per chapter, with Mister Download Manager.
+description: Record a live stream and stop when you like, download only a part of a video or a song, keep a video's chapters or split it into one file per chapter, with Files Download Manager.
 group: downloading
 order: 35
 since: 0.6

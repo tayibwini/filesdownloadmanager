@@ -264,13 +264,13 @@ fn spawn(cmd: &mut Command) {
 fn startup_file() -> Option<PathBuf> {
     let home = PathBuf::from(std::env::var_os("HOME")?);
     if cfg!(target_os = "macos") {
-        Some(home.join("Library/LaunchAgents/io.github.anefzaoui.misterdownloadmanager.plist"))
+        Some(home.join("Library/LaunchAgents/io.github.anefzaoui.filesdownloadmanager.plist"))
     } else {
         let config = std::env::var_os("XDG_CONFIG_HOME")
             .map(PathBuf::from)
             .filter(|p| p.is_absolute())
             .unwrap_or_else(|| home.join(".config"));
-        Some(config.join("autostart/misterdownloadmanager.desktop"))
+        Some(config.join("autostart/filesdownloadmanager.desktop"))
     }
 }
 
@@ -758,7 +758,7 @@ fn startup_entry(exe: &Path, macos: bool) -> String {
              <!DOCTYPE plist PUBLIC \"-//Apple//DTD PLIST 1.0//EN\" \
              \"http://www.apple.com/DTDs/PropertyList-1.0.dtd\">\n\
              <plist version=\"1.0\">\n<dict>\n\
-             \x20 <key>Label</key><string>io.github.anefzaoui.misterdownloadmanager</string>\n\
+             \x20 <key>Label</key><string>io.github.anefzaoui.filesdownloadmanager</string>\n\
              \x20 <key>ProgramArguments</key><array><string>{exe}</string>\
              <string>{arg}</string></array>\n\
              \x20 <key>RunAtLoad</key><true/>\n\
@@ -775,7 +775,7 @@ fn startup_entry(exe: &Path, macos: bool) -> String {
             .collect();
         format!(
             "[Desktop Entry]\nType=Application\nName=Files Download Manager\n\
-             Exec=\"{quoted}\" {arg}\nIcon=misterdownloadmanager\nTerminal=false\n\
+             Exec=\"{quoted}\" {arg}\nIcon=filesdownloadmanager\nTerminal=false\n\
              X-GNOME-Autostart-enabled=true\n"
         )
     }
@@ -858,9 +858,9 @@ pub fn update_run_at_startup() {
     }
 }
 /// The browsers' helper program (crates/nmhost), beside this one.
-const HOST: &str = "misterdownloadmanager-nmhost";
+const HOST: &str = "filesdownloadmanager-nmhost";
 /// The manifest it writes in each browser's folder.
-const MANIFEST: &str = "com.misterdownloadmanager.host.json";
+const MANIFEST: &str = "com.filesdownloadmanager.host.json";
 /// How long the helper's `--repair` has at a start (it writes a few small files).
 const REGISTER_LIMIT: std::time::Duration = std::time::Duration::from_secs(20);
 
@@ -1549,7 +1549,7 @@ pub fn set_torrent_handlers(on: bool, magnets: bool) {
 #[cfg(not(target_os = "macos"))]
 const MAGNET_TYPE: &str = "x-scheme-handler/magnet";
 #[cfg(not(target_os = "macos"))]
-const DESKTOP_ENTRY: &str = "misterdownloadmanager.desktop";
+const DESKTOP_ENTRY: &str = "filesdownloadmanager.desktop";
 
 /// The user's `mimeapps.list` (`$XDG_CONFIG_HOME`, else `~/.config`), where xdg-mime writes.
 #[cfg(not(target_os = "macos"))]
@@ -1635,11 +1635,11 @@ mod magnet_tests {
     /// Removed entry goes. A file without any gets the section.
     #[test]
     fn magnet_links_leave_mdm_in_mimeapps_and_come_back() {
-        let before = "[Default Applications]\nx-scheme-handler/magnet=misterdownloadmanager.desktop\ntext/html=firefox.desktop\n\n[Added Associations]\nx-scheme-handler/magnet=misterdownloadmanager.desktop;org.qbittorrent.qBittorrent.desktop;\n";
+        let before = "[Default Applications]\nx-scheme-handler/magnet=filesdownloadmanager.desktop\ntext/html=firefox.desktop\n\n[Added Associations]\nx-scheme-handler/magnet=filesdownloadmanager.desktop;org.qbittorrent.qBittorrent.desktop;\n";
         let left = mimeapps_magnets(before, true);
         assert_eq!(
             left,
-            "[Default Applications]\ntext/html=firefox.desktop\n\n[Added Associations]\nx-scheme-handler/magnet=org.qbittorrent.qBittorrent.desktop;\n\n[Removed Associations]\nx-scheme-handler/magnet=misterdownloadmanager.desktop;\n"
+            "[Default Applications]\ntext/html=firefox.desktop\n\n[Added Associations]\nx-scheme-handler/magnet=org.qbittorrent.qBittorrent.desktop;\n\n[Removed Associations]\nx-scheme-handler/magnet=filesdownloadmanager.desktop;\n"
         );
         assert_eq!(mimeapps_magnets(&left, true), left, "twice: the same");
         let back = mimeapps_magnets(&left, false);
@@ -1649,7 +1649,7 @@ mod magnet_tests {
         );
         assert_eq!(
             mimeapps_magnets("", true),
-            "[Removed Associations]\nx-scheme-handler/magnet=misterdownloadmanager.desktop;\n"
+            "[Removed Associations]\nx-scheme-handler/magnet=filesdownloadmanager.desktop;\n"
         );
         assert_eq!(mimeapps_magnets("", false), "");
     }
@@ -1668,7 +1668,7 @@ pub fn torrent_handler_is_ours() -> bool {
         .stdin(Stdio::null())
         .stderr(Stdio::null())
         .output()
-        .is_ok_and(|o| String::from_utf8_lossy(&o.stdout).trim() == "misterdownloadmanager.desktop")
+        .is_ok_and(|o| String::from_utf8_lossy(&o.stdout).trim() == "filesdownloadmanager.desktop")
 }
 
 /// `win32::assistive_technology_listening`: Linux's AT-SPI adapter answers a screen reader with
@@ -4782,7 +4782,7 @@ fn launcher_entry_loop(rx: &std::sync::mpsc::Receiver<Option<u32>>) -> zbus::Res
         .collect();
         conn.emit_signal(
             None::<&str>,
-            "/com/canonical/unity/launcherentry/misterdownloadmanager",
+            "/com/canonical/unity/launcherentry/filesdownloadmanager",
             "com.canonical.Unity.LauncherEntry",
             "Update",
             &(uri.as_str(), properties),
@@ -4791,7 +4791,7 @@ fn launcher_entry_loop(rx: &std::sync::mpsc::Receiver<Option<u32>>) -> zbus::Res
     }
 }
 
-/// The desktop entry the docks know MDM by: `misterdownloadmanager.desktop`, the one the packages
+/// The desktop entry the docks know MDM by: `filesdownloadmanager.desktop`, the one the packages
 /// install (tools/installer/build-linux.sh), unless the launcher that started this very process
 /// named another (GLib's launchers, GNOME's among them, say which entry they started: an AppImage
 /// manager's renamed copy, for one). Only for this process: a terminal opened from the dock passes
@@ -4922,10 +4922,10 @@ fn icon_lookup() -> &'static (crate::xdgicons::MimeDb, crate::xdgicons::Icons) {
 
 /// MDM's one-colour tray icon, by its name in the icon themes (#2665): MDM's artwork in one
 /// colour (`crates/app/assets/icons/app/mdm-symbolic.svg`), which the packages install as
-/// hicolor's `scalable/apps/misterdownloadmanager-symbolic.svg` (tools/installer/build-linux.sh).
+/// hicolor's `scalable/apps/filesdownloadmanager-symbolic.svg` (tools/installer/build-linux.sh).
 /// Linux only: macOS's menu bar draws its own template image, not a themed icon by name.
 #[cfg(target_os = "linux")]
-pub const TRAY_SYMBOLIC: &str = "misterdownloadmanager-symbolic";
+pub const TRAY_SYMBOLIC: &str = "filesdownloadmanager-symbolic";
 
 /// The icon name the tray icon is given instead of MDM's colour picture (#2665): [`TRAY_SYMBOLIC`],
 /// which the desktop's tray draws in the panel's own colour, light or dark, as it draws the
@@ -5480,7 +5480,7 @@ pub mod open_events {
 
     /// The app's identifier and the .torrent file type, as Info.plist names them
     /// (tools/installer/build-macos.sh).
-    pub const BUNDLE_ID: &str = "io.github.anefzaoui.misterdownloadmanager";
+    pub const BUNDLE_ID: &str = "io.github.anefzaoui.filesdownloadmanager";
     pub const TORRENT_TYPE: &str = "org.bittorrent.torrent";
 
     #[link(name = "CoreServices", kind = "framework")]
@@ -8283,7 +8283,7 @@ mod host_copy_tests {
         }
         let write = |dir: &Path, path: &Path| {
             let json =
-                serde_json::json!({ "name": "com.misterdownloadmanager.host", "path": path });
+                serde_json::json!({ "name": "com.filesdownloadmanager.host", "path": path });
             std::fs::write(dir.join(MANIFEST), json.to_string()).unwrap();
         };
         let dirs = || vec![(a.clone(), Family::Chromium), (b.clone(), Family::Gecko)];
@@ -8302,7 +8302,7 @@ mod host_copy_tests {
         );
         write(&b, &helper);
         assert_eq!(registration_in(dirs(), false), Registration::Ready);
-        let gone = t.path().join("gone/misterdownloadmanager-nmhost");
+        let gone = t.path().join("gone/filesdownloadmanager-nmhost");
         write(&b, &gone);
         assert_eq!(
             registration_in(dirs(), false),
@@ -8320,7 +8320,7 @@ mod host_copy_tests {
         let helper = program(t.path(), HOST, "true");
         let (a, b) = (t.path().join("a"), t.path().join("b"));
         std::fs::create_dir_all(&a).unwrap();
-        let json = serde_json::json!({ "name": "com.misterdownloadmanager.host", "path": helper });
+        let json = serde_json::json!({ "name": "com.filesdownloadmanager.host", "path": helper });
         std::fs::write(a.join(MANIFEST), json.to_string()).unwrap();
         let dirs = || vec![(a.clone(), Family::Chromium), (b.clone(), Family::Chromium)];
         let refuses_b = |d: &Path| d == b;
@@ -8623,8 +8623,8 @@ mod startup_tests {
     fn the_startup_entries_start_mdm_in_the_tray() {
         for exe in [
             "/home/ana/Apps/Files Download Manager.AppImage",
-            "/opt/mdm/misterdownloadmanager",
-            "/Applications/Files Download Manager.app/Contents/MacOS/misterdownloadmanager",
+            "/opt/mdm/filesdownloadmanager",
+            "/Applications/Files Download Manager.app/Contents/MacOS/filesdownloadmanager",
             "/home/a\"b$c/m&d<m>",
         ] {
             for macos in [false, true] {
@@ -8634,11 +8634,11 @@ mod startup_tests {
                 assert_eq!(state(&text, exe, macos), StartupState::Ours, "{text}");
             }
         }
-        let desktop = startup_entry(Path::new("/opt/mdm/misterdownloadmanager"), false);
-        assert!(desktop.contains("Exec=\"/opt/mdm/misterdownloadmanager\" /startup\n"));
-        let plist = startup_entry(Path::new("/opt/mdm/misterdownloadmanager"), true);
+        let desktop = startup_entry(Path::new("/opt/mdm/filesdownloadmanager"), false);
+        assert!(desktop.contains("Exec=\"/opt/mdm/filesdownloadmanager\" /startup\n"));
+        let plist = startup_entry(Path::new("/opt/mdm/filesdownloadmanager"), true);
         assert!(plist.contains(
-            "<array><string>/opt/mdm/misterdownloadmanager</string><string>/startup</string></array>"
+            "<array><string>/opt/mdm/filesdownloadmanager</string><string>/startup</string></array>"
         ));
     }
 
@@ -8647,7 +8647,7 @@ mod startup_tests {
     fn switching_login_on_and_off_installs_and_removes_the_agent() {
         let dir = tempfile::tempdir().unwrap();
         let file = dir.path().join("LaunchAgents/mdm.plist");
-        let exe = "/Applications/Files Download Manager.app/Contents/MacOS/misterdownloadmanager";
+        let exe = "/Applications/Files Download Manager.app/Contents/MacOS/filesdownloadmanager";
         super::write_startup_entry(&file, Path::new(exe), true);
         let plist = std::fs::read_to_string(&file).unwrap();
         assert_eq!(state(&plist, exe, true), StartupState::Ours);
@@ -8677,7 +8677,7 @@ mod startup_tests {
     /// again at the next start, or when Options turns it on); so is one naming no program.
     #[test]
     fn an_entry_naming_a_program_that_is_gone_is_stale() {
-        let exe = "/usr/bin/misterdownloadmanager";
+        let exe = "/usr/bin/filesdownloadmanager";
         let replaced = format!("{exe}{DELETED}");
         let text = startup_entry(Path::new(&replaced), false);
         assert_eq!(state(&text, exe, false), StartupState::Stale, "{text}");
@@ -8700,10 +8700,10 @@ mod startup_tests {
     /// The program named through a link (/usr/bin to /opt) is this one all the same.
     #[test]
     fn a_link_to_this_program_is_this_program() {
-        let exe = "/opt/mdm/misterdownloadmanager";
-        let text = startup_entry(Path::new("/usr/bin/misterdownloadmanager"), false);
+        let exe = "/opt/mdm/filesdownloadmanager";
+        let text = startup_entry(Path::new("/usr/bin/filesdownloadmanager"), false);
         let links = |p: &str| {
-            Some(PathBuf::from(if p == "/usr/bin/misterdownloadmanager" {
+            Some(PathBuf::from(if p == "/usr/bin/filesdownloadmanager" {
                 exe
             } else {
                 p
@@ -8720,7 +8720,7 @@ mod startup_tests {
     /// off, whatever it starts; only the [Desktop Entry] group counts.
     #[test]
     fn an_entry_turned_off_in_the_desktops_settings_is_off() {
-        let exe = "/usr/bin/misterdownloadmanager";
+        let exe = "/usr/bin/filesdownloadmanager";
         let on = startup_entry(Path::new(exe), false);
         assert!(on.contains("X-GNOME-Autostart-enabled=true"));
         let off = on.replace(
@@ -8763,8 +8763,8 @@ mod startup_tests {
             PathBuf::from("/nowhere/mdm-test-program")
         );
         assert_eq!(
-            present(PathBuf::from("/usr/bin/misterdownloadmanager")),
-            PathBuf::from("/usr/bin/misterdownloadmanager")
+            present(PathBuf::from("/usr/bin/filesdownloadmanager")),
+            PathBuf::from("/usr/bin/filesdownloadmanager")
         );
         // A file that really is named so stays as it is.
         let dir = tempfile::tempdir().unwrap();
@@ -8817,7 +8817,7 @@ mod secret_service {
     const ITEM: &str = "org.freedesktop.Secret.Item";
     const SESSION: &str = "org.freedesktop.Secret.Session";
     /// Groups MDM's entries in Seahorse and the like.
-    const SCHEMA: &str = "io.github.anefzaoui.misterdownloadmanager.Secret";
+    const SCHEMA: &str = "io.github.anefzaoui.filesdownloadmanager.Secret";
 
     /// The D-Bus error's kind; its text (the service's own words) is never kept.
     fn fault(e: zbus::Error) -> Fault {

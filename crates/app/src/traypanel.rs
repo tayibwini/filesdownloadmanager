@@ -91,6 +91,8 @@ pub struct Row {
     pub live_stream: bool,
     /// The icon before the line under its bar (#2008), as the list's Status column has it.
     pub status_icon: crate::icons::StatusIcon,
+    /// Its speed now (bytes a second; 0 when it doesn't run): the panel's foot adds them up.
+    pub rate: f64,
 }
 
 impl Panel {
@@ -205,12 +207,25 @@ pub fn followed_by(items: &[Item], paused: &[u64], running: impl Fn(&Item) -> bo
         .collect()
 }
 
-/// The panel's height with `rows` downloads.
+/// The panel's height with `rows` downloads (Files Download Manager's Windows 11 panel: a head
+/// with a count, a card per download, an empty state, a foot with the total speed).
 fn height(rows: usize) -> f32 {
     let listed = rows.min(MOST);
-    let note = if rows == 0 || rows > MOST { NOTE } else { 0.0 };
-    HEAD + listed as f32 * ROW + note + FOOT
+    let body = if rows == 0 {
+        EMPTY
+    } else {
+        listed as f32 * (CARD + CARD_GAP) + if rows > MOST { NOTE } else { 0.0 }
+    };
+    TOP + body + PAD + BOTTOM
 }
+
+/// The Windows 11 panel's parts, in points.
+const TOP: f32 = 58.0;
+const CARD: f32 = 68.0;
+const CARD_GAP: f32 = 8.0;
+const PAD: f32 = 8.0;
+const EMPTY: f32 = 170.0;
+const BOTTOM: f32 = 52.0;
 
 /// Where the panel goes for a click at `at`: centred over it and above it, inside the screen's
 /// work area (`area`: the screen without the taskbar), so it sits beside the taskbar wherever
@@ -292,6 +307,7 @@ fn row(item: &Item) -> Row {
         live_stream: live.is_some()
             || matches!(item.video_helper(), Some(mdm_tools::streams::Helper::Live)),
         status_icon: item.status_icon(),
+        rate: if item.live.is_some() { item.rate() } else { 0.0 },
     }
 }
 
@@ -301,30 +317,237 @@ fn more(n: usize) -> String {
     crate::i18n::tn(n as u64, "And {n} more", "And {n} more")
 }
 
-/// The panel's contents at `o`: its title and ×, each download, and the button to the main
-/// window.
+/// The panel's contents at `o`, in Windows 11's flyout style: its title and a count, a card per
+/// download (its file's icon, name, a thin bar, the line under it, Pause or Resume and Cancel),
+/// an empty state, and a foot with the total speed and the button to the main window.
 fn draw(ui: &mut egui::Ui, p: &egui::Painter, o: Pos2, rows: &[Row], events: &mut Vec<Event>) {
-    let at = Spot {
-        o,
-        w: W,
-        salt: "tray-panel",
+    let c = crate::theme::colors();
+    let (text, muted, accent) = (c.text, c.muted, c.accent);
+    let card_fill = c.field;
+    let card_line = c.field_border;
+    // Its head: the title, and how many run.
+    winui::fit(ui, p, o.x + 16.0, o.y + 26.0, title(), text, o.x + W - 48.0, "tray-panel-title");
+    let running = rows.iter().filter(|r| r.status == Status::Downloading).count();
+    let count = if rows.is_empty() {
+        // i18n: the notification-area icon's panel, under its title when nothing runs
+        crate::i18n::t("Idle").to_owned()
+    } else {
+        // i18n: the notification-area icon's panel, under its title: how many downloads run; {n} a number
+        crate::i18n::tn(running as u64, "{n} active", "{n} active")
     };
-    winui::text_font(
-        p,
-        winui::tahoma_bold(),
-        o.x + 12.0,
-        o.y + 20.0,
-        title(),
-        winui::TEXT(),
-    );
+    winui::fit(ui, p, o.x + 16.0, o.y + 44.0, &count, muted, o.x + W - 48.0, "tray-panel-count");
     // Its ×: the way to close it that never needs the focus (see the module's comment).
-    let close = r(o, W - 8.0 - 24.0, 4.0, 24.0, 24.0);
+    let close = r(o, W - 12.0 - 28.0, 12.0, 28.0, 28.0);
     if winui::close_button(ui, close, "tray-panel-close", "Close").clicked() {
         events.push(Event::Close);
     }
-    winui::etched_h(p, o.x + 8.0, o.y + HEAD - 2.0, W - 16.0);
-    let y = draw_rows(ui, p, &at, HEAD, rows, MOST, events);
-    draw_open(ui, p, &at, y, events);
+    let mut y = TOP;
+    if rows.is_empty() {
+        // The empty state: a cloud in a circle, a line, and the way to the main window.
+        let mid = r(o, 0.0, y, W, EMPTY).center_top();
+        let disc = egui::pos2(mid.x, mid.y + 34.0);
+        p.circle_filled(disc, 28.0, card_fill);
+        cloud(p, disc, accent);
+        // i18n: the notification-area icon's panel (#1365) when no download is running
+        let none = crate::i18n::t("No downloads are running");
+        p.text(
+            egui::pos2(mid.x, mid.y + 80.0),
+            egui::Align2::CENTER_CENTER,
+            none,
+            egui::FontId::proportional(14.0),
+            text,
+        );
+        // i18n: the notification-area icon's panel (#1365): its button that opens the main window (also the tray menu's first item)
+        let open = crate::i18n::mark("Open Files Download Manager");
+        let galley = p.layout_no_wrap(open.to_owned(), egui::FontId::proportional(13.0), egui::Color32::BLACK);
+        let bw = (galley.size().x + 32.0).min(W - 32.0);
+        let rc = Rect::from_center_size(egui::pos2(mid.x, mid.y + 122.0), vec2(bw, 34.0));
+        if flat_button(ui, p, rc, ("tray-panel", "open-empty"), open, true).clicked() {
+            events.push(Event::OpenMain);
+        }
+        y += EMPTY;
+    } else {
+        for row in rows.iter().take(MOST) {
+            draw_card(ui, p, o, y, row, (text, muted, accent, card_fill, card_line), events);
+            y += CARD + CARD_GAP;
+        }
+        if rows.len() > MOST {
+            winui::fit(ui, p, o.x + 16.0, o.y + y + 18.0, &more(rows.len() - MOST), muted, o.x + W - 16.0, "tray-panel-more");
+            y += NOTE;
+        }
+    }
+    y += PAD;
+    // Its foot: a darker strip with the total speed and the button to the main window.
+    let foot = r(o, 0.0, y, W, BOTTOM);
+    p.rect_filled(foot.shrink(1.0), 0.0, c.window);
+    p.hline(foot.x_range(), foot.top(), egui::Stroke::new(1.0, card_line));
+    let total: f64 = rows
+        .iter()
+        .filter(|r| r.status == Status::Downloading)
+        .map(|r| r.rate)
+        .sum();
+    let speed = if running > 0 {
+        crate::model::rate(total)
+    } else {
+        crate::i18n::t("No downloads are running").to_owned()
+    };
+    winui::fit(ui, p, o.x + 16.0, o.y + y + 31.0, &speed, if running > 0 { text } else { muted }, o.x + W / 2.0 + 40.0, "tray-panel-speed");
+    if !rows.is_empty() {
+        // i18n: the notification-area icon's panel: its foot's button that opens the main window
+        let open = crate::i18n::t("Open app");
+        let galley = p.layout_no_wrap(open.to_owned(), egui::FontId::proportional(13.0), egui::Color32::BLACK);
+        let bw = galley.size().x + 24.0;
+        let rc = r(o, W - 12.0 - bw, y + 9.0, bw, 34.0);
+        if flat_button(ui, p, rc, ("tray-panel", "open"), open, false).clicked() {
+            events.push(Event::OpenMain);
+        }
+    }
+}
+
+/// A cloud with a down arrow, the app's mark, in `ink`, centred on `at`.
+fn cloud(p: &egui::Painter, at: Pos2, ink: egui::Color32) {
+    let s = egui::Stroke::new(1.8, ink);
+    p.circle_stroke(egui::pos2(at.x - 6.0, at.y + 1.0), 6.0, s);
+    p.circle_stroke(egui::pos2(at.x + 2.0, at.y - 3.0), 8.0, s);
+    p.circle_stroke(egui::pos2(at.x + 9.0, at.y + 3.0), 4.5, s);
+    p.line_segment([egui::pos2(at.x + 1.0, at.y - 2.0), egui::pos2(at.x + 1.0, at.y + 11.0)], s);
+    p.line_segment([egui::pos2(at.x - 3.0, at.y + 7.0), egui::pos2(at.x + 1.0, at.y + 11.0)], s);
+    p.line_segment([egui::pos2(at.x + 5.0, at.y + 7.0), egui::pos2(at.x + 1.0, at.y + 11.0)], s);
+}
+
+/// A Windows 11 button drawn by hand: the accent's fill (`accent`) or a quiet one that shows
+/// under the pointer, with `label` centred.
+fn flat_button(
+    ui: &mut egui::Ui,
+    p: &egui::Painter,
+    rc: Rect,
+    id: impl std::hash::Hash + std::fmt::Debug,
+    label: &str,
+    accent: bool,
+) -> egui::Response {
+    let c = crate::theme::colors();
+    let resp = ui.interact(rc, ui.make_persistent_id(id), egui::Sense::click());
+    let (fill, ink) = if accent {
+        let f = if resp.hovered() { c.button_accent.gamma_multiply(0.9) } else { c.button_accent };
+        (f, c.button_accent_text)
+    } else if resp.hovered() {
+        (c.button_hot, c.text)
+    } else {
+        (egui::Color32::TRANSPARENT, c.text)
+    };
+    p.rect_filled(rc, 6.0, fill);
+    p.text(rc.center(), egui::Align2::CENTER_CENTER, label, egui::FontId::proportional(13.0), ink);
+    winui::expose(&resp, egui::Role::Button, label, true, None);
+    resp
+}
+
+/// A square icon button: Pause (two bars) or Resume (a triangle) on the accent, or Cancel (×) on
+/// a quiet face.
+fn icon_button(
+    ui: &mut egui::Ui,
+    p: &egui::Painter,
+    rc: Rect,
+    id: impl std::hash::Hash + std::fmt::Debug,
+    glyph: Glyph,
+    tip: &str,
+) -> egui::Response {
+    let c = crate::theme::colors();
+    let resp = ui.interact(rc, ui.make_persistent_id(id), egui::Sense::click());
+    let accent = matches!(glyph, Glyph::Pause);
+    let (fill, ink) = if accent {
+        let f = if resp.hovered() { c.button_accent.gamma_multiply(0.9) } else { c.button_accent };
+        (f, c.button_accent_text)
+    } else if resp.hovered() {
+        (c.button_hot, c.text)
+    } else {
+        (c.field_border, c.text)
+    };
+    p.rect_filled(rc, 6.0, fill);
+    let m = rc.center();
+    match glyph {
+        Glyph::Pause => {
+            p.rect_filled(Rect::from_min_size(egui::pos2(m.x - 5.0, m.y - 6.0), vec2(3.5, 12.0)), 1.0, ink);
+            p.rect_filled(Rect::from_min_size(egui::pos2(m.x + 1.5, m.y - 6.0), vec2(3.5, 12.0)), 1.0, ink);
+        }
+        Glyph::Play => {
+            let pts = vec![egui::pos2(m.x - 4.0, m.y - 6.0), egui::pos2(m.x + 6.0, m.y), egui::pos2(m.x - 4.0, m.y + 6.0)];
+            p.add(egui::Shape::convex_polygon(pts, ink, egui::Stroke::NONE));
+        }
+        Glyph::Cancel => {
+            let s = egui::Stroke::new(1.5, ink);
+            p.line_segment([egui::pos2(m.x - 4.5, m.y - 4.5), egui::pos2(m.x + 4.5, m.y + 4.5)], s);
+            p.line_segment([egui::pos2(m.x + 4.5, m.y - 4.5), egui::pos2(m.x - 4.5, m.y + 4.5)], s);
+        }
+    }
+    winui::expose(&resp, egui::Role::Button, tip, true, None);
+    resp.on_hover_text(tip)
+}
+
+#[derive(Clone, Copy)]
+enum Glyph {
+    Pause,
+    Play,
+    Cancel,
+}
+
+/// One download as a card from `y`: its file's icon and name, a thin bar with a knob, the line
+/// under it, and Pause (or Resume) and Cancel on its right.
+fn draw_card(
+    ui: &mut egui::Ui,
+    p: &egui::Painter,
+    o: Pos2,
+    y: f32,
+    row: &Row,
+    (text, muted, accent, fill, line): (egui::Color32, egui::Color32, egui::Color32, egui::Color32, egui::Color32),
+    events: &mut Vec<Event>,
+) {
+    let card = r(o, 12.0, y, W - 24.0, CARD);
+    p.rect(card, 6.0, fill, egui::Stroke::new(1.0, line), egui::StrokeKind::Inside);
+    crate::fileicons::paint_at(
+        ui,
+        p,
+        crate::fileicons::Kind::File(&row.name),
+        pos2(o.x + 24.0, o.y + y + 12.0),
+        16.0,
+    );
+    let right = o.x + W - 24.0 - 36.0 - 6.0 - 36.0 - 10.0;
+    winui::fit(ui, p, o.x + 46.0, o.y + y + 24.0, &crate::i18n::isolate(&row.name), text, right, ("tray-panel", "name", row.id));
+    // The bar: a thin track, the share in the accent (grey while paused), a knob at its end.
+    let track = r(o, 24.0, y + 34.0, right - (o.x + 24.0), 4.0);
+    p.rect_filled(track, 2.0, line);
+    let f = row.fraction.unwrap_or(0.0).clamp(0.0, 1.0) as f32;
+    let ink = if row.status == Status::Downloading { accent } else { muted };
+    if f > 0.0 {
+        let mut done = track;
+        if crate::i18n::rtl() {
+            done.min.x = done.max.x - track.width() * f;
+        } else {
+            done.max.x = done.min.x + track.width() * f;
+        }
+        p.rect_filled(done, 2.0, ink);
+        let kx = if crate::i18n::rtl() { done.min.x } else { done.max.x };
+        p.circle_filled(egui::pos2(kx, track.center().y), 6.0, fill);
+        p.circle_stroke(egui::pos2(kx, track.center().y), 6.0, egui::Stroke::new(1.0, line));
+        p.circle_filled(egui::pos2(kx, track.center().y), 3.0, ink);
+    }
+    winui::fit(ui, p, o.x + 24.0, o.y + y + 57.0, &row.line, muted, right, ("tray-panel", "line", row.id));
+    let (label, _) = crate::progress::pause_button(row.status, row.live, false);
+    let (glyph, event) = if row.status == Status::Downloading {
+        (Glyph::Pause, Event::Pause(row.id))
+    } else {
+        (Glyph::Play, Event::Resume(row.id))
+    };
+    let b1 = r(o, W - 24.0 - 36.0 - 6.0 - 36.0, y + 16.0, 36.0, 36.0);
+    if icon_button(ui, p, b1, ("tray-panel", "pause", row.id), glyph, label).clicked() {
+        events.push(event);
+    }
+    let b2 = r(o, W - 24.0 - 36.0, y + 16.0, 36.0, 36.0);
+    if icon_button(ui, p, b2, ("tray-panel", "cancel", row.id), Glyph::Cancel, "Cancel").clicked() {
+        events.push(Event::Cancel(row.id));
+    }
+    // The card for screen readers: its name and the line under the bar.
+    let resp = ui.interact(card, ui.scope_id().with(("tray-panel", "read", row.id)), egui::Sense::hover());
+    winui::expose(&resp, egui::Role::ListItem, &format!("{}, {}", row.name, row.line), true, None);
 }
 
 /// Where a list of downloads is drawn, for the pieces both panels share ([`draw_rows`],
@@ -588,10 +811,9 @@ mod tests {
     /// Room for the downloads listed (five at most), and a line when none runs or more do.
     #[test]
     fn the_panel_grows_with_its_downloads_up_to_five() {
-        assert_eq!(height(0), HEAD + NOTE + FOOT);
-        assert_eq!(height(1), HEAD + ROW + FOOT);
-        assert_eq!(height(5), HEAD + 5.0 * ROW + FOOT);
-        assert_eq!(height(9), HEAD + 5.0 * ROW + NOTE + FOOT);
+        assert_eq!(height(0), TOP + EMPTY + PAD + BOTTOM);
+        assert_eq!(height(1), TOP + CARD + CARD_GAP + PAD + BOTTOM);
+        assert_eq!(height(9), TOP + 5.0 * (CARD + CARD_GAP) + NOTE + PAD + BOTTOM);
     }
 
     fn item(id: u64, size: Option<u64>, downloaded: u64, status: Status) -> Item {

@@ -1,6 +1,6 @@
 # Governance
 
-How Mister Download Manager (MDM) is run today: who decides, how a change gets in, and how a
+How Files Download Manager (MDM) is run today: who decides, how a change gets in, and how a
 release is made. It describes what happens now, not a plan.
 
 ## Roles

@@ -1,5 +1,5 @@
 Award badges shown on the website (the home page's proof of delivery and /press.html), each the
-badge its maker awarded to Mister Download Manager. They belong to their owners. They are served
+badge its maker awarded to Files Download Manager. They belong to their owners. They are served
 from this site, so that showing them sends nothing to the badge's maker (no third-party request).
 The files are unchanged: downloaded as they are, nothing edited.
 

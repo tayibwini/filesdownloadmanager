@@ -6,9 +6,9 @@ Torrents find more peers, and download faster, when other people's computers can
 
 ## The question
 
-The window is called **Torrents and Windows Firewall** and asks **Let other peers connect to Mister Download Manager?**
+The window is called **Torrents and Windows Firewall** and asks **Let other peers connect to Files Download Manager?**
 
-- **Allow** adds a rule to Windows Firewall for MDM's own program file only, for incoming connections (TCP and UDP), named **Mister Download Manager**. Windows asks for an administrator's permission once.
+- **Allow** adds a rule to Windows Firewall for MDM's own program file only, for incoming connections (TCP and UDP), named **Files Download Manager**. Windows asks for an administrator's permission once.
 - **Not now** changes nothing. MDM remembers the answer and doesn't ask again.
 - Closing the window without an answer asks again at the next torrent.
 

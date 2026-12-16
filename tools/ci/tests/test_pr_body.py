@@ -97,7 +97,7 @@ class PrivatePath(unittest.TestCase):
                          {"pr-private-path": "warning", "pr-body": "notice"})
 
     def test_examples_pass(self):
-        body = GOOD + "Data in %APPDATA%\\misterdownloadmanager, e.g. C:\\Users\\you\\AppData.\n"
+        body = GOOD + "Data in %APPDATA%\\filesdownloadmanager, e.g. C:\\Users\\you\\AppData.\n"
         self.assertEqual(pr_body.check(event(body), []), [])
 
 
@@ -155,7 +155,7 @@ class Screenshots(unittest.TestCase):
                   "website/index.html", "website/styles.css", "website/vitrine/vitrine.css",
                   "android/app/src/main/res/layout/startup_failed.xml",
                   "android/app/src/main/res/values/strings.xml",
-                  "android/app/src/main/java/com/misterdownloadmanager/android/BrowserUi.kt"):
+                  "android/app/src/main/java/com/filesdownloadmanager/android/BrowserUi.kt"):
             with self.subTest(file=f):
                 self.assertEqual(pr_body.visible([f]), [f])
                 self.assertEqual(rules(pr_body.check(event(GOOD), [f, "ROADMAP.md", "changes/x.md"])),
@@ -169,7 +169,7 @@ class Screenshots(unittest.TestCase):
                   "extension/background.js", "extension/test.mjs", "tools/ci/pr_body.py",
                   ".github/workflows/ci.yml", "website/content/faq.md", "website/vendor/fonts/jp.css",
                   "website/build.py", "android/app/src/main/res/xml/file_paths.xml",
-                  "android/app/src/test/java/com/misterdownloadmanager/android/AlarmsTest.kt"):
+                  "android/app/src/test/java/com/filesdownloadmanager/android/AlarmsTest.kt"):
             with self.subTest(file=f):
                 self.assertEqual(pr_body.visible([f]), [])
 

@@ -1,4 +1,4 @@
-# The ffmpeg builds Mister Download Manager installs: its own (`own` lines, built by
+# The ffmpeg builds Files Download Manager installs: its own (`own` lines, built by
 # github.com/anefzaoui/mdm-ffmpeg), else BtbN's LGPL shared builds (`build` lines, what
 # MDMs from before their own take), each hashed by tools/release/ffmpeg_list.py. MDM installs one
 # only when this list carries MDM's release key's signature (ffmpeg-builds.txt.sig) and

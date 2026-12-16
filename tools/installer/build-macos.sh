@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 # Builds the macOS release into target/dist/ (built and tested by CI, not yet on a real Mac):
-#   MisterDownloadManager-<version>-macos-arm64.dmg   Apple Silicon
-#   MisterDownloadManager-<version>-macos-x86_64.dmg  Intel
+#   FilesDownloadManager-<version>-macos-arm64.dmg   Apple Silicon
+#   FilesDownloadManager-<version>-macos-x86_64.dmg  Intel
 # (up to 0.5.2 named "-experimental"; Update now looks for both names, crates/tools/src/update.rs)
 # One app per processor, each half the size of a universal one (#25), ad-hoc signed: without an
 # Apple Developer ID, macOS asks before the first start (right-click the app -> Open).
@@ -22,7 +22,7 @@ forms="$(python3 "$root/tools/release/version.py" shell)" || { echo "tools/relea
 eval "$forms"
 version="$version_display"
 [ -n "$version" ] || { echo "no version in Cargo.toml" >&2; exit 1; }
-programs=(misterdownloadmanager misterdownloadmanager-nmhost misterdownloadmanager-cli misterdownloadmanager-mcp)
+programs=(filesdownloadmanager filesdownloadmanager-nmhost filesdownloadmanager-cli filesdownloadmanager-mcp)
 # Rust's target and the processor's name in the release files (as macOS calls it), with ':'.
 targets=(aarch64-apple-darwin:arm64 x86_64-apple-darwin:x86_64)
 
@@ -60,7 +60,7 @@ dmgs=()
 for pair in "${targets[@]}"; do
   t="${pair%%:*}"
   arch="${pair##*:}"
-  name="MisterDownloadManager-$version-macos-$arch"
+  name="FilesDownloadManager-$version-macos-$arch"
   app="$stage/$arch/dmg/Files Download Manager.app"
   mkdir -p "$app/Contents/MacOS" "$app/Contents/Resources"
 
@@ -90,11 +90,11 @@ for pair in "${targets[@]}"; do
 <dict>
   <key>CFBundleName</key><string>Files Download Manager</string>
   <key>CFBundleDisplayName</key><string>Files Download Manager</string>
-  <key>CFBundleIdentifier</key><string>io.github.anefzaoui.misterdownloadmanager</string>
+  <key>CFBundleIdentifier</key><string>io.github.anefzaoui.filesdownloadmanager</string>
   <key>CFBundleVersion</key><string>$version_apple</string>
   <key>CFBundleShortVersionString</key><string>$version_base</string>
   <key>CFBundlePackageType</key><string>APPL</string>
-  <key>CFBundleExecutable</key><string>misterdownloadmanager</string>
+  <key>CFBundleExecutable</key><string>filesdownloadmanager</string>
   <key>CFBundleIconFile</key><string>AppIcon</string>
   <key>LSMinimumSystemVersion</key><string>11.0</string>
   <key>NSHighResolutionCapable</key><true/>
@@ -146,13 +146,13 @@ EOF
   plutil -lint "$app/Contents/Info.plist"
   # The Safari extension (it carries its own copy of the helper, signed for its sandbox).
   "$root/tools/safari/build-appex.sh" "$app" "$arch-apple-macos14.0" "$root/target/extension/safari" \
-    "$app/Contents/MacOS/misterdownloadmanager-nmhost" "$version" "$sign"
+    "$app/Contents/MacOS/filesdownloadmanager-nmhost" "$version" "$sign"
   # The helper programs, then the app, which signs its own program (not --deep: that would sign
   # the extension again, without the entitlements it was given). Signing the app's own program
   # alone asks for the others to be signed already, which Intel builds made on an Apple Silicon
   # Mac are not (the linker signs only its own processor's).
   for p in "${programs[@]}"; do
-    [ "$p" = misterdownloadmanager ] || codesign --force ${sign_opts[@]+"${sign_opts[@]}"} --sign "$sign" "$app/Contents/MacOS/$p"
+    [ "$p" = filesdownloadmanager ] || codesign --force ${sign_opts[@]+"${sign_opts[@]}"} --sign "$sign" "$app/Contents/MacOS/$p"
   done
   codesign --force ${sign_opts[@]+"${sign_opts[@]}"} --sign "$sign" "$app"
   codesign --verify --strict --deep "$app"

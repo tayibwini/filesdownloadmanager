@@ -15,7 +15,7 @@
 #   tools/android/smoke.sh [--release] <full.apk> <play.apk> <out folder>
 #
 # --release: the release build (.github/workflows/android-release.yml), with its own package
-# (com.misterdownloadmanager.android, not .debug) and none of a debug build's test extras: each
+# (com.filesdownloadmanager.android, not .debug) and none of a debug build's test extras: each
 # edition's first start, one download from the lab server handed over as a second launch of the
 # app hands one to the running copy, and no crash.
 #
@@ -35,15 +35,15 @@ PLAY_APK=$2
 OUT=$3
 mkdir -p "$OUT"
 
-PKG=com.misterdownloadmanager.android.debug
-[ "$RELEASE" = 1 ] && PKG=com.misterdownloadmanager.android
+PKG=com.filesdownloadmanager.android.debug
+[ "$RELEASE" = 1 ] && PKG=com.filesdownloadmanager.android
 # Every adb call bounded, `wait_for`, MDM's transfer job.
 . "$(dirname "$0")/device.sh"
 # The app's own storage (getFilesDir()/mdm: the list, the settings, the logs, ipc.json).
 APPDATA=/data/user/0/$PKG/files/mdm
-ACTIVITY=com.misterdownloadmanager.android.MainActivity
-TEST=com.misterdownloadmanager.android.TEST_DOWNLOAD
-TEST_QUEUE=com.misterdownloadmanager.android.TEST_QUEUE
+ACTIVITY=com.filesdownloadmanager.android.MainActivity
+TEST=com.filesdownloadmanager.android.TEST_DOWNLOAD
+TEST_QUEUE=com.filesdownloadmanager.android.TEST_QUEUE
 # 48 MB at 256 KB/s over one connection: still running for the steps that look at it (the
 # notification, the turned and tablet screens), and over before the queue starts. The lab server's rate
 # is per connection, so without max_conns MDM's several connections finished it in ~20 s, before
@@ -54,7 +54,7 @@ FILE_URL="http://10.0.2.2:8090/gen/48M/smoke.bin?rate=256K&max_conns=1"
 # The queue's files: 4 MB at 64 KB/s a connection, several seconds each.
 QUEUE_FILES=5
 # Where the app saves (its category folders, made by the app as a download needs one).
-DL=/sdcard/Download/MisterDownloadManager
+DL=/sdcard/Download/FilesDownloadManager
 
 shot() { adb exec-out screencap -p > "$OUT/$1.png"; }
 fail() { echo "FAIL: $*" >&2; exit 1; }
@@ -441,7 +441,7 @@ echo "== relaunched by Android (a configuration change it doesn't hand over): th
 # debug build's TEST_RELAUNCH relaunches it as Android does (Activity.recreate).
 first_pid=$(adb shell pidof "$PKG" | tr -d '
 ')
-adb shell am start -n "$PKG/$ACTIVITY" --ez com.misterdownloadmanager.android.TEST_RELAUNCH true
+adb shell am start -n "$PKG/$ACTIVITY" --ez com.filesdownloadmanager.android.TEST_RELAUNCH true
 relaunched() {
   local now
   now=$(adb shell pidof "$PKG" | tr -d '
@@ -573,7 +573,7 @@ adb shell cmd statusbar collapse
 # the runner's network, which a test shouldn't fail on; the result is in the log either way
 # (`the ad blocker: loaded in N ms (M rules compiled)`, or why the lists weren't downloaded).
 echo "== the browser: it opens, and its block lists download (advisory)"
-adb shell am start -n "$PKG/$ACTIVITY" --ez com.misterdownloadmanager.android.OPEN_BROWSER true
+adb shell am start -n "$PKG/$ACTIVITY" --ez com.filesdownloadmanager.android.OPEN_BROWSER true
 lists=""
 for _ in $(seq 1 60); do
   lists=$(adb logcat -d | grep -E "the ad blocker: loaded in .* \([1-9][0-9]* rules compiled\)" | tail -n 1 || true)

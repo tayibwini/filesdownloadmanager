@@ -156,7 +156,7 @@ impl Install {
                 (Install::PortableZip, _) => format!("portable-win7-{}.zip", arch.name()),
                 _ => format!("win7-{}.zip", arch.name()),
             };
-            return vec![format!("MisterDownloadManager-{version}-{tail}")];
+            return vec![format!("FilesDownloadManager-{version}-{tail}")];
         }
         let windows = |kind: &str| match arch {
             Arch::X64 => kind.to_owned(),
@@ -179,7 +179,7 @@ impl Install {
             (_, Arch::Arm64) if linux => ("linux-arm64".to_owned(), self.linux_ext()),
             _ => return Vec::new(),
         };
-        let name = |tail: &str| format!("MisterDownloadManager-{version}-{tail}{ext}");
+        let name = |tail: &str| format!("FilesDownloadManager-{version}-{tail}{ext}");
         match (self, arch) {
             (Install::Installer | Install::PortableZip | Install::PlainZip, _) => vec![name(&tail)],
             // Linux on ARM came after "-experimental" went: it has no older name.
@@ -454,16 +454,16 @@ pub fn clear_replaced(dir: &Path) {
 /// The files an MDM package puts in the program's folder itself: the Windows zips'
 /// (tools/installer/build.ps1) and the Linux tar.gz's (build-linux.sh).
 const OWN_FILES: [&str; 13] = [
-    "misterdownloadmanager.exe",
-    "misterdownloadmanager-nmhost.exe",
-    "misterdownloadmanager-cli.exe",
-    "misterdownloadmanager-mcp.exe",
+    "filesdownloadmanager.exe",
+    "filesdownloadmanager-nmhost.exe",
+    "filesdownloadmanager-cli.exe",
+    "filesdownloadmanager-mcp.exe",
     "LICENSE.txt",
     "ATTRIBUTION.txt",
-    "misterdownloadmanager",
-    "misterdownloadmanager-nmhost",
-    "misterdownloadmanager-cli",
-    "misterdownloadmanager-mcp",
+    "filesdownloadmanager",
+    "filesdownloadmanager-nmhost",
+    "filesdownloadmanager-cli",
+    "filesdownloadmanager-mcp",
     "mdm-firefox.xpi",
     "LICENSE",
     "ATTRIBUTION.md",
@@ -563,8 +563,8 @@ Connection: close
 
     #[tokio::test]
     async fn a_release_file_is_taken_only_from_a_list_signed_by_mdm() {
-        let zip = "MisterDownloadManager-9.9.9-x64.zip";
-        let setup = "MisterDownloadManager-9.9.9-setup.exe";
+        let zip = "FilesDownloadManager-9.9.9-x64.zip";
+        let setup = "FilesDownloadManager-9.9.9-setup.exe";
         let assets = |base: &str| -> Vec<(String, String)> {
             ["SHA256SUMS.txt", "SHA256SUMS.txt.sig", zip, setup]
                 .iter()
@@ -591,7 +591,7 @@ Connection: close
         let out = dir.path().join("out");
         unzip(&file, &out).unwrap();
         assert_eq!(
-            std::fs::read(single_folder(&out).join("misterdownloadmanager.exe")).unwrap(),
+            std::fs::read(single_folder(&out).join("filesdownloadmanager.exe")).unwrap(),
             b"new program"
         );
         // A file that isn't the one the signed list names is refused, and not kept.
@@ -628,15 +628,15 @@ Connection: close
         let x64 = Some(Arch::X64);
         assert_eq!(
             Install::Installer.assets_on(x64, "0.2.2"),
-            ["MisterDownloadManager-0.2.2-setup.exe"]
+            ["FilesDownloadManager-0.2.2-setup.exe"]
         );
         assert_eq!(
             Install::PortableZip.assets_on(x64, "0.2.2"),
-            ["MisterDownloadManager-0.2.2-portable.zip"]
+            ["FilesDownloadManager-0.2.2-portable.zip"]
         );
         assert_eq!(
             Install::PlainZip.assets_on(x64, "0.2.2"),
-            ["MisterDownloadManager-0.2.2-x64.zip"]
+            ["FilesDownloadManager-0.2.2-x64.zip"]
         );
         // Linux and macOS: the plain name first, then the one up to 0.2.x.
         for (install, ext) in [
@@ -648,8 +648,8 @@ Connection: close
             assert_eq!(
                 install.assets_on(x64, "1.0.0"),
                 [
-                    format!("MisterDownloadManager-1.0.0-linux-x86_64{ext}"),
-                    format!("MisterDownloadManager-1.0.0-linux-x86_64-experimental{ext}"),
+                    format!("FilesDownloadManager-1.0.0-linux-x86_64{ext}"),
+                    format!("FilesDownloadManager-1.0.0-linux-x86_64-experimental{ext}"),
                 ]
             );
         }
@@ -658,8 +658,8 @@ Connection: close
             assert_eq!(
                 Install::Dmg.assets_on(Some(arch), "1.0.0"),
                 [
-                    format!("MisterDownloadManager-1.0.0-macos-{name}.dmg"),
-                    format!("MisterDownloadManager-1.0.0-macos-{name}-experimental.dmg"),
+                    format!("FilesDownloadManager-1.0.0-macos-{name}.dmg"),
+                    format!("FilesDownloadManager-1.0.0-macos-{name}-experimental.dmg"),
                 ]
             );
         }
@@ -675,27 +675,27 @@ Connection: close
         let (arm, x86) = (Some(Arch::Arm64), Some(Arch::X86));
         assert_eq!(
             Install::Installer.assets_on(arm, "1.0.0"),
-            ["MisterDownloadManager-1.0.0-setup-arm64.exe"]
+            ["FilesDownloadManager-1.0.0-setup-arm64.exe"]
         );
         assert_eq!(
             Install::PortableZip.assets_on(arm, "1.0.0"),
-            ["MisterDownloadManager-1.0.0-portable-arm64.zip"]
+            ["FilesDownloadManager-1.0.0-portable-arm64.zip"]
         );
         assert_eq!(
             Install::PlainZip.assets_on(arm, "1.0.0"),
-            ["MisterDownloadManager-1.0.0-arm64.zip"]
+            ["FilesDownloadManager-1.0.0-arm64.zip"]
         );
         assert_eq!(
             Install::Installer.assets_on(x86, "1.0.0"),
-            ["MisterDownloadManager-1.0.0-setup-x86.exe"]
+            ["FilesDownloadManager-1.0.0-setup-x86.exe"]
         );
         assert_eq!(
             Install::PortableZip.assets_on(x86, "1.0.0"),
-            ["MisterDownloadManager-1.0.0-portable-x86.zip"]
+            ["FilesDownloadManager-1.0.0-portable-x86.zip"]
         );
         assert_eq!(
             Install::PlainZip.assets_on(x86, "1.0.0"),
-            ["MisterDownloadManager-1.0.0-x86.zip"]
+            ["FilesDownloadManager-1.0.0-x86.zip"]
         );
         for (install, ext) in [
             (Install::TarGz, ".tar.gz"),
@@ -706,7 +706,7 @@ Connection: close
             // Linux on ARM came after "-experimental" went.
             assert_eq!(
                 install.assets_on(arm, "1.0.0"),
-                [format!("MisterDownloadManager-1.0.0-linux-arm64{ext}")]
+                [format!("FilesDownloadManager-1.0.0-linux-arm64{ext}")]
             );
             assert!(install.assets_on(x86, "1.0.0").is_empty());
         }
@@ -776,7 +776,7 @@ Connection: close
     fn the_windows_names_are_build_ps1_s() {
         let script = include_str!("../../../tools/installer/build.ps1").replace("\r\n", "\n");
         assert!(script.contains(
-            "\nNew-Zip \"MisterDownloadManager-$version-portable$suffix\" $true\nNew-Zip \"MisterDownloadManager-$version-$plain\" $false\n"
+            "\nNew-Zip \"FilesDownloadManager-$version-portable$suffix\" $true\nNew-Zip \"FilesDownloadManager-$version-$plain\" $false\n"
         ));
         assert!(script.contains(
             "$suffix = if ($Windows7) { \"-win7-$Arch\" } elseif ($Arch -eq \"x64\") { \"\" } else { \"-$Arch\" }"
@@ -785,22 +785,22 @@ Connection: close
         assert!(script.contains("[ValidateSet(\"x64\", \"arm64\", \"x86\")]"));
         let iss = include_str!("../../../tools/installer/mdm.iss").replace("\r\n", "\n");
         assert!(iss.contains(
-            "#ifdef Win7\nOutputBaseFilename=MisterDownloadManager-{#AppVersion}-setup-win7-{#Arch}\n#elif Arch == \"x64\"\nOutputBaseFilename=MisterDownloadManager-{#AppVersion}-setup\n#else\nOutputBaseFilename=MisterDownloadManager-{#AppVersion}-setup-{#Arch}\n#endif"
+            "#ifdef Win7\nOutputBaseFilename=FilesDownloadManager-{#AppVersion}-setup-win7-{#Arch}\n#elif Arch == \"x64\"\nOutputBaseFilename=FilesDownloadManager-{#AppVersion}-setup\n#else\nOutputBaseFilename=FilesDownloadManager-{#AppVersion}-setup-{#Arch}\n#endif"
         ));
         // Windows 7's build (-Windows7), x64 and x86.
         for arch in [Arch::X64, Arch::X86] {
             let a = arch.name();
             assert_eq!(
                 Install::Installer.assets_of(Some(arch), true, "1.0.0"),
-                [format!("MisterDownloadManager-1.0.0-setup-win7-{a}.exe")]
+                [format!("FilesDownloadManager-1.0.0-setup-win7-{a}.exe")]
             );
             assert_eq!(
                 Install::PortableZip.assets_of(Some(arch), true, "1.0.0"),
-                [format!("MisterDownloadManager-1.0.0-portable-win7-{a}.zip")]
+                [format!("FilesDownloadManager-1.0.0-portable-win7-{a}.zip")]
             );
             assert_eq!(
                 Install::PlainZip.assets_of(Some(arch), true, "1.0.0"),
-                [format!("MisterDownloadManager-1.0.0-win7-{a}.zip")]
+                [format!("FilesDownloadManager-1.0.0-win7-{a}.zip")]
             );
         }
         // The version from tools/release/version.py: the names say its display form, Windows'
@@ -814,15 +814,15 @@ Connection: close
             };
             assert_eq!(
                 Install::Installer.assets_on(Some(arch), "1.0.0"),
-                [format!("MisterDownloadManager-1.0.0-setup{suffix}.exe")]
+                [format!("FilesDownloadManager-1.0.0-setup{suffix}.exe")]
             );
             assert_eq!(
                 Install::PortableZip.assets_on(Some(arch), "1.0.0"),
-                [format!("MisterDownloadManager-1.0.0-portable{suffix}.zip")]
+                [format!("FilesDownloadManager-1.0.0-portable{suffix}.zip")]
             );
             assert_eq!(
                 Install::PlainZip.assets_on(Some(arch), "1.0.0"),
-                [format!("MisterDownloadManager-1.0.0-{a}.zip")]
+                [format!("FilesDownloadManager-1.0.0-{a}.zip")]
             );
         }
     }
@@ -833,7 +833,7 @@ Connection: close
     fn the_linux_names_are_build_linux_sh_s() {
         let script = include_str!("../../../tools/installer/build-linux.sh").replace("\r\n", "\n");
         assert!(
-            script.contains("\nname=\"MisterDownloadManager-$version-linux-$arch\"\n"),
+            script.contains("\nname=\"FilesDownloadManager-$version-linux-$arch\"\n"),
             "build-linux.sh names its files differently"
         );
         // The packages' own versions (0.6.0~pre.1: apt and dnf upgrade it to 0.6.0).
@@ -860,11 +860,11 @@ Connection: close
             );
             assert_eq!(
                 install.assets_on(Some(Arch::X64), "1.0.0")[0],
-                format!("MisterDownloadManager-1.0.0-linux-x86_64{ext}")
+                format!("FilesDownloadManager-1.0.0-linux-x86_64{ext}")
             );
             assert_eq!(
                 install.assets_on(Some(Arch::Arm64), "1.0.0")[0],
-                format!("MisterDownloadManager-1.0.0-linux-arm64{ext}")
+                format!("FilesDownloadManager-1.0.0-linux-arm64{ext}")
             );
         }
     }
@@ -874,11 +874,11 @@ Connection: close
     fn a_linux_copy_knows_its_package_manager() {
         let owner = |who: &'static str| {
             move |tool: &str, args: &[&str]| {
-                assert_eq!(args.last(), Some(&"/usr/bin/misterdownloadmanager"));
+                assert_eq!(args.last(), Some(&"/usr/bin/filesdownloadmanager"));
                 tool == who
             }
         };
-        let exe = Path::new("/usr/bin/misterdownloadmanager");
+        let exe = Path::new("/usr/bin/filesdownloadmanager");
         assert_eq!(linux_package(exe, &owner("dpkg-query")), Install::Deb);
         assert_eq!(linux_package(exe, &owner("rpm")), Install::Rpm);
         // An Arch package (pacman), or in /usr/bin with no package manager MDM knows: the
@@ -890,14 +890,14 @@ Connection: close
         assert_eq!(linux_package(exe, &both), Install::Deb);
         // The .tar.gz unpacked in the home folder, /opt or /usr/local: MDM's own to replace.
         let nobody = |_: &str, _: &[&str]| false;
-        let home = Path::new("/home/me/MisterDownloadManager/misterdownloadmanager");
+        let home = Path::new("/home/me/FilesDownloadManager/filesdownloadmanager");
         assert_eq!(linux_package(home, &nobody), Install::TarGz);
         assert_eq!(
-            linux_package(Path::new("/opt/mdm/misterdownloadmanager"), &nobody),
+            linux_package(Path::new("/opt/mdm/filesdownloadmanager"), &nobody),
             Install::TarGz
         );
         assert_eq!(
-            linux_package(Path::new("/usr/local/bin/misterdownloadmanager"), &nobody),
+            linux_package(Path::new("/usr/local/bin/filesdownloadmanager"), &nobody),
             Install::TarGz
         );
         // MDM updates neither another package manager's copy nor a build of its own.
@@ -907,14 +907,14 @@ Connection: close
     #[test]
     fn bundles_on_a_mac() {
         let exe = Path::new(
-            "/Applications/Files Download Manager.app/Contents/MacOS/misterdownloadmanager",
+            "/Applications/Files Download Manager.app/Contents/MacOS/filesdownloadmanager",
         );
         assert_eq!(
             app_bundle(exe).as_deref(),
             Some(Path::new("/Applications/Files Download Manager.app"))
         );
         assert_eq!(
-            app_bundle(Path::new("/usr/bin/misterdownloadmanager")),
+            app_bundle(Path::new("/usr/bin/filesdownloadmanager")),
             None
         );
     }
@@ -1064,19 +1064,19 @@ Connection: close
         let root = tempfile::tempdir().unwrap();
         let target = root.path();
         let stay = [
-            ("misterdownloadmanager.exe", "new"),
+            ("filesdownloadmanager.exe", "new"),
             ("LICENSE.txt", "new"),
             ("extension/chromium/background.js", "new"),
             // Nothing replaced these, so no update set them aside.
-            ("misterdownloadmanager-cli.exe.old", "mine"),
+            ("filesdownloadmanager-cli.exe.old", "mine"),
             ("extension/chromium/orphan.old", "mine"),
-            ("misterdownloadmanager-settings.old", "mine"),
+            ("filesdownloadmanager-settings.old", "mine"),
         ];
         write(target, &[&THEIRS[..], &stay].concat());
         write(
             target,
             &[
-                ("misterdownloadmanager.exe.old", "old"),
+                ("filesdownloadmanager.exe.old", "old"),
                 ("LICENSE.txt.old", "old"),
                 ("extension/chromium/background.js.old", "old"),
             ],
@@ -1120,8 +1120,8 @@ Connection: close
 
     #[test]
     fn a_program_an_update_moved_away_still_knows_its_place() {
-        let place = PathBuf::from("/opt/mdm/misterdownloadmanager");
-        let moved = PathBuf::from("/opt/mdm/.mdm-replaced/misterdownloadmanager");
+        let place = PathBuf::from("/opt/mdm/filesdownloadmanager");
+        let moved = PathBuf::from("/opt/mdm/.mdm-replaced/filesdownloadmanager");
         assert_eq!(program_place(moved), place);
         assert_eq!(program_place(place.clone()), place);
     }
@@ -1162,7 +1162,7 @@ Connection: close
         let zip_path = root.path().join("r.zip");
         let mut w = zip::ZipWriter::new(std::fs::File::create(&zip_path).unwrap());
         let opts = zip::write::SimpleFileOptions::default();
-        w.start_file("MisterDownloadManager-9.9.9-x64/mdm.exe", opts)
+        w.start_file("FilesDownloadManager-9.9.9-x64/mdm.exe", opts)
             .unwrap();
         w.write_all(b"exe").unwrap();
         w.start_file("../escape.txt", opts).unwrap();

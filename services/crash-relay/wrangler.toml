@@ -7,7 +7,7 @@ compatibility_date = "2026-12-01"
 # is; no address on Cloudflare's shared Workers domain, no preview addresses.
 workers_dev = false
 preview_urls = false
-routes = [{ pattern = "crash.misterdownloadmanager.com", custom_domain = true }]
+routes = [{ pattern = "crash.filesdownloadmanager.com", custom_domain = true }]
 
 [vars]
 REPO = "anefzaoui/misterdownloadmanager"

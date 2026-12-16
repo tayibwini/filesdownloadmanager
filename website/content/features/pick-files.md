@@ -4,7 +4,7 @@ title: Download a folder, a Google Drive folder, a GitHub release or files insid
 headline: Paste the address. Choose the files.
 line: A whole folder, a shared Google Drive folder, a Hugging Face model or a GitHub release in one list, and just some files from a ZIP.
 lede: Some addresses hold many files. Paste one into MDM and every file is listed with its size, in the folders they came in. Tick the ones you want and download only those.
-description: Download a whole folder, a shared Google Drive folder, a Hugging Face model, a GitHub release, or only some files from inside a ZIP, with Mister Download Manager. Choose the files first.
+description: Download a whole folder, a shared Google Drive folder, a Hugging Face model, a GitHub release, or only some files from inside a ZIP, with Files Download Manager. Choose the files first.
 group: downloading
 order: 75
 since: 0.6

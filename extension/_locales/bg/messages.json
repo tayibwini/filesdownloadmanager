@@ -1,12 +1,12 @@
 {
   "name": {
-    "message": "Mister Download Manager"
+    "message": "Files Download Manager"
   },
   "description": {
-    "message": "Прехвърля изтеглянията от браузъра към Mister Download Manager."
+    "message": "Прехвърля изтеглянията от браузъра към Files Download Manager."
   },
   "menu": {
-    "message": "Изтеглете с Mister Download Manager"
+    "message": "Изтеглете с Files Download Manager"
   },
   "video_download": {
     "message": "Изтеглете видео"
@@ -30,19 +30,19 @@
     "message": "Настройки на бутона..."
   },
   "video_sent": {
-    "message": "Изпратено до Mister Download Manager"
+    "message": "Изпратено до Files Download Manager"
   },
   "menu_selected": {
-    "message": "Изтеглете избрани връзки с Mister Download Manager"
+    "message": "Изтеглете избрани връзки с Files Download Manager"
   },
   "menu_all": {
-    "message": "Изтеглете всички връзки с Mister Download Manager"
+    "message": "Изтеглете всички връзки с Files Download Manager"
   },
   "status_connected": {
-    "message": "Свързан с Mister Download Manager"
+    "message": "Свързан с Files Download Manager"
   },
   "status_connected_version": {
-    "message": "Свързан с Mister Download Manager $version$",
+    "message": "Свързан с Files Download Manager $version$",
     "placeholders": {
       "version": {
         "content": "$1",
@@ -57,22 +57,22 @@
     "message": "На пауза за този сайт: изтеглянията му остават в браузъра"
   },
   "status_not_installed": {
-    "message": "Mister Download Manager не е инсталиран или интеграцията му с браузъра не е настроена"
+    "message": "Files Download Manager не е инсталиран или интеграцията му с браузъра не е настроена"
   },
   "status_forbidden": {
-    "message": "Mister Download Manager не приема това копие на разширението"
+    "message": "Files Download Manager не приема това копие на разширението"
   },
   "status_not_running": {
-    "message": "Mister Download Manager не стартира навреме"
+    "message": "Files Download Manager не стартира навреме"
   },
   "status_host_failed": {
-    "message": "Връзката с Mister Download Manager прекъсна"
+    "message": "Връзката с Files Download Manager прекъсна"
   },
   "status_too_large": {
     "message": "Данните за това изтегляне бяха твърде големи, за да бъдат предадени"
   },
   "status_update_app": {
-    "message": "Актуализирайте Mister Download Manager, за да използвате всичко, което предлага това разширение"
+    "message": "Актуализирайте Files Download Manager, за да използвате всичко, което предлага това разширение"
   },
   "popup_take": {
     "message": "Приемайте изтегляния от този браузър"
@@ -81,10 +81,10 @@
     "message": "Изпращайте изтеглянията през прокси или VPN разширението на този браузър"
   },
   "popup_proxy_title": {
-    "message": "Mister Download Manager след това изтегля през същия прокси сървър като този браузър. Браузърът ще ви попита веднъж дали да го разрешите; изключването на тази опция отменя това."
+    "message": "Files Download Manager след това изтегля през същия прокси сървър като този браузър. Браузърът ще ви попита веднъж дали да го разрешите; изключването на тази опция отменя това."
   },
   "popup_proxy_title_chromium": {
-    "message": "Mister Download Manager изтегля през същия прокси сървър като този браузър. Докато тази опция е изключена, разширението не чете прокси сървъра на браузъра."
+    "message": "Files Download Manager изтегля през същия прокси сървър като този браузър. Докато тази опция е изключена, разширението не чете прокси сървъра на браузъра."
   },
   "popup_exclude_site": {
     "message": "Никога не вземайте изтегляния от $site$",
@@ -117,7 +117,7 @@
     "message": "Изтеглянията му отиват в браузъра, докато не изключите това или не затворите браузъра"
   },
   "popup_open": {
-    "message": "Отворете Mister Download Manager"
+    "message": "Отворете Files Download Manager"
   },
   "popup_options": {
     "message": "Опции..."
@@ -141,7 +141,7 @@
     "message": "Добавете го от Chrome Web Store"
   },
   "popup_access": {
-    "message": "Този браузър все още не позволява на Mister Download Manager да чете уеб сайтове, така че изтеглянията от тях остават в браузъра."
+    "message": "Този браузър все още не позволява на Files Download Manager да чете уеб сайтове, така че изтеглянията от тях остават в браузъра."
   },
   "popup_access_allow": {
     "message": "Разрешаване за всички сайтове"
@@ -180,7 +180,7 @@
     "message": "„Използване на разширена интеграция с браузъра“ е изключено в Опции → Общи."
   },
   "declined_torrents": {
-    "message": "Това е торент и „Отваряне на магнитни връзки и .torrent файлове с Mister Download Manager“ е изключено в настройките за торенти."
+    "message": "Това е торент и „Отваряне на магнитни връзки и .torrent файлове с Files Download Manager“ е изключено в настройките за торенти."
   },
   "declined_site_access": {
     "message": "Разширението няма разрешение да чете този сайт (достъпът на браузъра до сайта)."
@@ -225,16 +225,16 @@
     "message": "Тук няма видео за изтегляне"
   },
   "video_playlist": {
-    "message": "Списък с видеоклипове: изберете ги в Mister Download Manager"
+    "message": "Списък с видеоклипове: изберете ги в Files Download Manager"
   },
   "video_no_ytdlp": {
-    "message": "Mister Download Manager се нуждае от yt-dlp за това видео"
+    "message": "Files Download Manager се нуждае от yt-dlp за това видео"
   },
   "video_too_long": {
     "message": "Търсенето отне твърде много време"
   },
   "video_busy": {
-    "message": "Mister Download Manager е зает с други видеоклипове"
+    "message": "Files Download Manager е зает с други видеоклипове"
   },
   "video_queued": {
     "message": "Добавено към опашката"
@@ -258,7 +258,7 @@
     "message": "Този компютър"
   },
   "popup_send_remote": {
-    "message": "Друг Mister Download Manager (сървър)"
+    "message": "Друг Files Download Manager (сървър)"
   },
   "popup_remote_code": {
     "message": "Код за сдвояване"
@@ -270,7 +270,7 @@
     "message": "Сдвояване"
   },
   "popup_remote_help": {
-    "message": "Отворете адреса му веднъж и приемете сертификата му, след което въведете код от неговите Опции, Отдалечен, Сдвояване на устройство (или misterdownloadmanager-cli pair)."
+    "message": "Отворете адреса му веднъж и приемете сертификата му, след което въведете код от неговите Опции, Отдалечен, Сдвояване на устройство (или filesdownloadmanager-cli pair)."
   },
   "status_remote": {
     "message": "Изтеглянията отиват на $address$",
@@ -415,7 +415,7 @@
     "message": "Изтегляне на част оттук..."
   },
   "video_failed": {
-    "message": "Mister Download Manager не е инсталиран или не е стартиран"
+    "message": "Files Download Manager не е инсталиран или не е стартиран"
   },
   "video_download_best": {
     "message": "Изтегляне на най-доброто"
@@ -442,7 +442,7 @@
     "message": "Забрави"
   },
   "popup_gear": {
-    "message": "Опции в Mister Download Manager"
+    "message": "Опции в Files Download Manager"
   },
   "popup_tabs": {
     "message": "Раздели на изскачащия прозорец"
@@ -475,7 +475,7 @@
     "message": "На пауза"
   },
   "popup_conn_update": {
-    "message": "Актуализирайте Mister Download Manager"
+    "message": "Актуализирайте Files Download Manager"
   },
   "popup_conn_remote": {
     "message": "Изпращане до $server$",
@@ -526,7 +526,7 @@
     }
   },
   "popup_dl_remote": {
-    "message": "Това са изтеглянията на Mister Download Manager на сървъра $server$. Отворете файловете им там.",
+    "message": "Това са изтеглянията на Files Download Manager на сървъра $server$. Отворете файловете им там.",
     "placeholders": {
       "server": {
         "content": "$1",
@@ -535,7 +535,7 @@
     }
   },
   "popup_dl_more": {
-    "message": "Показани са най-новите $shown$ от $total$. Mister Download Manager показва всички.",
+    "message": "Показани са най-новите $shown$ от $total$. Files Download Manager показва всички.",
     "placeholders": {
       "shown": {
         "content": "$1",
@@ -606,7 +606,7 @@
     "message": "Все още няма изтегляния"
   },
   "popup_dl_none_text": {
-    "message": "Тук се показват изтеглянията с Mister Download Manager."
+    "message": "Тук се показват изтеглянията с Files Download Manager."
   },
   "popup_dl_no_match": {
     "message": "Няма съвпадения"
@@ -624,28 +624,28 @@
     "message": "Покажете всички изтегляния"
   },
   "popup_list_off": {
-    "message": "Mister Download Manager не работи"
+    "message": "Files Download Manager не работи"
   },
   "popup_list_off_text": {
     "message": "Стартирайте го, за да видите изтеглянията си тук."
   },
   "popup_list_start": {
-    "message": "Стартирайте Mister Download Manager"
+    "message": "Стартирайте Files Download Manager"
   },
   "popup_list_old": {
-    "message": "Актуализирайте Mister Download Manager"
+    "message": "Актуализирайте Files Download Manager"
   },
   "popup_list_old_text": {
     "message": "Тази версия все още не може да показва изтеглянията си тук."
   },
   "popup_list_busy": {
-    "message": "Mister Download Manager е зает. Опитва се отново..."
+    "message": "Files Download Manager е зает. Опитва се отново..."
   },
   "popup_list_unreached": {
-    "message": "Няма връзка с Mister Download Manager"
+    "message": "Няма връзка с Files Download Manager"
   },
   "popup_list_remote_unreachable": {
-    "message": "Няма връзка с Mister Download Manager на $server$",
+    "message": "Няма връзка с Files Download Manager на $server$",
     "placeholders": {
       "server": {
         "content": "$1",
@@ -828,10 +828,10 @@
     "message": "Тази система не може да го направи."
   },
   "popup_act_off": {
-    "message": "Mister Download Manager не работи."
+    "message": "Files Download Manager не работи."
   },
   "popup_act_busy": {
-    "message": "Mister Download Manager не отговори навреме. Опитайте отново."
+    "message": "Files Download Manager не отговори навреме. Опитайте отново."
   },
   "popup_act_failed": {
     "message": "Неуспешно действие. Опитайте отново."

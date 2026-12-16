@@ -1,7 +1,7 @@
 # Files Download Manager
 
 <p align="center">
-  <img src="docs/images/logo.png" alt="Mister Download Manager's logo" width="160">
+  <img src="docs/images/logo.png" alt="Files Download Manager's logo" width="160">
 </p>
 
 <h3 align="center">Downloads faster than IDM. Free, forever.</h3>
@@ -25,7 +25,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/anefzaoui/misterdownloadmanager/releases/latest"><img src="docs/images/mac-luna.webp" alt="Mister Download Manager on macOS in its Luna look: the categories, the toolbar and the download list" width="920"></a>
+  <a href="https://github.com/anefzaoui/misterdownloadmanager/releases/latest"><img src="docs/images/mac-luna.webp" alt="Files Download Manager on macOS in its Luna look: the categories, the toolbar and the download list" width="920"></a>
 </p>
 
 <p align="center">
@@ -33,11 +33,11 @@
 </p>
 
 <p align="center">
-  <a href="https://trendshift.io/repositories/337427" target="_blank"><img src="https://trendshift.io/api/badge/trendshift/repositories/337427/daily?language=Rust" alt="Mister Download Manager on Trendshift: number 1 Rust repository of the day" width="200" height="44"></a>
-  <a href="https://trendshift.io/repositories/337427" target="_blank"><img src="https://trendshift.io/api/badge/trendshift/repositories/337427/weekly?language=Rust" alt="Mister Download Manager on Trendshift: number 1 Rust repository of the week" width="200" height="44"></a><br>
-  <a href="https://trendshift.io/repositories/337427" target="_blank"><img src="https://trendshift.io/api/badge/trendshift/repositories/337427/weekly" alt="Mister Download Manager on Trendshift: number 3 repository of the week, all languages" width="200" height="44"></a>
-  <a href="https://trendshift.io/repositories/337427" target="_blank"><img src="https://trendshift.io/api/badge/trendshift/repositories/337427/daily" alt="Mister Download Manager on Trendshift: number 4 repository of the day, all languages" width="200" height="44"></a><br>
-  <a href="https://github.com/anefzaoui/misterdownloadmanager/stargazers"><img src="https://img.shields.io/github/stars/anefzaoui/misterdownloadmanager?style=social&label=Star%20MDM" alt="Star Mister Download Manager on GitHub" height="28"></a><br>
+  <a href="https://trendshift.io/repositories/337427" target="_blank"><img src="https://trendshift.io/api/badge/trendshift/repositories/337427/daily?language=Rust" alt="Files Download Manager on Trendshift: number 1 Rust repository of the day" width="200" height="44"></a>
+  <a href="https://trendshift.io/repositories/337427" target="_blank"><img src="https://trendshift.io/api/badge/trendshift/repositories/337427/weekly?language=Rust" alt="Files Download Manager on Trendshift: number 1 Rust repository of the week" width="200" height="44"></a><br>
+  <a href="https://trendshift.io/repositories/337427" target="_blank"><img src="https://trendshift.io/api/badge/trendshift/repositories/337427/weekly" alt="Files Download Manager on Trendshift: number 3 repository of the week, all languages" width="200" height="44"></a>
+  <a href="https://trendshift.io/repositories/337427" target="_blank"><img src="https://trendshift.io/api/badge/trendshift/repositories/337427/daily" alt="Files Download Manager on Trendshift: number 4 repository of the day, all languages" width="200" height="44"></a><br>
+  <a href="https://github.com/anefzaoui/misterdownloadmanager/stargazers"><img src="https://img.shields.io/github/stars/anefzaoui/misterdownloadmanager?style=social&label=Star%20MDM" alt="Star Files Download Manager on GitHub" height="28"></a><br>
   <sub>⭐ <b>Like it? Give it a star.</b> MDM has no ads and no marketing budget: stars are how people find it.</sub>
 </p>
 
@@ -56,13 +56,13 @@
   <a href="https://github.com/anefzaoui/misterdownloadmanager/releases"><img src="https://img.shields.io/github/downloads/anefzaoui/misterdownloadmanager/total?logo=github" alt="Downloads"></a>
   <a href="https://github.com/anefzaoui/misterdownloadmanager/actions/workflows/ci.yml"><img src="https://img.shields.io/github/actions/workflow/status/anefzaoui/misterdownloadmanager/ci.yml?logo=github&label=ci" alt="CI"></a>
   <a href="https://github.com/anefzaoui/misterdownloadmanager/stargazers"><img src="https://img.shields.io/github/stars/anefzaoui/misterdownloadmanager?logo=github" alt="GitHub stars"></a>
-  <a href="https://addons.mozilla.org/firefox/addon/mister-download-manager/"><img src="https://img.shields.io/amo/v/mister-download-manager?logo=firefoxbrowser&label=Firefox%20add-on" alt="Firefox add-on"></a>
+  <a href="https://addons.mozilla.org/firefox/addon/mister-download-manager/"><img src="https://img.shields.io/amo/v/files-download-manager?logo=firefoxbrowser&label=Firefox%20add-on" alt="Firefox add-on"></a>
   <a href="https://chromewebstore.google.com/detail/mister-download-manager/ejoleppdfgjdndddcjoehopknmlglojp"><img src="https://img.shields.io/chrome-web-store/v/ejoleppdfgjdndddcjoehopknmlglojp?logo=googlechrome&label=Chrome%20Web%20Store" alt="Chrome Web Store"></a>
   <a href="LICENSE"><img src="https://img.shields.io/github/license/anefzaoui/misterdownloadmanager" alt="GPL-3.0 license"></a>
 </p>
 
 <p align="center">
-  <a href="https://youtu.be/TATDxWuu4Q8"><img src="docs/images/film-thumb.webp" alt="Mister Download Manager film, 1:09, plays on YouTube" width="880"></a>
+  <a href="https://youtu.be/TATDxWuu4Q8"><img src="docs/images/film-thumb.webp" alt="Files Download Manager film, 1:09, plays on YouTube" width="880"></a>
 </p>
 
 | 🚀 [Download](#download) | ⚡ [Why switch](#why-switch-from-idm) | 🖼️ [Screenshots](#screenshots) | ✨ [Getting started](docs/getting-started.md) | 📜 [Help and tutorials](docs/README.md) |
@@ -70,7 +70,7 @@
 
 <p align="center">
   <b>📱 MDM for Android: the APKs are on the download page, Google Play is coming</b><br>
-  <a href="#on-android"><img src="docs/images/android-play-shots.webp" width="920" alt="Mister Download Manager on Android: the download list, a video's quality picker, a torrent's files, resuming after a drop, queues and the scheduler, the built-in browser finding a video, and the same app on a computer"></a>
+  <a href="#on-android"><img src="docs/images/android-play-shots.webp" width="920" alt="Files Download Manager on Android: the download list, a video's quality picker, a torrent's files, resuming after a drop, queues and the scheduler, the built-in browser finding a video, and the same app on a computer"></a>
 </p>
 
 ## Why switch from IDM?
@@ -80,12 +80,12 @@
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="docs/images/races-dark.svg">
-    <img src="docs/images/races-light.svg" alt="Three races. A big 1 GB file: Mister Download Manager 1 second, IDM 5.5 seconds, 5 times faster. A small file: instantly versus 3.1 seconds, over 100 times faster. A shaky connection: 1.6 seconds versus 5.4 seconds, 3 times faster." width="880">
+    <img src="docs/images/races-light.svg" alt="Three races. A big 1 GB file: Files Download Manager 1 second, IDM 5.5 seconds, 5 times faster. A small file: instantly versus 3.1 seconds, over 100 times faster. A shaky connection: 1.6 seconds versus 5.4 seconds, 3 times faster." width="880">
   </picture>
 </p>
 
 <!-- compare:start -->
-| | Mister Download Manager | IDM 6.42 |
+| | Files Download Manager | IDM 6.42 |
 | --- | --- | --- |
 | Download a big file (1 GB) | **1 second** | 5.5 seconds |
 | Download a small file | **instantly** | 3.1 seconds |
@@ -136,8 +136,8 @@ Or with [WinGet](https://learn.microsoft.com/windows/package-manager/winget/), W
 manager: in a terminal, the first line installs MDM and the second updates it.
 
 ```powershell
-winget install AhmedNefzaoui.MisterDownloadManager
-winget upgrade AhmedNefzaoui.MisterDownloadManager
+winget install AhmedNefzaoui.FilesDownloadManager
+winget upgrade AhmedNefzaoui.FilesDownloadManager
 ```
 
 Or from [SourceForge](https://sourceforge.net/projects/mister-download-manager.mirror/), an
@@ -145,14 +145,14 @@ automatic, exact copy of the GitHub releases (SourceForge shows ads around its d
 MDM has SourceForge's *Users Love Us* award:
 
 <p align="center">
-  <a href="https://sourceforge.net/projects/mister-download-manager.mirror/files/latest/download"><img align="middle" src="https://a.fsdn.com/con/app/sf-download-button" srcset="https://a.fsdn.com/con/app/sf-download-button?button_size=2x 2x" alt="Download Mister Download Manager from SourceForge" width="276" height="48"></a>
+  <a href="https://sourceforge.net/projects/mister-download-manager.mirror/files/latest/download"><img align="middle" src="https://a.fsdn.com/con/app/sf-download-button" srcset="https://a.fsdn.com/con/app/sf-download-button?button_size=2x 2x" alt="Download Files Download Manager from SourceForge" width="276" height="48"></a>
   &nbsp;&nbsp;
   <a href="https://sourceforge.net/projects/mister-download-manager.mirror/"><picture>
     <source media="(prefers-color-scheme: dark)" srcset="website/assets/badges/sourceforge-users-love-us-dark.svg">
-    <img align="middle" src="website/assets/badges/sourceforge-users-love-us.svg" alt="SourceForge's Users Love Us award for Mister Download Manager" width="96" height="96">
+    <img align="middle" src="website/assets/badges/sourceforge-users-love-us.svg" alt="SourceForge's Users Love Us award for Files Download Manager" width="96" height="96">
   </picture></a>
   <br>
-  <a href="https://sourceforge.net/projects/mister-download-manager.mirror/files/"><img src="https://img.shields.io/sourceforge/dt/mister-download-manager?logo=sourceforge&label=downloads%20from%20SourceForge" alt="Downloads from SourceForge"></a>
+  <a href="https://sourceforge.net/projects/mister-download-manager.mirror/files/"><img src="https://img.shields.io/sourceforge/dt/files-download-manager?logo=sourceforge&label=downloads%20from%20SourceForge" alt="Downloads from SourceForge"></a>
 </p>
 
 ### Code signing policy
@@ -184,7 +184,7 @@ Up to version 0.2.4, the files' names end in `-experimental`.
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="docs/images/main-linux-dark.webp">
-    <img src="docs/images/main-linux.webp" alt="Mister Download Manager's main window on Ubuntu's GNOME desktop" width="620">
+    <img src="docs/images/main-linux.webp" alt="Files Download Manager's main window on Ubuntu's GNOME desktop" width="620">
   </picture>
 </p>
 
@@ -446,7 +446,7 @@ statistically significant (Mann-Whitney p < 0.001), and MDM used less CPU in eve
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="docs/images/bench-time-dark.svg">
-    <img src="docs/images/bench-time-light.svg" alt="Time to finish a download in seconds, Mister Download Manager versus IDM, in seven scenarios" width="880">
+    <img src="docs/images/bench-time-light.svg" alt="Time to finish a download in seconds, Files Download Manager versus IDM, in seven scenarios" width="880">
   </picture>
 </p>
 
@@ -494,9 +494,9 @@ cargo build --release
 cargo test
 ```
 
-This makes `misterdownloadmanager.exe` (the app), `misterdownloadmanager-cli.exe` (headless
-command line), `misterdownloadmanager-mcp.exe` (the MCP server for AI assistants) and
-`misterdownloadmanager-nmhost.exe` (the browser host) in `target\release\`.
+This makes `filesdownloadmanager.exe` (the app), `filesdownloadmanager-cli.exe` (headless
+command line), `filesdownloadmanager-mcp.exe` (the MCP server for AI assistants) and
+`filesdownloadmanager-nmhost.exe` (the browser host) in `target\release\`.
 `tools\installer\build.ps1` builds the installer and both zips into `target\dist\` (needs
 [Inno Setup 6.3](https://jrsoftware.org/isinfo.php) or later), for x64; `-Arch arm64` or
 `-Arch x86` for Windows on ARM or 32-bit Windows (after `rustup target add
@@ -506,7 +506,7 @@ Linux files for the machine's own processor (x86-64 or ARM64). A `vX.Y.Z` tag do
 on GitHub Actions and publishes the release.
 
 Browser integration from a build: register the native messaging host with
-`target\release\misterdownloadmanager-nmhost.exe --register` (undo with `--unregister`), then in
+`target\release\filesdownloadmanager-nmhost.exe --register` (undo with `--unregister`), then in
 `chrome://extensions` or `edge://extensions` turn on Developer mode, **Load unpacked** and pick
 the `extension/` folder (its ID is always `oogbclbbninliongijffeeggalppliok`).
 
@@ -628,7 +628,7 @@ a free download manager. [Star it on GitHub](https://github.com/anefzaoui/mister
 <a href="https://star-history.com/#anefzaoui/misterdownloadmanager&Date">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/svg?repos=anefzaoui/misterdownloadmanager&type=Date&theme=dark">
-    <img src="https://api.star-history.com/svg?repos=anefzaoui/misterdownloadmanager&type=Date" alt="Mister Download Manager's GitHub stars over time" width="600">
+    <img src="https://api.star-history.com/svg?repos=anefzaoui/misterdownloadmanager&type=Date" alt="Files Download Manager's GitHub stars over time" width="600">
   </picture>
 </a>
 
@@ -640,7 +640,7 @@ changes or unlocks, and there is no paid edition.
 
 ## Licence and credits
 
-Copyright (c) 2026 Ahmed Nefzaoui. Mister Download Manager is free software under the
+Copyright (c) 2026 Ahmed Nefzaoui. Files Download Manager is free software under the
 [GNU General Public License, version 3](LICENSE) or (at your option) any later version.
 
 Built on [egui](https://github.com/emilk/egui) through

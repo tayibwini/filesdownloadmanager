@@ -24,7 +24,7 @@ Closing the window now quits MDM, and its downloads stop. Start them again later
 ## Bring the window back
 
 - Double-click MDM's icon in the notification area (Windows).
-- Or click it once: a small panel shows what is downloading, with **Open Mister Download Manager** at its bottom.
+- Or click it once: a small panel shows what is downloading, with **Open Files Download Manager** at its bottom.
 - Or start MDM again from the Start menu.
 
 ## Minimize to the taskbar instead of the tray

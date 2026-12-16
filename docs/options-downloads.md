@@ -59,7 +59,7 @@ The windows you open yourself, links you click in the browser and the **Turn off
 
 ## Quit MDM when everything is downloaded {#exit-when-done}
 
-**Exit MDM when all downloads finish** is off by default. Once a download finishes and nothing else is downloading, waiting in a running queue or waiting for a queue's start time (and no archive is still being extracted, and no failed download is about to be tried again), MDM exits, as a queue's **Exit Mister Download Manager when done** does. A window counts down 10 seconds first, with **Exit now** and **Cancel**; Cancel keeps MDM open. Torrents that are only sharing after they finish don't keep it open, and exiting stops their sharing. To turn the computer off instead, use the Scheduler ([Download overnight](guide-download-overnight.md)).
+**Exit MDM when all downloads finish** is off by default. Once a download finishes and nothing else is downloading, waiting in a running queue or waiting for a queue's start time (and no archive is still being extracted, and no failed download is about to be tried again), MDM exits, as a queue's **Exit Files Download Manager when done** does. A window counts down 10 seconds first, with **Exit now** and **Cancel**; Cancel keeps MDM open. Torrents that are only sharing after they finish don't keep it open, and exiting stops their sharing. To turn the computer off instead, use the Scheduler ([Download overnight](guide-download-overnight.md)).
 
 ## When the same link is added twice {#duplicates}
 
@@ -87,7 +87,7 @@ To send your own:
 2. Type the User-Agent in the box.
 3. Click **OK**. Tick **Automatic** again to go back.
 
-Downloads from the browser use that browser's own User-Agent, the one your sign-in and the site's checks know; the one typed here doesn't replace it. If a site turns a browser's User-Agent away, MDM asks once more with the one typed here (with **Automatic**, with Internet Explorer's). If a site's bot check refuses it, and the way a browser connects too, MDM asks once more under its own name, `MisterDownloadManager/` and its version (or the one typed here), and remembers that site until MDM closes. One site only? Give it a User-Agent of its own with [Site rules](options-connection.md#site-rules).
+Downloads from the browser use that browser's own User-Agent, the one your sign-in and the site's checks know; the one typed here doesn't replace it. If a site turns a browser's User-Agent away, MDM asks once more with the one typed here (with **Automatic**, with Internet Explorer's). If a site's bot check refuses it, and the way a browser connects too, MDM asks once more under its own name, `FilesDownloadManager/` and its version (or the one typed here), and remembers that site until MDM closes. One site only? Give it a User-Agent of its own with [Site rules](options-connection.md#site-rules).
 
 ![Options, Downloads: User-Agent for manually added downloads, with Automatic ticked and your default browser's User-Agent](images/help/downloads-user-agent.webp)
 *Untick Automatic to type a User-Agent of your own.*

@@ -331,7 +331,7 @@ def run(a) -> int:
                     for b, where, port in ((a.bin, raw, a.port), (a.base_bin, (base_out / "raw" / tag) if base_out else None, a.port + 1)):
                         if b is None or where is None:
                             continue
-                        exe, server = b / "misterdownloadmanager.exe", b / "labserver.exe"
+                        exe, server = b / "filesdownloadmanager.exe", b / "labserver.exe"
                         for p in (exe, server):
                             if not p.is_file():
                                 sys.exit(f"{p} missing: cargo build --release -p mdm-app -p mdm-labserver")

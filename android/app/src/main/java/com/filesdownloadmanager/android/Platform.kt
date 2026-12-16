@@ -1,4 +1,4 @@
-package com.misterdownloadmanager.android
+package com.filesdownloadmanager.android
 
 import android.annotation.SuppressLint
 import android.app.Activity

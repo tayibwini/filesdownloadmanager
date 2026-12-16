@@ -1,9 +1,9 @@
-# Mister Download Manager in Chinese (Traditional) (繁體中文), made from i18n/zh-hant.tsv by
+# Files Download Manager in Chinese (Traditional) (繁體中文), made from i18n/zh-hant.tsv by
 # tools/i18n/po.py. Translate it on https://hosted.weblate.org/projects/mister-download-manager/,
 # or edit i18n/zh-hant.tsv (see CONTRIBUTING.md).
 msgid ""
 msgstr ""
-"Project-Id-Version: Mister Download Manager\n"
+"Project-Id-Version: Files Download Manager\n"
 "Report-Msgid-Bugs-To: https://github.com/anefzaoui/misterdownloadmanager/issues\n"
 "Language: zh-hant\n"
 "MIME-Version: 1.0\n"
@@ -60,9 +60,9 @@ msgstr[0] "以及其他 {n} 個檔案。"
 #. never shown for a single download
 #. {n} = a number (keep the braces as they are)
 msgctxt "@plural"
-msgid "Are you sure you want to delete {n} download from Mister Download Manager list of downloads?"
-msgid_plural "Are you sure you want to delete these {n} downloads from Mister Download Manager list of downloads?"
-msgstr[0] "您確定要從 Mister Download Manager 的下載清單中刪除這 {n} 個下載項目嗎？"
+msgid "Are you sure you want to delete {n} download from Files Download Manager list of downloads?"
+msgid_plural "Are you sure you want to delete these {n} downloads from Files Download Manager list of downloads?"
+msgstr[0] "您確定要從 Files Download Manager 的下載清單中刪除這 {n} 個下載項目嗎？"
 
 #. count in a download's progress window
 #. a connection closed because the user lowered the download's number of connections while it ran (what it received is kept)
@@ -254,9 +254,9 @@ msgstr[0] "已選取 {chosen} / {n} 個檔案 · {size}"
 #. Import download list: what the file holds; {file} = its name; {version} = the MDM that saved it (like 0.6.0); {n} = how many downloads
 #. {version} = a version number; {n} = a number (keep the braces as they are)
 msgctxt "@plural"
-msgid "{file} was saved by Mister Download Manager {version} and holds {n} download."
-msgid_plural "{file} was saved by Mister Download Manager {version} and holds {n} downloads."
-msgstr[0] "{file} 是由 Mister Download Manager {version} 儲存，內含 {n} 個下載項目。"
+msgid "{file} was saved by Files Download Manager {version} and holds {n} download."
+msgid_plural "{file} was saved by Files Download Manager {version} and holds {n} downloads."
+msgstr[0] "{file} 是由 Files Download Manager {version} 儲存，內含 {n} 個下載項目。"
 
 #. count in a download's progress window
 #. a connection closed because the server allows only that many
@@ -1133,8 +1133,8 @@ msgid "About"
 msgstr "關於"
 
 #. window title in the Help menu's windows (About, updates, shortcuts, Tell a friend)
-msgid "About Mister Download Manager"
-msgstr "關於 Mister Download Manager"
+msgid "About Files Download Manager"
+msgstr "關於 Files Download Manager"
 
 #. text in whereis.rs
 #. a download's server's round trip: {ms} a number of milliseconds, {reach} near, medium or far
@@ -1319,8 +1319,8 @@ msgstr "新增多個下載"
 
 #. window title in extension.rs
 #. title of the window that offers the browser extension
-msgid "Add Mister Download Manager to your browser"
-msgstr "將 Mister Download Manager 新增至您的瀏覽器"
+msgid "Add Files Download Manager to your browser"
+msgstr "將 Files Download Manager 新增至您的瀏覽器"
 
 #. message or event log entry in the main window; text in the tray icon's menu
 #. link in the empty download list: opens Add URL
@@ -1567,8 +1567,8 @@ msgstr "輸入錯誤密碼數次後，服務會封鎖此連線數分鐘。"
 
 #. text in a dialog box
 #. the Exit when done window, under "Waiting for 2 downloads to finish.": after they finish, MDM closes
-msgid "After that, Mister Download Manager will exit."
-msgstr "完成後，Mister Download Manager 將會結束。"
+msgid "After that, Files Download Manager will exit."
+msgstr "完成後，Files Download Manager 將會結束。"
 
 #. text in a dialog box
 #. the Turn off computer window, under "Waiting for 2 downloads to finish.": after they finish, a countdown of {n} seconds, then sleep
@@ -1795,8 +1795,8 @@ msgid "Always into a folder named after it"
 msgstr "一律放入以其命名的資料夾"
 
 #. checkbox in a dialog box; text in settingsnames.rs
-msgid "Always turn on Speed Limiter on Mister Download Manager startup"
-msgstr "在 Mister Download Manager 啟動時一律開啟速度限制器"
+msgid "Always turn on Speed Limiter on Files Download Manager startup"
+msgstr "在 Files Download Manager 啟動時一律開啟速度限制器"
 
 #. text in regional.rs; text in the Scheduler window
 #. before noon, after a time of day (12-hour clock). Its pair is "PM": write both the same way (this language's own short marks, or both kept as AM and PM)
@@ -1971,8 +1971,8 @@ msgstr "封存檔與連結擷取器"
 
 #. text in a dialog box; text in phonekit.rs
 #. {name} = a file name (keep the braces as they are)
-msgid "Are you sure you want to delete \"{name}\" from Mister Download Manager list of downloads?"
-msgstr "您確定要從 Mister Download Manager 下載清單中刪除「{name}」嗎？"
+msgid "Are you sure you want to delete \"{name}\" from Files Download Manager list of downloads?"
+msgstr "您確定要從 Files Download Manager 下載清單中刪除「{name}」嗎？"
 
 #. text in countries.rs
 #. a country's name (where a download's server is)
@@ -2324,8 +2324,8 @@ msgstr "還原 {names} 為出廠設定：其名稱、檔案類型和資料夾？
 
 #. text in the Options window
 #. Options → Export / Import settings: above Import from a file... and Paste text
-msgid "Bring settings from another Mister Download Manager: choose its file, or copy its text there and paste it here. You see every change before it is made."
-msgstr "從另一個 Mister Download Manager 匯入設定：選取其檔案，或在該處複製文字並貼至此處。套用前您可以檢視每項變更。"
+msgid "Bring settings from another Files Download Manager: choose its file, or copy its text there and paste it here. You see every change before it is made."
+msgstr "從另一個 Files Download Manager 匯入設定：選取其檔案，或在該處複製文字並貼至此處。套用前您可以檢視每項變更。"
 
 #. text in countries.rs
 #. a country's name (where a download's server is)
@@ -2359,8 +2359,8 @@ msgid "Browser extension"
 msgstr "瀏覽器擴充功能"
 
 #. text in extension.rs
-msgid "Browser integration isn't set up on this computer, so no browser can reach Mister Download Manager yet."
-msgstr "此電腦上未設定瀏覽器整合，因此沒有瀏覽器可以連線到 Mister Download Manager。"
+msgid "Browser integration isn't set up on this computer, so no browser can reach Files Download Manager yet."
+msgstr "此電腦上未設定瀏覽器整合，因此沒有瀏覽器可以連線到 Files Download Manager。"
 
 #. text in settingsnames.rs
 #. Import settings: Options → Downloads → Cookies for video sites: the browser's profile
@@ -2857,8 +2857,8 @@ msgid "Choose the cookie file: until then, no cookies are used."
 msgstr "選擇 Cookie 檔案：在此之前將不使用任何 Cookie。"
 
 #. text in langpick.rs
-msgid "Choose the language Mister Download Manager shows its windows in:"
-msgstr "選擇 Mister Download Manager 顯示視窗的語言："
+msgid "Choose the language Files Download Manager shows its windows in:"
+msgstr "選擇 Files Download Manager 顯示視窗的語言："
 
 #. text in the Options window
 #. Options → Sites Logins → Cookies for video sites: the title of the window, and the tooltip of the button, that pick a browser profile's folder
@@ -2919,8 +2919,8 @@ msgstr "已清除"
 
 #. text in netcheck.rs
 #. the network notice's steps (#2545) for LuLu (macOS); Rules, Show..., Edit Rule, Allow are LuLu's own names
-msgid "Click LuLu's icon in the menu bar → Rules → Show..., find Mister Download Manager, and edit its rule (Edit Rule) to Allow."
-msgstr "按一下功能表列中的 LuLu 圖示 → Rules → Show...，找到 Mister Download Manager，然後將其規則 (Edit Rule) 變更為 Allow。"
+msgid "Click LuLu's icon in the menu bar → Rules → Show..., find Files Download Manager, and edit its rule (Edit Rule) to Allow."
+msgstr "按一下功能表列中的 LuLu 圖示 → Rules → Show...，找到 Files Download Manager，然後將其規則 (Edit Rule) 變更為 Allow。"
 
 #. message or event log entry in the main window; window title in cnl.rs
 #. title of the notice when Click'n'Load couldn't start
@@ -4135,7 +4135,7 @@ msgid "Downloads complete"
 msgstr "下載已完成"
 
 #. text in win32.rs
-#. Windows' Settings → Default apps: what Mister Download Manager is
+#. Windows' Settings → Default apps: what Files Download Manager is
 msgid "Downloads files, videos and torrents"
 msgstr "下載檔案、影片和 torrent"
 
@@ -4480,8 +4480,8 @@ msgid "Exit MDM when all downloads finish"
 msgstr "所有下載完成時結束 MDM"
 
 #. checkbox in a download's progress window; checkbox in the Scheduler window
-msgid "Exit Mister Download Manager when done"
-msgstr "完成後結束 Mister Download Manager"
+msgid "Exit Files Download Manager when done"
+msgstr "完成後結束 Files Download Manager"
 
 #. text in a dialog box
 #. button, the Exit when done window's countdown (#2487): MDM exits at once
@@ -5150,8 +5150,8 @@ msgstr "來自 aria2 程式"
 
 #. text in phonesystem.rs
 #. the phone's first start: under "Share a link to it"
-msgid "From any app, Share a link and choose Mister Download Manager."
-msgstr "從任何應用程式，分享連結並選擇 Mister Download Manager。"
+msgid "From any app, Share a link and choose Files Download Manager."
+msgstr "從任何應用程式，分享連結並選擇 Files Download Manager。"
 
 #. option (radio button) in the Options window
 #. Options → Sites Logins → Cookies for video sites: read the cookies of the browser chosen in the list after it
@@ -5506,8 +5506,8 @@ msgid "History"
 msgstr "瀏覽記錄"
 
 #. text in the Options window
-msgid "Hold Alt while clicking a link to let the browser download it instead of Mister Download Manager."
-msgstr "按住 Alt 鍵並點擊連結，讓瀏覽器下載，而不是 Mister Download Manager。"
+msgid "Hold Alt while clicking a link to let the browser download it instead of Files Download Manager."
+msgstr "按住 Alt 鍵並點擊連結，讓瀏覽器下載，而不是 Files Download Manager。"
 
 #. text in phone.rs; text in phonebrowser.rs
 #. the phone's bottom bar: the dashboard page (the speed, the counts, the storage)
@@ -5594,8 +5594,8 @@ msgid "Hungary"
 msgstr "匈牙利"
 
 #. text in the Help menu's windows (About, updates, shortcuts, Tell a friend)
-msgid "I download with Mister Download Manager: fast, free, and it looks like the download manager you already know. {link}"
-msgstr "我使用 Mister Download Manager 下載：快速、免費，而且它看起來就像您已經知道的下載管理員。{link}"
+msgid "I download with Files Download Manager: fast, free, and it looks like the download manager you already know. {link}"
+msgstr "我使用 Files Download Manager 下載：快速、免費，而且它看起來就像您已經知道的下載管理員。{link}"
 
 #. text in countries.rs
 #. a country's name (where a download's server is)
@@ -5616,9 +5616,9 @@ msgid "If it can't be reached, use the system's DNS"
 msgstr "若無法連線，使用系統的 DNS"
 
 #. text in extension.rs
-#. under "macOS keeps Mister Download Manager out of …'s folder" (Test browser integration, the browser extension's window): how to allow it. The quoted words and System Settings → Privacy & Security → Full Disk Access are macOS's own: use Apple's words in this language, or keep the English ones when unsure
-msgid "If macOS asks whether it may access data from other apps, allow it. Or turn on Mister Download Manager in System Settings → Privacy & Security → Full Disk Access. Then press Set it up."
-msgstr "如果 macOS 詢問是否允許存取其他應用程式的資料，請允許。或者在「系統設定」→「隱私權與安全性」→「完全取用磁碟」中開啟 Mister Download Manager。然後按下「設定」。"
+#. under "macOS keeps Files Download Manager out of …'s folder" (Test browser integration, the browser extension's window): how to allow it. The quoted words and System Settings → Privacy & Security → Full Disk Access are macOS's own: use Apple's words in this language, or keep the English ones when unsure
+msgid "If macOS asks whether it may access data from other apps, allow it. Or turn on Files Download Manager in System Settings → Privacy & Security → Full Disk Access. Then press Set it up."
+msgstr "如果 macOS 詢問是否允許存取其他應用程式的資料，請允許。或者在「系統設定」→「隱私權與安全性」→「完全取用磁碟」中開啟 Files Download Manager。然後按下「設定」。"
 
 #. text in errors.rs
 #. what to do when a helper's server couldn't be reached; {proxy} = the Options tab Proxy / Socks; {name} = yt-dlp, ffmpeg or gallery-dl; {helpers} and {other} = the buttons Helpers and Use another program
@@ -5667,7 +5667,7 @@ msgid "In a queue"
 msgstr "在佇列中"
 
 #. text in phonesystem.rs
-#. the phone's first start: under "Open links with Mister Download Manager"
+#. the phone's first start: under "Open links with Files Download Manager"
 msgid "In Android's settings: Open by default"
 msgstr "在 Android 設定中：預設開啟"
 
@@ -5677,8 +5677,8 @@ msgstr "在每個"
 
 #. text in netcheck.rs
 #. the network notice's steps (#2545) for Little Snitch (macOS); Network Monitor and Allow are its own names
-msgid "In Little Snitch, allow Mister Download Manager: choose Allow for its connections in Network Monitor, or add a rule (+) for it with Allow."
-msgstr "在 Little Snitch 中允許 Mister Download Manager：請在 Network Monitor 中對其連線選擇 Allow，或使用 Allow 為其新增規則 (+)。"
+msgid "In Little Snitch, allow Files Download Manager: choose Allow for its connections in Network Monitor, or add a rule (+) for it with Allow."
+msgstr "在 Little Snitch 中允許 Files Download Manager：請在 Network Monitor 中對其連線選擇 Allow，或使用 Allow 為其新增規則 (+)。"
 
 #. text in netcheck.rs
 #. the network notice's steps (#2545) for OpenSnitch (Linux); {program} = MDM's program file
@@ -6360,8 +6360,8 @@ msgid "Latvia"
 msgstr "拉脫維亞"
 
 #. text in the Options window; text in settingsnames.rs
-msgid "Launch Mister Download Manager on startup"
-msgstr "開機時執行 Mister Download Manager"
+msgid "Launch Files Download Manager on startup"
+msgstr "開機時執行 Files Download Manager"
 
 #. text in settingsnames.rs; checkbox in the Add torrent window
 #. Torrent settings: MDM doesn't take magnet links (from the browser or the system); another torrent program gets them
@@ -6386,8 +6386,8 @@ msgstr "賴索托"
 
 #. message or event log entry in the main window
 #. the Windows Firewall question's headline: may other torrent users' computers (peers) connect to MDM?
-msgid "Let other peers connect to Mister Download Manager?"
-msgstr "要允許其他對等節點連線至 Mister Download Manager 嗎？"
+msgid "Let other peers connect to Files Download Manager?"
+msgstr "要允許其他對等節點連線至 Files Download Manager 嗎？"
 
 #. checkbox in the Options window; text in settingsnames.rs
 #. Options → Remote check box (off by default)
@@ -6481,8 +6481,8 @@ msgstr "第 {line} 行：標頭名稱只能包含字母、數字和連接號"
 #. text in requestedit.rs
 #. Site rule / a download's Connection settings: a header MDM sets itself for each request (Range, Host…) can't be typed; {line} is the line's number, {name} the header's name
 #. {name} = a file name (keep the braces as they are)
-msgid "Line {line}: Mister Download Manager sets {name} itself"
-msgstr "第 {line} 行：Mister Download Manager 會自行設定 {name}"
+msgid "Line {line}: Files Download Manager sets {name} itself"
+msgstr "第 {line} 行：Files Download Manager 會自行設定 {name}"
 
 #. text in requestedit.rs
 #. Site rule / a download's Connection settings: a header's value (or the User-Agent) holds a control character; {line} is the line's number
@@ -6682,13 +6682,13 @@ msgstr "macOS 會檢查以這種方式標記的檔案：Gatekeeper 會在程式�
 
 #. text in extension.rs
 #. a check of Test browser integration, and the browser extension's window (macOS): macOS refused to let MDM read or write a browser's folder (where the browser finds MDM's helper)
-msgid "macOS keeps Mister Download Manager out of a browser's folder."
-msgstr "macOS 不允許 Mister Download Manager 存取瀏覽器資料夾。"
+msgid "macOS keeps Files Download Manager out of a browser's folder."
+msgstr "macOS 不允許 Files Download Manager 存取瀏覽器資料夾。"
 
 #. text in extension.rs
 #. a check of Test browser integration, and the browser extension's window (macOS): macOS refused to let MDM read or write {browser}'s folder (where the browser finds MDM's helper); {browser} is a browser's name
-msgid "macOS keeps Mister Download Manager out of {browser}'s folder."
-msgstr "macOS 將 Mister Download Manager 排除在 {browser} 資料夾之外。"
+msgid "macOS keeps Files Download Manager out of {browser}'s folder."
+msgstr "macOS 將 Files Download Manager 排除在 {browser} 資料夾之外。"
 
 #. text in countries.rs
 #. a country's name (where a download's server is)
@@ -7164,115 +7164,115 @@ msgid "Missing"
 msgstr "未下載"
 
 #. message or event log entry in the main window; window title in a dialog box; text in the Help menu's windows (About, updates, shortcuts, Tell a friend); text in phoneoptions.rs
-msgid "Mister Download Manager"
-msgstr "Mister Download Manager"
+msgid "Files Download Manager"
+msgstr "Files Download Manager"
 
 #. text in unix.rs
 #. Linux, at start, on the terminal and in a message box: a library the window needs isn't installed; {libraries} = its file names (libxkbcommon-x11.so.0…), left as they are
-msgid "Mister Download Manager can't open its window: this system lacks {libraries}."
-msgstr "Mister Download Manager 無法開啟視窗：此系統缺少 {libraries}。"
+msgid "Files Download Manager can't open its window: this system lacks {libraries}."
+msgstr "Files Download Manager 無法開啟視窗：此系統缺少 {libraries}。"
 
 #. text in lib.rs
-#. Windows 10 and 11: a message box when Mister Download Manager can't draw its windows at all: none of the ways it draws them (Direct3D 12, Windows' software renderer for it, OpenGL) started on this computer; {details} = the system's error, in English
+#. Windows 10 and 11: a message box when Files Download Manager can't draw its windows at all: none of the ways it draws them (Direct3D 12, Windows' software renderer for it, OpenGL) started on this computer; {details} = the system's error, in English
 #. \\n starts a new line: break lines where they fit the translation
-msgid "Mister Download Manager can't open its windows: none of the ways it draws them worked on this computer. Install or update your graphics card's driver (from its maker or Windows Update), then start Mister Download Manager again.\n\n{details}"
-msgstr "Mister Download Manager 無法開啟視窗：此電腦上的任何繪製方式都無法運作。請安裝或更新您的圖形卡驅動程式 (從製造商網站或 Windows Update)，然後重新啟動 Mister Download Manager。\n\n{details}"
+msgid "Files Download Manager can't open its windows: none of the ways it draws them worked on this computer. Install or update your graphics card's driver (from its maker or Windows Update), then start Files Download Manager again.\n\n{details}"
+msgstr "Files Download Manager 無法開啟視窗：此電腦上的任何繪製方式都無法運作。請安裝或更新您的圖形卡驅動程式 (從製造商網站或 Windows Update)，然後重新啟動 Files Download Manager。\n\n{details}"
 
 #. text in softgl.rs
-#. Windows 7: a system message box (Yes / No) when Mister Download Manager can't draw its windows because this computer's graphics driver has no OpenGL 2.1 (a PC without its graphics card's driver, a virtual machine, Remote Desktop); Mesa's software renderer (llvmpipe, keep the name) can draw them instead; {size} = its download's size (e.g. 66.3 MB); {details} = the system's error, in English
+#. Windows 7: a system message box (Yes / No) when Files Download Manager can't draw its windows because this computer's graphics driver has no OpenGL 2.1 (a PC without its graphics card's driver, a virtual machine, Remote Desktop); Mesa's software renderer (llvmpipe, keep the name) can draw them instead; {size} = its download's size (e.g. 66.3 MB); {details} = the system's error, in English
 #. {size} = a file size such as "4.2 MB" (keep the braces as they are)
 #. \\n starts a new line: break lines where they fit the translation
-msgid "Mister Download Manager can't open its windows: on Windows 7 it needs a graphics driver with OpenGL 2.1 or later, and this computer's has none.\n\nMesa's software renderer (llvmpipe) can draw them without one. Download it now ({size}, from Mesa's builds on GitHub)? Mister Download Manager then starts again and draws with it.\n\nOr choose No, install your graphics card's driver (from its maker or Windows Update), and start Mister Download Manager again.\n\n{details}"
-msgstr "Mister Download Manager 無法開啟視窗：在 Windows 7 上需要支援 OpenGL 2.1 或更新版本的圖形驅動程式，但此電腦並未具備。\n\nMesa 的軟體轉譯器 (llvmpipe) 可以在缺少驅動程式時進行繪製。要立即下載嗎 ({size}，來自 GitHub 上的 Mesa 組建)？下載後 Mister Download Manager 將重新啟動並以此轉譯。\n\n或者選取 [否]，安裝您的圖形卡驅動程式 (從製造商網站或 Windows Update)，然後重新啟動 Mister Download Manager。\n\n{details}"
+msgid "Files Download Manager can't open its windows: on Windows 7 it needs a graphics driver with OpenGL 2.1 or later, and this computer's has none.\n\nMesa's software renderer (llvmpipe) can draw them without one. Download it now ({size}, from Mesa's builds on GitHub)? Files Download Manager then starts again and draws with it.\n\nOr choose No, install your graphics card's driver (from its maker or Windows Update), and start Files Download Manager again.\n\n{details}"
+msgstr "Files Download Manager 無法開啟視窗：在 Windows 7 上需要支援 OpenGL 2.1 或更新版本的圖形驅動程式，但此電腦並未具備。\n\nMesa 的軟體轉譯器 (llvmpipe) 可以在缺少驅動程式時進行繪製。要立即下載嗎 ({size}，來自 GitHub 上的 Mesa 組建)？下載後 Files Download Manager 將重新啟動並以此轉譯。\n\n或者選取 [否]，安裝您的圖形卡驅動程式 (從製造商網站或 Windows Update)，然後重新啟動 Files Download Manager。\n\n{details}"
 
 #. text in lib.rs
-#. Windows 7: a message box when Mister Download Manager can't draw its windows at all: Windows 7 has only OpenGL for it, and this computer's graphics driver has no OpenGL 2.1 or later (a PC without its graphics card's driver, a virtual machine, Remote Desktop); {details} = the system's error, in English
+#. Windows 7: a message box when Files Download Manager can't draw its windows at all: Windows 7 has only OpenGL for it, and this computer's graphics driver has no OpenGL 2.1 or later (a PC without its graphics card's driver, a virtual machine, Remote Desktop); {details} = the system's error, in English
 #. \\n starts a new line: break lines where they fit the translation
-msgid "Mister Download Manager can't open its windows: on Windows 7 it needs a graphics driver with OpenGL 2.1 or later, and this computer's has none. Install your graphics card's driver (from its maker or Windows Update), then start Mister Download Manager again.\n\n{details}"
-msgstr "Mister Download Manager 無法開啟視窗：在 Windows 7 上需要支援 OpenGL 2.1 或更新版本的圖形驅動程式，但此電腦並未具備。請安裝您的圖形卡驅動程式 (從製造商網站或 Windows Update)，然後重新啟動 Mister Download Manager。\n\n{details}"
+msgid "Files Download Manager can't open its windows: on Windows 7 it needs a graphics driver with OpenGL 2.1 or later, and this computer's has none. Install your graphics card's driver (from its maker or Windows Update), then start Files Download Manager again.\n\n{details}"
+msgstr "Files Download Manager 無法開啟視窗：在 Windows 7 上需要支援 OpenGL 2.1 或更新版本的圖形驅動程式，但此電腦並未具備。請安裝您的圖形卡驅動程式 (從製造商網站或 Windows Update)，然後重新啟動 Files Download Manager。\n\n{details}"
 
 #. text in softgl.rs
-#. 32-bit Windows 10 and 11: a system message box (Yes / No) when Mister Download Manager can't draw its windows: no graphics driver it can draw with (a PC without its graphics card's driver, a virtual machine, Remote Desktop), and on 32-bit Windows, Windows' own software renderer can't draw them either; Mesa's software renderer (llvmpipe, keep the name) can draw them instead; {size} = its download's size (e.g. 66.3 MB); {details} = the system's error, in English
+#. 32-bit Windows 10 and 11: a system message box (Yes / No) when Files Download Manager can't draw its windows: no graphics driver it can draw with (a PC without its graphics card's driver, a virtual machine, Remote Desktop), and on 32-bit Windows, Windows' own software renderer can't draw them either; Mesa's software renderer (llvmpipe, keep the name) can draw them instead; {size} = its download's size (e.g. 66.3 MB); {details} = the system's error, in English
 #. {size} = a file size such as "4.2 MB" (keep the braces as they are)
 #. \\n starts a new line: break lines where they fit the translation
-msgid "Mister Download Manager can't open its windows: this computer has no graphics driver it can draw them with, and on 32-bit Windows, Windows' own software renderer can't draw them either.\n\nMesa's software renderer (llvmpipe) can draw them without one. Download it now ({size}, from Mesa's builds on GitHub)? Mister Download Manager then starts again and draws with it.\n\nOr choose No, install your graphics card's driver (from its maker or Windows Update), and start Mister Download Manager again.\n\n{details}"
-msgstr "Mister Download Manager 無法開啟視窗：此電腦沒有可用於繪製視窗的圖形驅動程式，且在 32 位元 Windows 上，Windows 內建的軟體轉譯器也無法繪製。\n\nMesa 的軟體轉譯器 (llvmpipe) 可以在沒有驅動程式的情況下繪製。要立即下載嗎 ({size}，來自 GitHub 上的 Mesa 組建)？下載後 Mister Download Manager 將會重新啟動並使用它繪製。\n\n或者選取 [否]，安裝顯示卡的驅動程式 (來自硬體廠商或 Windows Update)，然後再次啟動 Mister Download Manager。\n\n{details}"
+msgid "Files Download Manager can't open its windows: this computer has no graphics driver it can draw them with, and on 32-bit Windows, Windows' own software renderer can't draw them either.\n\nMesa's software renderer (llvmpipe) can draw them without one. Download it now ({size}, from Mesa's builds on GitHub)? Files Download Manager then starts again and draws with it.\n\nOr choose No, install your graphics card's driver (from its maker or Windows Update), and start Files Download Manager again.\n\n{details}"
+msgstr "Files Download Manager 無法開啟視窗：此電腦沒有可用於繪製視窗的圖形驅動程式，且在 32 位元 Windows 上，Windows 內建的軟體轉譯器也無法繪製。\n\nMesa 的軟體轉譯器 (llvmpipe) 可以在沒有驅動程式的情況下繪製。要立即下載嗎 ({size}，來自 GitHub 上的 Mesa 組建)？下載後 Files Download Manager 將會重新啟動並使用它繪製。\n\n或者選取 [否]，安裝顯示卡的驅動程式 (來自硬體廠商或 Windows Update)，然後再次啟動 Files Download Manager。\n\n{details}"
 
 #. text in crashui.rs
 #. crash report window heading: MDM crashed and is gone
-msgid "Mister Download Manager closed unexpectedly"
-msgstr "Mister Download Manager 意外關閉"
+msgid "Files Download Manager closed unexpectedly"
+msgstr "Files Download Manager 意外關閉"
 
 #. text in phonesystem.rs
 #. the phone's crash report: what happened last time
-msgid "Mister Download Manager closed unexpectedly last time. Sending the report helps fix it: it opens GitHub's form, filled in, and you send it there."
-msgstr "Mister Download Manager 上次意外關閉。傳送報告有助於修復問題：它會開啟 GitHub 的表單，並已填寫完成，您可以將其傳送過去。"
+msgid "Files Download Manager closed unexpectedly last time. Sending the report helps fix it: it opens GitHub's form, filled in, and you send it there."
+msgstr "Files Download Manager 上次意外關閉。傳送報告有助於修復問題：它會開啟 GitHub 的表單，並已填寫完成，您可以將其傳送過去。"
 
 #. text in the Options window
 #. window title: the Options window
-msgid "Mister Download Manager Configuration"
-msgstr "Mister Download Manager 設定"
+msgid "Files Download Manager Configuration"
+msgstr "Files Download Manager 設定"
 
 #. text in crashui.rs
-msgid "Mister Download Manager crash report"
-msgstr "Mister Download Manager 當機報告"
+msgid "Files Download Manager crash report"
+msgstr "Files Download Manager 當機報告"
 
 #. text in crashui.rs; text in the Help menu's windows (About, updates, shortcuts, Tell a friend)
 #. crash report window heading: an internal error, MDM still running
-msgid "Mister Download Manager hit an internal error"
-msgstr "Mister Download Manager 發生內部錯誤"
+msgid "Files Download Manager hit an internal error"
+msgstr "Files Download Manager 發生內部錯誤"
 
 #. text in wake.rs
 #. why the computer isn't going to sleep, in the system's list of programs that keep it awake (Windows' power requests, Linux's inhibitors)
-msgid "Mister Download Manager is downloading"
-msgstr "Mister Download Manager 正在下載"
+msgid "Files Download Manager is downloading"
+msgstr "Files Download Manager 正在下載"
 
 #. text in wake.rs
 #. why the computer isn't going to sleep, in the system's list of programs that keep it awake; {queue} = the queue's name
 #. {queue} = a queue name such as "Main queue" (keep the braces as they are)
-msgid "Mister Download Manager is running the queue \"{queue}\""
-msgstr "Mister Download Manager 正在執行佇列「{queue}」"
+msgid "Files Download Manager is running the queue \"{queue}\""
+msgstr "Files Download Manager 正在執行佇列「{queue}」"
 
 #. text in setup.rs
 #. the first start's setup window, under "Choose a language"
-msgid "Mister Download Manager shows every window in it. View → Language changes it later."
-msgstr "Mister Download Manager 的每個視窗都會以該語言顯示。您之後可以透過「檢視」→「語言」來變更。"
+msgid "Files Download Manager shows every window in it. View → Language changes it later."
+msgstr "Files Download Manager 的每個視窗都會以該語言顯示。您之後可以透過「檢視」→「語言」來變更。"
 
 #. text in crashui.rs
 #. crash report window heading: MDM's window doesn't answer (frozen)
-msgid "Mister Download Manager stopped responding"
-msgstr "Mister Download Manager 停止回應"
+msgid "Files Download Manager stopped responding"
+msgstr "Files Download Manager 停止回應"
 
 #. text in crashui.rs
-msgid "Mister Download Manager stopped responding for a while"
-msgstr "Mister Download Manager 停止回應了一段時間"
+msgid "Files Download Manager stopped responding for a while"
+msgstr "Files Download Manager 停止回應了一段時間"
 
 #. text in a dialog box
 #. the Exit when done window (#2487), once every download has finished: a countdown, Cancel keeps MDM open
 #. {n} = a number (keep the braces as they are)
-msgid "Mister Download Manager will exit in {n} seconds."
-msgstr "Mister Download Manager 將在 {n} 秒後結束。"
+msgid "Files Download Manager will exit in {n} seconds."
+msgstr "Files Download Manager 將在 {n} 秒後結束。"
 
 #. text in the Options window
 #. \\n starts a new line: break lines where they fit the translation
-msgid "Mister Download Manager writes every connection straight into the final\nfile (a sparse part file next to it), so no temporary directory and no\nassembling step are needed."
-msgstr "Mister Download Manager 會將每個連線直接寫入最終檔案\n(旁邊的疏鬆部分檔案)，因此不需要暫存目錄和組裝步驟。"
+msgid "Files Download Manager writes every connection straight into the final\nfile (a sparse part file next to it), so no temporary directory and no\nassembling step are needed."
+msgstr "Files Download Manager 會將每個連線直接寫入最終檔案\n(旁邊的疏鬆部分檔案)，因此不需要暫存目錄和組裝步驟。"
 
 #. text in the Help menu's windows (About, updates, shortcuts, Tell a friend); text in phonesystem.rs
 #. {version} = a version number (keep the braces as they are)
-msgid "Mister Download Manager {version} is available (released {date})."
-msgstr "Mister Download Manager {version} 可用 (發行於 {date})。"
+msgid "Files Download Manager {version} is available (released {date})."
+msgstr "Files Download Manager {version} 可用 (發行於 {date})。"
 
 #. text in helpers.rs
 #. Video helpers: {version} = the version of MDM's own copy
 #. {version} = a version number (keep the braces as they are)
-msgid "Mister Download Manager's own copy, version {version}"
-msgstr "Mister Download Manager 的自有副本，版本 {version}"
+msgid "Files Download Manager's own copy, version {version}"
+msgstr "Files Download Manager 的自有副本，版本 {version}"
 
 #. text in unix.rs
 #. Linux, at start, on the terminal: the libraries an X11 window needs aren't installed, so the window opens through Wayland instead, where menus can't be placed under what was clicked; {libraries} = their file names, left as they are
-msgid "Mister Download Manager's X11 window needs {libraries}, which this system lacks: it opens on Wayland instead, where its menus may open away from their titles."
-msgstr "Mister Download Manager 的 X11 視窗需要此系統缺少的 {libraries}：它改為在 Wayland 上開啟，其功能表可能會在標題以外的位置開啟。"
+msgid "Files Download Manager's X11 window needs {libraries}, which this system lacks: it opens on Wayland instead, where its menus may open away from their titles."
+msgstr "Files Download Manager 的 X11 視窗需要此系統缺少的 {libraries}：它改為在 Wayland 上開啟，其功能表可能會在標題以外的位置開啟。"
 
 #. text in phonefiletree.rs
 #. a torrent folder's download priority when its files have different ones
@@ -8680,8 +8680,8 @@ msgstr "開啟 torrent 檔案"
 
 #. text in netcheck.rs
 #. the network notice's steps (#2545) for Avast; Protection, Firewall, Settings, View Firewall rules, Application rules, Apps, Blocked, Unblock are Avast's own names
-msgid "Open Avast → Protection → Firewall → Settings → View Firewall rules → Application rules, and let Mister Download Manager connect. If it is listed under Firewall → Apps → Blocked, choose Unblock."
-msgstr "開啟 Avast → Protection → Firewall → Settings → View Firewall rules → Application rules，並允許 Mister Download Manager 連線。如果它列在 Firewall → Apps → Blocked 下，請選擇 Unblock。"
+msgid "Open Avast → Protection → Firewall → Settings → View Firewall rules → Application rules, and let Files Download Manager connect. If it is listed under Firewall → Apps → Blocked, choose Unblock."
+msgstr "開啟 Avast → Protection → Firewall → Settings → View Firewall rules → Application rules，並允許 Files Download Manager 連線。如果它列在 Firewall → Apps → Blocked 下，請選擇 Unblock。"
 
 #. text in netcheck.rs
 #. the network notice's steps (#2545) for AVG; Menu, Settings, Basic Protection, Enhanced Firewall, View Firewall Rules, Application Rules, More, Allow new app are AVG's own names; {program} = MDM's program file
@@ -8734,32 +8734,32 @@ msgstr "在「瀏覽器」索引標籤中開啟其頁面。找到影片後，點
 
 #. text in netcheck.rs
 #. the network notice's steps (#2545) for Kaspersky; Settings, Security settings, Firewall, Application rules, Details and rules, Allow are Kaspersky's own names
-msgid "Open Kaspersky → Settings → Security settings → Firewall → Application rules, find Mister Download Manager, open Details and rules, and set its network rules to Allow."
-msgstr "開啟 Kaspersky → Settings → Security settings → Firewall → Application rules，找到 Mister Download Manager，開啟 Details and rules，並將其網路規則設為 Allow。"
+msgid "Open Kaspersky → Settings → Security settings → Firewall → Application rules, find Files Download Manager, open Details and rules, and set its network rules to Allow."
+msgstr "開啟 Kaspersky → Settings → Security settings → Firewall → Application rules，找到 Files Download Manager，開啟 Details and rules，並將其網路規則設為 Allow。"
 
 #. text in phonesystem.rs
 #. the phone's first start: a row that opens Android's "Open by default" settings of MDM
-msgid "Open links with Mister Download Manager"
-msgstr "使用 Mister Download Manager 開啟連結"
+msgid "Open links with Files Download Manager"
+msgstr "使用 Files Download Manager 開啟連結"
 
 #. checkbox in the Add torrent window
-msgid "Open magnet links and .torrent files with Mister Download Manager"
-msgstr "使用 Mister Download Manager 開啟磁力連結和 .torrent 檔案"
+msgid "Open magnet links and .torrent files with Files Download Manager"
+msgstr "使用 Files Download Manager 開啟磁力連結和 .torrent 檔案"
 
 #. text in netcheck.rs
 #. the network notice's steps (#2545) for McAfee; Firewall, Settings, Internet Connections for Programs, Add are McAfee's own names; {program} = MDM's program file
-msgid "Open McAfee → Firewall → Settings → Internet Connections for Programs, and give Mister Download Manager full access (or Add {program})."
-msgstr "開啟 McAfee → Firewall → Settings → Internet Connections for Programs，並給予 Mister Download Manager 完整存取權 (或使用 Add 新增 {program})。"
+msgid "Open McAfee → Firewall → Settings → Internet Connections for Programs, and give Files Download Manager full access (or Add {program})."
+msgstr "開啟 McAfee → Firewall → Settings → Internet Connections for Programs，並給予 Files Download Manager 完整存取權 (或使用 Add 新增 {program})。"
 
 #. text in minimode.rs; text in the tray icon's menu; text in traypanel.rs
 #. the notification-area icon's panel (#1365): its button that opens the main window (also the tray menu's first item)
-msgid "Open Mister Download Manager"
-msgstr "開啟 Mister Download Manager"
+msgid "Open Files Download Manager"
+msgstr "開啟 Files Download Manager"
 
 #. text in netcheck.rs
 #. the network notice's steps (#2545) for Norton; Security, Advanced Security, Network, Smart Firewall, Program Control, Allow are Norton's own names
-msgid "Open Norton → Security → Advanced Security → Network → Smart Firewall → Program Control, choose Mister Download Manager and set its access to Allow."
-msgstr "開啟 Norton → Security → Advanced Security → Network → Smart Firewall → Program Control，選擇 Mister Download Manager 並將其存取權設為 Allow。"
+msgid "Open Norton → Security → Advanced Security → Network → Smart Firewall → Program Control, choose Files Download Manager and set its access to Allow."
+msgstr "開啟 Norton → Security → Advanced Security → Network → Smart Firewall → Program Control，選擇 Files Download Manager 並將其存取權設為 Allow。"
 
 #. button in the Refresh download address window
 #. verb: open the download's web page in the browser
@@ -8963,8 +8963,8 @@ msgstr "配對裝置..."
 
 #. text in remote.rs
 #. remote control page (on a phone): title of the pairing screen
-msgid "Pair with Mister Download Manager"
-msgstr "與 Mister Download Manager 配對"
+msgid "Pair with Files Download Manager"
+msgstr "與 Files Download Manager 配對"
 
 #. text in the Options window
 #. column title: when the device was paired
@@ -10289,8 +10289,8 @@ msgid "Select or unselect the download with the dotted outline"
 msgstr "選取或取消選取虛線框的下載"
 
 #. group box title in the Options window
-msgid "Select sounds for Mister Download Manager events"
-msgstr "選取 Mister Download Manager 事件的音效"
+msgid "Select sounds for Files Download Manager events"
+msgstr "選取 Files Download Manager 事件的音效"
 
 #. what a keyboard shortcut does in the Help menu's windows (About, updates, shortcuts, Tell a friend)
 msgid "Select the downloads in the box"
@@ -10507,8 +10507,8 @@ msgstr "分享連結"
 
 #. text in phone.rs
 #. the phone's empty list, under "No downloads yet"
-msgid "Share a link to Mister Download Manager from any app, or copy it and tap Add link."
-msgstr "從任何應用程式分享連結到 Mister Download Manager，或複製連結並點選「新增連結」。"
+msgid "Share a link to Files Download Manager from any app, or copy it and tap Add link."
+msgstr "從任何應用程式分享連結到 Files Download Manager，或複製連結並點選「新增連結」。"
 
 #. text in phonedl.rs; window title in sharelimits.rs; text in sharelimits.rs
 #. the phone's selection menu: the torrent's own share limits
@@ -10544,8 +10544,8 @@ msgstr "分享比例"
 
 #. text in phonesystem.rs
 #. the phone's Help page: the answer to "How do I download from another app?"
-msgid "Share the link (or the page) and choose Mister Download Manager. Or copy it, open the app and tap Add link."
-msgstr "分享連結 (或頁面) 並選擇 Mister Download Manager。或複製連結，開啟應用程式並點選「新增連結」。"
+msgid "Share the link (or the page) and choose Files Download Manager. Or copy it, open the app and tap Add link."
+msgstr "分享連結 (或頁面) 並選擇 Files Download Manager。或複製連結，開啟應用程式並點選「新增連結」。"
 
 #. text in phonetorrent.rs; text in a download's progress window
 #. a torrent's General tab: how long it has been shared once finished, in all
@@ -11210,8 +11210,8 @@ msgid "Start download at"
 msgstr "在以下時間開始下載"
 
 #. checkbox in the Scheduler window
-msgid "Start download on Mister Download Manager startup"
-msgstr "在 Mister Download Manager 啟動時開始下載"
+msgid "Start download on Files Download Manager startup"
+msgstr "在 Files Download Manager 啟動時開始下載"
 
 #. checkbox in the Options window; text in settingsnames.rs
 msgid "Start downloading immediately while displaying \"Download File Info\" dialog"
@@ -11298,7 +11298,7 @@ msgid "Started with the computer, it starts minimized: no notification area show
 msgstr "隨電腦啟動時，它會最小化啟動：此處沒有通知區域會顯示其圖示"
 
 #. text in the Options window
-#. tooltip of "Launch Mister Download Manager on startup": started with the computer, MDM's window stays hidden, its icon in the notification area (system tray)
+#. tooltip of "Launch Files Download Manager on startup": started with the computer, MDM's window stays hidden, its icon in the notification area (system tray)
 msgid "Started with the computer, it waits in the notification area"
 msgstr "隨電腦啟動時，它會在通知區域中等候"
 
@@ -11308,7 +11308,7 @@ msgid "Started with yt-dlp {version} ({format})"
 msgstr "已使用 yt-dlp {version} ({format}) 開始"
 
 #. text in android.rs
-#. the phone's notification while Mister Download Manager, closed, waits a moment for a queue's start time to start it; {queue} = the queue's name
+#. the phone's notification while Files Download Manager, closed, waits a moment for a queue's start time to start it; {queue} = the queue's name
 #. {queue} = a queue name such as "Main queue" (keep the braces as they are)
 msgid "Starting the queue \"{queue}\" at its start time"
 msgstr "將在預定啟動時間啟動「{queue}」佇列"
@@ -11695,7 +11695,7 @@ msgid "Tap to open it and try again"
 msgstr "輕觸即可開啟並重試"
 
 #. text in android.rs
-#. the phone's notice at a queue's start time, under "The queue … is due to start": a tap opens Mister Download Manager and starts the queue
+#. the phone's notice at a queue's start time, under "The queue … is due to start": a tap opens Files Download Manager and starts the queue
 msgid "Tap to start it now"
 msgstr "輕觸以立即啟動"
 
@@ -11901,13 +11901,13 @@ msgstr "瀏覽器已設定為已移除的副本："
 
 #. text in extension.rs
 #. a check of Test browser integration: the browsers find MDM's helper program
-msgid "The browsers can find Mister Download Manager"
-msgstr "瀏覽器可以找到 Mister Download Manager"
+msgid "The browsers can find Files Download Manager"
+msgstr "瀏覽器可以找到 Files Download Manager"
 
 #. text in extension.rs
 #. under "An older registry entry is in the way" (Test browser integration, Windows): the entry is in the part of the registry 32-bit programs use, which the browsers read before the right entry; it leads to another copy of MDM or to one that was deleted; then what the Set it up button does about it
-msgid "The browsers read it before the right one, and it leads to another copy of Mister Download Manager or to one that is gone. Set it up gives your account an entry of its own, which the browsers read first."
-msgstr "瀏覽器會先讀取這個項目，而它會指向另一個 Mister Download Manager 副本或已不存在的副本。「設定」會在您的帳戶中建立專屬項目，讓瀏覽器優先讀取。"
+msgid "The browsers read it before the right one, and it leads to another copy of Files Download Manager or to one that is gone. Set it up gives your account an entry of its own, which the browsers read first."
+msgstr "瀏覽器會先讀取這個項目，而它會指向另一個 Files Download Manager 副本或已不存在的副本。「設定」會在您的帳戶中建立專屬項目，讓瀏覽器優先讀取。"
 
 #. text in phonebrowser.rs
 #. the phone's browser, the lock's sheet: why a site's certificate isn't valid
@@ -11995,8 +11995,8 @@ msgstr "電腦無法關機：{error}"
 
 #. text in the Scheduler window
 #. tooltip on the Scheduler's "Wake the computer to run this queue"
-msgid "The computer is woken a minute before the start time and kept awake while the queue runs. Mister Download Manager has to be running (it can wait in the notification area)."
-msgstr "電腦會在開始時間前一分鐘喚醒，並在佇列執行時保持喚醒狀態。Mister Download Manager 必須正在執行 (它可以在通知區域中等待)。"
+msgid "The computer is woken a minute before the start time and kept awake while the queue runs. Files Download Manager has to be running (it can wait in the notification area)."
+msgstr "電腦會在開始時間前一分鐘喚醒，並在佇列執行時保持喚醒狀態。Files Download Manager 必須正在執行 (它可以在通知區域中等待)。"
 
 #. text in the Scheduler window
 #. the Scheduler, under "Wake the computer to run this queue": when it will happen; {date} = e.g. 06/11/2026, {time} = e.g. 22:59:00
@@ -12331,7 +12331,7 @@ msgid "the FTP server answered {code} {reply}"
 msgstr "FTP 伺服器回應 {code} {reply}"
 
 #. text in extension.rs
-#. a check of Test browser integration: the browsers are set up, but the small helper program they start (misterdownloadmanager-nmhost) is gone
+#. a check of Test browser integration: the browsers are set up, but the small helper program they start (filesdownloadmanager-nmhost) is gone
 msgid "The helper program the browsers start is missing"
 msgstr "瀏覽器啟動的輔助程式遺失"
 
@@ -12411,7 +12411,7 @@ msgid "The proxy's user name and password can't hold line breaks or tabs"
 msgstr "Proxy 的使用者名稱和密碼不能包含換行符號或定位字元。"
 
 #. text in android.rs
-#. the phone's notice at a queue's start time when Android doesn't let Mister Download Manager start it while it is closed; {queue} = the queue's name
+#. the phone's notice at a queue's start time when Android doesn't let Files Download Manager start it while it is closed; {queue} = the queue's name
 #. {queue} = a queue name such as "Main queue" (keep the braces as they are)
 msgid "The queue \"{queue}\" is due to start"
 msgstr "佇列「{queue}」預定開始"
@@ -12504,8 +12504,8 @@ msgstr "無法建立與 {host} 的安全連線：防毒軟體的網頁篩選器�
 
 #. text in a dialog box
 #. \\n starts a new line: break lines where they fit the translation
-msgid "The selected download is not complete. Are you sure you want to delete\nit from Mister Download Manager list of downloads?"
-msgstr "選取的下載尚未完成。您確定要從 Mister Download Manager 下載清單中刪除它嗎？"
+msgid "The selected download is not complete. Are you sure you want to delete\nit from Files Download Manager list of downloads?"
+msgstr "選取的下載尚未完成。您確定要從 Files Download Manager 下載清單中刪除它嗎？"
 
 #. text in the Download video window
 msgid "The selected quality is no longer available. Choose another quality."
@@ -12920,8 +12920,8 @@ msgstr "開啟「顯示下載完成對話方塊」時，無法使用這些設定
 
 #. text in the Options window; text in phonesettings.rs
 #. Import settings: the settings were exported by a newer version of MDM
-msgid "They come from a newer Mister Download Manager: what this version doesn't know is kept for when it is updated."
-msgstr "這些設定來自較新版本的 Mister Download Manager：此版本無法辨識的內容將保留至更新後使用。"
+msgid "They come from a newer Files Download Manager: what this version doesn't know is kept for when it is updated."
+msgstr "這些設定來自較新版本的 Files Download Manager：此版本無法辨識的內容將保留至更新後使用。"
 
 #. text in partpack.rs
 #. Export unfinished download, under "Include request headers and cookies": why they are left out unless ticked
@@ -12991,8 +12991,8 @@ msgstr "這部電腦拒絕了 MDM 的連線：防火牆正在封鎖 MDM。"
 
 #. text in the Help menu's windows (About, updates, shortcuts, Tell a friend)
 #. Check for updates, offered once by the copy of MDM made for Windows 7 when it runs on Windows 10 or 11: what it is
-msgid "This copy of Mister Download Manager is made for Windows 7, and this PC runs a newer Windows."
-msgstr "此版本 Mister Download Manager 是專為 Windows 7 打造，而這部電腦執行的是較新的 Windows。"
+msgid "This copy of Files Download Manager is made for Windows 7, and this PC runs a newer Windows."
+msgstr "此版本 Files Download Manager 是專為 Windows 7 打造，而這部電腦執行的是較新的 Windows。"
 
 #. text in extension.rs
 #. a check of Test browser integration: MDM was started from inside a zip (or from the temporary folder), which is deleted after it quits, so it can't be connected to the browsers
@@ -13021,14 +13021,14 @@ msgstr "此下載項目沒有專屬的要求標頭或 Cookie。"
 
 #. text in phonebrowser.rs
 #. the phone's browser: a page's download MDM can't take (made by the page itself, a blob: or data: address)
-msgid "This download is made by the page itself, and can't be handed to Mister Download Manager."
-msgstr "此下載是由頁面本身建立，無法交給 Mister Download Manager。"
+msgid "This download is made by the page itself, and can't be handed to Files Download Manager."
+msgstr "此下載是由頁面本身建立，無法交給 Files Download Manager。"
 
 #. text in listbackup.rs
 #. Import download list: the file was saved by a newer version of MDM whose list this one can't read; {version} = that version, like 0.9.0
 #. {version} = a version number (keep the braces as they are)
-msgid "This download list was saved by a newer Mister Download Manager ({version}), and this version can't read its downloads. Update MDM, then import it again."
-msgstr "此下載清單是由較新版本的 Mister Download Manager ({version}) 所儲存，目前的版本無法讀取其中的下載項目。請更新 MDM 後再重新匯入。"
+msgid "This download list was saved by a newer Files Download Manager ({version}), and this version can't read its downloads. Update MDM, then import it again."
+msgstr "此下載清單是由較新版本的 Files Download Manager ({version}) 所儲存，目前的版本無法讀取其中的下載項目。請更新 MDM 後再重新匯入。"
 
 #. text in rssdlg.rs
 #. RSS feeds window: in the empty list of articles of a feed that has none
@@ -13072,13 +13072,13 @@ msgstr "此檔案太大，無法作為 torrent 檔案。"
 
 #. text in listbackup.rs
 #. Import download list: the file picked is something else than a download list saved with Tasks → Export → Download list backup...
-msgid "This file isn't a Mister Download Manager download list. Save one with Tasks → Export → Download list backup... in the other MDM."
-msgstr "此檔案不是 Mister Download Manager 下載清單。請在另一台電腦的 MDM 中透過 [工作] → [匯出] → [下載清單備份...] 儲存清單。"
+msgid "This file isn't a Files Download Manager download list. Save one with Tasks → Export → Download list backup... in the other MDM."
+msgstr "此檔案不是 Files Download Manager 下載清單。請在另一台電腦的 MDM 中透過 [工作] → [匯出] → [下載清單備份...] 儲存清單。"
 
 #. text in partpack.rs
 #. Import unfinished download: the file picked isn't one (not made by Export unfinished download, or cut short while it was copied)
-msgid "This file isn't an unfinished download exported by Mister Download Manager, or it is cut short."
-msgstr "此檔案不是由 Mister Download Manager 匯出的未完成下載項目，或是檔案內容不完整。"
+msgid "This file isn't an unfinished download exported by Files Download Manager, or it is cut short."
+msgstr "此檔案不是由 Files Download Manager 匯出的未完成下載項目，或是檔案內容不完整。"
 
 #. text in torrent downloads
 #. Rename inside a torrent: the file or folder isn't in it (any more)
@@ -13088,8 +13088,8 @@ msgstr "此檔案不在 Torrent 中"
 #. text in partpack.rs
 #. Import unfinished download: the file was made by a newer MDM; {version} is its version number (like 0.7.0)
 #. {version} = a version number (keep the braces as they are)
-msgid "This file was exported by a newer Mister Download Manager ({version}): update this one to import it."
-msgstr "此檔案是由較新版本的 Mister Download Manager ({version}) 所匯出：請更新此程式以進行匯入。"
+msgid "This file was exported by a newer Files Download Manager ({version}): update this one to import it."
+msgstr "此檔案是由較新版本的 Files Download Manager ({version}) 所匯出：請更新此程式以進行匯入。"
 
 #. message or event log entry in the main window
 #. a download's log: its folder can't be written, so it goes on in another folder; {folder} = that folder
@@ -13117,8 +13117,8 @@ msgstr "此 Google 雲端硬碟檔案需要您登入：請在瀏覽器中登入 
 
 #. text in the Link grabber window
 #. Link grabber, the hover tip of a Google Drive folder's status: the folder isn't shared with everyone; how to send it with the browser's sign-in (the browser's right-click command, keep its name as the browser extension shows it)
-msgid "This Google Drive folder needs you to sign in: sign in to Google in your browser, then right-click the folder's link there and choose Download with Mister Download Manager."
-msgstr "此 Google 雲端硬碟資料夾需要您登入：請在瀏覽器中登入 Google，然後在該處以滑鼠右鍵按一下資料夾的連結，並選擇「使用 Mister Download Manager 下載」。"
+msgid "This Google Drive folder needs you to sign in: sign in to Google in your browser, then right-click the folder's link there and choose Download with Files Download Manager."
+msgstr "此 Google 雲端硬碟資料夾需要您登入：請在瀏覽器中登入 Google，然後在該處以滑鼠右鍵按一下資料夾的連結，並選擇「使用 Files Download Manager 下載」。"
 
 #. text in errors.rs
 #. a download's error: the address is a Google Drive folder, which isn't one file
@@ -13140,8 +13140,8 @@ msgid "This is the installed copy, not a portable one"
 msgstr "這是已安裝的版本，不是可攜式版本"
 
 #. text in settingsio.rs
-msgid "This is too large to be Mister Download Manager settings."
-msgstr "檔案太大，無法作為 Mister Download Manager 設定。"
+msgid "This is too large to be Files Download Manager settings."
+msgstr "檔案太大，無法作為 Files Download Manager 設定。"
 
 #. text in errors.rs
 #. Zip preview (#1775): the address isn't a ZIP archive whose list of files MDM can read on the server
@@ -13149,9 +13149,9 @@ msgid "this isn't a ZIP archive MDM can look inside on the server: download the 
 msgstr "這不是 MDM 可以在伺服器上查看內部的 ZIP 封存檔：請下載整個檔案"
 
 #. text in settingsio.rs
-#. Options → Export / Import settings: what was pasted or picked is something else than settings copied or exported from Mister Download Manager
-msgid "This isn't Mister Download Manager settings. Copy them with Copy as text, or save them with Export to a file, in the other MDM."
-msgstr "這不是 Mister Download Manager 的設定。請在另一個 MDM 中使用「複製為文字」複製，或使用「匯出至檔案」儲存。"
+#. Options → Export / Import settings: what was pasted or picked is something else than settings copied or exported from Files Download Manager
+msgid "This isn't Files Download Manager settings. Copy them with Copy as text, or save them with Export to a file, in the other MDM."
+msgstr "這不是 Files Download Manager 的設定。請在另一個 MDM 中使用「複製為文字」複製，或使用「匯出至檔案」儲存。"
 
 #. text in playlistdlg.rs
 #. in Download video, a playlist or channel that lists no video
@@ -13295,8 +13295,8 @@ msgstr "此 Torrent 共用其目的地資料夾"
 #. text in edition.rs
 #. why the Google Play version of MDM doesn't download an address; {site} = the site ("youtube.com")
 #. {site} = a web site's name such as "example.com" (keep the braces as they are)
-msgid "This version of Mister Download Manager, from Google Play, doesn't download from {site}."
-msgstr "此版本的 Mister Download Manager (來自 Google Play) 不會從 {site} 下載。"
+msgid "This version of Files Download Manager, from Google Play, doesn't download from {site}."
+msgstr "此版本的 Files Download Manager (來自 Google Play) 不會從 {site} 下載。"
 
 #. text in errors.rs
 msgid "this version's helpers come with the app and are updated with it"
@@ -13455,8 +13455,8 @@ msgstr "結束時間必須晚於起始時間"
 
 #. text in phonesystem.rs
 #. the phone's dialog after a queue's start time is set, when Android's "Alarms & reminders" doesn't allow MDM's alarms; "Alarms & reminders" is the name of Android's setting
-msgid "To start the queue at its start time while Mister Download Manager is closed, Android needs it allowed in Alarms & reminders. Without it, the queue starts by itself only while the app is open; otherwise a notice around the start time lets you start it."
-msgstr "若要在 Mister Download Manager 關閉時於預定時間啟動佇列，Android 需要在「鬧鐘和提醒」中允許此操作。若未允許，佇列僅在應用程式開啟時才會自動啟動；否則會在預定時間前後發出通知讓您啟動。"
+msgid "To start the queue at its start time while Files Download Manager is closed, Android needs it allowed in Alarms & reminders. Without it, the queue starts by itself only while the app is open; otherwise a notice around the start time lets you start it."
+msgstr "若要在 Files Download Manager 關閉時於預定時間啟動佇列，Android 需要在「鬧鐘和提醒」中允許此操作。若未允許，佇列僅在應用程式開啟時才會自動啟動；否則會在預定時間前後發出通知讓您啟動。"
 
 #. text in the Batch download window; text in batchphone.rs
 msgid "To:"
@@ -13725,8 +13725,8 @@ msgstr "開啟「允許未簽署的延伸功能」。"
 
 #. text in extension.rs
 #. step 8 of turning on the Safari extension
-msgid "Turn on \"Mister Download Manager\" and allow it on all websites."
-msgstr "開啟「Mister Download Manager」，並允許它在所有網站上使用。"
+msgid "Turn on \"Files Download Manager\" and allow it on all websites."
+msgstr "開啟「Files Download Manager」，並允許它在所有網站上使用。"
 
 #. text in extension.rs
 #. step 4 of turning on the Safari extension; the quoted switch name is what Safari's settings show in this language: use Apple's own words for it, or keep the English name when unsure
@@ -13948,8 +13948,8 @@ msgstr "直到 MDM 重新啟動"
 
 #. text in phone.rs
 #. the phone's Browser page, under "The browser is coming soon"
-msgid "Until then, share a link from any browser to Mister Download Manager, or copy it and tap Add link."
-msgstr "在此之前，您可以從任何瀏覽器分享連結到 Mister Download Manager，或複製連結後點選「新增連結」。"
+msgid "Until then, share a link from any browser to Files Download Manager, or copy it and tap Add link."
+msgstr "在此之前，您可以從任何瀏覽器分享連結到 Files Download Manager，或複製連結後點選「新增連結」。"
 
 #. button in the Options window; text in phoneoptions.rs
 #. button (short): move the account up the list (accounts are asked in the list's order)
@@ -14582,8 +14582,8 @@ msgstr "週末"
 
 #. text in phonesystem.rs; text in setup.rs
 #. title of the first start's setup window (the language, the video helpers, the browser extension)
-msgid "Welcome to Mister Download Manager"
-msgstr "歡迎使用 Mister Download Manager"
+msgid "Welcome to Files Download Manager"
+msgstr "歡迎使用 Files Download Manager"
 
 #. text in countries.rs
 #. a country's name (where a download's server is)
@@ -14791,9 +14791,9 @@ msgid "Windows says {kb} isn't for this computer, so it wasn't installed."
 msgstr "Windows 指出 {kb} 不適用於此電腦，因此未安裝。"
 
 #. message or event log entry in the main window
-#. after ticking "Open magnet links and .torrent files with Mister Download Manager", when Windows' Default apps keeps another app; {apps}: their names. "MAGNET" as Windows' Default apps lists it
-msgid "Windows still opens magnet links or .torrent files with {apps}, chosen in Windows' Default apps, where only you can change it. Settings opens there now: pick Mister Download Manager for MAGNET and .torrent."
-msgstr "Windows 仍使用 {apps} 開啟磁力連結或 .torrent 檔案，這是您在 Windows 的「預設應用程式」中選擇的，只有您可以在那裡變更。現在將開啟設定：請為 MAGNET 和 .torrent 選擇 Mister Download Manager。"
+#. after ticking "Open magnet links and .torrent files with Files Download Manager", when Windows' Default apps keeps another app; {apps}: their names. "MAGNET" as Windows' Default apps lists it
+msgid "Windows still opens magnet links or .torrent files with {apps}, chosen in Windows' Default apps, where only you can change it. Settings opens there now: pick Files Download Manager for MAGNET and .torrent."
+msgstr "Windows 仍使用 {apps} 開啟磁力連結或 .torrent 檔案，這是您在 Windows 的「預設應用程式」中選擇的，只有您可以在那裡變更。現在將開啟設定：請為 MAGNET 和 .torrent 選擇 Files Download Manager。"
 
 #. text in the Scheduler window
 #. the Scheduler, under "Wake the computer to run this queue" (Windows): its power option "Allow wake timers" is off
@@ -14905,8 +14905,8 @@ msgstr "您隨時可以在「Torrent 設定」中變更此設定。"
 
 #. text in the Help menu's windows (About, updates, shortcuts, Tell a friend); text in phonesystem.rs
 #. {version} = a version number (keep the braces as they are)
-msgid "You have the latest version of Mister Download Manager ({version})."
-msgstr "您已擁有最新版 Mister Download Manager ({version})。"
+msgid "You have the latest version of Files Download Manager ({version})."
+msgstr "您已擁有最新版 Files Download Manager ({version})。"
 
 #. text in the Help menu's windows (About, updates, shortcuts, Tell a friend)
 #. Check for updates, under the new version's line, when MDM was installed by the Linux system's package manager (pacman, ...), which MDM can't update itself
@@ -15322,8 +15322,8 @@ msgstr "{file}：這些檔案保留在磁碟上，因為 MDM 未建立它們或�
 #. text in partpack.rs
 #. Import unfinished download: what the file holds; {file} = the download's name; {so_far} = like "1.20 GB of 2.00 GB (60%)"; {site} = the site it comes from (like example.com); {version} = the MDM that exported it (like 0.6.0)
 #. {site} = a web site's name such as "example.com"; {version} = a version number (keep the braces as they are)
-msgid "{file}: {so_far} downloaded from {site}, exported by Mister Download Manager {version}."
-msgstr "{file}：已從 {site} 下載 {so_far}，由 Mister Download Manager {version} 匯出。"
+msgid "{file}: {so_far} downloaded from {site}, exported by Files Download Manager {version}."
+msgstr "{file}：已從 {site} 下載 {so_far}，由 Files Download Manager {version} 匯出。"
 
 #. text in partpack.rs
 #. Export unfinished download: the download and how much of it is on the disk; {file} = its name; {so_far} = like "1.20 GB of 2.00 GB (60%)"
@@ -15738,8 +15738,8 @@ msgstr "{runtime}，MDM 的舊版副本：Node.js 將在下次更新時取代它
 
 #. text in helpers.rs
 #. Video helpers: MDM's own Node.js is the JavaScript runtime; {runtime} = "Node.js" and its version
-msgid "{runtime}, Mister Download Manager's own copy"
-msgstr "{runtime}，Mister Download Manager 的副本"
+msgid "{runtime}, Files Download Manager's own copy"
+msgstr "{runtime}，Files Download Manager 的副本"
 
 #. text in helpers.rs
 #. Video helpers: the JavaScript runtime the person chose; {runtime} = its name and version ("Node.js 24.11.0"), {path} = where it is
@@ -16057,10 +16057,10 @@ msgid "Upload speed"
 msgstr "上傳速度"
 
 #. text in the browser extension
-#. in the menu under the download button over a video: the page is a list of videos (a playlist), whose videos are chosen in the app's window; keep the name Mister Download Manager as it is
+#. in the menu under the download button over a video: the page is a list of videos (a playlist), whose videos are chosen in the app's window; keep the name Files Download Manager as it is
 msgctxt "extension"
-msgid "A list of videos: choose them in Mister Download Manager"
-msgstr "影片清單：請在 Mister Download Manager 中選擇"
+msgid "A list of videos: choose them in Files Download Manager"
+msgstr "影片清單：請在 Files Download Manager 中選擇"
 
 #. text in the browser extension
 #. link after popup_by_hand_firefox in the toolbar button's popup: opens the add-on's page on addons.mozilla.org (Firefox's add-ons store), whose copy Firefox keeps and updates; keep addons.mozilla.org as it is
@@ -16087,7 +16087,7 @@ msgid "Added to the queue"
 msgstr "已新增至佇列"
 
 #. text in the browser extension
-#. filter in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads): every download; short
+#. filter in the Downloads tab of the toolbar button's popup (the list of Files Download Manager's newest downloads): every download; short
 #. chip in the menu of the download button over a video, filtering the list of qualities: show every quality (or any file type, any codec); short, one word
 msgctxt "extension"
 msgid "All"
@@ -16107,10 +16107,10 @@ msgid "Allow on all sites"
 msgstr "在所有網站上允許"
 
 #. text in the browser extension
-#. choice under Send downloads to: an MDM running on another computer of the network, such as a home server; keep the name Mister Download Manager as it is
+#. choice under Send downloads to: an MDM running on another computer of the network, such as a home server; keep the name Files Download Manager as it is
 msgctxt "extension"
-msgid "Another Mister Download Manager (a server)"
-msgstr "另一個 Mister Download Manager (伺服器)"
+msgid "Another Files Download Manager (a server)"
+msgstr "另一個 Files Download Manager (伺服器)"
 
 #. text in the browser extension
 #. tab above the list of qualities in the menu under the download button over a video: the choices that are sound only (MP3, Opus and the like); short, one word
@@ -16143,7 +16143,7 @@ msgid "Browser extension"
 msgstr "瀏覽器擴充功能"
 
 #. text in the browser extension
-#. menu command of the download button over a video: opens its settings in Mister Download Manager
+#. menu command of the download button over a video: opens its settings in Files Download Manager
 #. the trailing ... means it is still going on: keep it
 msgctxt "extension"
 msgid "Button settings..."
@@ -16156,16 +16156,16 @@ msgid "can't be saved"
 msgstr "無法儲存"
 
 #. text in the browser extension
-#. in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads) when the browser can't reach the app (why is said below it); keep the name Mister Download Manager as it is
+#. in the Downloads tab of the toolbar button's popup (the list of Files Download Manager's newest downloads) when the browser can't reach the app (why is said below it); keep the name Files Download Manager as it is
 msgctxt "extension"
-msgid "Can't reach Mister Download Manager"
-msgstr "無法連線到 Mister Download Manager"
+msgid "Can't reach Files Download Manager"
+msgstr "無法連線到 Files Download Manager"
 
 #. text in the browser extension
-#. in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads) when the other Mister Download Manager (a server) doesn't answer; keep the name Mister Download Manager as it is
+#. in the Downloads tab of the toolbar button's popup (the list of Files Download Manager's newest downloads) when the other Files Download Manager (a server) doesn't answer; keep the name Files Download Manager as it is
 msgctxt "extension"
-msgid "Can't reach the Mister Download Manager at {server}"
-msgstr "無法連線到 Mister Download Manager (位於 {server})"
+msgid "Can't reach the Files Download Manager at {server}"
+msgstr "無法連線到 Files Download Manager (位於 {server})"
 
 #. text in the browser extension
 #. shown briefly on the download button when nothing on the page says which video the player is playing, so nothing was sent
@@ -16180,25 +16180,25 @@ msgid "Cancel"
 msgstr "取消"
 
 #. text in the browser extension
-#. in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads) when the other Mister Download Manager (a server) doesn't answer; Settings, Send downloads to and Open it are the names of a tab, a section and a button of the popup
+#. in the Downloads tab of the toolbar button's popup (the list of Files Download Manager's newest downloads) when the other Files Download Manager (a server) doesn't answer; Settings, Send downloads to and Open it are the names of a tab, a section and a button of the popup
 msgctxt "extension"
 msgid "Check that it's running, and that this browser accepts its certificate (Settings → Send downloads to → Open it)."
 msgstr "請檢查它是否正在執行，以及此瀏覽器是否接受其憑證 (設定 → 傳送下載項目至 → 開啟)。"
 
 #. text in the browser extension
-#. button of the question in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads): takes the finished downloads off the list; verb
+#. button of the question in the Downloads tab of the toolbar button's popup (the list of Files Download Manager's newest downloads): takes the finished downloads off the list; verb
 msgctxt "extension"
 msgid "Clear"
 msgstr "清除"
 
 #. text in the browser extension
-#. button in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads): takes the finished downloads off the list (their files stay); short
+#. button in the Downloads tab of the toolbar button's popup (the list of Files Download Manager's newest downloads): takes the finished downloads off the list (their files stay); short
 msgctxt "extension"
 msgid "Clear finished"
 msgstr "清除已完成"
 
 #. text in the browser extension
-#. title of the question in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads) before the finished downloads are taken off the list
+#. title of the question in the Downloads tab of the toolbar button's popup (the list of Files Download Manager's newest downloads) before the finished downloads are taken off the list
 msgctxt "extension"
 msgid "Clear finished downloads?"
 msgstr "清除已完成的下載項目嗎？"
@@ -16216,17 +16216,17 @@ msgid "Connected"
 msgstr "已連線"
 
 #. text in the browser extension
-#. the toolbar button's status when the browser reaches the app; keep the name Mister Download Manager as it is
+#. the toolbar button's status when the browser reaches the app; keep the name Files Download Manager as it is
 msgctxt "extension"
-msgid "Connected to Mister Download Manager"
-msgstr "已連線到 Mister Download Manager"
+msgid "Connected to Files Download Manager"
+msgstr "已連線到 Files Download Manager"
 
 #. text in the browser extension
-#. the toolbar button's status when the browser reaches the app, with the app's version number; keep the name Mister Download Manager as it is
+#. the toolbar button's status when the browser reaches the app, with the app's version number; keep the name Files Download Manager as it is
 #. {version} = a version number (keep the braces as they are)
 msgctxt "extension"
-msgid "Connected to Mister Download Manager {version}"
-msgstr "已連線到 Mister Download Manager {version}"
+msgid "Connected to Files Download Manager {version}"
+msgstr "已連線到 Files Download Manager {version}"
 
 #. text in the browser extension
 #. under the extension's name in the toolbar button's popup: the browser reaches the app; its version follows; short
@@ -16236,19 +16236,19 @@ msgid "Connected · {version}"
 msgstr "已連線 · {version}"
 
 #. text in the browser extension
-#. said briefly in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads) after Copy file
+#. said briefly in the Downloads tab of the toolbar button's popup (the list of Files Download Manager's newest downloads) after Copy file
 msgctxt "extension"
 msgid "Copied {file}. Paste it into a folder, a chat or a message."
 msgstr "已複製 {file}。請將其貼到資料夾、聊天或訊息中。"
 
 #. text in the browser extension
-#. command in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads): puts the file itself on the clipboard, to paste it into a folder, a chat or a message
+#. command in the Downloads tab of the toolbar button's popup (the list of Files Download Manager's newest downloads): puts the file itself on the clipboard, to paste it into a folder, a chat or a message
 msgctxt "extension"
 msgid "Copy file"
 msgstr "複製檔案"
 
 #. text in the browser extension
-#. command in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads): copies the download's address
+#. command in the Downloads tab of the toolbar button's popup (the list of Files Download Manager's newest downloads): copies the download's address
 msgctxt "extension"
 msgid "Copy link"
 msgstr "複製連結"
@@ -16260,27 +16260,27 @@ msgid "Could not look it up"
 msgstr "無法尋找"
 
 #. text in the browser extension
-#. button of the question in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads): deletes the file; verb
+#. button of the question in the Downloads tab of the toolbar button's popup (the list of Files Download Manager's newest downloads): deletes the file; verb
 msgctxt "extension"
 msgid "Delete"
 msgstr "刪除"
 
 #. text in the browser extension
-#. command in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads): takes the download off the list and deletes its file from the disk (it asks first)
+#. command in the Downloads tab of the toolbar button's popup (the list of Files Download Manager's newest downloads): takes the download off the list and deletes its file from the disk (it asks first)
 #. the trailing ... means it is still going on: keep it
 msgctxt "extension"
 msgid "Delete file..."
 msgstr "刪除檔案..."
 
 #. text in the browser extension
-#. title of the question in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads) before a download's file is deleted
+#. title of the question in the Downloads tab of the toolbar button's popup (the list of Files Download Manager's newest downloads) before a download's file is deleted
 msgctxt "extension"
 msgid "Delete the file?"
 msgstr "刪除檔案嗎？"
 
 #. text in the browser extension
-#. filter in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads): the finished downloads; short
-#. a download's line in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads): it has just finished; short
+#. filter in the Downloads tab of the toolbar button's popup (the list of Files Download Manager's newest downloads): the finished downloads; short
+#. a download's line in the Downloads tab of the toolbar button's popup (the list of Files Download Manager's newest downloads): it has just finished; short
 msgctxt "extension"
 msgid "Done"
 msgstr "已完成"
@@ -16299,16 +16299,16 @@ msgid "Download a part from here..."
 msgstr "從這裡下載部分內容..."
 
 #. text in the browser extension
-#. command in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads): downloads the file again from the start
+#. command in the Downloads tab of the toolbar button's popup (the list of Files Download Manager's newest downloads): downloads the file again from the start
 msgctxt "extension"
 msgid "Download again"
 msgstr "再次下載"
 
 #. text in the browser extension
-#. command in the browser's right-click menu on a page: download the links of the whole page; keep the name Mister Download Manager as it is
+#. command in the browser's right-click menu on a page: download the links of the whole page; keep the name Files Download Manager as it is
 msgctxt "extension"
-msgid "Download all links with Mister Download Manager"
-msgstr "使用 Mister Download Manager 下載所有連結"
+msgid "Download all links with Files Download Manager"
+msgstr "使用 Files Download Manager 下載所有連結"
 
 #. text in the browser extension
 #. first line of the list under the download button over a video: downloads the best quality at once; the quality, its file type and size follow on the same line; short
@@ -16323,10 +16323,10 @@ msgid "Download button over videos"
 msgstr "影片上的下載按鈕"
 
 #. text in the browser extension
-#. command in the browser's right-click menu on selected text: download the links in the selection; keep the name Mister Download Manager as it is
+#. command in the browser's right-click menu on selected text: download the links in the selection; keep the name Files Download Manager as it is
 msgctxt "extension"
-msgid "Download selected links with Mister Download Manager"
-msgstr "使用 Mister Download Manager 下載選取的連結"
+msgid "Download selected links with Files Download Manager"
+msgstr "使用 Files Download Manager 下載選取的連結"
 
 #. text in the browser extension
 #. first line of the tooltip of the download button over a video while the app is still finding its qualities
@@ -16341,10 +16341,10 @@ msgid "Download video"
 msgstr "下載影片"
 
 #. text in the browser extension
-#. command in the browser's right-click menu on a link, picture, video or sound; keep the name Mister Download Manager as it is
+#. command in the browser's right-click menu on a link, picture, video or sound; keep the name Files Download Manager as it is
 msgctxt "extension"
-msgid "Download with Mister Download Manager"
-msgstr "使用 Mister Download Manager 下載"
+msgid "Download with Files Download Manager"
+msgstr "使用 Files Download Manager 下載"
 
 #. text in the browser extension
 #. first line of the tooltip of the download button over a video: what one click downloads; $what$ is a quality, a file type and a size, e.g. '1080p MP4 · 412 MB'
@@ -16353,7 +16353,7 @@ msgid "Download {what}"
 msgstr "下載 {what}"
 
 #. text in the browser extension
-#. said briefly in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads) after Download again
+#. said briefly in the Downloads tab of the toolbar button's popup (the list of Files Download Manager's newest downloads) after Download again
 msgctxt "extension"
 msgid "Downloading {file} again"
 msgstr "正在再次下載 {file}"
@@ -16366,7 +16366,7 @@ msgid "Downloading: {count}"
 msgstr "正在下載：{count}"
 
 #. text in the browser extension
-#. tab in the toolbar button's popup: the list of Mister Download Manager's newest downloads; noun, short
+#. tab in the toolbar button's popup: the list of Files Download Manager's newest downloads; noun, short
 msgctxt "extension"
 msgid "Downloads"
 msgstr "下載"
@@ -16397,20 +16397,20 @@ msgid "Enter its https:// address."
 msgstr "輸入其 https:// 位址。"
 
 #. text in the browser extension
-#. filter in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads): the downloads that failed; short
-#. a download's line in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads): it failed; short
+#. filter in the Downloads tab of the toolbar button's popup (the list of Files Download Manager's newest downloads): the downloads that failed; short
+#. a download's line in the Downloads tab of the toolbar button's popup (the list of Files Download Manager's newest downloads): it failed; short
 msgctxt "extension"
 msgid "Failed"
 msgstr "失敗"
 
 #. text in the browser extension
-#. a download's line in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads): it failed, and why (the app's words)
+#. a download's line in the Downloads tab of the toolbar button's popup (the list of Files Download Manager's newest downloads): it failed, and why (the app's words)
 msgctxt "extension"
 msgid "Failed: {why}"
 msgstr "失敗：{why}"
 
 #. text in the browser extension
-#. a finished download's line in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads) when its file is no longer where it was saved
+#. a finished download's line in the Downloads tab of the toolbar button's popup (the list of Files Download Manager's newest downloads) when its file is no longer where it was saved
 msgctxt "extension"
 msgid "File deleted or moved"
 msgstr "檔案已刪除或移動"
@@ -16434,7 +16434,7 @@ msgid "Find this page's pictures at the largest size it lists, then send the one
 msgstr "尋找此頁面上最大尺寸的圖片，然後將您想要的圖片傳送至連結擷取器。"
 
 #. text in the browser extension
-#. said briefly in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads) after Clear finished
+#. said briefly in the Downloads tab of the toolbar button's popup (the list of Files Download Manager's newest downloads) after Clear finished
 msgctxt "extension"
 msgid "Finished downloads cleared"
 msgstr "已清除已完成的下載項目"
@@ -16452,10 +16452,10 @@ msgid "Get MDM"
 msgstr "取得 MDM"
 
 #. text in the browser extension
-#. the extension's description in the browser's list of extensions; keep the name Mister Download Manager as it is
+#. the extension's description in the browser's list of extensions; keep the name Files Download Manager as it is
 msgctxt "extension"
-msgid "Hands downloads from the browser to Mister Download Manager."
-msgstr "將瀏覽器中的下載交給 Mister Download Manager。"
+msgid "Hands downloads from the browser to Files Download Manager."
+msgstr "將瀏覽器中的下載交給 Files Download Manager。"
 
 #. text in the browser extension
 #. link in the toolbar button's popup to the help page
@@ -16512,10 +16512,10 @@ msgid "It shows no code now: click Pair a device there first."
 msgstr "它現在沒有顯示代碼：請先按一下「配對裝置」。"
 
 #. text in the browser extension
-#. why a download stayed with the browser: it is a .torrent file and the app's Torrent settings don't open torrents with Mister Download Manager, so the browser keeps it for the user's own torrent program; keep the setting's name as the app shows it
+#. why a download stayed with the browser: it is a .torrent file and the app's Torrent settings don't open torrents with Files Download Manager, so the browser keeps it for the user's own torrent program; keep the setting's name as the app shows it
 msgctxt "extension"
-msgid "It's a torrent, and Open magnet links and .torrent files with Mister Download Manager is off in Torrent settings."
-msgstr "這是 torrent 檔案，且「在 Torrent 設定中以 Mister Download Manager 開啟磁力連結和 .torrent 檔案」已關閉。"
+msgid "It's a torrent, and Open magnet links and .torrent files with Files Download Manager is off in Torrent settings."
+msgstr "這是 torrent 檔案，且「在 Torrent 設定中以 Files Download Manager 開啟磁力連結和 .torrent 檔案」已關閉。"
 
 #. text in the browser extension
 #. why a download stayed with the browser: the file is smaller than the app's minimum size setting
@@ -16536,7 +16536,7 @@ msgid "Its downloads go to the browser until you turn this off or close the brow
 msgstr "在你關閉此項或關閉瀏覽器之前，該網站的下載將交給瀏覽器"
 
 #. text in the browser extension
-#. said briefly in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads) when a download's file can't be opened, copied or shared
+#. said briefly in the Downloads tab of the toolbar button's popup (the list of Files Download Manager's newest downloads) when a download's file can't be opened, copied or shared
 msgctxt "extension"
 msgid "Its file is no longer where it was saved (moved or deleted)."
 msgstr "其檔案已不在儲存位置 (已移動或刪除)。"
@@ -16554,13 +16554,13 @@ msgid "Its type isn't in Options → File types."
 msgstr "其類型不在「選項 → 檔案類型」中。"
 
 #. text in the browser extension
-#. a finished download's line in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads): it finished less than a minute ago; lower case where the language allows
+#. a finished download's line in the Downloads tab of the toolbar button's popup (the list of Files Download Manager's newest downloads): it finished less than a minute ago; lower case where the language allows
 msgctxt "extension"
 msgid "just now"
 msgstr "剛才"
 
 #. text in the browser extension
-#. in the This page tab in the toolbar button's popup, under the switch Never take downloads from this site, when a pattern in Mister Download Manager's Options excludes the site (the switch can't be turned off here)
+#. in the This page tab in the toolbar button's popup, under the switch Never take downloads from this site, when a pattern in Files Download Manager's Options excludes the site (the switch can't be turned off here)
 msgctxt "extension"
 msgid "Left to the browser by a rule in Options"
 msgstr "依「選項」中的規則交由瀏覽器處理"
@@ -16573,7 +16573,7 @@ msgid "Left to the browser: {name}"
 msgstr "已留給瀏覽器：{name}"
 
 #. text in the browser extension
-#. said briefly in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads) after Copy link
+#. said briefly in the Downloads tab of the toolbar button's popup (the list of Files Download Manager's newest downloads) after Copy link
 msgctxt "extension"
 msgid "Link copied"
 msgstr "連結已複製"
@@ -16617,7 +16617,7 @@ msgid "Live"
 msgstr "直播"
 
 #. text in the browser extension
-#. in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads), while it asks the app for them
+#. in the Downloads tab of the toolbar button's popup (the list of Files Download Manager's newest downloads), while it asks the app for them
 #. the trailing ... means it is still going on: keep it
 msgctxt "extension"
 msgid "Looking for downloads..."
@@ -16648,92 +16648,92 @@ msgid "Media on this page"
 msgstr "此頁面上的媒體"
 
 #. text in the browser extension
-#. the extension's name in the browser's list of extensions and on its toolbar button; keep the name Mister Download Manager as it is
+#. the extension's name in the browser's list of extensions and on its toolbar button; keep the name Files Download Manager as it is
 msgctxt "extension"
-msgid "Mister Download Manager"
-msgstr "Mister Download Manager"
+msgid "Files Download Manager"
+msgstr "Files Download Manager"
 
 #. text in the browser extension
-#. said briefly in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads) when the app didn't answer in time; keep the name Mister Download Manager as it is
+#. said briefly in the Downloads tab of the toolbar button's popup (the list of Files Download Manager's newest downloads) when the app didn't answer in time; keep the name Files Download Manager as it is
 msgctxt "extension"
-msgid "Mister Download Manager didn't answer in time. Try again."
-msgstr "Mister Download Manager 未及時回應。請再試一次。"
+msgid "Files Download Manager didn't answer in time. Try again."
+msgstr "Files Download Manager 未及時回應。請再試一次。"
 
 #. text in the browser extension
-#. status when the app was started for a download but didn't answer in time; keep the name Mister Download Manager as it is
+#. status when the app was started for a download but didn't answer in time; keep the name Files Download Manager as it is
 msgctxt "extension"
-msgid "Mister Download Manager didn't start in time"
-msgstr "Mister Download Manager 未及時啟動"
+msgid "Files Download Manager didn't start in time"
+msgstr "Files Download Manager 未及時啟動"
 
 #. text in the browser extension
-#. status when the app refuses this copy of the extension (another copy is installed, or it came from another store); keep the name Mister Download Manager as it is
+#. status when the app refuses this copy of the extension (another copy is installed, or it came from another store); keep the name Files Download Manager as it is
 msgctxt "extension"
-msgid "Mister Download Manager doesn't accept this copy of the extension"
-msgstr "Mister Download Manager 不接受此擴充功能副本"
+msgid "Files Download Manager doesn't accept this copy of the extension"
+msgstr "Files Download Manager 不接受此擴充功能副本"
 
 #. text in the browser extension
-#. in the menu under the download button over a video: the app is already looking up other videos and can't look this one up now; keep the name Mister Download Manager as it is
+#. in the menu under the download button over a video: the app is already looking up other videos and can't look this one up now; keep the name Files Download Manager as it is
 msgctxt "extension"
-msgid "Mister Download Manager is busy with other videos"
-msgstr "Mister Download Manager 正忙於處理其他影片"
+msgid "Files Download Manager is busy with other videos"
+msgstr "Files Download Manager 正忙於處理其他影片"
 
 #. text in the browser extension
-#. in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads) when the app didn't answer in time; keep the name Mister Download Manager as it is
+#. in the Downloads tab of the toolbar button's popup (the list of Files Download Manager's newest downloads) when the app didn't answer in time; keep the name Files Download Manager as it is
 #. the trailing ... means it is still going on: keep it
 msgctxt "extension"
-msgid "Mister Download Manager is busy. Trying again..."
-msgstr "Mister Download Manager 忙碌中。正在重試..."
+msgid "Files Download Manager is busy. Trying again..."
+msgstr "Files Download Manager 忙碌中。正在重試..."
 
 #. text in the browser extension
-#. shown briefly on the download button when the app could not be reached; keep the name Mister Download Manager as it is
+#. shown briefly on the download button when the app could not be reached; keep the name Files Download Manager as it is
 msgctxt "extension"
-msgid "Mister Download Manager isn't installed or didn't start"
-msgstr "Mister Download Manager 未安裝或未啟動"
+msgid "Files Download Manager isn't installed or didn't start"
+msgstr "Files Download Manager 未安裝或未啟動"
 
 #. text in the browser extension
-#. status when the browser can't find the app's connection; keep the name Mister Download Manager as it is
+#. status when the browser can't find the app's connection; keep the name Files Download Manager as it is
 msgctxt "extension"
-msgid "Mister Download Manager isn't installed, or its browser integration isn't set up"
-msgstr "Mister Download Manager 未安裝，或其瀏覽器整合未設定"
+msgid "Files Download Manager isn't installed, or its browser integration isn't set up"
+msgstr "Files Download Manager 未安裝，或其瀏覽器整合未設定"
 
 #. text in the browser extension
-#. in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads) when the app isn't running; keep the name Mister Download Manager as it is
+#. in the Downloads tab of the toolbar button's popup (the list of Files Download Manager's newest downloads) when the app isn't running; keep the name Files Download Manager as it is
 msgctxt "extension"
-msgid "Mister Download Manager isn't running"
-msgstr "Mister Download Manager 未執行"
+msgid "Files Download Manager isn't running"
+msgstr "Files Download Manager 未執行"
 
 #. text in the browser extension
-#. said briefly in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads) when the app isn't running; keep the name Mister Download Manager as it is
+#. said briefly in the Downloads tab of the toolbar button's popup (the list of Files Download Manager's newest downloads) when the app isn't running; keep the name Files Download Manager as it is
 msgctxt "extension"
-msgid "Mister Download Manager isn't running."
-msgstr "Mister Download Manager 未執行。"
+msgid "Files Download Manager isn't running."
+msgstr "Files Download Manager 未執行。"
 
 #. text in the browser extension
-#. in the menu under the download button over a video: the app needs the yt-dlp tool (a program's name, keep it as it is) to find this video's qualities, and it isn't installed; keep the name Mister Download Manager as it is
+#. in the menu under the download button over a video: the app needs the yt-dlp tool (a program's name, keep it as it is) to find this video's qualities, and it isn't installed; keep the name Files Download Manager as it is
 msgctxt "extension"
-msgid "Mister Download Manager needs yt-dlp for this video"
-msgstr "Mister Download Manager 需要 yt-dlp 才能處理此影片"
+msgid "Files Download Manager needs yt-dlp for this video"
+msgstr "Files Download Manager 需要 yt-dlp 才能處理此影片"
 
 #. text in the browser extension
-#. tooltip of the switch Send downloads through this browser's proxy or VPN extension; keep the name Mister Download Manager as it is
+#. tooltip of the switch Send downloads through this browser's proxy or VPN extension; keep the name Files Download Manager as it is
 msgctxt "extension"
-msgid "Mister Download Manager then downloads through the same proxy as this browser. The browser asks you once to allow it; turning this off takes that back."
-msgstr "Mister Download Manager 會透過此瀏覽器使用的相同 Proxy 進行下載。瀏覽器會要求您允許一次；關閉此選項會撤銷該權限。"
+msgid "Files Download Manager then downloads through the same proxy as this browser. The browser asks you once to allow it; turning this off takes that back."
+msgstr "Files Download Manager 會透過此瀏覽器使用的相同 Proxy 進行下載。瀏覽器會要求您允許一次；關閉此選項會撤銷該權限。"
 
 #. text in the browser extension
-#. tooltip of the switch Send downloads through this browser's proxy or VPN extension in Chrome, Edge and the other Chromium browsers (they ask for no permission at the switch); keep the name Mister Download Manager as it is
+#. tooltip of the switch Send downloads through this browser's proxy or VPN extension in Chrome, Edge and the other Chromium browsers (they ask for no permission at the switch); keep the name Files Download Manager as it is
 msgctxt "extension"
-msgid "Mister Download Manager then downloads through the same proxy as this browser. While this is off, the extension doesn't read the browser's proxy."
-msgstr "Mister Download Manager 會透過與此瀏覽器相同的 Proxy 進行下載。關閉此選項時，擴充功能不會讀取瀏覽器的 Proxy。"
+msgid "Files Download Manager then downloads through the same proxy as this browser. While this is off, the extension doesn't read the browser's proxy."
+msgstr "Files Download Manager 會透過與此瀏覽器相同的 Proxy 進行下載。關閉此選項時，擴充功能不會讀取瀏覽器的 Proxy。"
 
 #. text in the browser extension
-#. tooltip of the ⋯ button of a download in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads): opens its menu
+#. tooltip of the ⋯ button of a download in the Downloads tab of the toolbar button's popup (the list of Files Download Manager's newest downloads): opens its menu
 msgctxt "extension"
 msgid "More actions"
 msgstr "更多動作"
 
 #. text in the browser extension
-#. screen readers' name of the ⋯ button of a download in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads)
+#. screen readers' name of the ⋯ button of a download in the Downloads tab of the toolbar button's popup (the list of Files Download Manager's newest downloads)
 msgctxt "extension"
 msgid "More actions for {file}"
 msgstr "{file} 的更多動作"
@@ -16771,13 +16771,13 @@ msgid "No capturable links ({left} left out)"
 msgstr "無可擷取連結 (已省略 {left})"
 
 #. text in the browser extension
-#. in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads) when no download matches the search; the words searched for follow
+#. in the Downloads tab of the toolbar button's popup (the list of Files Download Manager's newest downloads) when no download matches the search; the words searched for follow
 msgctxt "extension"
 msgid "No download's name or address has “{words}”."
 msgstr "沒有下載項目的名稱或位址包含「{words}」。"
 
 #. text in the browser extension
-#. in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads) when the app has no downloads
+#. in the Downloads tab of the toolbar button's popup (the list of Files Download Manager's newest downloads) when the app has no downloads
 msgctxt "extension"
 msgid "No downloads yet"
 msgstr "尚無下載項目"
@@ -16819,7 +16819,7 @@ msgid "Not reached. Open its address once in this browser and accept its certifi
 msgstr "無法連線。請先在此瀏覽器中開啟其位址一次並接受其憑證，然後再試一次。"
 
 #. text in the browser extension
-#. in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads) when no download matches the search or the filter
+#. in the Downloads tab of the toolbar button's popup (the list of Files Download Manager's newest downloads) when no download matches the search or the filter
 msgctxt "extension"
 msgid "Nothing matches"
 msgstr "無相符項目"
@@ -16831,7 +16831,7 @@ msgid "Off on this site"
 msgstr "此網站已關閉"
 
 #. text in the browser extension
-#. command in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads): opens the downloaded file; verb
+#. command in the Downloads tab of the toolbar button's popup (the list of Files Download Manager's newest downloads): opens the downloaded file; verb
 msgctxt "extension"
 msgid "Open"
 msgstr "開啟"
@@ -16843,22 +16843,22 @@ msgid "Open it"
 msgstr "開啟它"
 
 #. text in the browser extension
-#. help under the pairing boxes; Options, Remote and Pair a device are the app's window, tab and button; keep misterdownloadmanager-cli pair as it is
+#. help under the pairing boxes; Options, Remote and Pair a device are the app's window, tab and button; keep filesdownloadmanager-cli pair as it is
 msgctxt "extension"
-msgid "Open its address once and accept its certificate, then enter a code from its Options, Remote, Pair a device (or misterdownloadmanager-cli pair)."
-msgstr "開啟其位址一次並接受其憑證，然後從其「選項」、「遠端」、「配對裝置」(或 misterdownloadmanager-cli pair) 輸入代碼。"
+msgid "Open its address once and accept its certificate, then enter a code from its Options, Remote, Pair a device (or filesdownloadmanager-cli pair)."
+msgstr "開啟其位址一次並接受其憑證，然後從其「選項」、「遠端」、「配對裝置」(或 filesdownloadmanager-cli pair) 輸入代碼。"
 
 #. text in the browser extension
-#. button at the foot of the Downloads tab in the toolbar button's popup when downloads go to another Mister Download Manager (a server): opens that server's own web page
+#. button at the foot of the Downloads tab in the toolbar button's popup when downloads go to another Files Download Manager (a server): opens that server's own web page
 msgctxt "extension"
 msgid "Open its page"
 msgstr "開啟其頁面"
 
 #. text in the browser extension
-#. button in the toolbar button's popup; keep the name Mister Download Manager as it is
+#. button in the toolbar button's popup; keep the name Files Download Manager as it is
 msgctxt "extension"
-msgid "Open Mister Download Manager"
-msgstr "開啟 Mister Download Manager"
+msgid "Open Files Download Manager"
+msgstr "開啟 Files Download Manager"
 
 #. text in the browser extension
 #. button on the download button over a video in a feed: opens the post the video belongs to in a new tab; verb; very short
@@ -16873,16 +16873,16 @@ msgid "Open the post to download it"
 msgstr "開啟貼文以下載"
 
 #. text in the browser extension
-#. screen readers' name of a finished download's name in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads): clicking it opens the file
+#. screen readers' name of a finished download's name in the Downloads tab of the toolbar button's popup (the list of Files Download Manager's newest downloads): clicking it opens the file
 msgctxt "extension"
 msgid "Open {file}"
 msgstr "開啟 {file}"
 
 #. text in the browser extension
-#. the gear button at the top of in the toolbar button's popup: opens Mister Download Manager's Options window; keep the name Mister Download Manager as it is
+#. the gear button at the top of in the toolbar button's popup: opens Files Download Manager's Options window; keep the name Files Download Manager as it is
 msgctxt "extension"
-msgid "Options in Mister Download Manager"
-msgstr "Mister Download Manager 中的選項"
+msgid "Options in Files Download Manager"
+msgstr "Files Download Manager 中的選項"
 
 #. text in the browser extension
 #. button in the toolbar button's popup: open the app's Options
@@ -16916,13 +16916,13 @@ msgid "Pairing code"
 msgstr "配對代碼"
 
 #. text in the browser extension
-#. command in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads): stops a running download, to resume it later; verb
+#. command in the Downloads tab of the toolbar button's popup (the list of Files Download Manager's newest downloads): stops a running download, to resume it later; verb
 msgctxt "extension"
 msgid "Pause"
 msgstr "暫停"
 
 #. text in the browser extension
-#. said briefly in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads) when a running download can't be removed or downloaded again
+#. said briefly in the Downloads tab of the toolbar button's popup (the list of Files Download Manager's newest downloads) when a running download can't be removed or downloaded again
 msgctxt "extension"
 msgid "Pause it first."
 msgstr "請先暫停。"
@@ -16935,14 +16935,14 @@ msgid "Pause on {site}"
 msgstr "在 {site} 上暫停"
 
 #. text in the browser extension
-#. screen readers' name of a running download's Pause button in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads)
+#. screen readers' name of a running download's Pause button in the Downloads tab of the toolbar button's popup (the list of Files Download Manager's newest downloads)
 msgctxt "extension"
 msgid "Pause {file}"
 msgstr "暫停 {file}"
 
 #. text in the browser extension
 #. under the extension's name in the toolbar button's popup: taking downloads from this browser is paused; short
-#. a download's line in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads): stopped by the user, can be resumed; short
+#. a download's line in the Downloads tab of the toolbar button's popup (the list of Files Download Manager's newest downloads): stopped by the user, can be resumed; short
 msgctxt "extension"
 msgid "Paused"
 msgstr "已暫停"
@@ -16990,7 +16990,7 @@ msgid "Put the button back in its corner"
 msgstr "將按鈕放回原本角落"
 
 #. text in the browser extension
-#. command in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads): takes the download off the list, its file stays
+#. command in the Downloads tab of the toolbar button's popup (the list of Files Download Manager's newest downloads): takes the download off the list, its file stays
 msgctxt "extension"
 msgid "Remove from list"
 msgstr "從清單中移除"
@@ -17002,13 +17002,13 @@ msgid "Reset"
 msgstr "重設"
 
 #. text in the browser extension
-#. command in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads): goes on with a paused, waiting or failed download; verb
+#. command in the Downloads tab of the toolbar button's popup (the list of Files Download Manager's newest downloads): goes on with a paused, waiting or failed download; verb
 msgctxt "extension"
 msgid "Resume"
 msgstr "繼續"
 
 #. text in the browser extension
-#. screen readers' name of a download's Resume button in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads)
+#. screen readers' name of a download's Resume button in the Downloads tab of the toolbar button's popup (the list of Files Download Manager's newest downloads)
 msgctxt "extension"
 msgid "Resume {file}"
 msgstr "繼續 {file}"
@@ -17020,13 +17020,13 @@ msgid "Retry"
 msgstr "重試"
 
 #. text in the browser extension
-#. filter in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads): the downloads downloading now; short
+#. filter in the Downloads tab of the toolbar button's popup (the list of Files Download Manager's newest downloads): the downloads downloading now; short
 msgctxt "extension"
 msgid "Running"
 msgstr "執行中"
 
 #. text in the browser extension
-#. placeholder of the search box in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads); it finds downloads by their name or address
+#. placeholder of the search box in the Downloads tab of the toolbar button's popup (the list of Files Download Manager's newest downloads); it finds downloads by their name or address
 msgctxt "extension"
 msgid "Search downloads"
 msgstr "搜尋下載項目"
@@ -17050,14 +17050,14 @@ msgid "Send to Link grabber"
 msgstr "傳送至連結擷取器"
 
 #. text in the browser extension
-#. on the download button over a video right after it was clicked, while the download goes to the app; MDM is Mister Download Manager's short name, keep it as it is; short
+#. on the download button over a video right after it was clicked, while the download goes to the app; MDM is Files Download Manager's short name, keep it as it is; short
 #. the trailing ... means it is still going on: keep it
 msgctxt "extension"
 msgid "Sending to MDM..."
 msgstr "正在傳送至 MDM..."
 
 #. text in the browser extension
-#. under the extension's name in the toolbar button's popup: downloads go to another Mister Download Manager, a server, at this address; short
+#. under the extension's name in the toolbar button's popup: downloads go to another Files Download Manager, a server, at this address; short
 msgctxt "extension"
 msgid "Sending to {server}"
 msgstr "傳送至 {server}"
@@ -17069,10 +17069,10 @@ msgid "Sent to Link grabber: tick the ones to download there."
 msgstr "已傳送至連結擷取器：請勾選要下載的項目。"
 
 #. text in the browser extension
-#. shown briefly on the download button after it was clicked; keep the name Mister Download Manager as it is
+#. shown briefly on the download button after it was clicked; keep the name Files Download Manager as it is
 msgctxt "extension"
-msgid "Sent to Mister Download Manager"
-msgstr "已傳送至 Mister Download Manager"
+msgid "Sent to Files Download Manager"
+msgstr "已傳送至 Files Download Manager"
 
 #. text in the browser extension
 #. the toolbar button's status when the paired server does not answer
@@ -17087,7 +17087,7 @@ msgid "Settings"
 msgstr "設定"
 
 #. text in the browser extension
-#. command in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads): opens the system's share sheet for the file
+#. command in the Downloads tab of the toolbar button's popup (the list of Files Download Manager's newest downloads): opens the system's share sheet for the file
 #. the trailing ... means it is still going on: keep it
 msgctxt "extension"
 msgid "Share..."
@@ -17095,20 +17095,20 @@ msgstr "分享..."
 
 #. text in the browser extension
 #. button on the download button over a video after a download was added: shows that download in the app's window; verb; very short
-#. name of the row of filters in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads) (All, Running, Done, Failed), read by screen readers; verb
+#. name of the row of filters in the Downloads tab of the toolbar button's popup (the list of Files Download Manager's newest downloads) (All, Running, Done, Failed), read by screen readers; verb
 #. label read by screen readers for the row of chips (All, Video, Audio only) that filters the list of qualities in the menu of the download button over a video; a verb, short
 msgctxt "extension"
 msgid "Show"
 msgstr "顯示"
 
 #. text in the browser extension
-#. button in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads): clears the search and the filter
+#. button in the Downloads tab of the toolbar button's popup (the list of Files Download Manager's newest downloads): clears the search and the filter
 msgctxt "extension"
 msgid "Show all downloads"
 msgstr "顯示所有下載項目"
 
 #. text in the browser extension
-#. command in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads): opens the file's folder with the file selected
+#. command in the Downloads tab of the toolbar button's popup (the list of Files Download Manager's newest downloads): opens the file's folder with the file selected
 msgctxt "extension"
 msgid "Show in folder"
 msgstr "在資料夾中顯示"
@@ -17120,7 +17120,7 @@ msgid "Show the download button over YouTube's miniplayer"
 msgstr "在 YouTube 迷你播放器上顯示下載按鈕"
 
 #. text in the browser extension
-#. screen readers' name of a download's Show in folder button in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads)
+#. screen readers' name of a download's Show in folder button in the Downloads tab of the toolbar button's popup (the list of Files Download Manager's newest downloads)
 msgctxt "extension"
 msgid "Show {file} in folder"
 msgstr "在資料夾中顯示 {file}"
@@ -17151,19 +17151,19 @@ msgid "Smallest width, in pixels"
 msgstr "最小寬度 (像素)"
 
 #. text in the browser extension
-#. in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads) when the app isn't running
+#. in the Downloads tab of the toolbar button's popup (the list of Files Download Manager's newest downloads) when the app isn't running
 msgctxt "extension"
 msgid "Start it to see your downloads here."
 msgstr "啟動它以在此處查看您的下載項目。"
 
 #. text in the browser extension
-#. button in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads) when the app isn't running; keep the name Mister Download Manager as it is
+#. button in the Downloads tab of the toolbar button's popup (the list of Files Download Manager's newest downloads) when the app isn't running; keep the name Files Download Manager as it is
 msgctxt "extension"
-msgid "Start Mister Download Manager"
-msgstr "啟動 Mister Download Manager"
+msgid "Start Files Download Manager"
+msgstr "啟動 Files Download Manager"
 
 #. text in the browser extension
-#. a download's line in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads) when it has just started and nothing has come yet
+#. a download's line in the Downloads tab of the toolbar button's popup (the list of Files Download Manager's newest downloads) when it has just started and nothing has come yet
 #. the trailing ... means it is still going on: keep it
 msgctxt "extension"
 msgid "Starting..."
@@ -17188,19 +17188,19 @@ msgid "Take downloads from this browser"
 msgstr "接管此瀏覽器的下載"
 
 #. text in the browser extension
-#. said briefly in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads) when a button can't act on the download
+#. said briefly in the Downloads tab of the toolbar button's popup (the list of Files Download Manager's newest downloads) when a button can't act on the download
 msgctxt "extension"
 msgid "That can't be done to this download now."
 msgstr "目前無法對此下載項目執行此動作。"
 
 #. text in the browser extension
-#. said briefly in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads) when a button's action failed
+#. said briefly in the Downloads tab of the toolbar button's popup (the list of Files Download Manager's newest downloads) when a button's action failed
 msgctxt "extension"
 msgid "That didn't work. Try again."
 msgstr "失敗。請再試一次。"
 
 #. text in the browser extension
-#. said briefly in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads) when a button's download was removed meanwhile
+#. said briefly in the Downloads tab of the toolbar button's popup (the list of Files Download Manager's newest downloads) when a button's download was removed meanwhile
 msgctxt "extension"
 msgid "That download is no longer in the list."
 msgstr "該下載項目已不在清單中。"
@@ -17218,10 +17218,10 @@ msgid "The Chrome Web Store's rules keep this copy of the add-on away from this 
 msgstr "Chrome 線上應用程式商店的規則使此擴充功能副本無法用於此網站的影片。請參閱「說明」以了解您可以怎麼做。"
 
 #. text in the browser extension
-#. status when the connection to the app broke off (often security software blocking it); keep the name Mister Download Manager as it is
+#. status when the connection to the app broke off (often security software blocking it); keep the name Files Download Manager as it is
 msgctxt "extension"
-msgid "The connection to Mister Download Manager failed"
-msgstr "與 Mister Download Manager 的連線失敗"
+msgid "The connection to Files Download Manager failed"
+msgstr "與 Files Download Manager 的連線失敗"
 
 #. text in the browser extension
 #. why a download stayed with the browser: the user limited the extension's access to web sites in the browser, so it can't pass the sign-in on
@@ -17236,29 +17236,29 @@ msgid "The last download was left to the browser."
 msgstr "上次下載已留給瀏覽器。"
 
 #. text in the browser extension
-#. under the list in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads) when there are more downloads than it shows; keep the name Mister Download Manager as it is
+#. under the list in the Downloads tab of the toolbar button's popup (the list of Files Download Manager's newest downloads) when there are more downloads than it shows; keep the name Files Download Manager as it is
 msgctxt "extension"
-msgid "The newest {shown} of {total}. Mister Download Manager lists them all."
-msgstr "最新的 {shown} 個，共 {total} 個。Mister Download Manager 會列出所有項目。"
+msgid "The newest {shown} of {total}. Files Download Manager lists them all."
+msgstr "最新的 {shown} 個，共 {total} 個。Files Download Manager 會列出所有項目。"
 
 #. text in the browser extension
-#. question in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads) before the finished downloads are taken off the list
+#. question in the Downloads tab of the toolbar button's popup (the list of Files Download Manager's newest downloads) before the finished downloads are taken off the list
 #. {count} = a number (keep the braces as they are)
 msgctxt "extension"
 msgid "The {count} finished downloads go off the list. Their files stay where they are."
 msgstr "{count} 個已完成的下載項目將從清單中移除。其檔案會保留在原處。"
 
 #. text in the browser extension
-#. note at the top of the list in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads) when downloads go to another Mister Download Manager (a server): the buttons that need the file on this computer are not offered; keep the name Mister Download Manager as it is
+#. note at the top of the list in the Downloads tab of the toolbar button's popup (the list of Files Download Manager's newest downloads) when downloads go to another Files Download Manager (a server): the buttons that need the file on this computer are not offered; keep the name Files Download Manager as it is
 msgctxt "extension"
-msgid "These are the downloads of the Mister Download Manager at {server}. Open their files there."
-msgstr "這些是 {server} 上 Mister Download Manager 的下載項目。請在那裡開啟其檔案。"
+msgid "These are the downloads of the Files Download Manager at {server}. Open their files there."
+msgstr "這些是 {server} 上 Files Download Manager 的下載項目。請在那裡開啟其檔案。"
 
 #. text in the browser extension
-#. one line at the top of the toolbar button's popup when the extension isn't allowed to read all web sites (older Firefox asks for it after the install; or the user limited the extension's site access); followed by the button popup_access_allow; keep the name Mister Download Manager as it is
+#. one line at the top of the toolbar button's popup when the extension isn't allowed to read all web sites (older Firefox asks for it after the install; or the user limited the extension's site access); followed by the button popup_access_allow; keep the name Files Download Manager as it is
 msgctxt "extension"
-msgid "This browser doesn't let Mister Download Manager read web sites yet, so their downloads stay with the browser."
-msgstr "此瀏覽器尚未允許 Mister Download Manager 讀取網站，因此這些網站的下載仍留在瀏覽器中。"
+msgid "This browser doesn't let Files Download Manager read web sites yet, so their downloads stay with the browser."
+msgstr "此瀏覽器尚未允許 Files Download Manager 讀取網站，因此這些網站的下載仍留在瀏覽器中。"
 
 #. text in the browser extension
 #. why a download stayed with the browser: the app's Options don't capture downloads from this browser (its box is unticked in the list of browsers)
@@ -17273,7 +17273,7 @@ msgid "This choice expired. Choose a quality again."
 msgstr "此選項已過期。請重新選擇品質。"
 
 #. text in the browser extension
-#. choice under Send downloads to: the Mister Download Manager on this computer
+#. choice under Send downloads to: the Files Download Manager on this computer
 msgctxt "extension"
 msgid "This computer"
 msgstr "這部電腦"
@@ -17315,13 +17315,13 @@ msgid "This page's player streams its video in pieces, so there's no file to lis
 msgstr "此頁面的播放器以分段方式串流影片，因此沒有可列出的檔案。請將指標移到影片上，然後使用其「下載影片」按鈕。"
 
 #. text in the browser extension
-#. said briefly in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads) when the system has no way to do it
+#. said briefly in the Downloads tab of the toolbar button's popup (the list of Files Download Manager's newest downloads) when the system has no way to do it
 msgctxt "extension"
 msgid "This system can't do that."
 msgstr "此系統無法執行該動作。"
 
 #. text in the browser extension
-#. in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads) when the app is too old to list its downloads here
+#. in the Downloads tab of the toolbar button's popup (the list of Files Download Manager's newest downloads) when the app is too old to list its downloads here
 msgctxt "extension"
 msgid "This version can't list its downloads here yet."
 msgstr "此版本尚無法在此處列出其下載項目。"
@@ -17333,17 +17333,17 @@ msgid "Turn on"
 msgstr "開啟"
 
 #. text in the browser extension
-#. under the extension's name in the toolbar button's popup: the app is older than the extension; keep the name Mister Download Manager as it is; short
-#. in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads) when the app is too old to list its downloads here; keep the name Mister Download Manager as it is
+#. under the extension's name in the toolbar button's popup: the app is older than the extension; keep the name Files Download Manager as it is; short
+#. in the Downloads tab of the toolbar button's popup (the list of Files Download Manager's newest downloads) when the app is too old to list its downloads here; keep the name Files Download Manager as it is
 msgctxt "extension"
-msgid "Update Mister Download Manager"
-msgstr "更新 Mister Download Manager"
+msgid "Update Files Download Manager"
+msgstr "更新 Files Download Manager"
 
 #. text in the browser extension
-#. status when the app is older than the extension; keep the name Mister Download Manager as it is
+#. status when the app is older than the extension; keep the name Files Download Manager as it is
 msgctxt "extension"
-msgid "Update Mister Download Manager to use everything this extension offers"
-msgstr "更新 Mister Download Manager 以使用此擴充功能提供的所有功能"
+msgid "Update Files Download Manager to use everything this extension offers"
+msgstr "更新 Files Download Manager 以使用此擴充功能提供的所有功能"
 
 #. text in the browser extension
 #. why a download stayed with the browser: the app's setting 'Use advanced browser integration' is off; keep the setting's name as the app shows it
@@ -17376,16 +17376,16 @@ msgid "Wait a moment, then try again."
 msgstr "請稍候片刻，然後再試一次。"
 
 #. text in the browser extension
-#. a download's line in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads): waiting in a queue, never started; short
+#. a download's line in the Downloads tab of the toolbar button's popup (the list of Files Download Manager's newest downloads): waiting in a queue, never started; short
 msgctxt "extension"
 msgid "Waiting"
 msgstr "等候中"
 
 #. text in the browser extension
-#. in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads) when the app has no downloads; keep the name Mister Download Manager as it is
+#. in the Downloads tab of the toolbar button's popup (the list of Files Download Manager's newest downloads) when the app has no downloads; keep the name Files Download Manager as it is
 msgctxt "extension"
-msgid "What you download with Mister Download Manager shows up here."
-msgstr "您使用 Mister Download Manager 下載的內容會顯示在這裡。"
+msgid "What you download with Files Download Manager shows up here."
+msgstr "您使用 Files Download Manager 下載的內容會顯示在這裡。"
 
 #. text in the browser extension
 #. toolbar button's popup, Settings: second line under 'Download button over videos', saying what Reset puts back: the places the user dragged the button to, and the filters chosen in its menu, remembered per web site
@@ -17413,26 +17413,26 @@ msgid "{count} downloading now"
 msgstr "目前正在下載 {count} 個"
 
 #. text in the browser extension
-#. a running download's line in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads): how much has come of its size
+#. a running download's line in the Downloads tab of the toolbar button's popup (the list of Files Download Manager's newest downloads): how much has come of its size
 #. {size} = a file size such as "4.2 MB" (keep the braces as they are)
 msgctxt "extension"
 msgid "{done} of {size}"
 msgstr "{done} / {size}"
 
 #. text in the browser extension
-#. said briefly in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads) after Delete file
+#. said briefly in the Downloads tab of the toolbar button's popup (the list of Files Download Manager's newest downloads) after Delete file
 msgctxt "extension"
 msgid "{file} deleted"
 msgstr "已刪除 {file}"
 
 #. text in the browser extension
-#. said briefly in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads) after Remove from list
+#. said briefly in the Downloads tab of the toolbar button's popup (the list of Files Download Manager's newest downloads) after Remove from list
 msgctxt "extension"
 msgid "{file} removed from the list"
 msgstr "已從清單中移除 {file}"
 
 #. text in the browser extension
-#. question in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads) before a download's file is deleted
+#. question in the Downloads tab of the toolbar button's popup (the list of Files Download Manager's newest downloads) before a download's file is deleted
 msgctxt "extension"
 msgid "{file} will be deleted from your computer, and the download taken off the list. This can't be undone."
 msgstr "{file} 將從您的電腦中刪除，並從清單中移除下載項目。此動作無法復原。"
@@ -17444,7 +17444,7 @@ msgid "{shown} of {total} selected"
 msgstr "已選取 {total} 個中的 {shown} 個"
 
 #. text in the browser extension
-#. a running download's line in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads): the time left, as a clock (minutes:seconds)
+#. a running download's line in the Downloads tab of the toolbar button's popup (the list of Files Download Manager's newest downloads): the time left, as a clock (minutes:seconds)
 #. {time} = a time of day (keep the braces as they are)
 msgctxt "extension"
 msgid "{time} left"
@@ -17633,8 +17633,8 @@ msgstr "向上鍵 / 向下鍵"
 #. menu command in the main window
 #. & marks the keyboard shortcut letter: keep one & before a letter of the translation
 msgctxt "menu"
-msgid "&About Mister Download Manager"
-msgstr "關於 Mister Download Manager(&A)"
+msgid "&About Files Download Manager"
+msgstr "關於 Files Download Manager(&A)"
 
 #. menu command in the main window
 #. & marks the keyboard shortcut letter: keep one & before a letter of the translation
@@ -18372,8 +18372,8 @@ msgstr "最小化(&N)"
 #. menu command in the main window
 #. & marks the keyboard shortcut letter: keep one & before a letter of the translation
 msgctxt "menu"
-msgid "Mister Download Manager &Home Page"
-msgstr "Mister Download Manager 首頁(&H)"
+msgid "Files Download Manager &Home Page"
+msgstr "Files Download Manager 首頁(&H)"
 
 #. menu command in the main window
 msgctxt "menu"
@@ -18623,8 +18623,8 @@ msgstr "顯示拖放目標(&D)"
 
 #. menu command in the main window
 msgctxt "menu"
-msgid "Show Mister Download Manager"
-msgstr "顯示 Mister Download Manager"
+msgid "Show Files Download Manager"
+msgstr "顯示 Files Download Manager"
 
 #. menu command in the main window
 #. View → Draw with: a choice; the processor draws MDM's windows (a software renderer) instead of the graphics card, for a graphics driver that draws them wrongly

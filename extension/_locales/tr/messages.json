@@ -1,12 +1,12 @@
 {
   "name": {
-    "message": "Mister Download Manager"
+    "message": "Files Download Manager"
   },
   "description": {
-    "message": "İndirmeleri tarayıcıdan Mister Download Manager uygulamasına aktarır."
+    "message": "İndirmeleri tarayıcıdan Files Download Manager uygulamasına aktarır."
   },
   "menu": {
-    "message": "Mister Download Manager ile İndir"
+    "message": "Files Download Manager ile İndir"
   },
   "video_download": {
     "message": "Videoyu indir"
@@ -30,19 +30,19 @@
     "message": "Düğme ayarları..."
   },
   "video_sent": {
-    "message": "Mister Download Manager uygulamasına gönderildi"
+    "message": "Files Download Manager uygulamasına gönderildi"
   },
   "menu_selected": {
-    "message": "Seçili bağlantıları Mister Download Manager ile indir"
+    "message": "Seçili bağlantıları Files Download Manager ile indir"
   },
   "menu_all": {
-    "message": "Tüm bağlantıları Mister Download Manager ile indir"
+    "message": "Tüm bağlantıları Files Download Manager ile indir"
   },
   "status_connected": {
-    "message": "Mister Download Manager uygulamasına bağlandı"
+    "message": "Files Download Manager uygulamasına bağlandı"
   },
   "status_connected_version": {
-    "message": "Mister Download Manager $version$ uygulamasına bağlandı",
+    "message": "Files Download Manager $version$ uygulamasına bağlandı",
     "placeholders": {
       "version": {
         "content": "$1",
@@ -57,22 +57,22 @@
     "message": "Bu sitede duraklatıldı: indirmeleri tarayıcıda kalır"
   },
   "status_not_installed": {
-    "message": "Mister Download Manager yüklü değil veya tarayıcı entegrasyonu ayarlanmadı"
+    "message": "Files Download Manager yüklü değil veya tarayıcı entegrasyonu ayarlanmadı"
   },
   "status_forbidden": {
-    "message": "Mister Download Manager uzantının bu kopyasını kabul etmiyor"
+    "message": "Files Download Manager uzantının bu kopyasını kabul etmiyor"
   },
   "status_not_running": {
-    "message": "Mister Download Manager zamanında başlatılamadı"
+    "message": "Files Download Manager zamanında başlatılamadı"
   },
   "status_host_failed": {
-    "message": "Mister Download Manager ile bağlantı kurulamadı"
+    "message": "Files Download Manager ile bağlantı kurulamadı"
   },
   "status_too_large": {
     "message": "Bu indirmenin ayrıntıları aktarılamayacak kadar büyüktü"
   },
   "status_update_app": {
-    "message": "Bu uzantının sunduğu tüm özellikleri kullanmak için Mister Download Manager uygulamasını güncelle"
+    "message": "Bu uzantının sunduğu tüm özellikleri kullanmak için Files Download Manager uygulamasını güncelle"
   },
   "popup_take": {
     "message": "İndirmeleri bu tarayıcıdan al"
@@ -81,10 +81,10 @@
     "message": "İndirmeleri bu tarayıcının proxy veya VPN uzantısı üzerinden gönder"
   },
   "popup_proxy_title": {
-    "message": "Mister Download Manager daha sonra bu tarayıcıyla aynı proxy üzerinden indirme yapar. Tarayıcı bir kez izin vermenizi ister; bu seçeneği kapatmak verilen izni geri alır."
+    "message": "Files Download Manager daha sonra bu tarayıcıyla aynı proxy üzerinden indirme yapar. Tarayıcı bir kez izin vermenizi ister; bu seçeneği kapatmak verilen izni geri alır."
   },
   "popup_proxy_title_chromium": {
-    "message": "Bu özellik açıkken Mister Download Manager, bu tarayıcıyla aynı proxy üzerinden indirme yapar. Kapalıyken uzantı, tarayıcının proxy ayarlarını okumaz."
+    "message": "Bu özellik açıkken Files Download Manager, bu tarayıcıyla aynı proxy üzerinden indirme yapar. Kapalıyken uzantı, tarayıcının proxy ayarlarını okumaz."
   },
   "popup_exclude_site": {
     "message": "$site$ sitesindeki indirmeleri artık alma",
@@ -117,7 +117,7 @@
     "message": "Bunu kapatana veya tarayıcıyı kapatana kadar indirmeleri tarayıcıya gider"
   },
   "popup_open": {
-    "message": "Mister Download Manager uygulamasını aç"
+    "message": "Files Download Manager uygulamasını aç"
   },
   "popup_options": {
     "message": "Seçenekler..."
@@ -141,7 +141,7 @@
     "message": "Chrome Web Mağazası'ndan ekle"
   },
   "popup_access": {
-    "message": "Bu tarayıcı henüz Mister Download Manager'ın web sitelerini okumasına izin vermiyor, bu yüzden onların indirmeleri tarayıcıda kalıyor."
+    "message": "Bu tarayıcı henüz Files Download Manager'ın web sitelerini okumasına izin vermiyor, bu yüzden onların indirmeleri tarayıcıda kalıyor."
   },
   "popup_access_allow": {
     "message": "Tüm sitelerde izin ver"
@@ -180,7 +180,7 @@
     "message": "Gelişmiş tarayıcı entegrasyonunu kullan seçeneği, Seçenekler → Genel bölümünde kapalı."
   },
   "declined_torrents": {
-    "message": "Bu bir torrent ve Torrent ayarlarında Mister Download Manager ile mıknatıs bağlantılarını ve .torrent dosyalarını aç seçeneği kapalı."
+    "message": "Bu bir torrent ve Torrent ayarlarında Files Download Manager ile mıknatıs bağlantılarını ve .torrent dosyalarını aç seçeneği kapalı."
   },
   "declined_site_access": {
     "message": "Uzantının bu siteyi okumasına izin verilmiyor (tarayıcının site erişimi)."
@@ -225,16 +225,16 @@
     "message": "Burada indirilecek video yok"
   },
   "video_playlist": {
-    "message": "Bir video listesi: videoları Mister Download Manager uygulamasında seçin"
+    "message": "Bir video listesi: videoları Files Download Manager uygulamasında seçin"
   },
   "video_no_ytdlp": {
-    "message": "Mister Download Manager uygulamasının bu video için yt-dlp'ye ihtiyacı var"
+    "message": "Files Download Manager uygulamasının bu video için yt-dlp'ye ihtiyacı var"
   },
   "video_too_long": {
     "message": "Arama çok uzun sürdü"
   },
   "video_busy": {
-    "message": "Mister Download Manager diğer videolarla meşgul"
+    "message": "Files Download Manager diğer videolarla meşgul"
   },
   "video_queued": {
     "message": "Sıraya eklendi"
@@ -258,7 +258,7 @@
     "message": "Bu bilgisayar"
   },
   "popup_send_remote": {
-    "message": "Başka bir Mister Download Manager (bir sunucu)"
+    "message": "Başka bir Files Download Manager (bir sunucu)"
   },
   "popup_remote_code": {
     "message": "Eşleme kodu"
@@ -270,7 +270,7 @@
     "message": "Eşle"
   },
   "popup_remote_help": {
-    "message": "Adresini bir kez açın ve sertifikasını kabul edin, sonra Seçenekler, Uzak, Bir cihazı eşle'den (veya misterdownloadmanager-cli pair) bir kod girin."
+    "message": "Adresini bir kez açın ve sertifikasını kabul edin, sonra Seçenekler, Uzak, Bir cihazı eşle'den (veya filesdownloadmanager-cli pair) bir kod girin."
   },
   "status_remote": {
     "message": "İndirmeler $address$ adresine gidiyor",
@@ -415,7 +415,7 @@
     "message": "Buradan bir bölüm indir..."
   },
   "video_failed": {
-    "message": "Mister Download Manager yüklü değil veya başlatılamadı"
+    "message": "Files Download Manager yüklü değil veya başlatılamadı"
   },
   "video_download_best": {
     "message": "En iyi kaliteyi indir"
@@ -442,7 +442,7 @@
     "message": "Unut"
   },
   "popup_gear": {
-    "message": "Mister Download Manager Seçenekleri"
+    "message": "Files Download Manager Seçenekleri"
   },
   "popup_tabs": {
     "message": "Açılır pencere bölümleri"
@@ -475,7 +475,7 @@
     "message": "Duraklatıldı"
   },
   "popup_conn_update": {
-    "message": "Mister Download Manager uygulamasını güncelle"
+    "message": "Files Download Manager uygulamasını güncelle"
   },
   "popup_conn_remote": {
     "message": "$server$ adresine gönderiliyor",
@@ -526,7 +526,7 @@
     }
   },
   "popup_dl_remote": {
-    "message": "Bunlar, $server$ adresindeki Mister Download Manager indirmeleridir. Dosyalarını orada açın.",
+    "message": "Bunlar, $server$ adresindeki Files Download Manager indirmeleridir. Dosyalarını orada açın.",
     "placeholders": {
       "server": {
         "content": "$1",
@@ -535,7 +535,7 @@
     }
   },
   "popup_dl_more": {
-    "message": "En yeni $shown$ indirme, toplam $total$ indirme arasından gösteriliyor. Mister Download Manager hepsini listeler.",
+    "message": "En yeni $shown$ indirme, toplam $total$ indirme arasından gösteriliyor. Files Download Manager hepsini listeler.",
     "placeholders": {
       "shown": {
         "content": "$1",
@@ -606,7 +606,7 @@
     "message": "Henüz indirme yok"
   },
   "popup_dl_none_text": {
-    "message": "Mister Download Manager ile indirdiğiniz her şey burada görünür."
+    "message": "Files Download Manager ile indirdiğiniz her şey burada görünür."
   },
   "popup_dl_no_match": {
     "message": "Hiçbir şey eşleşmiyor"
@@ -624,28 +624,28 @@
     "message": "Tüm indirmeleri göster"
   },
   "popup_list_off": {
-    "message": "Mister Download Manager çalışmıyor"
+    "message": "Files Download Manager çalışmıyor"
   },
   "popup_list_off_text": {
     "message": "İndirmelerinizi burada görmek için başlatın."
   },
   "popup_list_start": {
-    "message": "Mister Download Manager uygulamasını başlat"
+    "message": "Files Download Manager uygulamasını başlat"
   },
   "popup_list_old": {
-    "message": "Mister Download Manager uygulamasını güncelle"
+    "message": "Files Download Manager uygulamasını güncelle"
   },
   "popup_list_old_text": {
     "message": "Bu sürümün indirmeleri henüz burada listelenemiyor."
   },
   "popup_list_busy": {
-    "message": "Mister Download Manager meşgul. Tekrar deneniyor..."
+    "message": "Files Download Manager meşgul. Tekrar deneniyor..."
   },
   "popup_list_unreached": {
-    "message": "Mister Download Manager uygulamasına ulaşılamıyor"
+    "message": "Files Download Manager uygulamasına ulaşılamıyor"
   },
   "popup_list_remote_unreachable": {
-    "message": "Mister Download Manager uygulamasına $server$ adresinde ulaşılamıyor",
+    "message": "Files Download Manager uygulamasına $server$ adresinde ulaşılamıyor",
     "placeholders": {
       "server": {
         "content": "$1",
@@ -828,10 +828,10 @@
     "message": "Bu sistem bunu yapamaz."
   },
   "popup_act_off": {
-    "message": "Mister Download Manager çalışmıyor."
+    "message": "Files Download Manager çalışmıyor."
   },
   "popup_act_busy": {
-    "message": "Mister Download Manager zamanında yanıt vermedi. Tekrar deneyin."
+    "message": "Files Download Manager zamanında yanıt vermedi. Tekrar deneyin."
   },
   "popup_act_failed": {
     "message": "İşlem başarısız oldu. Yeniden deneyin."

@@ -6,8 +6,8 @@
 #   handoff-minimized.sh <label>     (a build in ~/lab/bin/<label>)
 . ~/lab/env.sh
 bin=$HOME/lab/bin/$1
-app=$bin/misterdownloadmanager
-data=$HOME/.local/share/misterdownloadmanager
+app=$bin/filesdownloadmanager
+data=$HOME/.local/share/filesdownloadmanager
 pkill -x misterdownloadm; sleep 2
 python3 - "$data/downloads.json" <<'PY'
 import json, sys
@@ -23,7 +23,7 @@ cd ~; setsid -f "$app" >/dev/null 2>&1 </dev/null
 main=""
 for _ in $(seq 60); do
   pid=$(pgrep -f "^$app$" | head -1)
-  [ -n "$pid" ] && main=$(wmctrl -lp | awk -v p="$pid" '$3 == p && /Mister Download Manager 0\./ {print $1}' | head -1)
+  [ -n "$pid" ] && main=$(wmctrl -lp | awk -v p="$pid" '$3 == p && /Files Download Manager 0\./ {print $1}' | head -1)
   [ -n "$main" ] && break; sleep 1
 done
 [ -z "$main" ] && { echo "MDM's main window didn't appear"; exit 1; }
@@ -45,7 +45,7 @@ minimize; echo "main window: $(state)"
 echo "magnet (second launch) -> Add torrent: $(opened 'Add torrent')    main window then: $(state)"
 wmctrl -c 'Add torrent'; sleep 2
 minimize; echo "main window: $(state)"
-python3 ~/lab/nmping.py "$bin/misterdownloadmanager-nmhost" '{"url":"http://127.0.0.1:8097/gen/1M/minimized.zip","referrer":"http://127.0.0.1:8097/page","size":1048576}' | tail -1 &
+python3 ~/lab/nmping.py "$bin/filesdownloadmanager-nmhost" '{"url":"http://127.0.0.1:8097/gen/1M/minimized.zip","referrer":"http://127.0.0.1:8097/page","size":1048576}' | tail -1 &
 echo "download (browser host) -> Download File Info: $(opened 'Download File Info')    main window then: $(state)"
 wmctrl -c 'Download File Info'; sleep 1
 wmctrl -l | cut -c1-90 | grep -v -E 'Desktop Icons|mdm@|MDM build'

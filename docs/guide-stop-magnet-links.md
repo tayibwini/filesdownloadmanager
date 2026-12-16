@@ -25,20 +25,20 @@ If MDM was installed for every account on the computer (the setup run for all us
 
 ## How do I stop MDM from opening .torrent files too?
 
-In the same window, untick **Open magnet links and .torrent files with Mister Download Manager**. Then:
+In the same window, untick **Open magnet links and .torrent files with Files Download Manager**. Then:
 
 - Windows (or your Linux desktop) no longer opens `.torrent` files or magnet links with MDM.
 - The browser add-on leaves `.torrent` downloads and magnet links to the browser, even when `TORRENT` is in **Options → File types**.
-- Right-click a link → **Download with Mister Download Manager** still sends it to MDM when you want.
+- Right-click a link → **Download with Files Download Manager** still sends it to MDM when you want.
 
-![Torrent settings with Open magnet links and .torrent files with Mister Download Manager ringed](images/help/howto-magnet-open.webp)
+![Torrent settings with Open magnet links and .torrent files with Files Download Manager ringed](images/help/howto-magnet-open.webp)
 *Untick it to leave both magnet links and .torrent files to another program.*
 
 ## How do I make MDM open magnet links and .torrent files?
 
-Tick **Open magnet links and .torrent files with Mister Download Manager** in **Tasks → Torrent settings...**, and leave **Leave magnet links to another program** unticked.
+Tick **Open magnet links and .torrent files with Files Download Manager** in **Tasks → Torrent settings...**, and leave **Leave magnet links to another program** unticked.
 
-On Windows another program may already be the chosen one for them. Windows lets only you change that choice, so when Windows still opens them with another program, MDM says which, and opens Windows' **Default apps** page: there, set **MAGNET** and **.torrent** to Mister Download Manager. Firefox can keep its own choice for magnet links: in Firefox's **Settings → General → Applications**, set **magnet** to Mister Download Manager or to **Always ask**.
+On Windows another program may already be the chosen one for them. Windows lets only you change that choice, so when Windows still opens them with another program, MDM says which, and opens Windows' **Default apps** page: there, set **MAGNET** and **.torrent** to Files Download Manager. Firefox can keep its own choice for magnet links: in Firefox's **Settings → General → Applications**, set **magnet** to Files Download Manager or to **Always ask**.
 
 ## How do I download a .torrent file as a plain file?
 

@@ -1,12 +1,12 @@
 {
   "name": {
-    "message": "Mister Download Manager"
+    "message": "Files Download Manager"
   },
   "description": {
-    "message": "ব্রাউজার থেকে Mister Download Manager-এ ডাউনলোড হস্তান্তর করে।"
+    "message": "ব্রাউজার থেকে Files Download Manager-এ ডাউনলোড হস্তান্তর করে।"
   },
   "menu": {
-    "message": "Mister Download Manager দিয়ে ডাউনলোড করুন"
+    "message": "Files Download Manager দিয়ে ডাউনলোড করুন"
   },
   "video_download": {
     "message": "ভিডিও ডাউনলোড করুন"
@@ -30,19 +30,19 @@
     "message": "বোতামের সেটিংস..."
   },
   "video_sent": {
-    "message": "Mister Download Manager-এ পাঠানো হয়েছে"
+    "message": "Files Download Manager-এ পাঠানো হয়েছে"
   },
   "menu_selected": {
-    "message": "Mister Download Manager দিয়ে নির্বাচিত লিংকগুলো ডাউনলোড করুন"
+    "message": "Files Download Manager দিয়ে নির্বাচিত লিংকগুলো ডাউনলোড করুন"
   },
   "menu_all": {
-    "message": "Mister Download Manager দিয়ে সব লিংক ডাউনলোড করুন"
+    "message": "Files Download Manager দিয়ে সব লিংক ডাউনলোড করুন"
   },
   "status_connected": {
-    "message": "Mister Download Manager-এর সাথে সংযুক্ত"
+    "message": "Files Download Manager-এর সাথে সংযুক্ত"
   },
   "status_connected_version": {
-    "message": "Mister Download Manager $version$-এর সাথে সংযুক্ত",
+    "message": "Files Download Manager $version$-এর সাথে সংযুক্ত",
     "placeholders": {
       "version": {
         "content": "$1",
@@ -57,22 +57,22 @@
     "message": "এই সাইটে বিরতি আছে: এর ডাউনলোডগুলো ব্রাউজারের সাথে থাকে"
   },
   "status_not_installed": {
-    "message": "Mister Download Manager ইনস্টল করা নেই, অথবা এর ব্রাউজার ইন্টিগ্রেশন সেট আপ করা নেই"
+    "message": "Files Download Manager ইনস্টল করা নেই, অথবা এর ব্রাউজার ইন্টিগ্রেশন সেট আপ করা নেই"
   },
   "status_forbidden": {
-    "message": "Mister Download Manager এক্সটেনশনের এই কপি গ্রহণ করে না"
+    "message": "Files Download Manager এক্সটেনশনের এই কপি গ্রহণ করে না"
   },
   "status_not_running": {
-    "message": "Mister Download Manager সময়মতো চালু হয়নি"
+    "message": "Files Download Manager সময়মতো চালু হয়নি"
   },
   "status_host_failed": {
-    "message": "Mister Download Manager-এর সঙ্গে সংযোগ ব্যর্থ হয়েছে"
+    "message": "Files Download Manager-এর সঙ্গে সংযোগ ব্যর্থ হয়েছে"
   },
   "status_too_large": {
     "message": "এই ডাউনলোডের বিস্তারিত হস্তান্তর করার জন্য খুব বড় ছিল"
   },
   "status_update_app": {
-    "message": "এই এক্সটেনশনের সব সুবিধা ব্যবহার করতে Mister Download Manager আপডেট করুন"
+    "message": "এই এক্সটেনশনের সব সুবিধা ব্যবহার করতে Files Download Manager আপডেট করুন"
   },
   "popup_take": {
     "message": "এই ব্রাউজার থেকে ডাউনলোড নিন"
@@ -81,10 +81,10 @@
     "message": "এই ব্রাউজারের প্রক্সি বা VPN এক্সটেনশনের মাধ্যমে ডাউনলোড পাঠান"
   },
   "popup_proxy_title": {
-    "message": "Mister Download Manager তারপর এই ব্রাউজারের মতো একই প্রক্সির মাধ্যমে ডাউনলোড করে। ব্রাউজার আপনাকে একবার এটি অনুমতি দিতে বলবে; এটি বন্ধ করলে সেই অনুমতি বাতিল হয়ে যাবে।"
+    "message": "Files Download Manager তারপর এই ব্রাউজারের মতো একই প্রক্সির মাধ্যমে ডাউনলোড করে। ব্রাউজার আপনাকে একবার এটি অনুমতি দিতে বলবে; এটি বন্ধ করলে সেই অনুমতি বাতিল হয়ে যাবে।"
   },
   "popup_proxy_title_chromium": {
-    "message": "Mister Download Manager এই ব্রাউজারের মতো একই প্রক্সির মাধ্যমে ডাউনলোড করে। এটি বন্ধ থাকলে, এক্সটেনশনটি ব্রাউজারের প্রক্সি পড়ে না।"
+    "message": "Files Download Manager এই ব্রাউজারের মতো একই প্রক্সির মাধ্যমে ডাউনলোড করে। এটি বন্ধ থাকলে, এক্সটেনশনটি ব্রাউজারের প্রক্সি পড়ে না।"
   },
   "popup_exclude_site": {
     "message": "$site$ থেকে আর ডাউনলোড নেবেন না",
@@ -117,7 +117,7 @@
     "message": "এটি বন্ধ না করা বা ব্রাউজার বন্ধ না করা পর্যন্ত এর ডাউনলোডগুলো ব্রাউজারে যায়"
   },
   "popup_open": {
-    "message": "Mister Download Manager খুলুন"
+    "message": "Files Download Manager খুলুন"
   },
   "popup_options": {
     "message": "বিকল্প..."
@@ -141,7 +141,7 @@
     "message": "Chrome Web Store থেকে যোগ করুন"
   },
   "popup_access": {
-    "message": "এই ব্রাউজার এখনও Mister Download Manager-কে ওয়েবসাইট পড়তে দেয় না, তাই সেগুলোর ডাউনলোড ব্রাউজারেই থেকে যায়।"
+    "message": "এই ব্রাউজার এখনও Files Download Manager-কে ওয়েবসাইট পড়তে দেয় না, তাই সেগুলোর ডাউনলোড ব্রাউজারেই থেকে যায়।"
   },
   "popup_access_allow": {
     "message": "সব সাইটে অনুমতি দিন"
@@ -180,7 +180,7 @@
     "message": "বিকল্প → সাধারণে উন্নত ব্রাউজার ইন্টিগ্রেশন ব্যবহার করুন বন্ধ আছে।"
   },
   "declined_torrents": {
-    "message": "এটি একটি টরেন্ট, এবং টরেন্ট সেটিংসে “Mister Download Manager দিয়ে ম্যাগনেট লিংক ও .torrent ফাইল খুলুন” বন্ধ আছে।"
+    "message": "এটি একটি টরেন্ট, এবং টরেন্ট সেটিংসে “Files Download Manager দিয়ে ম্যাগনেট লিংক ও .torrent ফাইল খুলুন” বন্ধ আছে।"
   },
   "declined_site_access": {
     "message": "এই সাইটটি পড়ার অনুমতি এক্সটেনশনের নেই (ব্রাউজারের সাইট অ্যাক্সেস)।"
@@ -225,16 +225,16 @@
     "message": "এখানে ডাউনলোড করার মতো কোনো ভিডিও নেই"
   },
   "video_playlist": {
-    "message": "ভিডিওর তালিকা: Mister Download Manager-এ বেছে নিন"
+    "message": "ভিডিওর তালিকা: Files Download Manager-এ বেছে নিন"
   },
   "video_no_ytdlp": {
-    "message": "এই ভিডিওর জন্য Mister Download Manager-এর yt-dlp দরকার"
+    "message": "এই ভিডিওর জন্য Files Download Manager-এর yt-dlp দরকার"
   },
   "video_too_long": {
     "message": "খুঁজতে অনেক বেশি সময় লেগেছে"
   },
   "video_busy": {
-    "message": "Mister Download Manager অন্য ভিডিওর কাজে ব্যস্ত"
+    "message": "Files Download Manager অন্য ভিডিওর কাজে ব্যস্ত"
   },
   "video_queued": {
     "message": "সারিতে যোগ করা হয়েছে"
@@ -258,7 +258,7 @@
     "message": "এই কম্পিউটার"
   },
   "popup_send_remote": {
-    "message": "অন্য একটি Mister Download Manager (একটি সার্ভার)"
+    "message": "অন্য একটি Files Download Manager (একটি সার্ভার)"
   },
   "popup_remote_code": {
     "message": "পেয়ারিং কোড"
@@ -270,7 +270,7 @@
     "message": "পেয়ার করুন"
   },
   "popup_remote_help": {
-    "message": "এর ঠিকানা একবার খুলুন এবং এর সার্টিফিকেট গ্রহণ করুন, তারপর এর বিকল্প, রিমোট, পেয়ার এ ডিভাইস (অথবা misterdownloadmanager-cli pair) থেকে একটি কোড লিখুন।"
+    "message": "এর ঠিকানা একবার খুলুন এবং এর সার্টিফিকেট গ্রহণ করুন, তারপর এর বিকল্প, রিমোট, পেয়ার এ ডিভাইস (অথবা filesdownloadmanager-cli pair) থেকে একটি কোড লিখুন।"
   },
   "status_remote": {
     "message": "ডাউনলোডগুলো $address$-এ যায়",
@@ -415,7 +415,7 @@
     "message": "এখান থেকে একটি অংশ ডাউনলোড করুন..."
   },
   "video_failed": {
-    "message": "Mister Download Manager ইনস্টল করা নেই বা চালু হয়নি"
+    "message": "Files Download Manager ইনস্টল করা নেই বা চালু হয়নি"
   },
   "video_download_best": {
     "message": "সেরাটি ডাউনলোড করুন"
@@ -442,7 +442,7 @@
     "message": "ভুলে যান"
   },
   "popup_gear": {
-    "message": "Mister Download Manager-এর বিকল্প"
+    "message": "Files Download Manager-এর বিকল্প"
   },
   "popup_tabs": {
     "message": "পপআপ বিভাগগুলো"
@@ -475,7 +475,7 @@
     "message": "বিরতি দেওয়া হয়েছে"
   },
   "popup_conn_update": {
-    "message": "Mister Download Manager আপডেট করুন"
+    "message": "Files Download Manager আপডেট করুন"
   },
   "popup_conn_remote": {
     "message": "$server$-এ পাঠানো হচ্ছে",
@@ -526,7 +526,7 @@
     }
   },
   "popup_dl_remote": {
-    "message": "এগুলো $server$-এর Mister Download Manager-এর ডাউনলোড। সেগুলোর ফাইল সেখানে খুলুন।",
+    "message": "এগুলো $server$-এর Files Download Manager-এর ডাউনলোড। সেগুলোর ফাইল সেখানে খুলুন।",
     "placeholders": {
       "server": {
         "content": "$1",
@@ -535,7 +535,7 @@
     }
   },
   "popup_dl_more": {
-    "message": "$total$টির মধ্যে নতুন $shown$টি। Mister Download Manager সব তালিকাভুক্ত করে।",
+    "message": "$total$টির মধ্যে নতুন $shown$টি। Files Download Manager সব তালিকাভুক্ত করে।",
     "placeholders": {
       "shown": {
         "content": "$1",
@@ -606,7 +606,7 @@
     "message": "এখনো কোনো ডাউনলোড নেই"
   },
   "popup_dl_none_text": {
-    "message": "Mister Download Manager দিয়ে আপনি যা ডাউনলোড করেন তা এখানে দেখা যায়।"
+    "message": "Files Download Manager দিয়ে আপনি যা ডাউনলোড করেন তা এখানে দেখা যায়।"
   },
   "popup_dl_no_match": {
     "message": "কোনো মিল পাওয়া যায়নি"
@@ -624,28 +624,28 @@
     "message": "সব ডাউনলোড দেখান"
   },
   "popup_list_off": {
-    "message": "Mister Download Manager চলছে না"
+    "message": "Files Download Manager চলছে না"
   },
   "popup_list_off_text": {
     "message": "এখানে আপনার ডাউনলোডগুলো দেখতে এটি শুরু করুন।"
   },
   "popup_list_start": {
-    "message": "Mister Download Manager শুরু করুন"
+    "message": "Files Download Manager শুরু করুন"
   },
   "popup_list_old": {
-    "message": "Mister Download Manager আপডেট করুন"
+    "message": "Files Download Manager আপডেট করুন"
   },
   "popup_list_old_text": {
     "message": "এই সংস্করণটি এখনো এর ডাউনলোডগুলো এখানে তালিকাভুক্ত করতে পারে না।"
   },
   "popup_list_busy": {
-    "message": "Mister Download Manager ব্যস্ত আছে। আবার চেষ্টা করা হচ্ছে..."
+    "message": "Files Download Manager ব্যস্ত আছে। আবার চেষ্টা করা হচ্ছে..."
   },
   "popup_list_unreached": {
-    "message": "Mister Download Manager-এর সাথে যোগাযোগ করা যাচ্ছে না"
+    "message": "Files Download Manager-এর সাথে যোগাযোগ করা যাচ্ছে না"
   },
   "popup_list_remote_unreachable": {
-    "message": "$server$-এ Mister Download Manager-এর সাথে যোগাযোগ করা যাচ্ছে না",
+    "message": "$server$-এ Files Download Manager-এর সাথে যোগাযোগ করা যাচ্ছে না",
     "placeholders": {
       "server": {
         "content": "$1",
@@ -828,10 +828,10 @@
     "message": "এই সিস্টেমটি তা করতে পারে না।"
   },
   "popup_act_off": {
-    "message": "Mister Download Manager চলছে না।"
+    "message": "Files Download Manager চলছে না।"
   },
   "popup_act_busy": {
-    "message": "Mister Download Manager সময়মতো উত্তর দেয়নি। আবার চেষ্টা করুন।"
+    "message": "Files Download Manager সময়মতো উত্তর দেয়নি। আবার চেষ্টা করুন।"
   },
   "popup_act_failed": {
     "message": "এটি কাজ করেনি। আবার চেষ্টা করুন।"

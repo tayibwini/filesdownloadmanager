@@ -1,4 +1,4 @@
-package com.misterdownloadmanager.android
+package com.filesdownloadmanager.android
 
 /**
  * Where a launch is between the launcher's tap and the app's first frame, and what may be shown

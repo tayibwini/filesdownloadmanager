@@ -1,12 +1,12 @@
 {
   "name": {
-    "message": "Mister Download Manager"
+    "message": "Files Download Manager"
   },
   "description": {
-    "message": "Entrega as transferências do browser ao Mister Download Manager."
+    "message": "Entrega as transferências do browser ao Files Download Manager."
   },
   "menu": {
-    "message": "Transferir com o Mister Download Manager"
+    "message": "Transferir com o Files Download Manager"
   },
   "video_download": {
     "message": "Transferir vídeo"
@@ -30,19 +30,19 @@
     "message": "Definições do botão..."
   },
   "video_sent": {
-    "message": "Enviado para Mister Download Manager"
+    "message": "Enviado para Files Download Manager"
   },
   "menu_selected": {
-    "message": "Descarregar links selecionados com Mister Download Manager"
+    "message": "Descarregar links selecionados com Files Download Manager"
   },
   "menu_all": {
-    "message": "Descarregar todos os links com Mister Download Manager"
+    "message": "Descarregar todos os links com Files Download Manager"
   },
   "status_connected": {
-    "message": "Ligado a Mister Download Manager"
+    "message": "Ligado a Files Download Manager"
   },
   "status_connected_version": {
-    "message": "Ligado a Mister Download Manager $version$",
+    "message": "Ligado a Files Download Manager $version$",
     "placeholders": {
       "version": {
         "content": "$1",
@@ -57,22 +57,22 @@
     "message": "Em pausa neste site: as transferências permanecem no navegador"
   },
   "status_not_installed": {
-    "message": "Mister Download Manager não está instalado ou a sua integração com o navegador não está configurada"
+    "message": "Files Download Manager não está instalado ou a sua integração com o navegador não está configurada"
   },
   "status_forbidden": {
-    "message": "Mister Download Manager não aceita esta cópia da extensão"
+    "message": "Files Download Manager não aceita esta cópia da extensão"
   },
   "status_not_running": {
-    "message": "Mister Download Manager não iniciou a tempo"
+    "message": "Files Download Manager não iniciou a tempo"
   },
   "status_host_failed": {
-    "message": "A ligação ao Mister Download Manager falhou"
+    "message": "A ligação ao Files Download Manager falhou"
   },
   "status_too_large": {
     "message": "Os detalhes deste download eram demasiado grandes para serem entregues"
   },
   "status_update_app": {
-    "message": "Atualize o Mister Download Manager para usar tudo o que esta extensão oferece"
+    "message": "Atualize o Files Download Manager para usar tudo o que esta extensão oferece"
   },
   "popup_take": {
     "message": "Obter downloads deste navegador"
@@ -81,10 +81,10 @@
     "message": "Enviar transferências através do proxy ou extensão VPN deste browser"
   },
   "popup_proxy_title": {
-    "message": "O Mister Download Manager transfere através do mesmo proxy que este browser. O browser pede-lhe uma vez para permitir; desativar isto anula essa permissão."
+    "message": "O Files Download Manager transfere através do mesmo proxy que este browser. O browser pede-lhe uma vez para permitir; desativar isto anula essa permissão."
   },
   "popup_proxy_title_chromium": {
-    "message": "O Mister Download Manager transfere, então, através do mesmo proxy que este navegador. Enquanto esta opção estiver desativada, a extensão não lê o proxy do navegador."
+    "message": "O Files Download Manager transfere, então, através do mesmo proxy que este navegador. Enquanto esta opção estiver desativada, a extensão não lê o proxy do navegador."
   },
   "popup_exclude_site": {
     "message": "Nunca descarregar de $site$",
@@ -117,7 +117,7 @@
     "message": "As transferências vão para o navegador até desativar isto ou fechar o navegador"
   },
   "popup_open": {
-    "message": "Abrir Mister Download Manager"
+    "message": "Abrir Files Download Manager"
   },
   "popup_options": {
     "message": "Opções..."
@@ -141,7 +141,7 @@
     "message": "Adicione-o a partir da Chrome Web Store"
   },
   "popup_access": {
-    "message": "Este navegador ainda não deixa o Mister Download Manager ler sites, por isso as transferências deles ficam no navegador."
+    "message": "Este navegador ainda não deixa o Files Download Manager ler sites, por isso as transferências deles ficam no navegador."
   },
   "popup_access_allow": {
     "message": "Permitir em todos os sites"
@@ -180,7 +180,7 @@
     "message": "A opção \"Utilizar integração avançada do navegador\" está desativada em Opções → Geral."
   },
   "declined_torrents": {
-    "message": "É um torrent, e a opção «Abrir ligações magnet e ficheiros .torrent com Mister Download Manager» está desativada nas definições de Torrent."
+    "message": "É um torrent, e a opção «Abrir ligações magnet e ficheiros .torrent com Files Download Manager» está desativada nas definições de Torrent."
   },
   "declined_site_access": {
     "message": "A extensão não tem permissão para ler este site (acesso ao site do navegador)."
@@ -225,16 +225,16 @@
     "message": "Não há nenhum vídeo para transferir aqui"
   },
   "video_playlist": {
-    "message": "Uma lista de vídeos: escolha-os no Mister Download Manager"
+    "message": "Uma lista de vídeos: escolha-os no Files Download Manager"
   },
   "video_no_ytdlp": {
-    "message": "O Mister Download Manager precisa do yt-dlp para este vídeo"
+    "message": "O Files Download Manager precisa do yt-dlp para este vídeo"
   },
   "video_too_long": {
     "message": "A pesquisa demorou demasiado"
   },
   "video_busy": {
-    "message": "O Mister Download Manager está ocupado com outros vídeos"
+    "message": "O Files Download Manager está ocupado com outros vídeos"
   },
   "video_queued": {
     "message": "Adicionado à fila"
@@ -258,7 +258,7 @@
     "message": "Este computador"
   },
   "popup_send_remote": {
-    "message": "Outro Mister Download Manager (um servidor)"
+    "message": "Outro Files Download Manager (um servidor)"
   },
   "popup_remote_code": {
     "message": "Código de emparelhamento"
@@ -270,7 +270,7 @@
     "message": "Emparelhar"
   },
   "popup_remote_help": {
-    "message": "Abra o endereço uma vez e aceite o certificado, depois introduza um código das Opções, Remoto, Emparelhar um dispositivo (ou misterdownloadmanager-cli pair)."
+    "message": "Abra o endereço uma vez e aceite o certificado, depois introduza um código das Opções, Remoto, Emparelhar um dispositivo (ou filesdownloadmanager-cli pair)."
   },
   "status_remote": {
     "message": "Os downloads vão para $address$",
@@ -415,7 +415,7 @@
     "message": "Transferir uma parte a partir daqui..."
   },
   "video_failed": {
-    "message": "Mister Download Manager não está instalado ou não iniciou"
+    "message": "Files Download Manager não está instalado ou não iniciou"
   },
   "video_download_best": {
     "message": "Transferir melhor"
@@ -442,7 +442,7 @@
     "message": "Esquecer"
   },
   "popup_gear": {
-    "message": "Opções em Mister Download Manager"
+    "message": "Opções em Files Download Manager"
   },
   "popup_tabs": {
     "message": "Secções do pop-up"
@@ -475,7 +475,7 @@
     "message": "Em pausa"
   },
   "popup_conn_update": {
-    "message": "Atualizar Mister Download Manager"
+    "message": "Atualizar Files Download Manager"
   },
   "popup_conn_remote": {
     "message": "A enviar para $server$",
@@ -526,7 +526,7 @@
     }
   },
   "popup_dl_remote": {
-    "message": "Estas são as transferências do Mister Download Manager em $server$. Abra os ficheiros lá.",
+    "message": "Estas são as transferências do Files Download Manager em $server$. Abra os ficheiros lá.",
     "placeholders": {
       "server": {
         "content": "$1",
@@ -535,7 +535,7 @@
     }
   },
   "popup_dl_more": {
-    "message": "As $shown$ mais recentes de $total$. O Mister Download Manager lista-as todas.",
+    "message": "As $shown$ mais recentes de $total$. O Files Download Manager lista-as todas.",
     "placeholders": {
       "shown": {
         "content": "$1",
@@ -606,7 +606,7 @@
     "message": "Ainda não há transferências"
   },
   "popup_dl_none_text": {
-    "message": "O que transferir com Mister Download Manager aparece aqui."
+    "message": "O que transferir com Files Download Manager aparece aqui."
   },
   "popup_dl_no_match": {
     "message": "Nada corresponde"
@@ -624,28 +624,28 @@
     "message": "Mostrar todas as transferências"
   },
   "popup_list_off": {
-    "message": "Mister Download Manager não está em execução"
+    "message": "Files Download Manager não está em execução"
   },
   "popup_list_off_text": {
     "message": "Inicie-o para ver as suas transferências aqui."
   },
   "popup_list_start": {
-    "message": "Iniciar Mister Download Manager"
+    "message": "Iniciar Files Download Manager"
   },
   "popup_list_old": {
-    "message": "Atualizar Mister Download Manager"
+    "message": "Atualizar Files Download Manager"
   },
   "popup_list_old_text": {
     "message": "Esta versão ainda não consegue listar as transferências aqui."
   },
   "popup_list_busy": {
-    "message": "Mister Download Manager está ocupado. A tentar novamente..."
+    "message": "Files Download Manager está ocupado. A tentar novamente..."
   },
   "popup_list_unreached": {
-    "message": "Não é possível aceder a Mister Download Manager"
+    "message": "Não é possível aceder a Files Download Manager"
   },
   "popup_list_remote_unreachable": {
-    "message": "Não é possível aceder a Mister Download Manager em $server$",
+    "message": "Não é possível aceder a Files Download Manager em $server$",
     "placeholders": {
       "server": {
         "content": "$1",
@@ -828,10 +828,10 @@
     "message": "Este sistema não consegue fazer isso."
   },
   "popup_act_off": {
-    "message": "Mister Download Manager não está em execução."
+    "message": "Files Download Manager não está em execução."
   },
   "popup_act_busy": {
-    "message": "Mister Download Manager não respondeu a tempo. Tente novamente."
+    "message": "Files Download Manager não respondeu a tempo. Tente novamente."
   },
   "popup_act_failed": {
     "message": "Não funcionou. Tente novamente."

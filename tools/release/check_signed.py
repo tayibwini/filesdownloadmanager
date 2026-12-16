@@ -4,7 +4,7 @@
     python3 tools/release/check_signed.py --unsigned-ok
 
 release.yml runs it in `publish` when the Windows files were signed through SignPath: every
-MisterDownloadManager-*.exe in the folder, and every .exe inside its MisterDownloadManager-*.zip
+FilesDownloadManager-*.exe in the folder, and every .exe inside its FilesDownloadManager-*.zip
 files, must have an Authenticode signature (a PKCS#7 entry in the PE file's certificate table). SignPath's jobs
 check the signatures themselves on Windows (.github/actions/signpath); this is the last check on
 the files that are actually published, so an unsigned file that got there by any other way
@@ -72,11 +72,11 @@ def main() -> int:
     dist = pathlib.Path(sys.argv[1])
     checked, unsigned = 0, []
     for path in sorted(dist.iterdir()):
-        if path.suffix.lower() == ".exe" and path.name.startswith("MisterDownloadManager-"):
+        if path.suffix.lower() == ".exe" and path.name.startswith("FilesDownloadManager-"):
             checked += 1
             if not signed(path.read_bytes()):
                 unsigned.append(path.name)
-        elif path.suffix.lower() == ".zip" and path.name.startswith("MisterDownloadManager-"):
+        elif path.suffix.lower() == ".zip" and path.name.startswith("FilesDownloadManager-"):
             with zipfile.ZipFile(path) as z:
                 for entry in z.namelist():
                     if entry.lower().endswith(".exe"):

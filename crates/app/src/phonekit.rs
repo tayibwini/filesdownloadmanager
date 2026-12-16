@@ -1019,7 +1019,7 @@ pub fn button(
 }
 
 /// A folder as a person reads it on a phone: from the phone's storage, its parts parted by ›
-/// (Download › MisterDownloadManager), on the adding pages' Save to rows.
+/// (Download › FilesDownloadManager), on the adding pages' Save to rows.
 pub fn shown_folder(path: &str) -> String {
     let p = path.trim().trim_end_matches('/');
     let rest = p
@@ -3569,7 +3569,7 @@ impl Parts {
             ui,
             Id::unique("parts-r1"),
             &Row::new(tr("Save to"))
-                .summary("/storage/emulated/0/Download/MisterDownloadManager")
+                .summary("/storage/emulated/0/Download/FilesDownloadManager")
                 .icon(Ico::Folder)
                 .trailing(Trailing::Chevron),
         );

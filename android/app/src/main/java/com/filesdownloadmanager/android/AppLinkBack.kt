@@ -1,4 +1,4 @@
-package com.misterdownloadmanager.android
+package com.filesdownloadmanager.android
 
 /**
  * A tab's "open in app" bounce (#2621): a site's own redirect page, reached by a redirect or a

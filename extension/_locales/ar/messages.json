@@ -1,12 +1,12 @@
 {
   "name": {
-    "message": "Mister Download Manager"
+    "message": "Files Download Manager"
   },
   "description": {
-    "message": "يسلم التنزيلات من المستعرض إلى Mister Download Manager."
+    "message": "يسلم التنزيلات من المستعرض إلى Files Download Manager."
   },
   "menu": {
-    "message": "تنزيل باستخدام Mister Download Manager"
+    "message": "تنزيل باستخدام Files Download Manager"
   },
   "video_download": {
     "message": "تنزيل الفيديو"
@@ -30,19 +30,19 @@
     "message": "إعدادات الزر..."
   },
   "video_sent": {
-    "message": "تم الإرسال إلى Mister Download Manager"
+    "message": "تم الإرسال إلى Files Download Manager"
   },
   "menu_selected": {
-    "message": "تنزيل الروابط المحددة باستخدام Mister Download Manager"
+    "message": "تنزيل الروابط المحددة باستخدام Files Download Manager"
   },
   "menu_all": {
-    "message": "تنزيل جميع الروابط باستخدام Mister Download Manager"
+    "message": "تنزيل جميع الروابط باستخدام Files Download Manager"
   },
   "status_connected": {
-    "message": "متصل بـ Mister Download Manager"
+    "message": "متصل بـ Files Download Manager"
   },
   "status_connected_version": {
-    "message": "متصل بـ Mister Download Manager $version$",
+    "message": "متصل بـ Files Download Manager $version$",
     "placeholders": {
       "version": {
         "content": "$1",
@@ -57,22 +57,22 @@
     "message": "متوقف مؤقتا على هذا الموقع: تبقى تنزيلاته مع المستعرض"
   },
   "status_not_installed": {
-    "message": "لم يتم تثبيت Mister Download Manager، أو لم يتم إعداد الربط بالمستعرض الخاص به"
+    "message": "لم يتم تثبيت Files Download Manager، أو لم يتم إعداد الربط بالمستعرض الخاص به"
   },
   "status_forbidden": {
-    "message": "لا يقبل Mister Download Manager هذه النسخة من الملحق"
+    "message": "لا يقبل Files Download Manager هذه النسخة من الملحق"
   },
   "status_not_running": {
-    "message": "لم يبدأ Mister Download Manager في الوقت المحدد"
+    "message": "لم يبدأ Files Download Manager في الوقت المحدد"
   },
   "status_host_failed": {
-    "message": "فشل الاتصال بـ Mister Download Manager"
+    "message": "فشل الاتصال بـ Files Download Manager"
   },
   "status_too_large": {
     "message": "كانت تفاصيل هذا التنزيل كبيرة جدا بحيث لا يمكن تسليمها"
   },
   "status_update_app": {
-    "message": "قم بتحديث Mister Download Manager لاستخدام كل ما يوفره هذا الملحق"
+    "message": "قم بتحديث Files Download Manager لاستخدام كل ما يوفره هذا الملحق"
   },
   "popup_take": {
     "message": "تلقي التنزيلات من هذا المستعرض"
@@ -81,10 +81,10 @@
     "message": "إرسال التنزيلات عبر وكيل هذا المستعرض أو ملحق VPN"
   },
   "popup_proxy_title": {
-    "message": "يجري Mister Download Manager التنزيل بعد ذلك عبر الوكيل نفسه الذي يستخدمه هذا المستعرض. يطلب منك المستعرض مرة واحدة السماح بذلك؛ وإيقاف هذا يلغي ذلك."
+    "message": "يجري Files Download Manager التنزيل بعد ذلك عبر الوكيل نفسه الذي يستخدمه هذا المستعرض. يطلب منك المستعرض مرة واحدة السماح بذلك؛ وإيقاف هذا يلغي ذلك."
   },
   "popup_proxy_title_chromium": {
-    "message": "يجري Mister Download Manager التنزيل بعد ذلك عبر الوكيل نفسه الذي يستخدمه هذا المستعرض. عندما يكون هذا الخيار متوقفا، لا يقرأ الملحق وكيل المستعرض."
+    "message": "يجري Files Download Manager التنزيل بعد ذلك عبر الوكيل نفسه الذي يستخدمه هذا المستعرض. عندما يكون هذا الخيار متوقفا، لا يقرأ الملحق وكيل المستعرض."
   },
   "popup_exclude_site": {
     "message": "عدم التقاط التنزيلات من $site$ أبدا",
@@ -117,7 +117,7 @@
     "message": "تذهب تنزيلاته إلى المستعرض حتى توقف هذا الخيار أو تغلق المستعرض"
   },
   "popup_open": {
-    "message": "فتح Mister Download Manager"
+    "message": "فتح Files Download Manager"
   },
   "popup_options": {
     "message": "خيارات..."
@@ -141,7 +141,7 @@
     "message": "أضفه من Chrome Web Store"
   },
   "popup_access": {
-    "message": "لا يسمح هذا المستعرض لـ Mister Download Manager بقراءة مواقع الويب بعد، لذا تبقى تنزيلاتها مع المستعرض."
+    "message": "لا يسمح هذا المستعرض لـ Files Download Manager بقراءة مواقع الويب بعد، لذا تبقى تنزيلاتها مع المستعرض."
   },
   "popup_access_allow": {
     "message": "السماح على كل المواقع"
@@ -180,7 +180,7 @@
     "message": "استخدام الربط المتقدم بالمستعرض معطل في خيارات ← عام."
   },
   "declined_torrents": {
-    "message": "إنه تورنت، وخيار «فتح روابط مغناطيسية وملفات .torrent باستخدام Mister Download Manager» متوقف في إعدادات التورنت."
+    "message": "إنه تورنت، وخيار «فتح روابط مغناطيسية وملفات .torrent باستخدام Files Download Manager» متوقف في إعدادات التورنت."
   },
   "declined_site_access": {
     "message": "لا يسمح للملحق بقراءة هذا الموقع (وصول الملحق إلى الموقع)."
@@ -225,16 +225,16 @@
     "message": "لا يوجد فيديو للتنزيل هنا"
   },
   "video_playlist": {
-    "message": "قائمة فيديوهات: اختر منها في Mister Download Manager"
+    "message": "قائمة فيديوهات: اختر منها في Files Download Manager"
   },
   "video_no_ytdlp": {
-    "message": "يحتاج Mister Download Manager إلى yt-dlp لهذا الفيديو"
+    "message": "يحتاج Files Download Manager إلى yt-dlp لهذا الفيديو"
   },
   "video_too_long": {
     "message": "استغرق البحث وقتا طويلا"
   },
   "video_busy": {
-    "message": "Mister Download Manager مشغول بفيديوهات أخرى"
+    "message": "Files Download Manager مشغول بفيديوهات أخرى"
   },
   "video_queued": {
     "message": "تمت الإضافة إلى قائمة الانتظار"
@@ -258,7 +258,7 @@
     "message": "هذا الكمبيوتر"
   },
   "popup_send_remote": {
-    "message": "Mister Download Manager آخر (خادم)"
+    "message": "Files Download Manager آخر (خادم)"
   },
   "popup_remote_code": {
     "message": "رمز الإقران"
@@ -270,7 +270,7 @@
     "message": "إقران"
   },
   "popup_remote_help": {
-    "message": "افتح عنوانه مرة واحدة واقبل شهادته، ثم أدخل رمزا من خياراته، عن بعد، إقران جهاز (أو misterdownloadmanager-cli pair)."
+    "message": "افتح عنوانه مرة واحدة واقبل شهادته، ثم أدخل رمزا من خياراته، عن بعد، إقران جهاز (أو filesdownloadmanager-cli pair)."
   },
   "status_remote": {
     "message": "تنتقل التنزيلات إلى $address$",
@@ -415,7 +415,7 @@
     "message": "تنزيل جزء من هنا..."
   },
   "video_failed": {
-    "message": "لم يتم تثبيت Mister Download Manager أو لم يبدأ"
+    "message": "لم يتم تثبيت Files Download Manager أو لم يبدأ"
   },
   "video_download_best": {
     "message": "تنزيل بأفضل جودة"
@@ -442,7 +442,7 @@
     "message": "نسيان"
   },
   "popup_gear": {
-    "message": "خيارات في Mister Download Manager"
+    "message": "خيارات في Files Download Manager"
   },
   "popup_tabs": {
     "message": "أقسام النافذة المنبثقة"
@@ -475,7 +475,7 @@
     "message": "متوقف مؤقتا"
   },
   "popup_conn_update": {
-    "message": "تحديث Mister Download Manager"
+    "message": "تحديث Files Download Manager"
   },
   "popup_conn_remote": {
     "message": "إرسال إلى $server$",
@@ -526,7 +526,7 @@
     }
   },
   "popup_dl_remote": {
-    "message": "هذه هي تنزيلات Mister Download Manager على $server$. افتح ملفاتها هناك.",
+    "message": "هذه هي تنزيلات Files Download Manager على $server$. افتح ملفاتها هناك.",
     "placeholders": {
       "server": {
         "content": "$1",
@@ -535,7 +535,7 @@
     }
   },
   "popup_dl_more": {
-    "message": "أحدث $shown$ من $total$. يسرد Mister Download Manager كل التنزيلات.",
+    "message": "أحدث $shown$ من $total$. يسرد Files Download Manager كل التنزيلات.",
     "placeholders": {
       "shown": {
         "content": "$1",
@@ -606,7 +606,7 @@
     "message": "لا توجد تنزيلات بعد"
   },
   "popup_dl_none_text": {
-    "message": "ما تنزله باستخدام Mister Download Manager يظهر هنا."
+    "message": "ما تنزله باستخدام Files Download Manager يظهر هنا."
   },
   "popup_dl_no_match": {
     "message": "لا يوجد ما يطابق"
@@ -624,28 +624,28 @@
     "message": "إظهار كل التنزيلات"
   },
   "popup_list_off": {
-    "message": "Mister Download Manager غير قيد التشغيل"
+    "message": "Files Download Manager غير قيد التشغيل"
   },
   "popup_list_off_text": {
     "message": "شغله لترى تنزيلاتك هنا."
   },
   "popup_list_start": {
-    "message": "تشغيل Mister Download Manager"
+    "message": "تشغيل Files Download Manager"
   },
   "popup_list_old": {
-    "message": "تحديث Mister Download Manager"
+    "message": "تحديث Files Download Manager"
   },
   "popup_list_old_text": {
     "message": "لا يمكن لهذا الإصدار سرد تنزيلاته هنا بعد."
   },
   "popup_list_busy": {
-    "message": "Mister Download Manager مشغول. تتم إعادة المحاولة..."
+    "message": "Files Download Manager مشغول. تتم إعادة المحاولة..."
   },
   "popup_list_unreached": {
-    "message": "تعذر الوصول إلى Mister Download Manager"
+    "message": "تعذر الوصول إلى Files Download Manager"
   },
   "popup_list_remote_unreachable": {
-    "message": "تعذر الوصول إلى Mister Download Manager على $server$",
+    "message": "تعذر الوصول إلى Files Download Manager على $server$",
     "placeholders": {
       "server": {
         "content": "$1",
@@ -828,10 +828,10 @@
     "message": "لا يمكن لهذا النظام القيام بذلك."
   },
   "popup_act_off": {
-    "message": "Mister Download Manager ليس قيد التشغيل."
+    "message": "Files Download Manager ليس قيد التشغيل."
   },
   "popup_act_busy": {
-    "message": "لم يستجب Mister Download Manager في الوقت المحدد. حاول مرة أخرى."
+    "message": "لم يستجب Files Download Manager في الوقت المحدد. حاول مرة أخرى."
   },
   "popup_act_failed": {
     "message": "لم ينجح ذلك. حاول مرة أخرى."

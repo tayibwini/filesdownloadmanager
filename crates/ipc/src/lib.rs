@@ -1,6 +1,6 @@
 //! Files Download Manager's command channel (shared by the app, its command line and the browser host).
 //! Single-instance command channel. The running app listens on a localhost port and writes
-//! `{port, token}` to `%APPDATA%\misterdownloadmanager\ipc.json`; a second launch (IDM-style command line)
+//! `{port, token}` to `%APPDATA%\filesdownloadmanager\ipc.json`; a second launch (IDM-style command line)
 //! or the browser's native messaging host sends one JSON line per command, carrying the token.
 //! Only connections from 127.0.0.1 with the right token are accepted.
 
@@ -128,12 +128,12 @@ pub struct Command {
     #[serde(skip)]
     #[schemars(skip)]
     pub aria2: Option<aria2::Ask>,
-    /// Send to device (#2141, `misterdownloadmanager-cli devices`, `pair-with`, `send`,
+    /// Send to device (#2141, `filesdownloadmanager-cli devices`, `pair-with`, `send`,
     /// `unpair`; automation API): the MDMs this one sends to, pairing with one, sending
     /// downloads to one, unpairing ([`api::DevicesAnswer`]).
     #[serde(skip_serializing_if = "Option::is_none")]
     pub send_to: Option<SendTo>,
-    /// The remote control (#157, `misterdownloadmanager-cli pair`): show a new pairing code;
+    /// The remote control (#157, `filesdownloadmanager-cli pair`): show a new pairing code;
     /// answered with it, the page's addresses and a QR code to scan ([`api::PairAnswer`]).
     pub pair: bool,
     /// `/exit` (beyond IDM): the running app saves and quits (the installer, before an upgrade
@@ -589,7 +589,7 @@ fn full(dir: PathBuf) -> PathBuf {
     std::path::absolute(&dir).unwrap_or(dir)
 }
 
-/// The app's data folder, `%APPDATA%\misterdownloadmanager` (list, settings, channel, crash
+/// The app's data folder, `%APPDATA%\filesdownloadmanager` (list, settings, channel, crash
 /// log). The folder of the app's former codename, `idmnext`, is moved here once.
 ///
 /// `MDM_DATA_DIR` overrides it (a separate instance with its own list and channel: tests,
@@ -611,7 +611,7 @@ pub fn data_dir() -> Option<PathBuf> {
             return Some(dir);
         }
         let base = dirs::data_dir()?;
-        let dir = base.join("misterdownloadmanager");
+        let dir = base.join("filesdownloadmanager");
         let legacy = base.join("idmnext");
         if !dir.exists() && legacy.is_dir() {
             let _ = std::fs::rename(&legacy, &dir);

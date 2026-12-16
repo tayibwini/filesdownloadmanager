@@ -571,7 +571,7 @@ impl Native {
         let builder = TrayIconBuilder::new()
             .with_menu(Box::new(menu))
             .with_menu_on_left_click(false)
-            .with_tooltip(crate::MAIN_TITLE)
+            .with_tooltip(crate::TRAY_TITLE)
             .with_icon(icon);
         // Linux and the BSDs (StatusNotifierItem): the item's title is its name in the shell's
         // lists, KDE's notification area among them, which showed MDM's icon with no name (#1305).

@@ -1,5 +1,5 @@
 //! What MDM needs to run on this computer, and whether it is there (#2544): one table of checks
-//! ([`NEEDS`]), asked by `misterdownloadmanager --self-check` (Windows' setup runs it as its last
+//! ([`NEEDS`]), asked by `filesdownloadmanager --self-check` (Windows' setup runs it as its last
 //! step, tools/installer/mdm.iss) and, for its cheap rows ([`Need::at_start`]), by the app at
 //! every start, off the window's thread, whose window offers the fix (startcheck.rs).
 //!

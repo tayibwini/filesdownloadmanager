@@ -1,17 +1,17 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!-- AppStream metadata for software centres (GNOME Software, KDE Discover, Flathub). -->
 <component type="desktop-application">
-  <id>io.github.anefzaoui.misterdownloadmanager</id>
+  <id>io.github.anefzaoui.filesdownloadmanager</id>
   <metadata_license>CC0-1.0</metadata_license>
   <project_license>GPL-3.0-or-later</project_license>
-  <name>Mister Download Manager</name>
+  <name>Files Download Manager</name>
   <summary>Download files faster and resume them</summary>
   <developer id="io.github.anefzaoui">
     <name>Ahmed Nefzaoui</name>
   </developer>
   <description>
     <p>
-      Mister Download Manager (MDM) downloads each file over several connections at once, so it
+      Files Download Manager (MDM) downloads each file over several connections at once, so it
       finishes sooner, and picks a broken download up where it stopped.
     </p>
     <p>
@@ -23,9 +23,9 @@
       MDM is free and open source, with no ads and no account.
     </p>
   </description>
-  <launchable type="desktop-id">io.github.anefzaoui.misterdownloadmanager.desktop</launchable>
+  <launchable type="desktop-id">io.github.anefzaoui.filesdownloadmanager.desktop</launchable>
   <provides>
-    <binary>misterdownloadmanager</binary>
+    <binary>filesdownloadmanager</binary>
   </provides>
   <url type="homepage">https://misterdownloadmanager.com</url>
   <url type="bugtracker">https://github.com/anefzaoui/misterdownloadmanager/issues</url>

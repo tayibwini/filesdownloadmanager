@@ -1,4 +1,4 @@
-package com.misterdownloadmanager.android
+package com.filesdownloadmanager.android
 
 import android.net.http.SslCertificate
 import android.os.Build

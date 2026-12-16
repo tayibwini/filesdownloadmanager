@@ -6,7 +6,7 @@
 #
 #   adb logcat -d -T <time> -s MediaProvider:V | awk -v pkg=<package> -f media-forgot.awk
 #
-# The package's name is matched whole: the release build's com.misterdownloadmanager.android never
+# The package's name is matched whole: the release build's com.filesdownloadmanager.android never
 # takes the debug build's ...android.debug line, nor the other way round. Tested by
 # tools/ci/tests/test_android_smoke.py.
 

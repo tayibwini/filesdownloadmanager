@@ -1,4 +1,4 @@
-package com.misterdownloadmanager.android
+package com.filesdownloadmanager.android
 
 import android.Manifest
 import android.content.ActivityNotFoundException
@@ -696,12 +696,12 @@ class MainActivity : GameActivity() {
         const val PROCESS_TEXT = 7302
 
         /** A debug build's test extra: the activity relaunched as Android does ([recreate]). */
-        const val TEST_RELAUNCH = "com.misterdownloadmanager.android.TEST_RELAUNCH"
+        const val TEST_RELAUNCH = "com.filesdownloadmanager.android.TEST_RELAUNCH"
 
         /** A debug build's test extra: the address to download at once. */
-        const val TEST_DOWNLOAD = "com.misterdownloadmanager.android.TEST_DOWNLOAD"
+        const val TEST_DOWNLOAD = "com.filesdownloadmanager.android.TEST_DOWNLOAD"
 
         /** A debug build's test extra: addresses (separated by spaces) added to the main queue, which starts. */
-        const val TEST_QUEUE = "com.misterdownloadmanager.android.TEST_QUEUE"
+        const val TEST_QUEUE = "com.filesdownloadmanager.android.TEST_QUEUE"
     }
 }

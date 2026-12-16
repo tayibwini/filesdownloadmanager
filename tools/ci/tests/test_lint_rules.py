@@ -127,18 +127,18 @@ class Loopback(unittest.TestCase):
 
 class DataDir(unittest.TestCase):
     def test_fires_without_a_data_folder(self):
-        for path, text in (("crates/app/tests/x.rs", 'Command::new(env!("CARGO_BIN_EXE_misterdownloadmanager"))'),
-                           ("tools/lab/x.ps1", "& $root\\target\\release\\misterdownloadmanager.exe /show options"),
-                           ("tools/lab/x.sh", '"$APP/Contents/MacOS/misterdownloadmanager" &'),
+        for path, text in (("crates/app/tests/x.rs", 'Command::new(env!("CARGO_BIN_EXE_filesdownloadmanager"))'),
+                           ("tools/lab/x.ps1", "& $root\\target\\release\\filesdownloadmanager.exe /show options"),
+                           ("tools/lab/x.sh", '"$APP/Contents/MacOS/filesdownloadmanager" &'),
                            ("tools/x.sh", "cargo run -p mdm-app -- --cli get $url")):
             with self.subTest(path=path):
                 self.assertEqual(len(find("data-dir", {path: text})), 1)
 
     def test_passes_with_one_or_another_program(self):
-        files = {"crates/app/tests/x.rs": 'Command::new(APP).env("MDM_DATA_DIR", d)\nconst APP: &str = env!("CARGO_BIN_EXE_misterdownloadmanager");',
+        files = {"crates/app/tests/x.rs": 'Command::new(APP).env("MDM_DATA_DIR", d)\nconst APP: &str = env!("CARGO_BIN_EXE_filesdownloadmanager");',
                  "tools/x.sh": "cargo run -p mdm-app -- --cli --data \"$d\" get $url",
-                 "tools/y.sh": '"$APP/Contents/MacOS/misterdownloadmanager-nmhost" --version',
-                 "crates/nmhost/tests/x.rs": 'env!("CARGO_BIN_EXE_misterdownloadmanager-nmhost")'}
+                 "tools/y.sh": '"$APP/Contents/MacOS/filesdownloadmanager-nmhost" --version',
+                 "crates/nmhost/tests/x.rs": 'env!("CARGO_BIN_EXE_filesdownloadmanager-nmhost")'}
         self.assertEqual(find("data-dir", files), [])
 
 
@@ -313,7 +313,7 @@ class PrivatePath(unittest.TestCase):
                      "D:/" + "mdm-wt/rd", "read notes/" + "CLAUDE.private.md",
                      "E:\\dev\\" + ".mdm-dev\\a.key", "/home/" + "ann/.mdm-dev/openrouter.key",
                      "the key in `k/" + "amo.txt`", "copy ./k\\" + "sign.p12",
-                     "D:\\Projects\\misterdownloadmanager\\" + "k\\x"):
+                     "D:\\Projects\\filesdownloadmanager\\" + "k\\x"):
             with self.subTest(line=line):
                 self.assertTrue(find("private-path", {"docs/a.md": line}), line)
 
@@ -500,11 +500,11 @@ class EnglishRow(unittest.TestCase):
         new = {("menu", "Open the folder"): ("Open the folder", True),
                ("menu", "&Open"): ("Ö&ffnen", False),
                ("menu", "{name}: {error}"): ("{name}: {error}", False),
-               ("menu", "Mister Download Manager"): ("Mister Download Manager", False),
+               ("menu", "Files Download Manager"): ("Files Download Manager", False),
                ("menu", "Status"): ("Status", False)}
         old = {("menu", "Status"): ("Status", True)}
         allowed = reviewed_guard.english_allowed(
-            "english-row | i18n/*.tsv | Mister Download Manager | the program's name\n")
+            "english-row | i18n/*.tsv | Files Download Manager | the program's name\n")
         self.assertEqual(reviewed_guard.english_rows("de.tsv", old, new, allowed), [])
 
     def test_accelerator_does_not_hide_a_copy(self):

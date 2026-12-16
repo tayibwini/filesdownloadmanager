@@ -1,4 +1,4 @@
-package com.misterdownloadmanager.android
+package com.filesdownloadmanager.android
 
 import android.app.Activity
 import android.app.AlarmManager
@@ -44,10 +44,10 @@ object Alarms {
     private const val WINDOW = 10 * 60 * 1000L
 
     /** The alarm's broadcast, to [AlarmReceiver] only (not exported). */
-    const val ACTION_ALARM = "com.misterdownloadmanager.android.QUEUE_ALARM"
+    const val ACTION_ALARM = "com.filesdownloadmanager.android.QUEUE_ALARM"
 
     /** The due notice's tap: MainActivity starts the queue named in [EXTRA_QUEUE], if it is due ([dueQueue]). */
-    const val ACTION_START_QUEUE = "com.misterdownloadmanager.android.START_QUEUE"
+    const val ACTION_START_QUEUE = "com.filesdownloadmanager.android.START_QUEUE"
     const val EXTRA_QUEUE = "queue"
 
     /** The due notice's id: apart from the ongoing one (1) and the downloads' (1000 and up). */

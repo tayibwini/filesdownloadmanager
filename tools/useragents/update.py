@@ -120,7 +120,7 @@ def scrub(text, proxy):
 
 
 def get_json(url):
-    request = urllib.request.Request(url, headers={"User-Agent": "MisterDownloadManager-tools"})
+    request = urllib.request.Request(url, headers={"User-Agent": "FilesDownloadManager-tools"})
     with urllib.request.urlopen(request, timeout=30) as answer:
         return json.load(answer)
 

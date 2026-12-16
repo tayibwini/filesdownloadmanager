@@ -303,7 +303,7 @@ cat "$src/libvpx/LICENSE" "$src/libvpx/PATENTS" >"$notes/LICENSE-libvpx.txt"
 cp "$src/openh264/LICENSE" "$notes/LICENSE-openh264.txt"
 cp "$src/dav1d/COPYING" "$notes/LICENSE-dav1d.txt"
 {
-  echo "ffmpeg $FFMPEG_VERSION for Mister Download Manager ($TARGET, MDM build $MDM_BUILD)"
+  echo "ffmpeg $FFMPEG_VERSION for Files Download Manager ($TARGET, MDM build $MDM_BUILD)"
   echo "https://github.com/anefzaoui/misterdownloadmanager/tree/main/tools/ffmpeg"
   echo
   if [ -n "$ANDROID" ]; then

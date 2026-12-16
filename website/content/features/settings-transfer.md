@@ -4,7 +4,7 @@ title: Export and import your settings, or copy them as text
 headline: Your setup, on the next computer.
 line: Save your settings in a file, or copy them as text to paste on another computer or phone, and see every change before it is made.
 lede: Setting up MDM on a new PC, or on your work laptop as at home? Export your settings to a file, or copy them as text and paste them into MDM there. Nothing changes until you have seen each change and chosen Apply, and passwords never leave the computer.
-description: Mister Download Manager exports its settings to a file or copies them as text to paste on another computer or phone, shows every change before it is applied, and never includes passwords.
+description: Files Download Manager exports its settings to a file or copies them as text to paste on another computer or phone, shows every change before it is applied, and never includes passwords.
 group: app
 order: 345
 since: 0.6

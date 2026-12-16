@@ -21,7 +21,7 @@ const DEFAULT_LIMIT: usize = 100;
 const NOT_RUNNING: &str = "Files Download Manager isn't running. Ask the user to start it, then \
                            try again.";
 const API_OFF: &str = "Files Download Manager's automation API is off. Ask the user to turn it \
-                       on once with `misterdownloadmanager-cli api on` (it stays on), then try \
+                       on once with `filesdownloadmanager-cli api on` (it stays on), then try \
                        again.";
 
 const INSTRUCTIONS: &str = "Controls Files Download Manager, the download manager running on \
@@ -31,7 +31,7 @@ const INSTRUCTIONS: &str = "Controls Files Download Manager, the download manage
     or a magnet link); start_queue starts a download queue (the main queue by default, or \
     by name); stop_queue stops a download queue (the main queue by default, or by name). \
     Listing and acting on downloads, stopping a queue, and starting a named queue need \
-    the app's automation API, which the user turns on with `misterdownloadmanager-cli api on`. \
+    the app's automation API, which the user turns on with `filesdownloadmanager-cli api on`. \
     Sizes, free space and speeds are in bytes and bytes per second.";
 
 #[derive(Deserialize, JsonSchema, Default)]
@@ -336,7 +336,7 @@ impl ServerHandler for Server {
                 .build(),
         )
         .with_server_info(rmcp::model::Implementation::new(
-            "misterdownloadmanager",
+            "filesdownloadmanager",
             env!("CARGO_PKG_VERSION"),
         ))
         .with_instructions(INSTRUCTIONS)

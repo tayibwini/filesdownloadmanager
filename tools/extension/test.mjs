@@ -266,7 +266,7 @@ function fakeApi({
     // The browser's language: German here.
     i18n: {
       getMessage: (key, subs = []) => {
-        if (key === "menu") return "Mit Mister Download Manager herunterladen";
+        if (key === "menu") return "Mit Files Download Manager herunterladen";
         const m = enMessages[key];
         if (!m) return "";
         let text = m.message;
@@ -427,7 +427,7 @@ const ok = (what) => {
   const cookies = calls.find((c) => c[0] === "cookies");
   assert.deepEqual(cookies[1], { url: "https://x/a.zip", storeId: "firefox-container-2" });
   const native = calls.find((c) => c[0] === "native");
-  assert.equal(native[1], "com.misterdownloadmanager.host");
+  assert.equal(native[1], "com.filesdownloadmanager.host");
   const m = native[2];
   assert.deepEqual(
     [m.url, m.referrer, m.cookies, m.filename, m.size, m.mime, m.userAgent, m.v],
@@ -648,7 +648,7 @@ const ok = (what) => {
   ok("the app's file types decide, asked once");
 }
 
-// Mister Download Manager not installed (no host): everything stays with the browser, and the
+// Files Download Manager not installed (no host): everything stays with the browser, and the
 // toolbar button says something is wrong.
 {
   const { api, calls, listeners, store } = fakeApi({ firefox: false, host: false });
@@ -1059,7 +1059,7 @@ ok("a pre-release add-on nudges only an app older than the latest release");
   ok("#2715 a hash-named browser download is named by its page's title");
 }
 
-// Right-click → Download with Mister Download Manager: handed over as an explicit request, so
+// Right-click → Download with Files Download Manager: handed over as an explicit request, so
 // the host takes any link (an .html page here); a failure opens the help page's section.
 {
   const { api, calls, listeners } = fakeApi({ firefox: false });
@@ -4948,7 +4948,7 @@ function videoButton({ stored = {}, location, iframes, videos, audios = [], answ
   load(api, false);
   await listeners.installed({ reason: "update" });
   const item = calls.find((c) => c[0] === "menu-item")[1];
-  assert.equal(item.title, "Mit Mister Download Manager herunterladen");
+  assert.equal(item.title, "Mit Files Download Manager herunterladen");
   const dir = new URL("../../extension/_locales/", import.meta.url);
   const english = JSON.parse(readText(new URL("en/messages.json", dir)));
   for (const locale of readdirSync(dir)) {
@@ -8166,7 +8166,7 @@ const until = async (what, ms, check) => {
     hand(listeners, 801);
     // Opened as the job starts, before the app (answering in 150 ms) was asked.
     assert.equal(silent().length, 1, "an old worker holds a port while the app is asked");
-    assert.equal(silent()[0].name, "com.misterdownloadmanager.host", "to the host");
+    assert.equal(silent()[0].name, "com.filesdownloadmanager.host", "to the host");
     assert.equal(natives(calls).length, 0, "before the app answered");
     await until("the download handed over", 10000, () => natives(calls).length === 1);
     const answered = Date.now();

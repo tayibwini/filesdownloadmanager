@@ -165,7 +165,7 @@ export function warning(kind, why) {
   return [
     `⚠️ **${what}: it asks you to run something that ${why}.** Please don't run it.`,
     '',
-    "Mister Download Manager never needs a command like that, a downloaded \"fix\" or a password-protected archive to solve a problem. Real fixes come as a new version from https://github.com/anefzaoui/misterdownloadmanager/releases or from MDM's own update check.",
+    "Files Download Manager never needs a command like that, a downloaded \"fix\" or a password-protected archive to solve a problem. Real fixes come as a new version from https://github.com/anefzaoui/misterdownloadmanager/releases or from MDM's own update check.",
     '',
     'If you already ran it: disconnect this computer from the internet, run a full scan in Windows Security (or your antivirus), and from another device change the passwords you saved in your browser, starting with your email.',
     '',

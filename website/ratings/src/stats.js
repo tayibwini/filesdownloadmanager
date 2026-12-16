@@ -38,7 +38,7 @@ const RELEASES = `https://api.github.com/repos/${REPO}/releases?per_page=100&pag
 const REPO_API = `https://api.github.com/repos/${REPO}`;
 const AMO_API = "https://addons.mozilla.org/api/v5/addons/addon/mister-download-manager/";
 const CWS_PAGE = `https://chromewebstore.google.com/detail/mister-download-manager/${CWS_ID}?hl=en`;
-const UA = "misterdownloadmanager-stats";
+const UA = "filesdownloadmanager-stats";
 const SOURCES = ["downloads", "chrome", "firefox", "stars"];
 
 // This isolate's copy of the figures (the Cache API's is per location and outlives it).

@@ -1,4 +1,4 @@
-package com.misterdownloadmanager.android
+package com.filesdownloadmanager.android
 
 /**
  * What the start-up error screen shows, and what Copy and Share hand over (Startup.kt), with the

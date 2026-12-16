@@ -1583,7 +1583,7 @@ mod tests {
     /// Every known program has its own steps, and the generic text names the program found.
     #[test]
     fn every_product_has_steps() {
-        let program = r"C:\Programs\MDM\misterdownloadmanager.exe";
+        let program = r"C:\Programs\MDM\filesdownloadmanager.exe";
         let mut seen = HashSet::new();
         for name in [
             "Avast Premium Security",
@@ -1605,7 +1605,7 @@ mod tests {
             assert!(seen.insert(s.clone()), "{name}'s steps are another's: {s}");
         }
         let other = product_steps(Some(&found("Malwarebytes", true)), program);
-        assert!(other.contains("Malwarebytes") && other.contains("misterdownloadmanager.exe"));
+        assert!(other.contains("Malwarebytes") && other.contains("filesdownloadmanager.exe"));
         let q = product_steps(Some(&found("360 Total Security", true)), program);
         assert!(q.contains("360 Total Security"), "{q}");
         assert!(!product_steps(None, program).is_empty());
@@ -1717,7 +1717,7 @@ mod tests {
     /// A rule counts only when it is on, outgoing, blocking and for MDM's own program.
     #[test]
     fn rules_for_this_program() {
-        let exe = Path::new(r"C:\Program Files\Files Download Manager\misterdownloadmanager.exe");
+        let exe = Path::new(r"C:\Program Files\Files Download Manager\filesdownloadmanager.exe");
         let rule = |program: &str, enabled, outbound, block| RuleSeen {
             name: "r".into(),
             enabled,
@@ -1725,7 +1725,7 @@ mod tests {
             block,
             program: program.into(),
         };
-        let path = r"c:\program files\mister download manager\MisterDownloadManager.exe";
+        let path = r"c:\program files\mister download manager\FilesDownloadManager.exe";
         assert!(blocks_program(&rule(path, true, true, true), exe));
         assert!(!blocks_program(&rule(path, false, true, true), exe));
         assert!(!blocks_program(&rule(path, true, false, true), exe));
@@ -1796,7 +1796,7 @@ mod tests {
 
     #[test]
     fn forced_cases_and_their_words() {
-        let program = "/opt/mdm/misterdownloadmanager";
+        let program = "/opt/mdm/filesdownloadmanager";
         for spec in [
             "rule",
             "blocked",

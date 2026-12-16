@@ -14,7 +14,7 @@ use serde::{Deserialize, Serialize};
 
 /// The name of the folder of MDM's own in the places that aren't MDM's (Downloads, the system's
 /// temporary folder).
-const OWN: &str = "misterdownloadmanager";
+const OWN: &str = "filesdownloadmanager";
 
 /// Proves `dir` can be written: made when it isn't there, a small file written and removed.
 /// Why not, in the system's words, when it can't.

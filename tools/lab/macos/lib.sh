@@ -4,7 +4,7 @@
 # quitting MDM as a person does (/exit), timed. macOS's bash is 3.2 and has no `timeout`: perl's
 # alarm stands in.
 #
-# The caller sets MDM_EXE (the program inside the app: <app>/Contents/MacOS/misterdownloadmanager)
+# The caller sets MDM_EXE (the program inside the app: <app>/Contents/MacOS/filesdownloadmanager)
 # and WORK (an empty folder of its own); OUT is where pictures and logs go.
 
 here="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"

@@ -1,12 +1,12 @@
 {
   "name": {
-    "message": "Mister Download Manager"
+    "message": "Files Download Manager"
   },
   "description": {
-    "message": "מעביר הורדות מהדפדפן אל Mister Download Manager."
+    "message": "מעביר הורדות מהדפדפן אל Files Download Manager."
   },
   "menu": {
-    "message": "הורד באמצעות Mister Download Manager"
+    "message": "הורד באמצעות Files Download Manager"
   },
   "video_download": {
     "message": "הורד סרטון"
@@ -30,19 +30,19 @@
     "message": "הגדרות לחצן..."
   },
   "video_sent": {
-    "message": "נשלח אל Mister Download Manager"
+    "message": "נשלח אל Files Download Manager"
   },
   "menu_selected": {
-    "message": "הורד את הקישורים שנבחרו באמצעות Mister Download Manager"
+    "message": "הורד את הקישורים שנבחרו באמצעות Files Download Manager"
   },
   "menu_all": {
-    "message": "הורד את כל הקישורים באמצעות Mister Download Manager"
+    "message": "הורד את כל הקישורים באמצעות Files Download Manager"
   },
   "status_connected": {
-    "message": "מחובר אל Mister Download Manager"
+    "message": "מחובר אל Files Download Manager"
   },
   "status_connected_version": {
-    "message": "מחובר אל Mister Download Manager $version$",
+    "message": "מחובר אל Files Download Manager $version$",
     "placeholders": {
       "version": {
         "content": "$1",
@@ -57,22 +57,22 @@
     "message": "מושהה באתר הזה: ההורדות שלו נשארות בדפדפן"
   },
   "status_not_installed": {
-    "message": "Mister Download Manager אינו מותקן, או ששילוב הדפדפן שלו אינו מוגדר"
+    "message": "Files Download Manager אינו מותקן, או ששילוב הדפדפן שלו אינו מוגדר"
   },
   "status_forbidden": {
-    "message": "Mister Download Manager אינו מקבל עותק זה של ההרחבה"
+    "message": "Files Download Manager אינו מקבל עותק זה של ההרחבה"
   },
   "status_not_running": {
-    "message": "Mister Download Manager לא הופעל בזמן"
+    "message": "Files Download Manager לא הופעל בזמן"
   },
   "status_host_failed": {
-    "message": "החיבור ל- Mister Download Manager נכשל"
+    "message": "החיבור ל- Files Download Manager נכשל"
   },
   "status_too_large": {
     "message": "פרטי ההורדה הזו היו גדולים מדי למסירה"
   },
   "status_update_app": {
-    "message": "עדכן את Mister Download Manager כדי להשתמש בכל מה שתוסף זה מציע"
+    "message": "עדכן את Files Download Manager כדי להשתמש בכל מה שתוסף זה מציע"
   },
   "popup_take": {
     "message": "קבל הורדות מדפדפן זה"
@@ -81,10 +81,10 @@
     "message": "שלח הורדות דרך שרת ה-Proxy או הרחבת ה-VPN של דפדפן זה"
   },
   "popup_proxy_title": {
-    "message": "Mister Download Manager מוריד אז דרך אותו שרת Proxy כמו הדפדפן הזה. הדפדפן יבקש ממך פעם אחת לאפשר זאת; כיבוי אפשרות זו מבטל זאת."
+    "message": "Files Download Manager מוריד אז דרך אותו שרת Proxy כמו הדפדפן הזה. הדפדפן יבקש ממך פעם אחת לאפשר זאת; כיבוי אפשרות זו מבטל זאת."
   },
   "popup_proxy_title_chromium": {
-    "message": "Mister Download Manager יוריד אז דרך אותו שרת proxy שבו משתמש הדפדפן הזה. כשהאפשרות הזו כבויה, התוסף לא קורא את שרת ה-proxy של הדפדפן."
+    "message": "Files Download Manager יוריד אז דרך אותו שרת proxy שבו משתמש הדפדפן הזה. כשהאפשרות הזו כבויה, התוסף לא קורא את שרת ה-proxy של הדפדפן."
   },
   "popup_exclude_site": {
     "message": "לעולם אל תיקח הורדות מ־$site$",
@@ -117,7 +117,7 @@
     "message": "ההורדות שלו עוברות לדפדפן עד שתכבה את זה או תסגור את הדפדפן"
   },
   "popup_open": {
-    "message": "פתח את Mister Download Manager"
+    "message": "פתח את Files Download Manager"
   },
   "popup_options": {
     "message": "אפשרויות..."
@@ -141,7 +141,7 @@
     "message": "הוסף אותו מחנות האינטרנט של Chrome"
   },
   "popup_access": {
-    "message": "הדפדפן הזה עדיין לא מאפשר ל-Mister Download Manager לקרוא אתרי אינטרנט, ולכן ההורדות שלהם נשארות בדפדפן."
+    "message": "הדפדפן הזה עדיין לא מאפשר ל-Files Download Manager לקרוא אתרי אינטרנט, ולכן ההורדות שלהם נשארות בדפדפן."
   },
   "popup_access_allow": {
     "message": "לאפשר בכל האתרים"
@@ -180,7 +180,7 @@
     "message": "האפשרות 'השתמש בשילוב דפדפן מתקדם' כבויה ב'אפשרויות' ← 'כללי'."
   },
   "declined_torrents": {
-    "message": "זהו קובץ טורנט, והאפשרות ״פתיחת קישורי magnet וקובצי .torrent באמצעות Mister Download Manager״ כבויה בהגדרות הטורנט."
+    "message": "זהו קובץ טורנט, והאפשרות ״פתיחת קישורי magnet וקובצי .torrent באמצעות Files Download Manager״ כבויה בהגדרות הטורנט."
   },
   "declined_site_access": {
     "message": "אין הרשאה להרחבה לקרוא אתר זה (גישת האתר של הדפדפן)."
@@ -225,16 +225,16 @@
     "message": "אין כאן סרטון להורדה"
   },
   "video_playlist": {
-    "message": "רשימת סרטונים: בחר אותם ב-Mister Download Manager"
+    "message": "רשימת סרטונים: בחר אותם ב-Files Download Manager"
   },
   "video_no_ytdlp": {
-    "message": "Mister Download Manager זקוק ל-yt-dlp עבור סרטון זה"
+    "message": "Files Download Manager זקוק ל-yt-dlp עבור סרטון זה"
   },
   "video_too_long": {
     "message": "החיפוש ארך זמן רב מדי"
   },
   "video_busy": {
-    "message": "Mister Download Manager עסוק בסרטונים אחרים"
+    "message": "Files Download Manager עסוק בסרטונים אחרים"
   },
   "video_queued": {
     "message": "נוסף לתור"
@@ -258,7 +258,7 @@
     "message": "מחשב זה"
   },
   "popup_send_remote": {
-    "message": "Mister Download Manager אחר (שרת)"
+    "message": "Files Download Manager אחר (שרת)"
   },
   "popup_remote_code": {
     "message": "קוד צימוד"
@@ -270,7 +270,7 @@
     "message": "צמד"
   },
   "popup_remote_help": {
-    "message": "פתח את הכתובת שלו פעם אחת וקבל את האישור שלו, ואז הזן קוד מ'אפשרויות', 'מרוחק', 'צמד התקן' (או misterdownloadmanager-cli pair)."
+    "message": "פתח את הכתובת שלו פעם אחת וקבל את האישור שלו, ואז הזן קוד מ'אפשרויות', 'מרוחק', 'צמד התקן' (או filesdownloadmanager-cli pair)."
   },
   "status_remote": {
     "message": "ההורדות עוברות אל $address$",
@@ -415,7 +415,7 @@
     "message": "הורד חלק מכאן..."
   },
   "video_failed": {
-    "message": "Mister Download Manager אינו מותקן או לא הופעל"
+    "message": "Files Download Manager אינו מותקן או לא הופעל"
   },
   "video_download_best": {
     "message": "הורד את האיכות הטובה ביותר"
@@ -442,7 +442,7 @@
     "message": "שכח"
   },
   "popup_gear": {
-    "message": "אפשרויות ב- Mister Download Manager"
+    "message": "אפשרויות ב- Files Download Manager"
   },
   "popup_tabs": {
     "message": "מקטעי חלון קופץ"
@@ -475,7 +475,7 @@
     "message": "מושהה"
   },
   "popup_conn_update": {
-    "message": "עדכן את Mister Download Manager"
+    "message": "עדכן את Files Download Manager"
   },
   "popup_conn_remote": {
     "message": "שולח אל $server$",
@@ -526,7 +526,7 @@
     }
   },
   "popup_dl_remote": {
-    "message": "אלה ההורדות של Mister Download Manager ב- $server$. פתח את הקבצים שלהן שם.",
+    "message": "אלה ההורדות של Files Download Manager ב- $server$. פתח את הקבצים שלהן שם.",
     "placeholders": {
       "server": {
         "content": "$1",
@@ -535,7 +535,7 @@
     }
   },
   "popup_dl_more": {
-    "message": "$shown$ החדשות ביותר מתוך $total$. Mister Download Manager מפרט את כולן.",
+    "message": "$shown$ החדשות ביותר מתוך $total$. Files Download Manager מפרט את כולן.",
     "placeholders": {
       "shown": {
         "content": "$1",
@@ -606,7 +606,7 @@
     "message": "אין עדיין הורדות"
   },
   "popup_dl_none_text": {
-    "message": "מה שתוריד באמצעות Mister Download Manager יופיע כאן."
+    "message": "מה שתוריד באמצעות Files Download Manager יופיע כאן."
   },
   "popup_dl_no_match": {
     "message": "לא נמצאו התאמות"
@@ -624,28 +624,28 @@
     "message": "הצג את כל ההורדות"
   },
   "popup_list_off": {
-    "message": "Mister Download Manager אינו פועל"
+    "message": "Files Download Manager אינו פועל"
   },
   "popup_list_off_text": {
     "message": "הפעל אותו כדי לראות את ההורדות שלך כאן."
   },
   "popup_list_start": {
-    "message": "הפעל את Mister Download Manager"
+    "message": "הפעל את Files Download Manager"
   },
   "popup_list_old": {
-    "message": "עדכן את Mister Download Manager"
+    "message": "עדכן את Files Download Manager"
   },
   "popup_list_old_text": {
     "message": "גרסה זו לא יכולה לפרט את ההורדות שלה כאן עדיין."
   },
   "popup_list_busy": {
-    "message": "Mister Download Manager עסוק. מנסה שוב..."
+    "message": "Files Download Manager עסוק. מנסה שוב..."
   },
   "popup_list_unreached": {
-    "message": "לא ניתן להגיע אל Mister Download Manager"
+    "message": "לא ניתן להגיע אל Files Download Manager"
   },
   "popup_list_remote_unreachable": {
-    "message": "לא ניתן להגיע אל Mister Download Manager בכתובת $server$",
+    "message": "לא ניתן להגיע אל Files Download Manager בכתובת $server$",
     "placeholders": {
       "server": {
         "content": "$1",
@@ -828,10 +828,10 @@
     "message": "המערכת הזו לא יכולה לעשות זאת."
   },
   "popup_act_off": {
-    "message": "Mister Download Manager אינו פועל."
+    "message": "Files Download Manager אינו פועל."
   },
   "popup_act_busy": {
-    "message": "Mister Download Manager לא ענה בזמן. נסה שוב."
+    "message": "Files Download Manager לא ענה בזמן. נסה שוב."
   },
   "popup_act_failed": {
     "message": "זה לא עבד. נסה שוב."

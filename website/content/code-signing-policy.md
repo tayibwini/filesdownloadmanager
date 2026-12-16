@@ -1,7 +1,7 @@
 ---
 title: Code signing policy
-description: Mister Download Manager's code signing policy: free code signing by SignPath.io with a certificate by SignPath Foundation, which Windows files are signed, who may approve a signature, and what the app sends over the network.
-lede: How Mister Download Manager's Windows programs are code-signed, who decides what gets signed, and what the app sends over the network.
+description: Files Download Manager's code signing policy: free code signing by SignPath.io with a certificate by SignPath Foundation, which Windows files are signed, who may approve a signature, and what the app sends over the network.
+lede: How Files Download Manager's Windows programs are code-signed, who decides what gets signed, and what the app sends over the network.
 priority: 0.3
 ---
 
@@ -11,13 +11,13 @@ priority: 0.3
 
 ## What is signed
 
-A code signature lets Windows show who published a program and check that it wasn't changed after it was built. When a release of Mister Download Manager ("MDM") is signed, its signature covers the Windows files that come from this project:
+A code signature lets Windows show who published a program and check that it wasn't changed after it was built. When a release of Files Download Manager ("MDM") is signed, its signature covers the Windows files that come from this project:
 
-- the programs: `misterdownloadmanager.exe`, `misterdownloadmanager-nmhost.exe` (the browser helper), `misterdownloadmanager-cli.exe` and `misterdownloadmanager-mcp.exe`;
-- the installers, `MisterDownloadManager-<version>-setup.exe` and its ARM64 and 32-bit versions, and the uninstaller they put on your computer;
+- the programs: `filesdownloadmanager.exe`, `filesdownloadmanager-nmhost.exe` (the browser helper), `filesdownloadmanager-cli.exe` and `filesdownloadmanager-mcp.exe`;
+- the installers, `FilesDownloadManager-<version>-setup.exe` and its ARM64 and 32-bit versions, and the uninstaller they put on your computer;
 - the same programs in the portable and plain zips.
 
-Every signed file is built from the public source code at [github.com/anefzaoui/misterdownloadmanager]({{REPO}}) by GitHub Actions, on GitHub's servers, never on a personal computer. Each one says it is Mister Download Manager and which version it is.
+Every signed file is built from the public source code at [github.com/anefzaoui/misterdownloadmanager]({{REPO}}) by GitHub Actions, on GitHub's servers, never on a personal computer. Each one says it is Files Download Manager and which version it is.
 
 Whatever the signature, you can still check every download against the release's signed checksums: see [Check your download](/download.html#check-your-download).
 

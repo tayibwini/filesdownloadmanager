@@ -1,4 +1,4 @@
-package com.misterdownloadmanager.android
+package com.filesdownloadmanager.android
 
 import android.content.Context
 import android.content.res.ColorStateList
@@ -312,7 +312,7 @@ enum class Motion {
     }
 
     companion object {
-        const val EXTRA = "com.misterdownloadmanager.android.BROWSER_MOTION"
+        const val EXTRA = "com.filesdownloadmanager.android.BROWSER_MOTION"
 
         /** `name` as the app says it (`section`, `push`, `return`); a push when unknown. */
         fun of(name: String?): Motion = when (name) {

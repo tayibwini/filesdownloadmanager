@@ -1,12 +1,12 @@
 {
   "name": {
-    "message": "Mister Download Manager"
+    "message": "Files Download Manager"
   },
   "description": {
-    "message": "Menyerahkan unduhan dari browser ke Mister Download Manager."
+    "message": "Menyerahkan unduhan dari browser ke Files Download Manager."
   },
   "menu": {
-    "message": "Unduh dengan Mister Download Manager"
+    "message": "Unduh dengan Files Download Manager"
   },
   "video_download": {
     "message": "Unduh video"
@@ -30,19 +30,19 @@
     "message": "Pengaturan tombol..."
   },
   "video_sent": {
-    "message": "Dikirim ke Mister Download Manager"
+    "message": "Dikirim ke Files Download Manager"
   },
   "menu_selected": {
-    "message": "Unduh tautan yang dipilih dengan Mister Download Manager"
+    "message": "Unduh tautan yang dipilih dengan Files Download Manager"
   },
   "menu_all": {
-    "message": "Unduh semua tautan dengan Mister Download Manager"
+    "message": "Unduh semua tautan dengan Files Download Manager"
   },
   "status_connected": {
-    "message": "Terhubung ke Mister Download Manager"
+    "message": "Terhubung ke Files Download Manager"
   },
   "status_connected_version": {
-    "message": "Terhubung ke Mister Download Manager $version$",
+    "message": "Terhubung ke Files Download Manager $version$",
     "placeholders": {
       "version": {
         "content": "$1",
@@ -57,22 +57,22 @@
     "message": "Dijeda di situs ini: unduhannya tetap di browser"
   },
   "status_not_installed": {
-    "message": "Mister Download Manager tidak terinstal, atau integrasi browsernya tidak diatur"
+    "message": "Files Download Manager tidak terinstal, atau integrasi browsernya tidak diatur"
   },
   "status_forbidden": {
-    "message": "Mister Download Manager tidak menerima salinan ekstensi ini"
+    "message": "Files Download Manager tidak menerima salinan ekstensi ini"
   },
   "status_not_running": {
-    "message": "Mister Download Manager tidak dimulai tepat waktu"
+    "message": "Files Download Manager tidak dimulai tepat waktu"
   },
   "status_host_failed": {
-    "message": "Koneksi ke Mister Download Manager gagal"
+    "message": "Koneksi ke Files Download Manager gagal"
   },
   "status_too_large": {
     "message": "Detail unduhan ini terlalu besar untuk diserahkan"
   },
   "status_update_app": {
-    "message": "Perbarui Mister Download Manager untuk menggunakan semua yang ditawarkan ekstensi ini"
+    "message": "Perbarui Files Download Manager untuk menggunakan semua yang ditawarkan ekstensi ini"
   },
   "popup_take": {
     "message": "Ambil unduhan dari browser ini"
@@ -81,10 +81,10 @@
     "message": "Kirim unduhan melalui proxy atau ekstensi VPN browser ini"
   },
   "popup_proxy_title": {
-    "message": "Mister Download Manager kemudian mengunduh melalui proxy yang sama dengan browser ini. Browser meminta Anda sekali untuk mengizinkannya; mematikan ini akan membatalkannya."
+    "message": "Files Download Manager kemudian mengunduh melalui proxy yang sama dengan browser ini. Browser meminta Anda sekali untuk mengizinkannya; mematikan ini akan membatalkannya."
   },
   "popup_proxy_title_chromium": {
-    "message": "Mister Download Manager kemudian mengunduh melalui proxy yang sama dengan browser ini. Saat opsi ini nonaktif, ekstensi tidak membaca proxy browser."
+    "message": "Files Download Manager kemudian mengunduh melalui proxy yang sama dengan browser ini. Saat opsi ini nonaktif, ekstensi tidak membaca proxy browser."
   },
   "popup_exclude_site": {
     "message": "Jangan pernah mengambil unduhan dari $site$",
@@ -117,7 +117,7 @@
     "message": "Unduhannya masuk ke browser sampai Anda mematikan ini atau menutup browser"
   },
   "popup_open": {
-    "message": "Buka Mister Download Manager"
+    "message": "Buka Files Download Manager"
   },
   "popup_options": {
     "message": "Opsi..."
@@ -141,7 +141,7 @@
     "message": "Tambahkan dari Chrome Web Store"
   },
   "popup_access": {
-    "message": "Browser ini belum mengizinkan Mister Download Manager membaca situs web, jadi unduhannya tetap di browser."
+    "message": "Browser ini belum mengizinkan Files Download Manager membaca situs web, jadi unduhannya tetap di browser."
   },
   "popup_access_allow": {
     "message": "Izinkan di semua situs"
@@ -180,7 +180,7 @@
     "message": "Integrasi browser lanjutan tidak aktif di Opsi → Umum."
   },
   "declined_torrents": {
-    "message": "Ini adalah torrent, dan Buka tautan magnet dan file .torrent dengan Mister Download Manager tidak aktif di pengaturan Torrent."
+    "message": "Ini adalah torrent, dan Buka tautan magnet dan file .torrent dengan Files Download Manager tidak aktif di pengaturan Torrent."
   },
   "declined_site_access": {
     "message": "Ekstensi tidak diizinkan untuk membaca situs ini (akses situs browser)."
@@ -225,16 +225,16 @@
     "message": "Tidak ada video untuk diunduh di sini"
   },
   "video_playlist": {
-    "message": "Daftar video: pilih di Mister Download Manager"
+    "message": "Daftar video: pilih di Files Download Manager"
   },
   "video_no_ytdlp": {
-    "message": "Mister Download Manager memerlukan yt-dlp untuk video ini"
+    "message": "Files Download Manager memerlukan yt-dlp untuk video ini"
   },
   "video_too_long": {
     "message": "Pencarian memakan waktu terlalu lama"
   },
   "video_busy": {
-    "message": "Mister Download Manager sedang sibuk dengan video lain"
+    "message": "Files Download Manager sedang sibuk dengan video lain"
   },
   "video_queued": {
     "message": "Ditambahkan ke antrean"
@@ -258,7 +258,7 @@
     "message": "Komputer ini"
   },
   "popup_send_remote": {
-    "message": "Mister Download Manager lain (server)"
+    "message": "Files Download Manager lain (server)"
   },
   "popup_remote_code": {
     "message": "Kode pemasangan"
@@ -270,7 +270,7 @@
     "message": "Pasangkan"
   },
   "popup_remote_help": {
-    "message": "Buka alamatnya sekali dan terima sertifikatnya, lalu masukkan kode dari Opsi, Jarak Jauh, Pasangkan perangkat (atau misterdownloadmanager-cli pair)."
+    "message": "Buka alamatnya sekali dan terima sertifikatnya, lalu masukkan kode dari Opsi, Jarak Jauh, Pasangkan perangkat (atau filesdownloadmanager-cli pair)."
   },
   "status_remote": {
     "message": "Unduhan masuk ke $address$",
@@ -415,7 +415,7 @@
     "message": "Unduh sebagian dari sini..."
   },
   "video_failed": {
-    "message": "Mister Download Manager tidak terinstal atau tidak dimulai"
+    "message": "Files Download Manager tidak terinstal atau tidak dimulai"
   },
   "video_download_best": {
     "message": "Unduh terbaik"
@@ -442,7 +442,7 @@
     "message": "Lupakan"
   },
   "popup_gear": {
-    "message": "Opsi di Mister Download Manager"
+    "message": "Opsi di Files Download Manager"
   },
   "popup_tabs": {
     "message": "Bagian pop-up"
@@ -475,7 +475,7 @@
     "message": "Dijeda"
   },
   "popup_conn_update": {
-    "message": "Perbarui Mister Download Manager"
+    "message": "Perbarui Files Download Manager"
   },
   "popup_conn_remote": {
     "message": "Mengirim ke $server$",
@@ -526,7 +526,7 @@
     }
   },
   "popup_dl_remote": {
-    "message": "Ini adalah unduhan Mister Download Manager di $server$. Buka file-nya di sana.",
+    "message": "Ini adalah unduhan Files Download Manager di $server$. Buka file-nya di sana.",
     "placeholders": {
       "server": {
         "content": "$1",
@@ -535,7 +535,7 @@
     }
   },
   "popup_dl_more": {
-    "message": "$shown$ terbaru dari $total$. Mister Download Manager mencantumkan semuanya.",
+    "message": "$shown$ terbaru dari $total$. Files Download Manager mencantumkan semuanya.",
     "placeholders": {
       "shown": {
         "content": "$1",
@@ -606,7 +606,7 @@
     "message": "Belum ada unduhan"
   },
   "popup_dl_none_text": {
-    "message": "Apa yang Anda unduh dengan Mister Download Manager akan muncul di sini."
+    "message": "Apa yang Anda unduh dengan Files Download Manager akan muncul di sini."
   },
   "popup_dl_no_match": {
     "message": "Tidak ada yang cocok"
@@ -624,28 +624,28 @@
     "message": "Tampilkan semua unduhan"
   },
   "popup_list_off": {
-    "message": "Mister Download Manager tidak berjalan"
+    "message": "Files Download Manager tidak berjalan"
   },
   "popup_list_off_text": {
     "message": "Mulai untuk melihat unduhan Anda di sini."
   },
   "popup_list_start": {
-    "message": "Mulai Mister Download Manager"
+    "message": "Mulai Files Download Manager"
   },
   "popup_list_old": {
-    "message": "Perbarui Mister Download Manager"
+    "message": "Perbarui Files Download Manager"
   },
   "popup_list_old_text": {
     "message": "Versi ini belum dapat mencantumkan unduhannya di sini."
   },
   "popup_list_busy": {
-    "message": "Mister Download Manager sedang sibuk. Mencoba lagi..."
+    "message": "Files Download Manager sedang sibuk. Mencoba lagi..."
   },
   "popup_list_unreached": {
-    "message": "Tidak dapat menjangkau Mister Download Manager"
+    "message": "Tidak dapat menjangkau Files Download Manager"
   },
   "popup_list_remote_unreachable": {
-    "message": "Tidak dapat menjangkau Mister Download Manager di $server$",
+    "message": "Tidak dapat menjangkau Files Download Manager di $server$",
     "placeholders": {
       "server": {
         "content": "$1",
@@ -828,10 +828,10 @@
     "message": "Sistem ini tidak dapat melakukan itu."
   },
   "popup_act_off": {
-    "message": "Mister Download Manager tidak berjalan."
+    "message": "Files Download Manager tidak berjalan."
   },
   "popup_act_busy": {
-    "message": "Mister Download Manager tidak menjawab tepat waktu. Coba lagi."
+    "message": "Files Download Manager tidak menjawab tepat waktu. Coba lagi."
   },
   "popup_act_failed": {
     "message": "Itu tidak berhasil. Coba lagi."

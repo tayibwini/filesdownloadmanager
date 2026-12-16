@@ -4,7 +4,7 @@ title: Use MDM as an aria2 RPC server
 headline: Made for aria2? It works with MDM.
 line: AriaNg, browser add-ons made for aria2, NAS tools and scripts send their downloads to MDM, unchanged.
 lede: Many programs hand downloads to aria2 over its JSON-RPC. MDM answers the same calls, so AriaNg, the add-ons and userscripts made for aria2, NAS dashboards and your scripts send their downloads to MDM instead, with nothing to change on their side but the address and the secret.
-description: Mister Download Manager answers aria2's JSON-RPC over HTTP and WebSocket, so AriaNg, aria2 browser add-ons, NAS tools and scripts can add, pause and remove its downloads. Off by default, with a secret.
+description: Files Download Manager answers aria2's JSON-RPC over HTTP and WebSocket, so AriaNg, aria2 browser add-ons, NAS tools and scripts can add, pause and remove its downloads. Off by default, with a secret.
 group: network
 order: 235
 since: 0.6

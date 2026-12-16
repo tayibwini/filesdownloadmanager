@@ -1,8 +1,8 @@
-# Mister Download Manager in Russian (Русский), made from i18n/ru.tsv by
+# Files Download Manager in Russian (Русский), made from i18n/ru.tsv by
 # tools/i18n/po.py. Translate it on https://hosted.weblate.org/projects/mister-download-manager/,
 # or edit i18n/ru.tsv (see CONTRIBUTING.md).
 msgid ""
-msgstr "Project-Id-Version: Mister Download Manager\nReport-Msgid-Bugs-To: https://github.com/anefzaoui/misterdownloadmanager/issues\nLanguage: ru\nMIME-Version: 1.0\nContent-Type: text/plain; charset=UTF-8\nContent-Transfer-Encoding: 8bit\nPlural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2);\nPO-Revision-Date: 2026-12-09 21:51+0000\nLast-Translator: solovyov-jenya2004 <solovyov-jenya2004@users.noreply.hosted.weblate.org>\nLanguage-Team: Russian <https://hosted.weblate.org/projects/mister-download-manager/interface/ru/>\nX-Generator: Weblate 2026.12.2.dev0\n"
+msgstr "Project-Id-Version: Files Download Manager\nReport-Msgid-Bugs-To: https://github.com/anefzaoui/misterdownloadmanager/issues\nLanguage: ru\nMIME-Version: 1.0\nContent-Type: text/plain; charset=UTF-8\nContent-Transfer-Encoding: 8bit\nPlural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2);\nPO-Revision-Date: 2026-12-09 21:51+0000\nLast-Translator: solovyov-jenya2004 <solovyov-jenya2004@users.noreply.hosted.weblate.org>\nLanguage-Team: Russian <https://hosted.weblate.org/projects/mister-download-manager/interface/ru/>\nX-Generator: Weblate 2026.12.2.dev0\n"
 
 #. this language's own name, as its speakers write it (the language menu shows it)
 msgctxt "@id"
@@ -63,11 +63,11 @@ msgstr[2] "И ещё {n} файлов."
 #. never shown for a single download
 #. {n} = a number (keep the braces as they are)
 msgctxt "@plural"
-msgid "Are you sure you want to delete {n} download from Mister Download Manager list of downloads?"
-msgid_plural "Are you sure you want to delete these {n} downloads from Mister Download Manager list of downloads?"
-msgstr[0] "Удалить {n} загрузку из списка Mister Download Manager?"
-msgstr[1] "Удалить {n} загрузки из списка Mister Download Manager?"
-msgstr[2] "Удалить {n} загрузок из списка Mister Download Manager?"
+msgid "Are you sure you want to delete {n} download from Files Download Manager list of downloads?"
+msgid_plural "Are you sure you want to delete these {n} downloads from Files Download Manager list of downloads?"
+msgstr[0] "Удалить {n} загрузку из списка Files Download Manager?"
+msgstr[1] "Удалить {n} загрузки из списка Files Download Manager?"
+msgstr[2] "Удалить {n} загрузок из списка Files Download Manager?"
 
 #. count in a download's progress window
 #. a connection closed because the user lowered the download's number of connections while it ran (what it received is kept)
@@ -305,11 +305,11 @@ msgstr[2] "{chosen} из {n} файлов · {size}"
 #. Import download list: what the file holds; {file} = its name; {version} = the MDM that saved it (like 0.6.0); {n} = how many downloads
 #. {version} = a version number; {n} = a number (keep the braces as they are)
 msgctxt "@plural"
-msgid "{file} was saved by Mister Download Manager {version} and holds {n} download."
-msgid_plural "{file} was saved by Mister Download Manager {version} and holds {n} downloads."
-msgstr[0] "Файл {file} сохранён в Mister Download Manager {version} и содержит {n} загрузку."
-msgstr[1] "Файл {file} сохранён в Mister Download Manager {version} и содержит {n} загрузки."
-msgstr[2] "Файл {file} сохранён в Mister Download Manager {version} и содержит {n} загрузок."
+msgid "{file} was saved by Files Download Manager {version} and holds {n} download."
+msgid_plural "{file} was saved by Files Download Manager {version} and holds {n} downloads."
+msgstr[0] "Файл {file} сохранён в Files Download Manager {version} и содержит {n} загрузку."
+msgstr[1] "Файл {file} сохранён в Files Download Manager {version} и содержит {n} загрузки."
+msgstr[2] "Файл {file} сохранён в Files Download Manager {version} и содержит {n} загрузок."
 
 #. count in a download's progress window
 #. a connection closed because the server allows only that many
@@ -1296,8 +1296,8 @@ msgid "About"
 msgstr "О программе"
 
 #. window title in the Help menu's windows (About, updates, shortcuts, Tell a friend)
-msgid "About Mister Download Manager"
-msgstr "О программе Mister Download Manager"
+msgid "About Files Download Manager"
+msgstr "О программе Files Download Manager"
 
 #. text in whereis.rs
 #. a download's server's round trip: {ms} a number of milliseconds, {reach} near, medium or far
@@ -1482,8 +1482,8 @@ msgstr "Добавить много загрузок"
 
 #. window title in extension.rs
 #. title of the window that offers the browser extension
-msgid "Add Mister Download Manager to your browser"
-msgstr "Добавить Mister Download Manager в браузер"
+msgid "Add Files Download Manager to your browser"
+msgstr "Добавить Files Download Manager в браузер"
 
 #. message or event log entry in the main window; text in the tray icon's menu
 #. link in the empty download list: opens Add URL
@@ -1730,8 +1730,8 @@ msgstr "После нескольких неверных паролей серв
 
 #. text in a dialog box
 #. the Exit when done window, under "Waiting for 2 downloads to finish.": after they finish, MDM closes
-msgid "After that, Mister Download Manager will exit."
-msgstr "После этого Mister Download Manager закроется."
+msgid "After that, Files Download Manager will exit."
+msgstr "После этого Files Download Manager закроется."
 
 #. text in a dialog box
 #. the Turn off computer window, under "Waiting for 2 downloads to finish.": after they finish, a countdown of {n} seconds, then sleep
@@ -1958,8 +1958,8 @@ msgid "Always into a folder named after it"
 msgstr "Всегда в папку с именем архива"
 
 #. checkbox in a dialog box; text in settingsnames.rs
-msgid "Always turn on Speed Limiter on Mister Download Manager startup"
-msgstr "Всегда включать ограничитель скорости при запуске Mister Download Manager"
+msgid "Always turn on Speed Limiter on Files Download Manager startup"
+msgstr "Всегда включать ограничитель скорости при запуске Files Download Manager"
 
 #. text in regional.rs; text in the Scheduler window
 #. before noon, after a time of day (12-hour clock). Its pair is "PM": write both the same way (this language's own short marks, or both kept as AM and PM)
@@ -2134,8 +2134,8 @@ msgstr "Архивы и Перехват ссылок"
 
 #. text in a dialog box; text in phonekit.rs
 #. {name} = a file name (keep the braces as they are)
-msgid "Are you sure you want to delete \"{name}\" from Mister Download Manager list of downloads?"
-msgstr "Вы действительно хотите удалить «{name}» из списка загрузок Mister Download Manager?"
+msgid "Are you sure you want to delete \"{name}\" from Files Download Manager list of downloads?"
+msgstr "Вы действительно хотите удалить «{name}» из списка загрузок Files Download Manager?"
 
 #. text in countries.rs
 #. a country's name (where a download's server is)
@@ -2487,8 +2487,8 @@ msgstr "Восстановить исходные настройки катег�
 
 #. text in the Options window
 #. Options → Export / Import settings: above Import from a file... and Paste text
-msgid "Bring settings from another Mister Download Manager: choose its file, or copy its text there and paste it here. You see every change before it is made."
-msgstr "Перенос параметров из другой копии Mister Download Manager: выберите её файл или скопируйте там текст и вставьте его здесь. Вы сможете увидеть каждое изменение перед его применением."
+msgid "Bring settings from another Files Download Manager: choose its file, or copy its text there and paste it here. You see every change before it is made."
+msgstr "Перенос параметров из другой копии Files Download Manager: выберите её файл или скопируйте там текст и вставьте его здесь. Вы сможете увидеть каждое изменение перед его применением."
 
 #. text in countries.rs
 #. a country's name (where a download's server is)
@@ -2522,8 +2522,8 @@ msgid "Browser extension"
 msgstr "Расширение браузера"
 
 #. text in extension.rs
-msgid "Browser integration isn't set up on this computer, so no browser can reach Mister Download Manager yet."
-msgstr "Интеграция с браузерами на этом компьютере не настроена, поэтому браузеры пока не могут взаимодействовать с Mister Download Manager."
+msgid "Browser integration isn't set up on this computer, so no browser can reach Files Download Manager yet."
+msgstr "Интеграция с браузерами на этом компьютере не настроена, поэтому браузеры пока не могут взаимодействовать с Files Download Manager."
 
 #. text in settingsnames.rs
 #. Import settings: Options → Downloads → Cookies for video sites: the browser's profile
@@ -3020,8 +3020,8 @@ msgid "Choose the cookie file: until then, no cookies are used."
 msgstr "Выберите файл cookie: пока он не выбран, файлы cookie не используются."
 
 #. text in langpick.rs
-msgid "Choose the language Mister Download Manager shows its windows in:"
-msgstr "Выберите язык интерфейса Mister Download Manager:"
+msgid "Choose the language Files Download Manager shows its windows in:"
+msgstr "Выберите язык интерфейса Files Download Manager:"
 
 #. text in the Options window
 #. Options → Sites Logins → Cookies for video sites: the title of the window, and the tooltip of the button, that pick a browser profile's folder
@@ -3082,8 +3082,8 @@ msgstr "Очищено"
 
 #. text in netcheck.rs
 #. the network notice's steps (#2545) for LuLu (macOS); Rules, Show..., Edit Rule, Allow are LuLu's own names
-msgid "Click LuLu's icon in the menu bar → Rules → Show..., find Mister Download Manager, and edit its rule (Edit Rule) to Allow."
-msgstr "Нажмите на значок LuLu в строке меню → Rules → Show..., найдите Mister Download Manager и измените правило (Edit Rule) на Allow."
+msgid "Click LuLu's icon in the menu bar → Rules → Show..., find Files Download Manager, and edit its rule (Edit Rule) to Allow."
+msgstr "Нажмите на значок LuLu в строке меню → Rules → Show..., найдите Files Download Manager и измените правило (Edit Rule) на Allow."
 
 #. message or event log entry in the main window; window title in cnl.rs
 #. title of the notice when Click'n'Load couldn't start
@@ -4298,7 +4298,7 @@ msgid "Downloads complete"
 msgstr "Загрузки завершены"
 
 #. text in win32.rs
-#. Windows' Settings → Default apps: what Mister Download Manager is
+#. Windows' Settings → Default apps: what Files Download Manager is
 msgid "Downloads files, videos and torrents"
 msgstr "Загружает файлы, видео и торренты"
 
@@ -4643,8 +4643,8 @@ msgid "Exit MDM when all downloads finish"
 msgstr "Закрывать MDM после завершения всех загрузок"
 
 #. checkbox in a download's progress window; checkbox in the Scheduler window
-msgid "Exit Mister Download Manager when done"
-msgstr "Выйти из Mister Download Manager по завершении"
+msgid "Exit Files Download Manager when done"
+msgstr "Выйти из Files Download Manager по завершении"
 
 #. text in a dialog box
 #. button, the Exit when done window's countdown (#2487): MDM exits at once
@@ -5313,8 +5313,8 @@ msgstr "из программы aria2"
 
 #. text in phonesystem.rs
 #. the phone's first start: under "Share a link to it"
-msgid "From any app, Share a link and choose Mister Download Manager."
-msgstr "Из любого приложения поделитесь ссылкой и выберите Mister Download Manager."
+msgid "From any app, Share a link and choose Files Download Manager."
+msgstr "Из любого приложения поделитесь ссылкой и выберите Files Download Manager."
 
 #. option (radio button) in the Options window
 #. Options → Sites Logins → Cookies for video sites: read the cookies of the browser chosen in the list after it
@@ -5669,8 +5669,8 @@ msgid "History"
 msgstr "История"
 
 #. text in the Options window
-msgid "Hold Alt while clicking a link to let the browser download it instead of Mister Download Manager."
-msgstr "Удерживайте Alt при нажатии на ссылку, чтобы скачать файл через браузер, а не через Mister Download Manager."
+msgid "Hold Alt while clicking a link to let the browser download it instead of Files Download Manager."
+msgstr "Удерживайте Alt при нажатии на ссылку, чтобы скачать файл через браузер, а не через Files Download Manager."
 
 #. text in phone.rs; text in phonebrowser.rs
 #. the phone's bottom bar: the dashboard page (the speed, the counts, the storage)
@@ -5757,8 +5757,8 @@ msgid "Hungary"
 msgstr "Венгрия"
 
 #. text in the Help menu's windows (About, updates, shortcuts, Tell a friend)
-msgid "I download with Mister Download Manager: fast, free, and it looks like the download manager you already know. {link}"
-msgstr "Я пользуюсь Mister Download Manager: быстрый, бесплатный и с привычным интерфейсом менеджера загрузок. {link}"
+msgid "I download with Files Download Manager: fast, free, and it looks like the download manager you already know. {link}"
+msgstr "Я пользуюсь Files Download Manager: быстрый, бесплатный и с привычным интерфейсом менеджера загрузок. {link}"
 
 #. text in countries.rs
 #. a country's name (where a download's server is)
@@ -5779,9 +5779,9 @@ msgid "If it can't be reached, use the system's DNS"
 msgstr "Если недоступен, использовать системный DNS"
 
 #. text in extension.rs
-#. under "macOS keeps Mister Download Manager out of …'s folder" (Test browser integration, the browser extension's window): how to allow it. The quoted words and System Settings → Privacy & Security → Full Disk Access are macOS's own: use Apple's words in this language, or keep the English ones when unsure
-msgid "If macOS asks whether it may access data from other apps, allow it. Or turn on Mister Download Manager in System Settings → Privacy & Security → Full Disk Access. Then press Set it up."
-msgstr "Если macOS спросит, может ли приложение получить доступ к данным из других приложений, разрешите. Или включите Mister Download Manager в Системных настройках → Конфиденциальность и безопасность → Полный доступ к диску. Затем нажмите «Настроить»."
+#. under "macOS keeps Files Download Manager out of …'s folder" (Test browser integration, the browser extension's window): how to allow it. The quoted words and System Settings → Privacy & Security → Full Disk Access are macOS's own: use Apple's words in this language, or keep the English ones when unsure
+msgid "If macOS asks whether it may access data from other apps, allow it. Or turn on Files Download Manager in System Settings → Privacy & Security → Full Disk Access. Then press Set it up."
+msgstr "Если macOS спросит, может ли приложение получить доступ к данным из других приложений, разрешите. Или включите Files Download Manager в Системных настройках → Конфиденциальность и безопасность → Полный доступ к диску. Затем нажмите «Настроить»."
 
 #. text in errors.rs
 #. what to do when a helper's server couldn't be reached; {proxy} = the Options tab Proxy / Socks; {name} = yt-dlp, ffmpeg or gallery-dl; {helpers} and {other} = the buttons Helpers and Use another program
@@ -5830,7 +5830,7 @@ msgid "In a queue"
 msgstr "В очереди"
 
 #. text in phonesystem.rs
-#. the phone's first start: under "Open links with Mister Download Manager"
+#. the phone's first start: under "Open links with Files Download Manager"
 msgid "In Android's settings: Open by default"
 msgstr "В настройках Android: Открывать по умолчанию"
 
@@ -5840,8 +5840,8 @@ msgstr "В каждом"
 
 #. text in netcheck.rs
 #. the network notice's steps (#2545) for Little Snitch (macOS); Network Monitor and Allow are its own names
-msgid "In Little Snitch, allow Mister Download Manager: choose Allow for its connections in Network Monitor, or add a rule (+) for it with Allow."
-msgstr "В Little Snitch разрешите Mister Download Manager: выберите Allow для его подключений в Network Monitor или добавьте разрешающее правило (+) с Allow."
+msgid "In Little Snitch, allow Files Download Manager: choose Allow for its connections in Network Monitor, or add a rule (+) for it with Allow."
+msgstr "В Little Snitch разрешите Files Download Manager: выберите Allow для его подключений в Network Monitor или добавьте разрешающее правило (+) с Allow."
 
 #. text in netcheck.rs
 #. the network notice's steps (#2545) for OpenSnitch (Linux); {program} = MDM's program file
@@ -6523,8 +6523,8 @@ msgid "Latvia"
 msgstr "Латвия"
 
 #. text in the Options window; text in settingsnames.rs
-msgid "Launch Mister Download Manager on startup"
-msgstr "Запускать Mister Download Manager при запуске системы"
+msgid "Launch Files Download Manager on startup"
+msgstr "Запускать Files Download Manager при запуске системы"
 
 #. text in settingsnames.rs; checkbox in the Add torrent window
 #. Torrent settings: MDM doesn't take magnet links (from the browser or the system); another torrent program gets them
@@ -6549,8 +6549,8 @@ msgstr "Лесото"
 
 #. message or event log entry in the main window
 #. the Windows Firewall question's headline: may other torrent users' computers (peers) connect to MDM?
-msgid "Let other peers connect to Mister Download Manager?"
-msgstr "Разрешить другим пирам подключаться к Mister Download Manager?"
+msgid "Let other peers connect to Files Download Manager?"
+msgstr "Разрешить другим пирам подключаться к Files Download Manager?"
 
 #. checkbox in the Options window; text in settingsnames.rs
 #. Options → Remote check box (off by default)
@@ -6644,8 +6644,8 @@ msgstr "Строка {line}: имя заголовка может содержа
 #. text in requestedit.rs
 #. Site rule / a download's Connection settings: a header MDM sets itself for each request (Range, Host…) can't be typed; {line} is the line's number, {name} the header's name
 #. {name} = a file name (keep the braces as they are)
-msgid "Line {line}: Mister Download Manager sets {name} itself"
-msgstr "Строка {line}: Mister Download Manager устанавливает {name} самостоятельно"
+msgid "Line {line}: Files Download Manager sets {name} itself"
+msgstr "Строка {line}: Files Download Manager устанавливает {name} самостоятельно"
 
 #. text in requestedit.rs
 #. Site rule / a download's Connection settings: a header's value (or the User-Agent) holds a control character; {line} is the line's number
@@ -6845,13 +6845,13 @@ msgstr "macOS проверяет файлы с такой меткой: Gatekeep
 
 #. text in extension.rs
 #. a check of Test browser integration, and the browser extension's window (macOS): macOS refused to let MDM read or write a browser's folder (where the browser finds MDM's helper)
-msgid "macOS keeps Mister Download Manager out of a browser's folder."
-msgstr "macOS не позволяет Mister Download Manager получить доступ к папке браузера."
+msgid "macOS keeps Files Download Manager out of a browser's folder."
+msgstr "macOS не позволяет Files Download Manager получить доступ к папке браузера."
 
 #. text in extension.rs
 #. a check of Test browser integration, and the browser extension's window (macOS): macOS refused to let MDM read or write {browser}'s folder (where the browser finds MDM's helper); {browser} is a browser's name
-msgid "macOS keeps Mister Download Manager out of {browser}'s folder."
-msgstr "macOS не позволяет Mister Download Manager получить доступ к папке {browser}."
+msgid "macOS keeps Files Download Manager out of {browser}'s folder."
+msgstr "macOS не позволяет Files Download Manager получить доступ к папке {browser}."
 
 #. text in countries.rs
 #. a country's name (where a download's server is)
@@ -7327,115 +7327,115 @@ msgid "Missing"
 msgstr "Отсутствует"
 
 #. message or event log entry in the main window; window title in a dialog box; text in the Help menu's windows (About, updates, shortcuts, Tell a friend); text in phoneoptions.rs
-msgid "Mister Download Manager"
-msgstr "Mister Download Manager"
+msgid "Files Download Manager"
+msgstr "Files Download Manager"
 
 #. text in unix.rs
 #. Linux, at start, on the terminal and in a message box: a library the window needs isn't installed; {libraries} = its file names (libxkbcommon-x11.so.0…), left as they are
-msgid "Mister Download Manager can't open its window: this system lacks {libraries}."
-msgstr "Mister Download Manager не может открыть окно: в этой системе отсутствуют библиотеки {libraries}."
+msgid "Files Download Manager can't open its window: this system lacks {libraries}."
+msgstr "Files Download Manager не может открыть окно: в этой системе отсутствуют библиотеки {libraries}."
 
 #. text in lib.rs
-#. Windows 10 and 11: a message box when Mister Download Manager can't draw its windows at all: none of the ways it draws them (Direct3D 12, Windows' software renderer for it, OpenGL) started on this computer; {details} = the system's error, in English
+#. Windows 10 and 11: a message box when Files Download Manager can't draw its windows at all: none of the ways it draws them (Direct3D 12, Windows' software renderer for it, OpenGL) started on this computer; {details} = the system's error, in English
 #. \\n starts a new line: break lines where they fit the translation
-msgid "Mister Download Manager can't open its windows: none of the ways it draws them worked on this computer. Install or update your graphics card's driver (from its maker or Windows Update), then start Mister Download Manager again.\n\n{details}"
-msgstr "Mister Download Manager не удаётся открыть свои окна: на этом компьютере не сработал ни один из способов их отрисовки. Установите или обновите драйвер видеокарты (с сайта производителя или через Центр обновления Windows), затем снова запустите Mister Download Manager.\n\n{details}"
+msgid "Files Download Manager can't open its windows: none of the ways it draws them worked on this computer. Install or update your graphics card's driver (from its maker or Windows Update), then start Files Download Manager again.\n\n{details}"
+msgstr "Files Download Manager не удаётся открыть свои окна: на этом компьютере не сработал ни один из способов их отрисовки. Установите или обновите драйвер видеокарты (с сайта производителя или через Центр обновления Windows), затем снова запустите Files Download Manager.\n\n{details}"
 
 #. text in softgl.rs
-#. Windows 7: a system message box (Yes / No) when Mister Download Manager can't draw its windows because this computer's graphics driver has no OpenGL 2.1 (a PC without its graphics card's driver, a virtual machine, Remote Desktop); Mesa's software renderer (llvmpipe, keep the name) can draw them instead; {size} = its download's size (e.g. 66.3 MB); {details} = the system's error, in English
+#. Windows 7: a system message box (Yes / No) when Files Download Manager can't draw its windows because this computer's graphics driver has no OpenGL 2.1 (a PC without its graphics card's driver, a virtual machine, Remote Desktop); Mesa's software renderer (llvmpipe, keep the name) can draw them instead; {size} = its download's size (e.g. 66.3 MB); {details} = the system's error, in English
 #. {size} = a file size such as "4.2 MB" (keep the braces as they are)
 #. \\n starts a new line: break lines where they fit the translation
-msgid "Mister Download Manager can't open its windows: on Windows 7 it needs a graphics driver with OpenGL 2.1 or later, and this computer's has none.\n\nMesa's software renderer (llvmpipe) can draw them without one. Download it now ({size}, from Mesa's builds on GitHub)? Mister Download Manager then starts again and draws with it.\n\nOr choose No, install your graphics card's driver (from its maker or Windows Update), and start Mister Download Manager again.\n\n{details}"
-msgstr "Mister Download Manager не удаётся открыть свои окна: в Windows 7 требуется видеодрайвер с поддержкой OpenGL 2.1 или новее, а на этом компьютере он отсутствует.\n\nПрограммный отрисовщик Mesa (llvmpipe) может отрисовывать окна без него. Загрузить его сейчас ({size}, из сборок Mesa на GitHub)? После этого Mister Download Manager перезапустится и будет использовать его.\n\nИли нажмите «Нет», установите драйвер видеокарты (с сайта производителя или через Центр обновления Windows) и снова запустите Mister Download Manager.\n\n{details}"
+msgid "Files Download Manager can't open its windows: on Windows 7 it needs a graphics driver with OpenGL 2.1 or later, and this computer's has none.\n\nMesa's software renderer (llvmpipe) can draw them without one. Download it now ({size}, from Mesa's builds on GitHub)? Files Download Manager then starts again and draws with it.\n\nOr choose No, install your graphics card's driver (from its maker or Windows Update), and start Files Download Manager again.\n\n{details}"
+msgstr "Files Download Manager не удаётся открыть свои окна: в Windows 7 требуется видеодрайвер с поддержкой OpenGL 2.1 или новее, а на этом компьютере он отсутствует.\n\nПрограммный отрисовщик Mesa (llvmpipe) может отрисовывать окна без него. Загрузить его сейчас ({size}, из сборок Mesa на GitHub)? После этого Files Download Manager перезапустится и будет использовать его.\n\nИли нажмите «Нет», установите драйвер видеокарты (с сайта производителя или через Центр обновления Windows) и снова запустите Files Download Manager.\n\n{details}"
 
 #. text in lib.rs
-#. Windows 7: a message box when Mister Download Manager can't draw its windows at all: Windows 7 has only OpenGL for it, and this computer's graphics driver has no OpenGL 2.1 or later (a PC without its graphics card's driver, a virtual machine, Remote Desktop); {details} = the system's error, in English
+#. Windows 7: a message box when Files Download Manager can't draw its windows at all: Windows 7 has only OpenGL for it, and this computer's graphics driver has no OpenGL 2.1 or later (a PC without its graphics card's driver, a virtual machine, Remote Desktop); {details} = the system's error, in English
 #. \\n starts a new line: break lines where they fit the translation
-msgid "Mister Download Manager can't open its windows: on Windows 7 it needs a graphics driver with OpenGL 2.1 or later, and this computer's has none. Install your graphics card's driver (from its maker or Windows Update), then start Mister Download Manager again.\n\n{details}"
-msgstr "Mister Download Manager не удаётся открыть свои окна: в Windows 7 поддерживается только OpenGL, а на этом компьютере нет видеодрайвера с OpenGL 2.1 или новее. Установите драйвер видеокарты (с сайта производителя или через Центр обновления Windows), затем снова запустите Mister Download Manager.\n\n{details}"
+msgid "Files Download Manager can't open its windows: on Windows 7 it needs a graphics driver with OpenGL 2.1 or later, and this computer's has none. Install your graphics card's driver (from its maker or Windows Update), then start Files Download Manager again.\n\n{details}"
+msgstr "Files Download Manager не удаётся открыть свои окна: в Windows 7 поддерживается только OpenGL, а на этом компьютере нет видеодрайвера с OpenGL 2.1 или новее. Установите драйвер видеокарты (с сайта производителя или через Центр обновления Windows), затем снова запустите Files Download Manager.\n\n{details}"
 
 #. text in softgl.rs
-#. 32-bit Windows 10 and 11: a system message box (Yes / No) when Mister Download Manager can't draw its windows: no graphics driver it can draw with (a PC without its graphics card's driver, a virtual machine, Remote Desktop), and on 32-bit Windows, Windows' own software renderer can't draw them either; Mesa's software renderer (llvmpipe, keep the name) can draw them instead; {size} = its download's size (e.g. 66.3 MB); {details} = the system's error, in English
+#. 32-bit Windows 10 and 11: a system message box (Yes / No) when Files Download Manager can't draw its windows: no graphics driver it can draw with (a PC without its graphics card's driver, a virtual machine, Remote Desktop), and on 32-bit Windows, Windows' own software renderer can't draw them either; Mesa's software renderer (llvmpipe, keep the name) can draw them instead; {size} = its download's size (e.g. 66.3 MB); {details} = the system's error, in English
 #. {size} = a file size such as "4.2 MB" (keep the braces as they are)
 #. \\n starts a new line: break lines where they fit the translation
-msgid "Mister Download Manager can't open its windows: this computer has no graphics driver it can draw them with, and on 32-bit Windows, Windows' own software renderer can't draw them either.\n\nMesa's software renderer (llvmpipe) can draw them without one. Download it now ({size}, from Mesa's builds on GitHub)? Mister Download Manager then starts again and draws with it.\n\nOr choose No, install your graphics card's driver (from its maker or Windows Update), and start Mister Download Manager again.\n\n{details}"
-msgstr "Mister Download Manager не удаётся открыть свои окна: на этом компьютере нет видеодрайвера, с помощью которого их можно отобразить, а в 32-разрядной Windows собственный программный отрисовщик Windows также не может этого сделать.\n\nПрограммный отрисовщик Mesa (llvmpipe) может работать без него. Скачать его сейчас ({size}, из сборок Mesa на GitHub)? После этого Mister Download Manager перезапустится и будет использовать его.\n\nИли нажмите «Нет», установите драйвер видеокарты (от изготовителя или через Центр обновления Windows) и запустите Mister Download Manager снова.\n\n{details}"
+msgid "Files Download Manager can't open its windows: this computer has no graphics driver it can draw them with, and on 32-bit Windows, Windows' own software renderer can't draw them either.\n\nMesa's software renderer (llvmpipe) can draw them without one. Download it now ({size}, from Mesa's builds on GitHub)? Files Download Manager then starts again and draws with it.\n\nOr choose No, install your graphics card's driver (from its maker or Windows Update), and start Files Download Manager again.\n\n{details}"
+msgstr "Files Download Manager не удаётся открыть свои окна: на этом компьютере нет видеодрайвера, с помощью которого их можно отобразить, а в 32-разрядной Windows собственный программный отрисовщик Windows также не может этого сделать.\n\nПрограммный отрисовщик Mesa (llvmpipe) может работать без него. Скачать его сейчас ({size}, из сборок Mesa на GitHub)? После этого Files Download Manager перезапустится и будет использовать его.\n\nИли нажмите «Нет», установите драйвер видеокарты (от изготовителя или через Центр обновления Windows) и запустите Files Download Manager снова.\n\n{details}"
 
 #. text in crashui.rs
 #. crash report window heading: MDM crashed and is gone
-msgid "Mister Download Manager closed unexpectedly"
-msgstr "Mister Download Manager неожиданно закрылся"
+msgid "Files Download Manager closed unexpectedly"
+msgstr "Files Download Manager неожиданно закрылся"
 
 #. text in phonesystem.rs
 #. the phone's crash report: what happened last time
-msgid "Mister Download Manager closed unexpectedly last time. Sending the report helps fix it: it opens GitHub's form, filled in, and you send it there."
-msgstr "Приложение Mister Download Manager неожиданно закрылось в прошлый раз. Отправка отчета помогает исправить это: открывается заполненная форма GitHub, и вы отправляете ее туда."
+msgid "Files Download Manager closed unexpectedly last time. Sending the report helps fix it: it opens GitHub's form, filled in, and you send it there."
+msgstr "Приложение Files Download Manager неожиданно закрылось в прошлый раз. Отправка отчета помогает исправить это: открывается заполненная форма GitHub, и вы отправляете ее туда."
 
 #. text in the Options window
 #. window title: the Options window
-msgid "Mister Download Manager Configuration"
-msgstr "Параметры Mister Download Manager"
+msgid "Files Download Manager Configuration"
+msgstr "Параметры Files Download Manager"
 
 #. text in crashui.rs
-msgid "Mister Download Manager crash report"
-msgstr "Отчёт о сбое Mister Download Manager"
+msgid "Files Download Manager crash report"
+msgstr "Отчёт о сбое Files Download Manager"
 
 #. text in crashui.rs; text in the Help menu's windows (About, updates, shortcuts, Tell a friend)
 #. crash report window heading: an internal error, MDM still running
-msgid "Mister Download Manager hit an internal error"
-msgstr "В Mister Download Manager произошла внутренняя ошибка"
+msgid "Files Download Manager hit an internal error"
+msgstr "В Files Download Manager произошла внутренняя ошибка"
 
 #. text in wake.rs
 #. why the computer isn't going to sleep, in the system's list of programs that keep it awake (Windows' power requests, Linux's inhibitors)
-msgid "Mister Download Manager is downloading"
-msgstr "Mister Download Manager выполняет загрузку"
+msgid "Files Download Manager is downloading"
+msgstr "Files Download Manager выполняет загрузку"
 
 #. text in wake.rs
 #. why the computer isn't going to sleep, in the system's list of programs that keep it awake; {queue} = the queue's name
 #. {queue} = a queue name such as "Main queue" (keep the braces as they are)
-msgid "Mister Download Manager is running the queue \"{queue}\""
-msgstr "Mister Download Manager выполняет очередь «{queue}»"
+msgid "Files Download Manager is running the queue \"{queue}\""
+msgstr "Files Download Manager выполняет очередь «{queue}»"
 
 #. text in setup.rs
 #. the first start's setup window, under "Choose a language"
-msgid "Mister Download Manager shows every window in it. View → Language changes it later."
-msgstr "Mister Download Manager отображает в нём все окна. Позже его можно изменить в меню «Вид» → «Язык»."
+msgid "Files Download Manager shows every window in it. View → Language changes it later."
+msgstr "Files Download Manager отображает в нём все окна. Позже его можно изменить в меню «Вид» → «Язык»."
 
 #. text in crashui.rs
 #. crash report window heading: MDM's window doesn't answer (frozen)
-msgid "Mister Download Manager stopped responding"
-msgstr "Mister Download Manager перестал отвечать"
+msgid "Files Download Manager stopped responding"
+msgstr "Files Download Manager перестал отвечать"
 
 #. text in crashui.rs
-msgid "Mister Download Manager stopped responding for a while"
-msgstr "Mister Download Manager перестал отвечать на некоторое время"
+msgid "Files Download Manager stopped responding for a while"
+msgstr "Files Download Manager перестал отвечать на некоторое время"
 
 #. text in a dialog box
 #. the Exit when done window (#2487), once every download has finished: a countdown, Cancel keeps MDM open
 #. {n} = a number (keep the braces as they are)
-msgid "Mister Download Manager will exit in {n} seconds."
-msgstr "Mister Download Manager завершит работу через {n} с."
+msgid "Files Download Manager will exit in {n} seconds."
+msgstr "Files Download Manager завершит работу через {n} с."
 
 #. text in the Options window
 #. \\n starts a new line: break lines where they fit the translation
-msgid "Mister Download Manager writes every connection straight into the final\nfile (a sparse part file next to it), so no temporary directory and no\nassembling step are needed."
-msgstr "Mister Download Manager записывает данные каждого потока напрямую в конечный\nфайл (используя разреженный файл-заготовку рядом с ним), поэтому временная папка и\nэтап сборки не требуются."
+msgid "Files Download Manager writes every connection straight into the final\nfile (a sparse part file next to it), so no temporary directory and no\nassembling step are needed."
+msgstr "Files Download Manager записывает данные каждого потока напрямую в конечный\nфайл (используя разреженный файл-заготовку рядом с ним), поэтому временная папка и\nэтап сборки не требуются."
 
 #. text in the Help menu's windows (About, updates, shortcuts, Tell a friend); text in phonesystem.rs
 #. {version} = a version number (keep the braces as they are)
-msgid "Mister Download Manager {version} is available (released {date})."
-msgstr "Доступна версия Mister Download Manager {version} (выпущена {date})."
+msgid "Files Download Manager {version} is available (released {date})."
+msgstr "Доступна версия Files Download Manager {version} (выпущена {date})."
 
 #. text in helpers.rs
 #. Video helpers: {version} = the version of MDM's own copy
 #. {version} = a version number (keep the braces as they are)
-msgid "Mister Download Manager's own copy, version {version}"
-msgstr "Собственная копия Mister Download Manager, версия {version}"
+msgid "Files Download Manager's own copy, version {version}"
+msgstr "Собственная копия Files Download Manager, версия {version}"
 
 #. text in unix.rs
 #. Linux, at start, on the terminal: the libraries an X11 window needs aren't installed, so the window opens through Wayland instead, where menus can't be placed under what was clicked; {libraries} = their file names, left as they are
-msgid "Mister Download Manager's X11 window needs {libraries}, which this system lacks: it opens on Wayland instead, where its menus may open away from their titles."
-msgstr "Окну Mister Download Manager для X11 требуются библиотеки {libraries}, которых нет в этой системе. Оно будет открыто в Wayland, где меню могут отображаться не рядом с заголовками."
+msgid "Files Download Manager's X11 window needs {libraries}, which this system lacks: it opens on Wayland instead, where its menus may open away from their titles."
+msgstr "Окну Files Download Manager для X11 требуются библиотеки {libraries}, которых нет в этой системе. Оно будет открыто в Wayland, где меню могут отображаться не рядом с заголовками."
 
 #. text in phonefiletree.rs
 #. a torrent folder's download priority when its files have different ones
@@ -8843,8 +8843,8 @@ msgstr "Открыть торрент-файл"
 
 #. text in netcheck.rs
 #. the network notice's steps (#2545) for Avast; Protection, Firewall, Settings, View Firewall rules, Application rules, Apps, Blocked, Unblock are Avast's own names
-msgid "Open Avast → Protection → Firewall → Settings → View Firewall rules → Application rules, and let Mister Download Manager connect. If it is listed under Firewall → Apps → Blocked, choose Unblock."
-msgstr "Откройте Avast → «Защита» → «Брандмауэр» → «Настройки» → «Просмотр правил брандмауэра» → «Правила для приложений» и разрешите подключение для Mister Download Manager. Если программа есть в списке «Брандмауэр» → «Приложения» → «Блокированные», выберите «Разблокировать»."
+msgid "Open Avast → Protection → Firewall → Settings → View Firewall rules → Application rules, and let Files Download Manager connect. If it is listed under Firewall → Apps → Blocked, choose Unblock."
+msgstr "Откройте Avast → «Защита» → «Брандмауэр» → «Настройки» → «Просмотр правил брандмауэра» → «Правила для приложений» и разрешите подключение для Files Download Manager. Если программа есть в списке «Брандмауэр» → «Приложения» → «Блокированные», выберите «Разблокировать»."
 
 #. text in netcheck.rs
 #. the network notice's steps (#2545) for AVG; Menu, Settings, Basic Protection, Enhanced Firewall, View Firewall Rules, Application Rules, More, Allow new app are AVG's own names; {program} = MDM's program file
@@ -8897,32 +8897,32 @@ msgstr "Откройте его страницу на вкладке «Брау�
 
 #. text in netcheck.rs
 #. the network notice's steps (#2545) for Kaspersky; Settings, Security settings, Firewall, Application rules, Details and rules, Allow are Kaspersky's own names
-msgid "Open Kaspersky → Settings → Security settings → Firewall → Application rules, find Mister Download Manager, open Details and rules, and set its network rules to Allow."
-msgstr "Откройте Kaspersky → «Настройки» → «Настройки безопасности» → «Брандмауэр» → «Правила для приложений», найдите Mister Download Manager, откройте «Сведения и правила» и установите сетевые правила в значение «Разрешить»."
+msgid "Open Kaspersky → Settings → Security settings → Firewall → Application rules, find Files Download Manager, open Details and rules, and set its network rules to Allow."
+msgstr "Откройте Kaspersky → «Настройки» → «Настройки безопасности» → «Брандмауэр» → «Правила для приложений», найдите Files Download Manager, откройте «Сведения и правила» и установите сетевые правила в значение «Разрешить»."
 
 #. text in phonesystem.rs
 #. the phone's first start: a row that opens Android's "Open by default" settings of MDM
-msgid "Open links with Mister Download Manager"
-msgstr "Открывать ссылки с помощью Mister Download Manager"
+msgid "Open links with Files Download Manager"
+msgstr "Открывать ссылки с помощью Files Download Manager"
 
 #. checkbox in the Add torrent window
-msgid "Open magnet links and .torrent files with Mister Download Manager"
-msgstr "Открывать magnet-ссылки и .torrent-файлы с помощью Mister Download Manager"
+msgid "Open magnet links and .torrent files with Files Download Manager"
+msgstr "Открывать magnet-ссылки и .torrent-файлы с помощью Files Download Manager"
 
 #. text in netcheck.rs
 #. the network notice's steps (#2545) for McAfee; Firewall, Settings, Internet Connections for Programs, Add are McAfee's own names; {program} = MDM's program file
-msgid "Open McAfee → Firewall → Settings → Internet Connections for Programs, and give Mister Download Manager full access (or Add {program})."
-msgstr "Откройте McAfee → «Брандмауэр» → «Параметры» → «Интернет-соединения для программ» и предоставьте Mister Download Manager полный доступ (или нажмите «Добавить» и укажите {program})."
+msgid "Open McAfee → Firewall → Settings → Internet Connections for Programs, and give Files Download Manager full access (or Add {program})."
+msgstr "Откройте McAfee → «Брандмауэр» → «Параметры» → «Интернет-соединения для программ» и предоставьте Files Download Manager полный доступ (или нажмите «Добавить» и укажите {program})."
 
 #. text in minimode.rs; text in the tray icon's menu; text in traypanel.rs
 #. the notification-area icon's panel (#1365): its button that opens the main window (also the tray menu's first item)
-msgid "Open Mister Download Manager"
-msgstr "Открыть Mister Download Manager"
+msgid "Open Files Download Manager"
+msgstr "Открыть Files Download Manager"
 
 #. text in netcheck.rs
 #. the network notice's steps (#2545) for Norton; Security, Advanced Security, Network, Smart Firewall, Program Control, Allow are Norton's own names
-msgid "Open Norton → Security → Advanced Security → Network → Smart Firewall → Program Control, choose Mister Download Manager and set its access to Allow."
-msgstr "Откройте Norton → «Безопасность» → «Расширенная безопасность» → «Сеть» → «Умный брандмауэр» → «Управление программами», выберите Mister Download Manager и установите доступ в значение «Разрешить»."
+msgid "Open Norton → Security → Advanced Security → Network → Smart Firewall → Program Control, choose Files Download Manager and set its access to Allow."
+msgstr "Откройте Norton → «Безопасность» → «Расширенная безопасность» → «Сеть» → «Умный брандмауэр» → «Управление программами», выберите Files Download Manager и установите доступ в значение «Разрешить»."
 
 #. button in the Refresh download address window
 #. verb: open the download's web page in the browser
@@ -9126,8 +9126,8 @@ msgstr "Сопрячь устройство..."
 
 #. text in remote.rs
 #. remote control page (on a phone): title of the pairing screen
-msgid "Pair with Mister Download Manager"
-msgstr "Подключить к Mister Download Manager"
+msgid "Pair with Files Download Manager"
+msgstr "Подключить к Files Download Manager"
 
 #. text in the Options window
 #. column title: when the device was paired
@@ -10452,8 +10452,8 @@ msgid "Select or unselect the download with the dotted outline"
 msgstr "Выбрать или отменить выбор загрузки с пунктирной рамкой"
 
 #. group box title in the Options window
-msgid "Select sounds for Mister Download Manager events"
-msgstr "Выбрать звуки для событий Mister Download Manager"
+msgid "Select sounds for Files Download Manager events"
+msgstr "Выбрать звуки для событий Files Download Manager"
 
 #. what a keyboard shortcut does in the Help menu's windows (About, updates, shortcuts, Tell a friend)
 msgid "Select the downloads in the box"
@@ -10670,8 +10670,8 @@ msgstr "Поделиться ссылкой"
 
 #. text in phone.rs
 #. the phone's empty list, under "No downloads yet"
-msgid "Share a link to Mister Download Manager from any app, or copy it and tap Add link."
-msgstr "Поделитесь ссылкой на Mister Download Manager из любого приложения или скопируйте её и нажмите «Добавить ссылку»."
+msgid "Share a link to Files Download Manager from any app, or copy it and tap Add link."
+msgstr "Поделитесь ссылкой на Files Download Manager из любого приложения или скопируйте её и нажмите «Добавить ссылку»."
 
 #. text in phonedl.rs; window title in sharelimits.rs; text in sharelimits.rs
 #. the phone's selection menu: the torrent's own share limits
@@ -10707,8 +10707,8 @@ msgstr "Соотношение раздачи"
 
 #. text in phonesystem.rs
 #. the phone's Help page: the answer to "How do I download from another app?"
-msgid "Share the link (or the page) and choose Mister Download Manager. Or copy it, open the app and tap Add link."
-msgstr "Поделитесь ссылкой (или страницей) и выберите Mister Download Manager. Или скопируйте её, откройте приложение и нажмите «Добавить ссылку»."
+msgid "Share the link (or the page) and choose Files Download Manager. Or copy it, open the app and tap Add link."
+msgstr "Поделитесь ссылкой (или страницей) и выберите Files Download Manager. Или скопируйте её, откройте приложение и нажмите «Добавить ссылку»."
 
 #. text in phonetorrent.rs; text in a download's progress window
 #. a torrent's General tab: how long it has been shared once finished, in all
@@ -11373,8 +11373,8 @@ msgid "Start download at"
 msgstr "Начать загрузку в"
 
 #. checkbox in the Scheduler window
-msgid "Start download on Mister Download Manager startup"
-msgstr "Начать загрузку при запуске Mister Download Manager"
+msgid "Start download on Files Download Manager startup"
+msgstr "Начать загрузку при запуске Files Download Manager"
 
 #. checkbox in the Options window; text in settingsnames.rs
 msgid "Start downloading immediately while displaying \"Download File Info\" dialog"
@@ -11461,7 +11461,7 @@ msgid "Started with the computer, it starts minimized: no notification area show
 msgstr "Запускается вместе с компьютером в свёрнутом виде: значок в области уведомлений не отображается"
 
 #. text in the Options window
-#. tooltip of "Launch Mister Download Manager on startup": started with the computer, MDM's window stays hidden, its icon in the notification area (system tray)
+#. tooltip of "Launch Files Download Manager on startup": started with the computer, MDM's window stays hidden, its icon in the notification area (system tray)
 msgid "Started with the computer, it waits in the notification area"
 msgstr "Запускается вместе с компьютером и ожидает в области уведомлений"
 
@@ -11471,7 +11471,7 @@ msgid "Started with yt-dlp {version} ({format})"
 msgstr "Запущено с yt-dlp {version} ({format})"
 
 #. text in android.rs
-#. the phone's notification while Mister Download Manager, closed, waits a moment for a queue's start time to start it; {queue} = the queue's name
+#. the phone's notification while Files Download Manager, closed, waits a moment for a queue's start time to start it; {queue} = the queue's name
 #. {queue} = a queue name such as "Main queue" (keep the braces as they are)
 msgid "Starting the queue \"{queue}\" at its start time"
 msgstr "Запуск очереди «{queue}» по расписанию"
@@ -11858,7 +11858,7 @@ msgid "Tap to open it and try again"
 msgstr "Нажмите, чтобы открыть приложение и повторить попытку"
 
 #. text in android.rs
-#. the phone's notice at a queue's start time, under "The queue … is due to start": a tap opens Mister Download Manager and starts the queue
+#. the phone's notice at a queue's start time, under "The queue … is due to start": a tap opens Files Download Manager and starts the queue
 msgid "Tap to start it now"
 msgstr "Нажмите, чтобы запустить сейчас"
 
@@ -12064,13 +12064,13 @@ msgstr "Браузеры настроены для копии, которая о
 
 #. text in extension.rs
 #. a check of Test browser integration: the browsers find MDM's helper program
-msgid "The browsers can find Mister Download Manager"
-msgstr "Браузеры могут найти Mister Download Manager"
+msgid "The browsers can find Files Download Manager"
+msgstr "Браузеры могут найти Files Download Manager"
 
 #. text in extension.rs
 #. under "An older registry entry is in the way" (Test browser integration, Windows): the entry is in the part of the registry 32-bit programs use, which the browsers read before the right entry; it leads to another copy of MDM or to one that was deleted; then what the Set it up button does about it
-msgid "The browsers read it before the right one, and it leads to another copy of Mister Download Manager or to one that is gone. Set it up gives your account an entry of its own, which the browsers read first."
-msgstr "Браузеры читают её раньше правильной, и она ведёт к другой копии Mister Download Manager или к той, которая уже удалена. Настройка создаёт собственную запись для вашей учётной записи, которую браузеры читают первой."
+msgid "The browsers read it before the right one, and it leads to another copy of Files Download Manager or to one that is gone. Set it up gives your account an entry of its own, which the browsers read first."
+msgstr "Браузеры читают её раньше правильной, и она ведёт к другой копии Files Download Manager или к той, которая уже удалена. Настройка создаёт собственную запись для вашей учётной записи, которую браузеры читают первой."
 
 #. text in phonebrowser.rs
 #. the phone's browser, the lock's sheet: why a site's certificate isn't valid
@@ -12158,8 +12158,8 @@ msgstr "Не удалось выключить компьютер: {error}"
 
 #. text in the Scheduler window
 #. tooltip on the Scheduler's "Wake the computer to run this queue"
-msgid "The computer is woken a minute before the start time and kept awake while the queue runs. Mister Download Manager has to be running (it can wait in the notification area)."
-msgstr "Компьютер выводится из спящего режима за минуту до времени начала и остается активным, пока выполняется очередь. Mister Download Manager должен быть запущен (он может ожидать в области уведомлений)."
+msgid "The computer is woken a minute before the start time and kept awake while the queue runs. Files Download Manager has to be running (it can wait in the notification area)."
+msgstr "Компьютер выводится из спящего режима за минуту до времени начала и остается активным, пока выполняется очередь. Files Download Manager должен быть запущен (он может ожидать в области уведомлений)."
 
 #. text in the Scheduler window
 #. the Scheduler, under "Wake the computer to run this queue": when it will happen; {date} = e.g. 06/11/2026, {time} = e.g. 22:59:00
@@ -12494,7 +12494,7 @@ msgid "the FTP server answered {code} {reply}"
 msgstr "FTP-сервер ответил {code} {reply}"
 
 #. text in extension.rs
-#. a check of Test browser integration: the browsers are set up, but the small helper program they start (misterdownloadmanager-nmhost) is gone
+#. a check of Test browser integration: the browsers are set up, but the small helper program they start (filesdownloadmanager-nmhost) is gone
 msgid "The helper program the browsers start is missing"
 msgstr "Вспомогательная программа, запускаемая браузерами, отсутствует"
 
@@ -12574,7 +12574,7 @@ msgid "The proxy's user name and password can't hold line breaks or tabs"
 msgstr "Имя пользователя и пароль прокси не могут содержать разрывы строк или табуляцию"
 
 #. text in android.rs
-#. the phone's notice at a queue's start time when Android doesn't let Mister Download Manager start it while it is closed; {queue} = the queue's name
+#. the phone's notice at a queue's start time when Android doesn't let Files Download Manager start it while it is closed; {queue} = the queue's name
 #. {queue} = a queue name such as "Main queue" (keep the braces as they are)
 msgid "The queue \"{queue}\" is due to start"
 msgstr "Очередь «{queue}» должна запуститься"
@@ -12667,8 +12667,8 @@ msgstr "не удалось установить защищенное соеди
 
 #. text in a dialog box
 #. \\n starts a new line: break lines where they fit the translation
-msgid "The selected download is not complete. Are you sure you want to delete\nit from Mister Download Manager list of downloads?"
-msgstr "Выбранная загрузка не завершена. Вы уверены, что хотите удалить\nее из списка загрузок Mister Download Manager?"
+msgid "The selected download is not complete. Are you sure you want to delete\nit from Files Download Manager list of downloads?"
+msgstr "Выбранная загрузка не завершена. Вы уверены, что хотите удалить\nее из списка загрузок Files Download Manager?"
 
 #. text in the Download video window
 msgid "The selected quality is no longer available. Choose another quality."
@@ -13083,8 +13083,8 @@ msgstr "Эти настройки недоступны, когда включё�
 
 #. text in the Options window; text in phonesettings.rs
 #. Import settings: the settings were exported by a newer version of MDM
-msgid "They come from a newer Mister Download Manager: what this version doesn't know is kept for when it is updated."
-msgstr "Они экспортированы из более новой версии Mister Download Manager: неизвестные этой версии параметры сохранены на случай её обновления."
+msgid "They come from a newer Files Download Manager: what this version doesn't know is kept for when it is updated."
+msgstr "Они экспортированы из более новой версии Files Download Manager: неизвестные этой версии параметры сохранены на случай её обновления."
 
 #. text in partpack.rs
 #. Export unfinished download, under "Include request headers and cookies": why they are left out unless ticked
@@ -13154,8 +13154,8 @@ msgstr "Этот компьютер отклонил подключение MDM:
 
 #. text in the Help menu's windows (About, updates, shortcuts, Tell a friend)
 #. Check for updates, offered once by the copy of MDM made for Windows 7 when it runs on Windows 10 or 11: what it is
-msgid "This copy of Mister Download Manager is made for Windows 7, and this PC runs a newer Windows."
-msgstr "Эта копия Mister Download Manager создана для Windows 7, а на этом компьютере установлена более новая версия Windows."
+msgid "This copy of Files Download Manager is made for Windows 7, and this PC runs a newer Windows."
+msgstr "Эта копия Files Download Manager создана для Windows 7, а на этом компьютере установлена более новая версия Windows."
 
 #. text in extension.rs
 #. a check of Test browser integration: MDM was started from inside a zip (or from the temporary folder), which is deleted after it quits, so it can't be connected to the browsers
@@ -13184,14 +13184,14 @@ msgstr "У этой загрузки нет собственных заголо�
 
 #. text in phonebrowser.rs
 #. the phone's browser: a page's download MDM can't take (made by the page itself, a blob: or data: address)
-msgid "This download is made by the page itself, and can't be handed to Mister Download Manager."
-msgstr "Эта загрузка выполняется самой страницей и не может быть передана в Mister Download Manager."
+msgid "This download is made by the page itself, and can't be handed to Files Download Manager."
+msgstr "Эта загрузка выполняется самой страницей и не может быть передана в Files Download Manager."
 
 #. text in listbackup.rs
 #. Import download list: the file was saved by a newer version of MDM whose list this one can't read; {version} = that version, like 0.9.0
 #. {version} = a version number (keep the braces as they are)
-msgid "This download list was saved by a newer Mister Download Manager ({version}), and this version can't read its downloads. Update MDM, then import it again."
-msgstr "Этот список загрузок сохранён в более новой версии Mister Download Manager ({version}), и текущая версия не может его прочитать. Обновите MDM и повторите импорт."
+msgid "This download list was saved by a newer Files Download Manager ({version}), and this version can't read its downloads. Update MDM, then import it again."
+msgstr "Этот список загрузок сохранён в более новой версии Files Download Manager ({version}), и текущая версия не может его прочитать. Обновите MDM и повторите импорт."
 
 #. text in rssdlg.rs
 #. RSS feeds window: in the empty list of articles of a feed that has none
@@ -13235,13 +13235,13 @@ msgstr "Этот файл слишком велик для торрент-фай
 
 #. text in listbackup.rs
 #. Import download list: the file picked is something else than a download list saved with Tasks → Export → Download list backup...
-msgid "This file isn't a Mister Download Manager download list. Save one with Tasks → Export → Download list backup... in the other MDM."
-msgstr "Этот файл не является списком загрузок Mister Download Manager. Сохраните список с помощью меню «Задачи» → «Экспорт» → «Резервная копия списка загрузок...» в другой копии MDM."
+msgid "This file isn't a Files Download Manager download list. Save one with Tasks → Export → Download list backup... in the other MDM."
+msgstr "Этот файл не является списком загрузок Files Download Manager. Сохраните список с помощью меню «Задачи» → «Экспорт» → «Резервная копия списка загрузок...» в другой копии MDM."
 
 #. text in partpack.rs
 #. Import unfinished download: the file picked isn't one (not made by Export unfinished download, or cut short while it was copied)
-msgid "This file isn't an unfinished download exported by Mister Download Manager, or it is cut short."
-msgstr "Этот файл не является незавершённой загрузкой, экспортированной Mister Download Manager, или он обрезан."
+msgid "This file isn't an unfinished download exported by Files Download Manager, or it is cut short."
+msgstr "Этот файл не является незавершённой загрузкой, экспортированной Files Download Manager, или он обрезан."
 
 #. text in torrent downloads
 #. Rename inside a torrent: the file or folder isn't in it (any more)
@@ -13251,8 +13251,8 @@ msgstr "Этого файла нет в торренте"
 #. text in partpack.rs
 #. Import unfinished download: the file was made by a newer MDM; {version} is its version number (like 0.7.0)
 #. {version} = a version number (keep the braces as they are)
-msgid "This file was exported by a newer Mister Download Manager ({version}): update this one to import it."
-msgstr "Этот файл экспортирован в более новой версии Mister Download Manager ({version}): обновите программу для его импорта."
+msgid "This file was exported by a newer Files Download Manager ({version}): update this one to import it."
+msgstr "Этот файл экспортирован в более новой версии Files Download Manager ({version}): обновите программу для его импорта."
 
 #. message or event log entry in the main window
 #. a download's log: its folder can't be written, so it goes on in another folder; {folder} = that folder
@@ -13280,8 +13280,8 @@ msgstr "для этого файла Google Диска требуется вхо
 
 #. text in the Link grabber window
 #. Link grabber, the hover tip of a Google Drive folder's status: the folder isn't shared with everyone; how to send it with the browser's sign-in (the browser's right-click command, keep its name as the browser extension shows it)
-msgid "This Google Drive folder needs you to sign in: sign in to Google in your browser, then right-click the folder's link there and choose Download with Mister Download Manager."
-msgstr "Для этой папки Google Диска требуется вход: войдите в Google в браузере, затем щелкните правой кнопкой мыши ссылку на папку и выберите «Скачать с помощью Mister Download Manager»."
+msgid "This Google Drive folder needs you to sign in: sign in to Google in your browser, then right-click the folder's link there and choose Download with Files Download Manager."
+msgstr "Для этой папки Google Диска требуется вход: войдите в Google в браузере, затем щелкните правой кнопкой мыши ссылку на папку и выберите «Скачать с помощью Files Download Manager»."
 
 #. text in errors.rs
 #. a download's error: the address is a Google Drive folder, which isn't one file
@@ -13303,8 +13303,8 @@ msgid "This is the installed copy, not a portable one"
 msgstr "Это установленная копия, а не портативная"
 
 #. text in settingsio.rs
-msgid "This is too large to be Mister Download Manager settings."
-msgstr "Файл слишком велик для параметров Mister Download Manager."
+msgid "This is too large to be Files Download Manager settings."
+msgstr "Файл слишком велик для параметров Files Download Manager."
 
 #. text in errors.rs
 #. Zip preview (#1775): the address isn't a ZIP archive whose list of files MDM can read on the server
@@ -13312,9 +13312,9 @@ msgid "this isn't a ZIP archive MDM can look inside on the server: download the 
 msgstr "это не ZIP-архив, содержимое которого MDM может просмотреть на сервере: скачайте весь файл"
 
 #. text in settingsio.rs
-#. Options → Export / Import settings: what was pasted or picked is something else than settings copied or exported from Mister Download Manager
-msgid "This isn't Mister Download Manager settings. Copy them with Copy as text, or save them with Export to a file, in the other MDM."
-msgstr "Это не параметры Mister Download Manager. Скопируйте их с помощью «Копировать как текст» или сохраните через «Экспорт в файл» в другой копии MDM."
+#. Options → Export / Import settings: what was pasted or picked is something else than settings copied or exported from Files Download Manager
+msgid "This isn't Files Download Manager settings. Copy them with Copy as text, or save them with Export to a file, in the other MDM."
+msgstr "Это не параметры Files Download Manager. Скопируйте их с помощью «Копировать как текст» или сохраните через «Экспорт в файл» в другой копии MDM."
 
 #. text in playlistdlg.rs
 #. in Download video, a playlist or channel that lists no video
@@ -13458,8 +13458,8 @@ msgstr "Этот торрент использует папку назначен
 #. text in edition.rs
 #. why the Google Play version of MDM doesn't download an address; {site} = the site ("youtube.com")
 #. {site} = a web site's name such as "example.com" (keep the braces as they are)
-msgid "This version of Mister Download Manager, from Google Play, doesn't download from {site}."
-msgstr "Эта версия Mister Download Manager из Google Play не загружает файлы с {site}."
+msgid "This version of Files Download Manager, from Google Play, doesn't download from {site}."
+msgstr "Эта версия Files Download Manager из Google Play не загружает файлы с {site}."
 
 #. text in errors.rs
 msgid "this version's helpers come with the app and are updated with it"
@@ -13618,8 +13618,8 @@ msgstr "Время «До» должно быть после времени «О
 
 #. text in phonesystem.rs
 #. the phone's dialog after a queue's start time is set, when Android's "Alarms & reminders" doesn't allow MDM's alarms; "Alarms & reminders" is the name of Android's setting
-msgid "To start the queue at its start time while Mister Download Manager is closed, Android needs it allowed in Alarms & reminders. Without it, the queue starts by itself only while the app is open; otherwise a notice around the start time lets you start it."
-msgstr "Чтобы запускать очередь по расписанию при закрытом приложении Mister Download Manager, требуется включить разрешение в системном разделе «Будильники и напоминания». Без него очередь запустится автоматически только при открытом приложении; в противном случае около времени начала появится уведомление для ручного запуска."
+msgid "To start the queue at its start time while Files Download Manager is closed, Android needs it allowed in Alarms & reminders. Without it, the queue starts by itself only while the app is open; otherwise a notice around the start time lets you start it."
+msgstr "Чтобы запускать очередь по расписанию при закрытом приложении Files Download Manager, требуется включить разрешение в системном разделе «Будильники и напоминания». Без него очередь запустится автоматически только при открытом приложении; в противном случае около времени начала появится уведомление для ручного запуска."
 
 #. text in the Batch download window; text in batchphone.rs
 msgid "To:"
@@ -13888,8 +13888,8 @@ msgstr "Включите «Разрешить неподписанные рас�
 
 #. text in extension.rs
 #. step 8 of turning on the Safari extension
-msgid "Turn on \"Mister Download Manager\" and allow it on all websites."
-msgstr "Включите «Mister Download Manager» и разрешите его на всех веб-сайтах."
+msgid "Turn on \"Files Download Manager\" and allow it on all websites."
+msgstr "Включите «Files Download Manager» и разрешите его на всех веб-сайтах."
 
 #. text in extension.rs
 #. step 4 of turning on the Safari extension; the quoted switch name is what Safari's settings show in this language: use Apple's own words for it, or keep the English name when unsure
@@ -14111,8 +14111,8 @@ msgstr "До перезапуска MDM"
 
 #. text in phone.rs
 #. the phone's Browser page, under "The browser is coming soon"
-msgid "Until then, share a link from any browser to Mister Download Manager, or copy it and tap Add link."
-msgstr "А пока поделитесь ссылкой из любого браузера в Mister Download Manager или скопируйте её и нажмите «Добавить ссылку»."
+msgid "Until then, share a link from any browser to Files Download Manager, or copy it and tap Add link."
+msgstr "А пока поделитесь ссылкой из любого браузера в Files Download Manager или скопируйте её и нажмите «Добавить ссылку»."
 
 #. button in the Options window; text in phoneoptions.rs
 #. button (short): move the account up the list (accounts are asked in the list's order)
@@ -14745,8 +14745,8 @@ msgstr "Выходные"
 
 #. text in phonesystem.rs; text in setup.rs
 #. title of the first start's setup window (the language, the video helpers, the browser extension)
-msgid "Welcome to Mister Download Manager"
-msgstr "Добро пожаловать в Mister Download Manager"
+msgid "Welcome to Files Download Manager"
+msgstr "Добро пожаловать в Files Download Manager"
 
 #. text in countries.rs
 #. a country's name (where a download's server is)
@@ -14954,9 +14954,9 @@ msgid "Windows says {kb} isn't for this computer, so it wasn't installed."
 msgstr "Windows сообщает, что обновление {kb} не подходит для этого компьютера, поэтому оно не было установлено."
 
 #. message or event log entry in the main window
-#. after ticking "Open magnet links and .torrent files with Mister Download Manager", when Windows' Default apps keeps another app; {apps}: their names. "MAGNET" as Windows' Default apps lists it
-msgid "Windows still opens magnet links or .torrent files with {apps}, chosen in Windows' Default apps, where only you can change it. Settings opens there now: pick Mister Download Manager for MAGNET and .torrent."
-msgstr "Windows по-прежнему открывает magnet-ссылки или .torrent-файлы с помощью {apps}, выбранных в «Приложениях по умолчанию» Windows, где только вы можете это изменить. Сейчас откроются «Параметры»: выберите Mister Download Manager для MAGNET и .torrent."
+#. after ticking "Open magnet links and .torrent files with Files Download Manager", when Windows' Default apps keeps another app; {apps}: their names. "MAGNET" as Windows' Default apps lists it
+msgid "Windows still opens magnet links or .torrent files with {apps}, chosen in Windows' Default apps, where only you can change it. Settings opens there now: pick Files Download Manager for MAGNET and .torrent."
+msgstr "Windows по-прежнему открывает magnet-ссылки или .torrent-файлы с помощью {apps}, выбранных в «Приложениях по умолчанию» Windows, где только вы можете это изменить. Сейчас откроются «Параметры»: выберите Files Download Manager для MAGNET и .torrent."
 
 #. text in the Scheduler window
 #. the Scheduler, under "Wake the computer to run this queue" (Windows): its power option "Allow wake timers" is off
@@ -15068,8 +15068,8 @@ msgstr "Это можно изменить в любое время в пара�
 
 #. text in the Help menu's windows (About, updates, shortcuts, Tell a friend); text in phonesystem.rs
 #. {version} = a version number (keep the braces as they are)
-msgid "You have the latest version of Mister Download Manager ({version})."
-msgstr "У вас установлена последняя версия Mister Download Manager ({version})."
+msgid "You have the latest version of Files Download Manager ({version})."
+msgstr "У вас установлена последняя версия Files Download Manager ({version})."
 
 #. text in the Help menu's windows (About, updates, shortcuts, Tell a friend)
 #. Check for updates, under the new version's line, when MDM was installed by the Linux system's package manager (pacman, ...), which MDM can't update itself
@@ -15485,8 +15485,8 @@ msgstr "{file}: эти файлы остались на диске, потому
 #. text in partpack.rs
 #. Import unfinished download: what the file holds; {file} = the download's name; {so_far} = like "1.20 GB of 2.00 GB (60%)"; {site} = the site it comes from (like example.com); {version} = the MDM that exported it (like 0.6.0)
 #. {site} = a web site's name such as "example.com"; {version} = a version number (keep the braces as they are)
-msgid "{file}: {so_far} downloaded from {site}, exported by Mister Download Manager {version}."
-msgstr "{file}: загружено {so_far} с {site}, экспортировано в Mister Download Manager {version}."
+msgid "{file}: {so_far} downloaded from {site}, exported by Files Download Manager {version}."
+msgstr "{file}: загружено {so_far} с {site}, экспортировано в Files Download Manager {version}."
 
 #. text in partpack.rs
 #. Export unfinished download: the download and how much of it is on the disk; {file} = its name; {so_far} = like "1.20 GB of 2.00 GB (60%)"
@@ -15901,8 +15901,8 @@ msgstr "{runtime}, прежняя копия MDM: при следующем об
 
 #. text in helpers.rs
 #. Video helpers: MDM's own Node.js is the JavaScript runtime; {runtime} = "Node.js" and its version
-msgid "{runtime}, Mister Download Manager's own copy"
-msgstr "{runtime}, собственная копия Mister Download Manager"
+msgid "{runtime}, Files Download Manager's own copy"
+msgstr "{runtime}, собственная копия Files Download Manager"
 
 #. text in helpers.rs
 #. Video helpers: the JavaScript runtime the person chose; {runtime} = its name and version ("Node.js 24.11.0"), {path} = where it is
@@ -16220,10 +16220,10 @@ msgid "Upload speed"
 msgstr "Скорость отдачи"
 
 #. text in the browser extension
-#. in the menu under the download button over a video: the page is a list of videos (a playlist), whose videos are chosen in the app's window; keep the name Mister Download Manager as it is
+#. in the menu under the download button over a video: the page is a list of videos (a playlist), whose videos are chosen in the app's window; keep the name Files Download Manager as it is
 msgctxt "extension"
-msgid "A list of videos: choose them in Mister Download Manager"
-msgstr "Список видео: выберите их в Mister Download Manager"
+msgid "A list of videos: choose them in Files Download Manager"
+msgstr "Список видео: выберите их в Files Download Manager"
 
 #. text in the browser extension
 #. link after popup_by_hand_firefox in the toolbar button's popup: opens the add-on's page on addons.mozilla.org (Firefox's add-ons store), whose copy Firefox keeps and updates; keep addons.mozilla.org as it is
@@ -16250,7 +16250,7 @@ msgid "Added to the queue"
 msgstr "Добавлено в очередь"
 
 #. text in the browser extension
-#. filter in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads): every download; short
+#. filter in the Downloads tab of the toolbar button's popup (the list of Files Download Manager's newest downloads): every download; short
 #. chip in the menu of the download button over a video, filtering the list of qualities: show every quality (or any file type, any codec); short, one word
 msgctxt "extension"
 msgid "All"
@@ -16270,10 +16270,10 @@ msgid "Allow on all sites"
 msgstr "Разрешить на всех сайтах"
 
 #. text in the browser extension
-#. choice under Send downloads to: an MDM running on another computer of the network, such as a home server; keep the name Mister Download Manager as it is
+#. choice under Send downloads to: an MDM running on another computer of the network, such as a home server; keep the name Files Download Manager as it is
 msgctxt "extension"
-msgid "Another Mister Download Manager (a server)"
-msgstr "Другой Mister Download Manager (сервер)"
+msgid "Another Files Download Manager (a server)"
+msgstr "Другой Files Download Manager (сервер)"
 
 #. text in the browser extension
 #. tab above the list of qualities in the menu under the download button over a video: the choices that are sound only (MP3, Opus and the like); short, one word
@@ -16306,7 +16306,7 @@ msgid "Browser extension"
 msgstr "Расширение браузера"
 
 #. text in the browser extension
-#. menu command of the download button over a video: opens its settings in Mister Download Manager
+#. menu command of the download button over a video: opens its settings in Files Download Manager
 #. the trailing ... means it is still going on: keep it
 msgctxt "extension"
 msgid "Button settings..."
@@ -16319,16 +16319,16 @@ msgid "can't be saved"
 msgstr "невозможно сохранить"
 
 #. text in the browser extension
-#. in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads) when the browser can't reach the app (why is said below it); keep the name Mister Download Manager as it is
+#. in the Downloads tab of the toolbar button's popup (the list of Files Download Manager's newest downloads) when the browser can't reach the app (why is said below it); keep the name Files Download Manager as it is
 msgctxt "extension"
-msgid "Can't reach Mister Download Manager"
-msgstr "Не удаётся подключиться к Mister Download Manager"
+msgid "Can't reach Files Download Manager"
+msgstr "Не удаётся подключиться к Files Download Manager"
 
 #. text in the browser extension
-#. in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads) when the other Mister Download Manager (a server) doesn't answer; keep the name Mister Download Manager as it is
+#. in the Downloads tab of the toolbar button's popup (the list of Files Download Manager's newest downloads) when the other Files Download Manager (a server) doesn't answer; keep the name Files Download Manager as it is
 msgctxt "extension"
-msgid "Can't reach the Mister Download Manager at {server}"
-msgstr "Не удаётся подключиться к Mister Download Manager на сервере {server}"
+msgid "Can't reach the Files Download Manager at {server}"
+msgstr "Не удаётся подключиться к Files Download Manager на сервере {server}"
 
 #. text in the browser extension
 #. shown briefly on the download button when nothing on the page says which video the player is playing, so nothing was sent
@@ -16343,25 +16343,25 @@ msgid "Cancel"
 msgstr "Отмена"
 
 #. text in the browser extension
-#. in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads) when the other Mister Download Manager (a server) doesn't answer; Settings, Send downloads to and Open it are the names of a tab, a section and a button of the popup
+#. in the Downloads tab of the toolbar button's popup (the list of Files Download Manager's newest downloads) when the other Files Download Manager (a server) doesn't answer; Settings, Send downloads to and Open it are the names of a tab, a section and a button of the popup
 msgctxt "extension"
 msgid "Check that it's running, and that this browser accepts its certificate (Settings → Send downloads to → Open it)."
 msgstr "Убедитесь, что он запущен и что этот браузер принимает его сертификат («Параметры» → «Отправлять загрузки в» → «Открыть его»)."
 
 #. text in the browser extension
-#. button of the question in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads): takes the finished downloads off the list; verb
+#. button of the question in the Downloads tab of the toolbar button's popup (the list of Files Download Manager's newest downloads): takes the finished downloads off the list; verb
 msgctxt "extension"
 msgid "Clear"
 msgstr "Очистить"
 
 #. text in the browser extension
-#. button in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads): takes the finished downloads off the list (their files stay); short
+#. button in the Downloads tab of the toolbar button's popup (the list of Files Download Manager's newest downloads): takes the finished downloads off the list (their files stay); short
 msgctxt "extension"
 msgid "Clear finished"
 msgstr "Очистить завершенные"
 
 #. text in the browser extension
-#. title of the question in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads) before the finished downloads are taken off the list
+#. title of the question in the Downloads tab of the toolbar button's popup (the list of Files Download Manager's newest downloads) before the finished downloads are taken off the list
 msgctxt "extension"
 msgid "Clear finished downloads?"
 msgstr "Очистить завершенные загрузки?"
@@ -16379,17 +16379,17 @@ msgid "Connected"
 msgstr "Подключено"
 
 #. text in the browser extension
-#. the toolbar button's status when the browser reaches the app; keep the name Mister Download Manager as it is
+#. the toolbar button's status when the browser reaches the app; keep the name Files Download Manager as it is
 msgctxt "extension"
-msgid "Connected to Mister Download Manager"
-msgstr "Подключено к Mister Download Manager"
+msgid "Connected to Files Download Manager"
+msgstr "Подключено к Files Download Manager"
 
 #. text in the browser extension
-#. the toolbar button's status when the browser reaches the app, with the app's version number; keep the name Mister Download Manager as it is
+#. the toolbar button's status when the browser reaches the app, with the app's version number; keep the name Files Download Manager as it is
 #. {version} = a version number (keep the braces as they are)
 msgctxt "extension"
-msgid "Connected to Mister Download Manager {version}"
-msgstr "Подключено к Mister Download Manager {version}"
+msgid "Connected to Files Download Manager {version}"
+msgstr "Подключено к Files Download Manager {version}"
 
 #. text in the browser extension
 #. under the extension's name in the toolbar button's popup: the browser reaches the app; its version follows; short
@@ -16399,19 +16399,19 @@ msgid "Connected · {version}"
 msgstr "Подключено · {version}"
 
 #. text in the browser extension
-#. said briefly in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads) after Copy file
+#. said briefly in the Downloads tab of the toolbar button's popup (the list of Files Download Manager's newest downloads) after Copy file
 msgctxt "extension"
 msgid "Copied {file}. Paste it into a folder, a chat or a message."
 msgstr "Скопировано {file}. Вставьте его в папку, чат или сообщение."
 
 #. text in the browser extension
-#. command in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads): puts the file itself on the clipboard, to paste it into a folder, a chat or a message
+#. command in the Downloads tab of the toolbar button's popup (the list of Files Download Manager's newest downloads): puts the file itself on the clipboard, to paste it into a folder, a chat or a message
 msgctxt "extension"
 msgid "Copy file"
 msgstr "Копировать файл"
 
 #. text in the browser extension
-#. command in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads): copies the download's address
+#. command in the Downloads tab of the toolbar button's popup (the list of Files Download Manager's newest downloads): copies the download's address
 msgctxt "extension"
 msgid "Copy link"
 msgstr "Копировать ссылку"
@@ -16423,27 +16423,27 @@ msgid "Could not look it up"
 msgstr "Не удалось выполнить поиск"
 
 #. text in the browser extension
-#. button of the question in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads): deletes the file; verb
+#. button of the question in the Downloads tab of the toolbar button's popup (the list of Files Download Manager's newest downloads): deletes the file; verb
 msgctxt "extension"
 msgid "Delete"
 msgstr "Удалить"
 
 #. text in the browser extension
-#. command in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads): takes the download off the list and deletes its file from the disk (it asks first)
+#. command in the Downloads tab of the toolbar button's popup (the list of Files Download Manager's newest downloads): takes the download off the list and deletes its file from the disk (it asks first)
 #. the trailing ... means it is still going on: keep it
 msgctxt "extension"
 msgid "Delete file..."
 msgstr "Удалить файл..."
 
 #. text in the browser extension
-#. title of the question in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads) before a download's file is deleted
+#. title of the question in the Downloads tab of the toolbar button's popup (the list of Files Download Manager's newest downloads) before a download's file is deleted
 msgctxt "extension"
 msgid "Delete the file?"
 msgstr "Удалить файл?"
 
 #. text in the browser extension
-#. filter in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads): the finished downloads; short
-#. a download's line in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads): it has just finished; short
+#. filter in the Downloads tab of the toolbar button's popup (the list of Files Download Manager's newest downloads): the finished downloads; short
+#. a download's line in the Downloads tab of the toolbar button's popup (the list of Files Download Manager's newest downloads): it has just finished; short
 msgctxt "extension"
 msgid "Done"
 msgstr "Готово"
@@ -16462,16 +16462,16 @@ msgid "Download a part from here..."
 msgstr "Загрузить часть отсюда..."
 
 #. text in the browser extension
-#. command in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads): downloads the file again from the start
+#. command in the Downloads tab of the toolbar button's popup (the list of Files Download Manager's newest downloads): downloads the file again from the start
 msgctxt "extension"
 msgid "Download again"
 msgstr "Скачать снова"
 
 #. text in the browser extension
-#. command in the browser's right-click menu on a page: download the links of the whole page; keep the name Mister Download Manager as it is
+#. command in the browser's right-click menu on a page: download the links of the whole page; keep the name Files Download Manager as it is
 msgctxt "extension"
-msgid "Download all links with Mister Download Manager"
-msgstr "Загрузить все ссылки с Mister Download Manager"
+msgid "Download all links with Files Download Manager"
+msgstr "Загрузить все ссылки с Files Download Manager"
 
 #. text in the browser extension
 #. first line of the list under the download button over a video: downloads the best quality at once; the quality, its file type and size follow on the same line; short
@@ -16486,10 +16486,10 @@ msgid "Download button over videos"
 msgstr "Кнопка загрузки над видео"
 
 #. text in the browser extension
-#. command in the browser's right-click menu on selected text: download the links in the selection; keep the name Mister Download Manager as it is
+#. command in the browser's right-click menu on selected text: download the links in the selection; keep the name Files Download Manager as it is
 msgctxt "extension"
-msgid "Download selected links with Mister Download Manager"
-msgstr "Загрузить выбранные ссылки с Mister Download Manager"
+msgid "Download selected links with Files Download Manager"
+msgstr "Загрузить выбранные ссылки с Files Download Manager"
 
 #. text in the browser extension
 #. first line of the tooltip of the download button over a video while the app is still finding its qualities
@@ -16504,10 +16504,10 @@ msgid "Download video"
 msgstr "Скачать видео"
 
 #. text in the browser extension
-#. command in the browser's right-click menu on a link, picture, video or sound; keep the name Mister Download Manager as it is
+#. command in the browser's right-click menu on a link, picture, video or sound; keep the name Files Download Manager as it is
 msgctxt "extension"
-msgid "Download with Mister Download Manager"
-msgstr "Загрузить с помощью Mister Download Manager"
+msgid "Download with Files Download Manager"
+msgstr "Загрузить с помощью Files Download Manager"
 
 #. text in the browser extension
 #. first line of the tooltip of the download button over a video: what one click downloads; $what$ is a quality, a file type and a size, e.g. '1080p MP4 · 412 MB'
@@ -16516,7 +16516,7 @@ msgid "Download {what}"
 msgstr "Скачать {what}"
 
 #. text in the browser extension
-#. said briefly in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads) after Download again
+#. said briefly in the Downloads tab of the toolbar button's popup (the list of Files Download Manager's newest downloads) after Download again
 msgctxt "extension"
 msgid "Downloading {file} again"
 msgstr "Повторная загрузка {file}"
@@ -16529,7 +16529,7 @@ msgid "Downloading: {count}"
 msgstr "Загружается: {count}"
 
 #. text in the browser extension
-#. tab in the toolbar button's popup: the list of Mister Download Manager's newest downloads; noun, short
+#. tab in the toolbar button's popup: the list of Files Download Manager's newest downloads; noun, short
 msgctxt "extension"
 msgid "Downloads"
 msgstr "Загрузки"
@@ -16560,20 +16560,20 @@ msgid "Enter its https:// address."
 msgstr "Введите его адрес https://."
 
 #. text in the browser extension
-#. filter in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads): the downloads that failed; short
-#. a download's line in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads): it failed; short
+#. filter in the Downloads tab of the toolbar button's popup (the list of Files Download Manager's newest downloads): the downloads that failed; short
+#. a download's line in the Downloads tab of the toolbar button's popup (the list of Files Download Manager's newest downloads): it failed; short
 msgctxt "extension"
 msgid "Failed"
 msgstr "Сбой"
 
 #. text in the browser extension
-#. a download's line in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads): it failed, and why (the app's words)
+#. a download's line in the Downloads tab of the toolbar button's popup (the list of Files Download Manager's newest downloads): it failed, and why (the app's words)
 msgctxt "extension"
 msgid "Failed: {why}"
 msgstr "Сбой: {why}"
 
 #. text in the browser extension
-#. a finished download's line in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads) when its file is no longer where it was saved
+#. a finished download's line in the Downloads tab of the toolbar button's popup (the list of Files Download Manager's newest downloads) when its file is no longer where it was saved
 msgctxt "extension"
 msgid "File deleted or moved"
 msgstr "Файл удален или перемещен"
@@ -16597,7 +16597,7 @@ msgid "Find this page's pictures at the largest size it lists, then send the one
 msgstr "Найти на странице изображения в максимальном размере и отправить нужные в Перехват ссылок."
 
 #. text in the browser extension
-#. said briefly in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads) after Clear finished
+#. said briefly in the Downloads tab of the toolbar button's popup (the list of Files Download Manager's newest downloads) after Clear finished
 msgctxt "extension"
 msgid "Finished downloads cleared"
 msgstr "Завершенные загрузки очищены"
@@ -16615,10 +16615,10 @@ msgid "Get MDM"
 msgstr "Получить MDM"
 
 #. text in the browser extension
-#. the extension's description in the browser's list of extensions; keep the name Mister Download Manager as it is
+#. the extension's description in the browser's list of extensions; keep the name Files Download Manager as it is
 msgctxt "extension"
-msgid "Hands downloads from the browser to Mister Download Manager."
-msgstr "Передает загрузки из браузера в Mister Download Manager."
+msgid "Hands downloads from the browser to Files Download Manager."
+msgstr "Передает загрузки из браузера в Files Download Manager."
 
 #. text in the browser extension
 #. link in the toolbar button's popup to the help page
@@ -16675,10 +16675,10 @@ msgid "It shows no code now: click Pair a device there first."
 msgstr "Сейчас код не отображается: сначала нажмите «Сопрячь устройство» там."
 
 #. text in the browser extension
-#. why a download stayed with the browser: it is a .torrent file and the app's Torrent settings don't open torrents with Mister Download Manager, so the browser keeps it for the user's own torrent program; keep the setting's name as the app shows it
+#. why a download stayed with the browser: it is a .torrent file and the app's Torrent settings don't open torrents with Files Download Manager, so the browser keeps it for the user's own torrent program; keep the setting's name as the app shows it
 msgctxt "extension"
-msgid "It's a torrent, and Open magnet links and .torrent files with Mister Download Manager is off in Torrent settings."
-msgstr "Это торрент, а параметр «Открывать magnet-ссылки и файлы .torrent с помощью Mister Download Manager» в настройках торрентов отключён."
+msgid "It's a torrent, and Open magnet links and .torrent files with Files Download Manager is off in Torrent settings."
+msgstr "Это торрент, а параметр «Открывать magnet-ссылки и файлы .torrent с помощью Files Download Manager» в настройках торрентов отключён."
 
 #. text in the browser extension
 #. why a download stayed with the browser: the file is smaller than the app's minimum size setting
@@ -16699,7 +16699,7 @@ msgid "Its downloads go to the browser until you turn this off or close the brow
 msgstr "Его загрузки уходят в браузер, пока вы не отключите это или не закроете браузер"
 
 #. text in the browser extension
-#. said briefly in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads) when a download's file can't be opened, copied or shared
+#. said briefly in the Downloads tab of the toolbar button's popup (the list of Files Download Manager's newest downloads) when a download's file can't be opened, copied or shared
 msgctxt "extension"
 msgid "Its file is no longer where it was saved (moved or deleted)."
 msgstr "Его файл больше не находится там, где он был сохранен (перемещен или удален)."
@@ -16717,13 +16717,13 @@ msgid "Its type isn't in Options → File types."
 msgstr "Тип файла отсутствует в меню «Параметры» → «Типы файлов»."
 
 #. text in the browser extension
-#. a finished download's line in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads): it finished less than a minute ago; lower case where the language allows
+#. a finished download's line in the Downloads tab of the toolbar button's popup (the list of Files Download Manager's newest downloads): it finished less than a minute ago; lower case where the language allows
 msgctxt "extension"
 msgid "just now"
 msgstr "только что"
 
 #. text in the browser extension
-#. in the This page tab in the toolbar button's popup, under the switch Never take downloads from this site, when a pattern in Mister Download Manager's Options excludes the site (the switch can't be turned off here)
+#. in the This page tab in the toolbar button's popup, under the switch Never take downloads from this site, when a pattern in Files Download Manager's Options excludes the site (the switch can't be turned off here)
 msgctxt "extension"
 msgid "Left to the browser by a rule in Options"
 msgstr "Оставлено браузеру по правилу в параметрах"
@@ -16736,7 +16736,7 @@ msgid "Left to the browser: {name}"
 msgstr "Оставлено браузеру: {name}"
 
 #. text in the browser extension
-#. said briefly in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads) after Copy link
+#. said briefly in the Downloads tab of the toolbar button's popup (the list of Files Download Manager's newest downloads) after Copy link
 msgctxt "extension"
 msgid "Link copied"
 msgstr "Ссылка скопирована"
@@ -16780,7 +16780,7 @@ msgid "Live"
 msgstr "Прямой эфир"
 
 #. text in the browser extension
-#. in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads), while it asks the app for them
+#. in the Downloads tab of the toolbar button's popup (the list of Files Download Manager's newest downloads), while it asks the app for them
 #. the trailing ... means it is still going on: keep it
 msgctxt "extension"
 msgid "Looking for downloads..."
@@ -16811,92 +16811,92 @@ msgid "Media on this page"
 msgstr "Медиа на этой странице"
 
 #. text in the browser extension
-#. the extension's name in the browser's list of extensions and on its toolbar button; keep the name Mister Download Manager as it is
+#. the extension's name in the browser's list of extensions and on its toolbar button; keep the name Files Download Manager as it is
 msgctxt "extension"
-msgid "Mister Download Manager"
-msgstr "Mister Download Manager"
+msgid "Files Download Manager"
+msgstr "Files Download Manager"
 
 #. text in the browser extension
-#. said briefly in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads) when the app didn't answer in time; keep the name Mister Download Manager as it is
+#. said briefly in the Downloads tab of the toolbar button's popup (the list of Files Download Manager's newest downloads) when the app didn't answer in time; keep the name Files Download Manager as it is
 msgctxt "extension"
-msgid "Mister Download Manager didn't answer in time. Try again."
-msgstr "Mister Download Manager не ответил вовремя. Повторите попытку."
+msgid "Files Download Manager didn't answer in time. Try again."
+msgstr "Files Download Manager не ответил вовремя. Повторите попытку."
 
 #. text in the browser extension
-#. status when the app was started for a download but didn't answer in time; keep the name Mister Download Manager as it is
+#. status when the app was started for a download but didn't answer in time; keep the name Files Download Manager as it is
 msgctxt "extension"
-msgid "Mister Download Manager didn't start in time"
-msgstr "Mister Download Manager не запустился вовремя"
+msgid "Files Download Manager didn't start in time"
+msgstr "Files Download Manager не запустился вовремя"
 
 #. text in the browser extension
-#. status when the app refuses this copy of the extension (another copy is installed, or it came from another store); keep the name Mister Download Manager as it is
+#. status when the app refuses this copy of the extension (another copy is installed, or it came from another store); keep the name Files Download Manager as it is
 msgctxt "extension"
-msgid "Mister Download Manager doesn't accept this copy of the extension"
-msgstr "Mister Download Manager не принимает эту копию расширения"
+msgid "Files Download Manager doesn't accept this copy of the extension"
+msgstr "Files Download Manager не принимает эту копию расширения"
 
 #. text in the browser extension
-#. in the menu under the download button over a video: the app is already looking up other videos and can't look this one up now; keep the name Mister Download Manager as it is
+#. in the menu under the download button over a video: the app is already looking up other videos and can't look this one up now; keep the name Files Download Manager as it is
 msgctxt "extension"
-msgid "Mister Download Manager is busy with other videos"
-msgstr "Mister Download Manager занят другими видео"
+msgid "Files Download Manager is busy with other videos"
+msgstr "Files Download Manager занят другими видео"
 
 #. text in the browser extension
-#. in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads) when the app didn't answer in time; keep the name Mister Download Manager as it is
+#. in the Downloads tab of the toolbar button's popup (the list of Files Download Manager's newest downloads) when the app didn't answer in time; keep the name Files Download Manager as it is
 #. the trailing ... means it is still going on: keep it
 msgctxt "extension"
-msgid "Mister Download Manager is busy. Trying again..."
-msgstr "Mister Download Manager занят. Повторная попытка..."
+msgid "Files Download Manager is busy. Trying again..."
+msgstr "Files Download Manager занят. Повторная попытка..."
 
 #. text in the browser extension
-#. shown briefly on the download button when the app could not be reached; keep the name Mister Download Manager as it is
+#. shown briefly on the download button when the app could not be reached; keep the name Files Download Manager as it is
 msgctxt "extension"
-msgid "Mister Download Manager isn't installed or didn't start"
-msgstr "Mister Download Manager не установлен или не запустился"
+msgid "Files Download Manager isn't installed or didn't start"
+msgstr "Files Download Manager не установлен или не запустился"
 
 #. text in the browser extension
-#. status when the browser can't find the app's connection; keep the name Mister Download Manager as it is
+#. status when the browser can't find the app's connection; keep the name Files Download Manager as it is
 msgctxt "extension"
-msgid "Mister Download Manager isn't installed, or its browser integration isn't set up"
-msgstr "Mister Download Manager не установлен или его интеграция с браузером не настроена"
+msgid "Files Download Manager isn't installed, or its browser integration isn't set up"
+msgstr "Files Download Manager не установлен или его интеграция с браузером не настроена"
 
 #. text in the browser extension
-#. in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads) when the app isn't running; keep the name Mister Download Manager as it is
+#. in the Downloads tab of the toolbar button's popup (the list of Files Download Manager's newest downloads) when the app isn't running; keep the name Files Download Manager as it is
 msgctxt "extension"
-msgid "Mister Download Manager isn't running"
-msgstr "Mister Download Manager не запущен"
+msgid "Files Download Manager isn't running"
+msgstr "Files Download Manager не запущен"
 
 #. text in the browser extension
-#. said briefly in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads) when the app isn't running; keep the name Mister Download Manager as it is
+#. said briefly in the Downloads tab of the toolbar button's popup (the list of Files Download Manager's newest downloads) when the app isn't running; keep the name Files Download Manager as it is
 msgctxt "extension"
-msgid "Mister Download Manager isn't running."
-msgstr "Mister Download Manager не запущен."
+msgid "Files Download Manager isn't running."
+msgstr "Files Download Manager не запущен."
 
 #. text in the browser extension
-#. in the menu under the download button over a video: the app needs the yt-dlp tool (a program's name, keep it as it is) to find this video's qualities, and it isn't installed; keep the name Mister Download Manager as it is
+#. in the menu under the download button over a video: the app needs the yt-dlp tool (a program's name, keep it as it is) to find this video's qualities, and it isn't installed; keep the name Files Download Manager as it is
 msgctxt "extension"
-msgid "Mister Download Manager needs yt-dlp for this video"
-msgstr "Для этого видео Mister Download Manager нужен yt-dlp"
+msgid "Files Download Manager needs yt-dlp for this video"
+msgstr "Для этого видео Files Download Manager нужен yt-dlp"
 
 #. text in the browser extension
-#. tooltip of the switch Send downloads through this browser's proxy or VPN extension; keep the name Mister Download Manager as it is
+#. tooltip of the switch Send downloads through this browser's proxy or VPN extension; keep the name Files Download Manager as it is
 msgctxt "extension"
-msgid "Mister Download Manager then downloads through the same proxy as this browser. The browser asks you once to allow it; turning this off takes that back."
-msgstr "Mister Download Manager загружает файлы через тот же прокси-сервер, что и этот браузер. Браузер один раз запросит у вас разрешение; отключение этой функции отменяет это разрешение."
+msgid "Files Download Manager then downloads through the same proxy as this browser. The browser asks you once to allow it; turning this off takes that back."
+msgstr "Files Download Manager загружает файлы через тот же прокси-сервер, что и этот браузер. Браузер один раз запросит у вас разрешение; отключение этой функции отменяет это разрешение."
 
 #. text in the browser extension
-#. tooltip of the switch Send downloads through this browser's proxy or VPN extension in Chrome, Edge and the other Chromium browsers (they ask for no permission at the switch); keep the name Mister Download Manager as it is
+#. tooltip of the switch Send downloads through this browser's proxy or VPN extension in Chrome, Edge and the other Chromium browsers (they ask for no permission at the switch); keep the name Files Download Manager as it is
 msgctxt "extension"
-msgid "Mister Download Manager then downloads through the same proxy as this browser. While this is off, the extension doesn't read the browser's proxy."
-msgstr "Mister Download Manager будет загружать файлы через тот же прокси-сервер, что и этот браузер. Если этот параметр отключен, расширение не будет считывать прокси-сервер браузера."
+msgid "Files Download Manager then downloads through the same proxy as this browser. While this is off, the extension doesn't read the browser's proxy."
+msgstr "Files Download Manager будет загружать файлы через тот же прокси-сервер, что и этот браузер. Если этот параметр отключен, расширение не будет считывать прокси-сервер браузера."
 
 #. text in the browser extension
-#. tooltip of the ⋯ button of a download in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads): opens its menu
+#. tooltip of the ⋯ button of a download in the Downloads tab of the toolbar button's popup (the list of Files Download Manager's newest downloads): opens its menu
 msgctxt "extension"
 msgid "More actions"
 msgstr "Дополнительные действия"
 
 #. text in the browser extension
-#. screen readers' name of the ⋯ button of a download in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads)
+#. screen readers' name of the ⋯ button of a download in the Downloads tab of the toolbar button's popup (the list of Files Download Manager's newest downloads)
 msgctxt "extension"
 msgid "More actions for {file}"
 msgstr "Дополнительные действия для {file}"
@@ -16934,13 +16934,13 @@ msgid "No capturable links ({left} left out)"
 msgstr "Нет ссылок для захвата ({left} пропущено)"
 
 #. text in the browser extension
-#. in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads) when no download matches the search; the words searched for follow
+#. in the Downloads tab of the toolbar button's popup (the list of Files Download Manager's newest downloads) when no download matches the search; the words searched for follow
 msgctxt "extension"
 msgid "No download's name or address has “{words}”."
 msgstr "Имя или адрес загрузки не содержит «{words}»."
 
 #. text in the browser extension
-#. in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads) when the app has no downloads
+#. in the Downloads tab of the toolbar button's popup (the list of Files Download Manager's newest downloads) when the app has no downloads
 msgctxt "extension"
 msgid "No downloads yet"
 msgstr "Загрузок пока нет"
@@ -16982,7 +16982,7 @@ msgid "Not reached. Open its address once in this browser and accept its certifi
 msgstr "Недоступно. Откройте его адрес один раз в этом браузере и примите его сертификат, затем повторите попытку."
 
 #. text in the browser extension
-#. in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads) when no download matches the search or the filter
+#. in the Downloads tab of the toolbar button's popup (the list of Files Download Manager's newest downloads) when no download matches the search or the filter
 msgctxt "extension"
 msgid "Nothing matches"
 msgstr "Ничего не найдено"
@@ -16994,7 +16994,7 @@ msgid "Off on this site"
 msgstr "Отключено на этом сайте"
 
 #. text in the browser extension
-#. command in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads): opens the downloaded file; verb
+#. command in the Downloads tab of the toolbar button's popup (the list of Files Download Manager's newest downloads): opens the downloaded file; verb
 msgctxt "extension"
 msgid "Open"
 msgstr "Открыть"
@@ -17006,22 +17006,22 @@ msgid "Open it"
 msgstr "Открыть"
 
 #. text in the browser extension
-#. help under the pairing boxes; Options, Remote and Pair a device are the app's window, tab and button; keep misterdownloadmanager-cli pair as it is
+#. help under the pairing boxes; Options, Remote and Pair a device are the app's window, tab and button; keep filesdownloadmanager-cli pair as it is
 msgctxt "extension"
-msgid "Open its address once and accept its certificate, then enter a code from its Options, Remote, Pair a device (or misterdownloadmanager-cli pair)."
-msgstr "Откройте его адрес один раз и примите его сертификат, затем введите код из его «Параметров», «Удаленного доступа», «Сопрячь устройство» (или misterdownloadmanager-cli pair)."
+msgid "Open its address once and accept its certificate, then enter a code from its Options, Remote, Pair a device (or filesdownloadmanager-cli pair)."
+msgstr "Откройте его адрес один раз и примите его сертификат, затем введите код из его «Параметров», «Удаленного доступа», «Сопрячь устройство» (или filesdownloadmanager-cli pair)."
 
 #. text in the browser extension
-#. button at the foot of the Downloads tab in the toolbar button's popup when downloads go to another Mister Download Manager (a server): opens that server's own web page
+#. button at the foot of the Downloads tab in the toolbar button's popup when downloads go to another Files Download Manager (a server): opens that server's own web page
 msgctxt "extension"
 msgid "Open its page"
 msgstr "Открыть его страницу"
 
 #. text in the browser extension
-#. button in the toolbar button's popup; keep the name Mister Download Manager as it is
+#. button in the toolbar button's popup; keep the name Files Download Manager as it is
 msgctxt "extension"
-msgid "Open Mister Download Manager"
-msgstr "Открыть Mister Download Manager"
+msgid "Open Files Download Manager"
+msgstr "Открыть Files Download Manager"
 
 #. text in the browser extension
 #. button on the download button over a video in a feed: opens the post the video belongs to in a new tab; verb; very short
@@ -17036,16 +17036,16 @@ msgid "Open the post to download it"
 msgstr "Откройте запись, чтобы скачать"
 
 #. text in the browser extension
-#. screen readers' name of a finished download's name in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads): clicking it opens the file
+#. screen readers' name of a finished download's name in the Downloads tab of the toolbar button's popup (the list of Files Download Manager's newest downloads): clicking it opens the file
 msgctxt "extension"
 msgid "Open {file}"
 msgstr "Открыть {file}"
 
 #. text in the browser extension
-#. the gear button at the top of in the toolbar button's popup: opens Mister Download Manager's Options window; keep the name Mister Download Manager as it is
+#. the gear button at the top of in the toolbar button's popup: opens Files Download Manager's Options window; keep the name Files Download Manager as it is
 msgctxt "extension"
-msgid "Options in Mister Download Manager"
-msgstr "Параметры в Mister Download Manager"
+msgid "Options in Files Download Manager"
+msgstr "Параметры в Files Download Manager"
 
 #. text in the browser extension
 #. button in the toolbar button's popup: open the app's Options
@@ -17079,13 +17079,13 @@ msgid "Pairing code"
 msgstr "Код сопряжения"
 
 #. text in the browser extension
-#. command in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads): stops a running download, to resume it later; verb
+#. command in the Downloads tab of the toolbar button's popup (the list of Files Download Manager's newest downloads): stops a running download, to resume it later; verb
 msgctxt "extension"
 msgid "Pause"
 msgstr "Приостановить"
 
 #. text in the browser extension
-#. said briefly in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads) when a running download can't be removed or downloaded again
+#. said briefly in the Downloads tab of the toolbar button's popup (the list of Files Download Manager's newest downloads) when a running download can't be removed or downloaded again
 msgctxt "extension"
 msgid "Pause it first."
 msgstr "Сначала приостановите."
@@ -17098,14 +17098,14 @@ msgid "Pause on {site}"
 msgstr "Приостановить на {site}"
 
 #. text in the browser extension
-#. screen readers' name of a running download's Pause button in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads)
+#. screen readers' name of a running download's Pause button in the Downloads tab of the toolbar button's popup (the list of Files Download Manager's newest downloads)
 msgctxt "extension"
 msgid "Pause {file}"
 msgstr "Приостановить {file}"
 
 #. text in the browser extension
 #. under the extension's name in the toolbar button's popup: taking downloads from this browser is paused; short
-#. a download's line in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads): stopped by the user, can be resumed; short
+#. a download's line in the Downloads tab of the toolbar button's popup (the list of Files Download Manager's newest downloads): stopped by the user, can be resumed; short
 msgctxt "extension"
 msgid "Paused"
 msgstr "Приостановлено"
@@ -17153,7 +17153,7 @@ msgid "Put the button back in its corner"
 msgstr "Вернуть кнопку на место"
 
 #. text in the browser extension
-#. command in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads): takes the download off the list, its file stays
+#. command in the Downloads tab of the toolbar button's popup (the list of Files Download Manager's newest downloads): takes the download off the list, its file stays
 msgctxt "extension"
 msgid "Remove from list"
 msgstr "Удалить из списка"
@@ -17165,13 +17165,13 @@ msgid "Reset"
 msgstr "Сбросить"
 
 #. text in the browser extension
-#. command in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads): goes on with a paused, waiting or failed download; verb
+#. command in the Downloads tab of the toolbar button's popup (the list of Files Download Manager's newest downloads): goes on with a paused, waiting or failed download; verb
 msgctxt "extension"
 msgid "Resume"
 msgstr "Возобновить"
 
 #. text in the browser extension
-#. screen readers' name of a download's Resume button in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads)
+#. screen readers' name of a download's Resume button in the Downloads tab of the toolbar button's popup (the list of Files Download Manager's newest downloads)
 msgctxt "extension"
 msgid "Resume {file}"
 msgstr "Возобновить {file}"
@@ -17183,13 +17183,13 @@ msgid "Retry"
 msgstr "Повторить"
 
 #. text in the browser extension
-#. filter in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads): the downloads downloading now; short
+#. filter in the Downloads tab of the toolbar button's popup (the list of Files Download Manager's newest downloads): the downloads downloading now; short
 msgctxt "extension"
 msgid "Running"
 msgstr "Выполняется"
 
 #. text in the browser extension
-#. placeholder of the search box in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads); it finds downloads by their name or address
+#. placeholder of the search box in the Downloads tab of the toolbar button's popup (the list of Files Download Manager's newest downloads); it finds downloads by their name or address
 msgctxt "extension"
 msgid "Search downloads"
 msgstr "Поиск загрузок"
@@ -17213,14 +17213,14 @@ msgid "Send to Link grabber"
 msgstr "Отправить в Перехват ссылок"
 
 #. text in the browser extension
-#. on the download button over a video right after it was clicked, while the download goes to the app; MDM is Mister Download Manager's short name, keep it as it is; short
+#. on the download button over a video right after it was clicked, while the download goes to the app; MDM is Files Download Manager's short name, keep it as it is; short
 #. the trailing ... means it is still going on: keep it
 msgctxt "extension"
 msgid "Sending to MDM..."
 msgstr "Отправка в MDM..."
 
 #. text in the browser extension
-#. under the extension's name in the toolbar button's popup: downloads go to another Mister Download Manager, a server, at this address; short
+#. under the extension's name in the toolbar button's popup: downloads go to another Files Download Manager, a server, at this address; short
 msgctxt "extension"
 msgid "Sending to {server}"
 msgstr "Отправка на {server}"
@@ -17232,10 +17232,10 @@ msgid "Sent to Link grabber: tick the ones to download there."
 msgstr "Отправлено в Перехват ссылок: отметьте нужные для загрузки."
 
 #. text in the browser extension
-#. shown briefly on the download button after it was clicked; keep the name Mister Download Manager as it is
+#. shown briefly on the download button after it was clicked; keep the name Files Download Manager as it is
 msgctxt "extension"
-msgid "Sent to Mister Download Manager"
-msgstr "Отправлено в Mister Download Manager"
+msgid "Sent to Files Download Manager"
+msgstr "Отправлено в Files Download Manager"
 
 #. text in the browser extension
 #. the toolbar button's status when the paired server does not answer
@@ -17250,7 +17250,7 @@ msgid "Settings"
 msgstr "Параметры"
 
 #. text in the browser extension
-#. command in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads): opens the system's share sheet for the file
+#. command in the Downloads tab of the toolbar button's popup (the list of Files Download Manager's newest downloads): opens the system's share sheet for the file
 #. the trailing ... means it is still going on: keep it
 msgctxt "extension"
 msgid "Share..."
@@ -17258,20 +17258,20 @@ msgstr "Поделиться..."
 
 #. text in the browser extension
 #. button on the download button over a video after a download was added: shows that download in the app's window; verb; very short
-#. name of the row of filters in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads) (All, Running, Done, Failed), read by screen readers; verb
+#. name of the row of filters in the Downloads tab of the toolbar button's popup (the list of Files Download Manager's newest downloads) (All, Running, Done, Failed), read by screen readers; verb
 #. label read by screen readers for the row of chips (All, Video, Audio only) that filters the list of qualities in the menu of the download button over a video; a verb, short
 msgctxt "extension"
 msgid "Show"
 msgstr "Показать"
 
 #. text in the browser extension
-#. button in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads): clears the search and the filter
+#. button in the Downloads tab of the toolbar button's popup (the list of Files Download Manager's newest downloads): clears the search and the filter
 msgctxt "extension"
 msgid "Show all downloads"
 msgstr "Показать все загрузки"
 
 #. text in the browser extension
-#. command in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads): opens the file's folder with the file selected
+#. command in the Downloads tab of the toolbar button's popup (the list of Files Download Manager's newest downloads): opens the file's folder with the file selected
 msgctxt "extension"
 msgid "Show in folder"
 msgstr "Показать в папке"
@@ -17283,7 +17283,7 @@ msgid "Show the download button over YouTube's miniplayer"
 msgstr "Показывать кнопку загрузки над мини-проигрывателем YouTube"
 
 #. text in the browser extension
-#. screen readers' name of a download's Show in folder button in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads)
+#. screen readers' name of a download's Show in folder button in the Downloads tab of the toolbar button's popup (the list of Files Download Manager's newest downloads)
 msgctxt "extension"
 msgid "Show {file} in folder"
 msgstr "Показать {file} в папке"
@@ -17314,19 +17314,19 @@ msgid "Smallest width, in pixels"
 msgstr "Минимальная ширина в пикселях"
 
 #. text in the browser extension
-#. in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads) when the app isn't running
+#. in the Downloads tab of the toolbar button's popup (the list of Files Download Manager's newest downloads) when the app isn't running
 msgctxt "extension"
 msgid "Start it to see your downloads here."
 msgstr "Запустите, чтобы увидеть здесь свои загрузки."
 
 #. text in the browser extension
-#. button in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads) when the app isn't running; keep the name Mister Download Manager as it is
+#. button in the Downloads tab of the toolbar button's popup (the list of Files Download Manager's newest downloads) when the app isn't running; keep the name Files Download Manager as it is
 msgctxt "extension"
-msgid "Start Mister Download Manager"
-msgstr "Запустить Mister Download Manager"
+msgid "Start Files Download Manager"
+msgstr "Запустить Files Download Manager"
 
 #. text in the browser extension
-#. a download's line in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads) when it has just started and nothing has come yet
+#. a download's line in the Downloads tab of the toolbar button's popup (the list of Files Download Manager's newest downloads) when it has just started and nothing has come yet
 #. the trailing ... means it is still going on: keep it
 msgctxt "extension"
 msgid "Starting..."
@@ -17351,19 +17351,19 @@ msgid "Take downloads from this browser"
 msgstr "Перехватывать загрузки из этого браузера"
 
 #. text in the browser extension
-#. said briefly in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads) when a button can't act on the download
+#. said briefly in the Downloads tab of the toolbar button's popup (the list of Files Download Manager's newest downloads) when a button can't act on the download
 msgctxt "extension"
 msgid "That can't be done to this download now."
 msgstr "Это действие сейчас невозможно выполнить для этой загрузки."
 
 #. text in the browser extension
-#. said briefly in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads) when a button's action failed
+#. said briefly in the Downloads tab of the toolbar button's popup (the list of Files Download Manager's newest downloads) when a button's action failed
 msgctxt "extension"
 msgid "That didn't work. Try again."
 msgstr "Не удалось. Повторите попытку."
 
 #. text in the browser extension
-#. said briefly in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads) when a button's download was removed meanwhile
+#. said briefly in the Downloads tab of the toolbar button's popup (the list of Files Download Manager's newest downloads) when a button's download was removed meanwhile
 msgctxt "extension"
 msgid "That download is no longer in the list."
 msgstr "Эта загрузка больше не в списке."
@@ -17381,10 +17381,10 @@ msgid "The Chrome Web Store's rules keep this copy of the add-on away from this 
 msgstr "Правила Интернет-магазина Chrome не позволяют этой копии дополнения работать с видео на этом сайте. Что можно сделать, описано в разделе «Справка»."
 
 #. text in the browser extension
-#. status when the connection to the app broke off (often security software blocking it); keep the name Mister Download Manager as it is
+#. status when the connection to the app broke off (often security software blocking it); keep the name Files Download Manager as it is
 msgctxt "extension"
-msgid "The connection to Mister Download Manager failed"
-msgstr "Не удалось подключиться к Mister Download Manager"
+msgid "The connection to Files Download Manager failed"
+msgstr "Не удалось подключиться к Files Download Manager"
 
 #. text in the browser extension
 #. why a download stayed with the browser: the user limited the extension's access to web sites in the browser, so it can't pass the sign-in on
@@ -17399,29 +17399,29 @@ msgid "The last download was left to the browser."
 msgstr "Последняя загрузка была оставлена браузеру."
 
 #. text in the browser extension
-#. under the list in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads) when there are more downloads than it shows; keep the name Mister Download Manager as it is
+#. under the list in the Downloads tab of the toolbar button's popup (the list of Files Download Manager's newest downloads) when there are more downloads than it shows; keep the name Files Download Manager as it is
 msgctxt "extension"
-msgid "The newest {shown} of {total}. Mister Download Manager lists them all."
-msgstr "Показаны {shown} из {total} новейших. Mister Download Manager перечисляет их все."
+msgid "The newest {shown} of {total}. Files Download Manager lists them all."
+msgstr "Показаны {shown} из {total} новейших. Files Download Manager перечисляет их все."
 
 #. text in the browser extension
-#. question in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads) before the finished downloads are taken off the list
+#. question in the Downloads tab of the toolbar button's popup (the list of Files Download Manager's newest downloads) before the finished downloads are taken off the list
 #. {count} = a number (keep the braces as they are)
 msgctxt "extension"
 msgid "The {count} finished downloads go off the list. Their files stay where they are."
 msgstr "{count} завершенных загрузок будут удалены из списка. Их файлы останутся на месте."
 
 #. text in the browser extension
-#. note at the top of the list in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads) when downloads go to another Mister Download Manager (a server): the buttons that need the file on this computer are not offered; keep the name Mister Download Manager as it is
+#. note at the top of the list in the Downloads tab of the toolbar button's popup (the list of Files Download Manager's newest downloads) when downloads go to another Files Download Manager (a server): the buttons that need the file on this computer are not offered; keep the name Files Download Manager as it is
 msgctxt "extension"
-msgid "These are the downloads of the Mister Download Manager at {server}. Open their files there."
-msgstr "Это загрузки Mister Download Manager на {server}. Откройте их файлы там."
+msgid "These are the downloads of the Files Download Manager at {server}. Open their files there."
+msgstr "Это загрузки Files Download Manager на {server}. Откройте их файлы там."
 
 #. text in the browser extension
-#. one line at the top of the toolbar button's popup when the extension isn't allowed to read all web sites (older Firefox asks for it after the install; or the user limited the extension's site access); followed by the button popup_access_allow; keep the name Mister Download Manager as it is
+#. one line at the top of the toolbar button's popup when the extension isn't allowed to read all web sites (older Firefox asks for it after the install; or the user limited the extension's site access); followed by the button popup_access_allow; keep the name Files Download Manager as it is
 msgctxt "extension"
-msgid "This browser doesn't let Mister Download Manager read web sites yet, so their downloads stay with the browser."
-msgstr "Этот браузер пока не разрешает Mister Download Manager читать веб-сайты, поэтому их загрузки остаются в браузере."
+msgid "This browser doesn't let Files Download Manager read web sites yet, so their downloads stay with the browser."
+msgstr "Этот браузер пока не разрешает Files Download Manager читать веб-сайты, поэтому их загрузки остаются в браузере."
 
 #. text in the browser extension
 #. why a download stayed with the browser: the app's Options don't capture downloads from this browser (its box is unticked in the list of browsers)
@@ -17436,7 +17436,7 @@ msgid "This choice expired. Choose a quality again."
 msgstr "Этот выбор устарел. Выберите качество снова."
 
 #. text in the browser extension
-#. choice under Send downloads to: the Mister Download Manager on this computer
+#. choice under Send downloads to: the Files Download Manager on this computer
 msgctxt "extension"
 msgid "This computer"
 msgstr "Этот компьютер"
@@ -17478,13 +17478,13 @@ msgid "This page's player streams its video in pieces, so there's no file to lis
 msgstr "Плеер этой страницы передаёт видео частями, поэтому показать в списке нечего. Наведите указатель на видео и нажмите его кнопку «Скачать видео»."
 
 #. text in the browser extension
-#. said briefly in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads) when the system has no way to do it
+#. said briefly in the Downloads tab of the toolbar button's popup (the list of Files Download Manager's newest downloads) when the system has no way to do it
 msgctxt "extension"
 msgid "This system can't do that."
 msgstr "Эта система не может этого сделать."
 
 #. text in the browser extension
-#. in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads) when the app is too old to list its downloads here
+#. in the Downloads tab of the toolbar button's popup (the list of Files Download Manager's newest downloads) when the app is too old to list its downloads here
 msgctxt "extension"
 msgid "This version can't list its downloads here yet."
 msgstr "Эта версия пока не может отображать здесь свои загрузки."
@@ -17496,17 +17496,17 @@ msgid "Turn on"
 msgstr "Включить"
 
 #. text in the browser extension
-#. under the extension's name in the toolbar button's popup: the app is older than the extension; keep the name Mister Download Manager as it is; short
-#. in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads) when the app is too old to list its downloads here; keep the name Mister Download Manager as it is
+#. under the extension's name in the toolbar button's popup: the app is older than the extension; keep the name Files Download Manager as it is; short
+#. in the Downloads tab of the toolbar button's popup (the list of Files Download Manager's newest downloads) when the app is too old to list its downloads here; keep the name Files Download Manager as it is
 msgctxt "extension"
-msgid "Update Mister Download Manager"
-msgstr "Обновить Mister Download Manager"
+msgid "Update Files Download Manager"
+msgstr "Обновить Files Download Manager"
 
 #. text in the browser extension
-#. status when the app is older than the extension; keep the name Mister Download Manager as it is
+#. status when the app is older than the extension; keep the name Files Download Manager as it is
 msgctxt "extension"
-msgid "Update Mister Download Manager to use everything this extension offers"
-msgstr "Обновите Mister Download Manager, чтобы использовать все возможности этого расширения"
+msgid "Update Files Download Manager to use everything this extension offers"
+msgstr "Обновите Files Download Manager, чтобы использовать все возможности этого расширения"
 
 #. text in the browser extension
 #. why a download stayed with the browser: the app's setting 'Use advanced browser integration' is off; keep the setting's name as the app shows it
@@ -17539,16 +17539,16 @@ msgid "Wait a moment, then try again."
 msgstr "Подождите немного, затем повторите попытку."
 
 #. text in the browser extension
-#. a download's line in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads): waiting in a queue, never started; short
+#. a download's line in the Downloads tab of the toolbar button's popup (the list of Files Download Manager's newest downloads): waiting in a queue, never started; short
 msgctxt "extension"
 msgid "Waiting"
 msgstr "Ожидание"
 
 #. text in the browser extension
-#. in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads) when the app has no downloads; keep the name Mister Download Manager as it is
+#. in the Downloads tab of the toolbar button's popup (the list of Files Download Manager's newest downloads) when the app has no downloads; keep the name Files Download Manager as it is
 msgctxt "extension"
-msgid "What you download with Mister Download Manager shows up here."
-msgstr "То, что вы загружаете с помощью Mister Download Manager, отображается здесь."
+msgid "What you download with Files Download Manager shows up here."
+msgstr "То, что вы загружаете с помощью Files Download Manager, отображается здесь."
 
 #. text in the browser extension
 #. toolbar button's popup, Settings: second line under 'Download button over videos', saying what Reset puts back: the places the user dragged the button to, and the filters chosen in its menu, remembered per web site
@@ -17576,26 +17576,26 @@ msgid "{count} downloading now"
 msgstr "Загружается: {count}"
 
 #. text in the browser extension
-#. a running download's line in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads): how much has come of its size
+#. a running download's line in the Downloads tab of the toolbar button's popup (the list of Files Download Manager's newest downloads): how much has come of its size
 #. {size} = a file size such as "4.2 MB" (keep the braces as they are)
 msgctxt "extension"
 msgid "{done} of {size}"
 msgstr "{done} из {size}"
 
 #. text in the browser extension
-#. said briefly in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads) after Delete file
+#. said briefly in the Downloads tab of the toolbar button's popup (the list of Files Download Manager's newest downloads) after Delete file
 msgctxt "extension"
 msgid "{file} deleted"
 msgstr "{file} удален"
 
 #. text in the browser extension
-#. said briefly in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads) after Remove from list
+#. said briefly in the Downloads tab of the toolbar button's popup (the list of Files Download Manager's newest downloads) after Remove from list
 msgctxt "extension"
 msgid "{file} removed from the list"
 msgstr "{file} удален из списка"
 
 #. text in the browser extension
-#. question in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads) before a download's file is deleted
+#. question in the Downloads tab of the toolbar button's popup (the list of Files Download Manager's newest downloads) before a download's file is deleted
 msgctxt "extension"
 msgid "{file} will be deleted from your computer, and the download taken off the list. This can't be undone."
 msgstr "{file} будет удален с вашего компьютера, а загрузка — из списка. Это действие невозможно отменить."
@@ -17607,7 +17607,7 @@ msgid "{shown} of {total} selected"
 msgstr "Выбрано {shown} из {total}"
 
 #. text in the browser extension
-#. a running download's line in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads): the time left, as a clock (minutes:seconds)
+#. a running download's line in the Downloads tab of the toolbar button's popup (the list of Files Download Manager's newest downloads): the time left, as a clock (minutes:seconds)
 #. {time} = a time of day (keep the braces as they are)
 msgctxt "extension"
 msgid "{time} left"
@@ -17796,8 +17796,8 @@ msgstr "Вверх / Вниз"
 #. menu command in the main window
 #. & marks the keyboard shortcut letter: keep one & before a letter of the translation
 msgctxt "menu"
-msgid "&About Mister Download Manager"
-msgstr "О &Mister Download Manager"
+msgid "&About Files Download Manager"
+msgstr "О &Files Download Manager"
 
 #. menu command in the main window
 #. & marks the keyboard shortcut letter: keep one & before a letter of the translation
@@ -18535,8 +18535,8 @@ msgstr "С&вернуть"
 #. menu command in the main window
 #. & marks the keyboard shortcut letter: keep one & before a letter of the translation
 msgctxt "menu"
-msgid "Mister Download Manager &Home Page"
-msgstr "&Домашняя страница Mister Download Manager"
+msgid "Files Download Manager &Home Page"
+msgstr "&Домашняя страница Files Download Manager"
 
 #. menu command in the main window
 msgctxt "menu"
@@ -18786,8 +18786,8 @@ msgstr "Показать плавающий &значок"
 
 #. menu command in the main window
 msgctxt "menu"
-msgid "Show Mister Download Manager"
-msgstr "Показать Mister Download Manager"
+msgid "Show Files Download Manager"
+msgstr "Показать Files Download Manager"
 
 #. menu command in the main window
 #. View → Draw with: a choice; the processor draws MDM's windows (a software renderer) instead of the graphics card, for a graphics driver that draws them wrongly

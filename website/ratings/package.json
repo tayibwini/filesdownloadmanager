@@ -1,7 +1,7 @@
 {
   "name": "mdm-ratings",
   "private": true,
-  "description": "Mister Download Manager's star ratings: a Cloudflare Worker over D1 (README.md).",
+  "description": "Files Download Manager's star ratings: a Cloudflare Worker over D1 (README.md).",
   "license": "GPL-3.0-or-later",
   "type": "module",
   "engines": {

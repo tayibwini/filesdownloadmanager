@@ -1,12 +1,12 @@
 {
   "name": {
-    "message": "Mister Download Manager"
+    "message": "Files Download Manager"
   },
   "description": {
-    "message": "Nodod lejupielādes no pārlūkprogrammas uz Mister Download Manager."
+    "message": "Nodod lejupielādes no pārlūkprogrammas uz Files Download Manager."
   },
   "menu": {
-    "message": "Lejupielādēt ar Mister Download Manager"
+    "message": "Lejupielādēt ar Files Download Manager"
   },
   "video_download": {
     "message": "Lejupielādēt video"
@@ -30,19 +30,19 @@
     "message": "Pogas iestatījumi..."
   },
   "video_sent": {
-    "message": "Nosūtīts uz Mister Download Manager"
+    "message": "Nosūtīts uz Files Download Manager"
   },
   "menu_selected": {
-    "message": "Lejupielādēt atlasītās saites ar Mister Download Manager"
+    "message": "Lejupielādēt atlasītās saites ar Files Download Manager"
   },
   "menu_all": {
-    "message": "Lejupielādēt visas saites ar Mister Download Manager"
+    "message": "Lejupielādēt visas saites ar Files Download Manager"
   },
   "status_connected": {
-    "message": "Savienots ar Mister Download Manager"
+    "message": "Savienots ar Files Download Manager"
   },
   "status_connected_version": {
-    "message": "Savienots ar Mister Download Manager $version$",
+    "message": "Savienots ar Files Download Manager $version$",
     "placeholders": {
       "version": {
         "content": "$1",
@@ -57,22 +57,22 @@
     "message": "Šajā vietnē apturēts: tās lejupielādes paliek pārlūkprogrammā"
   },
   "status_not_installed": {
-    "message": "Mister Download Manager nav instalēts vai tā pārlūkprogrammas integrācija nav iestatīta"
+    "message": "Files Download Manager nav instalēts vai tā pārlūkprogrammas integrācija nav iestatīta"
   },
   "status_forbidden": {
-    "message": "Mister Download Manager nepieņem šo paplašinājuma kopiju"
+    "message": "Files Download Manager nepieņem šo paplašinājuma kopiju"
   },
   "status_not_running": {
-    "message": "Mister Download Manager nesāka darboties laikā"
+    "message": "Files Download Manager nesāka darboties laikā"
   },
   "status_host_failed": {
-    "message": "Savienojums ar Mister Download Manager neizdevās"
+    "message": "Savienojums ar Files Download Manager neizdevās"
   },
   "status_too_large": {
     "message": "Šīs lejupielādes detaļas bija pārāk lielas, lai tās nodotu"
   },
   "status_update_app": {
-    "message": "Atjauniniet Mister Download Manager, lai izmantotu visu, ko piedāvā šis paplašinājums"
+    "message": "Atjauniniet Files Download Manager, lai izmantotu visu, ko piedāvā šis paplašinājums"
   },
   "popup_take": {
     "message": "Pārņemt lejupielādes no šīs pārlūkprogrammas"
@@ -81,10 +81,10 @@
     "message": "Sūtīt lejupielādes, izmantojot šīs pārlūkprogrammas starpniekservera vai VPN paplašinājumu"
   },
   "popup_proxy_title": {
-    "message": "Mister Download Manager pēc tam lejupielādē, izmantojot to pašu starpniekserveri, ko izmanto šī pārlūkprogramma. Pārlūkprogramma vienreiz lūgs jums to atļaut; izslēdzot šo opciju, atļauja tiks atsaukta."
+    "message": "Files Download Manager pēc tam lejupielādē, izmantojot to pašu starpniekserveri, ko izmanto šī pārlūkprogramma. Pārlūkprogramma vienreiz lūgs jums to atļaut; izslēdzot šo opciju, atļauja tiks atsaukta."
   },
   "popup_proxy_title_chromium": {
-    "message": "Mister Download Manager pēc tam lejupielādē, izmantojot to pašu starpniekserveri, ko izmanto šī pārlūkprogramma. Kad šī opcija ir izslēgta, paplašinājums nenolasa pārlūkprogrammas starpniekservera iestatījumus."
+    "message": "Files Download Manager pēc tam lejupielādē, izmantojot to pašu starpniekserveri, ko izmanto šī pārlūkprogramma. Kad šī opcija ir izslēgta, paplašinājums nenolasa pārlūkprogrammas starpniekservera iestatījumus."
   },
   "popup_exclude_site": {
     "message": "Nekad nepārņemt lejupielādes no $site$",
@@ -117,7 +117,7 @@
     "message": "Tās lejupielādes nonāk pārlūkprogrammā, līdz to izslēgsiet vai aizvērsiet pārlūkprogrammu"
   },
   "popup_open": {
-    "message": "Atvērt Mister Download Manager"
+    "message": "Atvērt Files Download Manager"
   },
   "popup_options": {
     "message": "Opcijas..."
@@ -141,7 +141,7 @@
     "message": "Pievienot no Chrome Web Store"
   },
   "popup_access": {
-    "message": "Šī pārlūkprogramma vēl neļauj Mister Download Manager lasīt tīmekļa vietnes, tāpēc to lejupielādes paliek pārlūkprogrammā."
+    "message": "Šī pārlūkprogramma vēl neļauj Files Download Manager lasīt tīmekļa vietnes, tāpēc to lejupielādes paliek pārlūkprogrammā."
   },
   "popup_access_allow": {
     "message": "Atļaut visās vietnēs"
@@ -180,7 +180,7 @@
     "message": "Opcijās → Vispārīgi ir izslēgta opcija Izmantot uzlabotu pārlūkprogrammas integrāciju."
   },
   "declined_torrents": {
-    "message": "Tas ir torrents, un opcija „Atvērt magnētsaites un .torrent failus ar Mister Download Manager“ ir izslēgta torrentu iestatījumos."
+    "message": "Tas ir torrents, un opcija „Atvērt magnētsaites un .torrent failus ar Files Download Manager“ ir izslēgta torrentu iestatījumos."
   },
   "declined_site_access": {
     "message": "Paplašinājumam nav atļauts lasīt šo vietni (pārlūkprogrammas vietnes piekļuve)."
@@ -225,16 +225,16 @@
     "message": "Šeit nav lejupielādējama video"
   },
   "video_playlist": {
-    "message": "Video saraksts: izvēlieties tos programmā Mister Download Manager"
+    "message": "Video saraksts: izvēlieties tos programmā Files Download Manager"
   },
   "video_no_ytdlp": {
-    "message": "Programmai Mister Download Manager šim video ir nepieciešams yt-dlp"
+    "message": "Programmai Files Download Manager šim video ir nepieciešams yt-dlp"
   },
   "video_too_long": {
     "message": "Meklēšana ilga pārāk ilgi"
   },
   "video_busy": {
-    "message": "Mister Download Manager ir aizņemts ar citiem video"
+    "message": "Files Download Manager ir aizņemts ar citiem video"
   },
   "video_queued": {
     "message": "Pievienots rindai"
@@ -258,7 +258,7 @@
     "message": "Šis dators"
   },
   "popup_send_remote": {
-    "message": "Cits Mister Download Manager (serveris)"
+    "message": "Cits Files Download Manager (serveris)"
   },
   "popup_remote_code": {
     "message": "Savienošanas kods"
@@ -270,7 +270,7 @@
     "message": "Savienot"
   },
   "popup_remote_help": {
-    "message": "Vienreiz atveriet tā adresi un pieņemiet tā sertifikātu, pēc tam ievadiet kodu no tā Iespējas, Attālināti, Savienot ierīci (vai misterdownloadmanager-cli pair)."
+    "message": "Vienreiz atveriet tā adresi un pieņemiet tā sertifikātu, pēc tam ievadiet kodu no tā Iespējas, Attālināti, Savienot ierīci (vai filesdownloadmanager-cli pair)."
   },
   "status_remote": {
     "message": "Lejupielādes tiek sūtītas uz $address$",
@@ -415,7 +415,7 @@
     "message": "Lejupielādēt daļu, sākot no šejienes..."
   },
   "video_failed": {
-    "message": "Mister Download Manager nav instalēts vai nav palaists"
+    "message": "Files Download Manager nav instalēts vai nav palaists"
   },
   "video_download_best": {
     "message": "Lejupielādēt labāko kvalitāti"
@@ -442,7 +442,7 @@
     "message": "Aizmirst"
   },
   "popup_gear": {
-    "message": "Opcijas programmā Mister Download Manager"
+    "message": "Opcijas programmā Files Download Manager"
   },
   "popup_tabs": {
     "message": "Uznirstošā loga sadaļas"
@@ -475,7 +475,7 @@
     "message": "Pauzēta"
   },
   "popup_conn_update": {
-    "message": "Atjaunināt Mister Download Manager"
+    "message": "Atjaunināt Files Download Manager"
   },
   "popup_conn_remote": {
     "message": "Sūta uz $server$",
@@ -526,7 +526,7 @@
     }
   },
   "popup_dl_remote": {
-    "message": "Šīs ir Mister Download Manager lejupielādes serverī $server$. Atveriet to failus tur.",
+    "message": "Šīs ir Files Download Manager lejupielādes serverī $server$. Atveriet to failus tur.",
     "placeholders": {
       "server": {
         "content": "$1",
@@ -535,7 +535,7 @@
     }
   },
   "popup_dl_more": {
-    "message": "Jaunākās $shown$ no $total$. Mister Download Manager uzskaita tās visas.",
+    "message": "Jaunākās $shown$ no $total$. Files Download Manager uzskaita tās visas.",
     "placeholders": {
       "shown": {
         "content": "$1",
@@ -606,7 +606,7 @@
     "message": "Vēl nav lejupielāžu"
   },
   "popup_dl_none_text": {
-    "message": "Šeit parādās tas, ko lejupielādējat ar Mister Download Manager."
+    "message": "Šeit parādās tas, ko lejupielādējat ar Files Download Manager."
   },
   "popup_dl_no_match": {
     "message": "Nekas neatbilst"
@@ -624,28 +624,28 @@
     "message": "Rādīt visas lejupielādes"
   },
   "popup_list_off": {
-    "message": "Mister Download Manager nedarbojas"
+    "message": "Files Download Manager nedarbojas"
   },
   "popup_list_off_text": {
     "message": "Palaidiet to, lai šeit redzētu savas lejupielādes."
   },
   "popup_list_start": {
-    "message": "Palaist Mister Download Manager"
+    "message": "Palaist Files Download Manager"
   },
   "popup_list_old": {
-    "message": "Atjaunināt Mister Download Manager"
+    "message": "Atjaunināt Files Download Manager"
   },
   "popup_list_old_text": {
     "message": "Šī versija vēl nevar uzskaitīt savas lejupielādes šeit."
   },
   "popup_list_busy": {
-    "message": "Mister Download Manager ir aizņemts. Mēģina vēlreiz..."
+    "message": "Files Download Manager ir aizņemts. Mēģina vēlreiz..."
   },
   "popup_list_unreached": {
-    "message": "Nevar sasniegt Mister Download Manager"
+    "message": "Nevar sasniegt Files Download Manager"
   },
   "popup_list_remote_unreachable": {
-    "message": "Nevar sasniegt Mister Download Manager serverī $server$",
+    "message": "Nevar sasniegt Files Download Manager serverī $server$",
     "placeholders": {
       "server": {
         "content": "$1",
@@ -828,10 +828,10 @@
     "message": "Šī sistēma to nevar izdarīt."
   },
   "popup_act_off": {
-    "message": "Mister Download Manager nedarbojas."
+    "message": "Files Download Manager nedarbojas."
   },
   "popup_act_busy": {
-    "message": "Mister Download Manager neatbildēja laikā. Mēģiniet vēlreiz."
+    "message": "Files Download Manager neatbildēja laikā. Mēģiniet vēlreiz."
   },
   "popup_act_failed": {
     "message": "Neizdevās. Mēģiniet vēlreiz."

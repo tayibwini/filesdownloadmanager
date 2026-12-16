@@ -4,7 +4,7 @@ title: Download videos in the quality you choose: YouTube, Vimeo and a thousand 
 headline: Paste a video's page. Pick the quality, the sound and the part.
 line: Videos from YouTube, Vimeo, TikTok and well over a thousand other sites, in the quality you choose.
 lede: MDM downloads videos from their web pages with yt-dlp, the open-source tool whose community keeps it working as sites change. You pick the quality, with its file type and codec, the sound language, and even just the part you want. The video joins your other downloads.
-description: Download videos in the quality you choose with Mister Download Manager: every quality with its codec and HDR, the sound language, only a part of a video, chapters, subtitles, live streams. YouTube, Vimeo, TikTok and over a thousand sites.
+description: Download videos in the quality you choose with Files Download Manager: every quality with its codec and HDR, the sound language, only a part of a video, chapters, subtitles, live streams. YouTube, Vimeo, TikTok and over a thousand sites.
 group: downloading
 order: 30
 since: 0.1.0

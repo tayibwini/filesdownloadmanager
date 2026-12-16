@@ -1,6 +1,6 @@
 """The release's symbols for crash reports: Breakpad .sym files of the programs MDM ships, in a
 symbol store (<debug file>/<id>/<name>.sym, as rust-minidump and Mozilla's symbol servers read
-it), zipped as MisterDownloadManager-<version>-symbols-<platform>.zip beside the release's other
+it), zipped as FilesDownloadManager-<version>-symbols-<platform>.zip beside the release's other
 downloads. The crash report window fetches the zip for its own version to make its stacks
 readable (crates/crash/src/symbols.rs); the programs themselves ship without their debug info.
 
@@ -15,7 +15,7 @@ guesses from frame pointers and skips frames (#1515). Both are read into one .sy
 inlined calls (INLINE), named after the program as a dump names it.
 dump_syms (Mozilla, pinned below) is fetched and its checksum checked first.
 
-Beside the zip: MisterDownloadManager-<version>-functions-<platform>.json, a small index of the
+Beside the zip: FilesDownloadManager-<version>-functions-<platform>.json, a small index of the
 programs' functions that MDM's crash relay checks a sent stack against (services/crash-relay,
 src/symbols.js): per program, as a dump names it, the address ranges its functions cover and the
 32-bit FNV-1a hashes of their names, trimmed as crash reports trim them (report.rs's
@@ -197,14 +197,14 @@ def main():
         print(f"{debug_file} {debug_id} ({len(sym) / 1048576:.1f} MB, "
               f"{cfi} STACK CFI, {inline} INLINE)")
     os.makedirs(out_dir, exist_ok=True)
-    zip_path = os.path.join(out_dir, f"MisterDownloadManager-{version}-symbols-{plat}.zip")
+    zip_path = os.path.join(out_dir, f"FilesDownloadManager-{version}-symbols-{plat}.zip")
     with zipfile.ZipFile(zip_path, "w", zipfile.ZIP_DEFLATED, compresslevel=9) as z:
         for root, _, files in os.walk(store):
             for fn in files:
                 full = os.path.join(root, fn)
                 z.write(full, os.path.relpath(full, store).replace(os.sep, "/"))
     print(f"{zip_path} ({os.path.getsize(zip_path) / 1048576:.1f} MB)")
-    index_path = os.path.join(out_dir, f"MisterDownloadManager-{version}-functions-{plat}.json")
+    index_path = os.path.join(out_dir, f"FilesDownloadManager-{version}-functions-{plat}.json")
     with open(index_path, "w", encoding="utf-8") as f:
         json.dump({"schema": 1, "version": version, "platform": plat, "modules": functions}, f,
                   separators=(",", ":"))

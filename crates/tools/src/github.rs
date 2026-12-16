@@ -336,7 +336,7 @@ mod tests {
                 WEB,
                 "anefzaoui/misterdownloadmanager",
                 "v0.6.0",
-                "MisterDownloadManager-0.6.0-setup-arm64.exe"
+                "FilesDownloadManager-0.6.0-setup-arm64.exe"
             ),
             "https://github.com/anefzaoui/misterdownloadmanager/releases/download/v0.6.0/MisterDownloadManager-0.6.0-setup-arm64.exe"
         );
@@ -368,8 +368,8 @@ mod tests {
     }
 
     const MDM: &str = "anefzaoui/misterdownloadmanager";
-    const ZIP: &str = "MisterDownloadManager-9.9.9-x64.zip";
-    const SETUP: &str = "MisterDownloadManager-9.9.9-setup.exe";
+    const ZIP: &str = "FilesDownloadManager-9.9.9-x64.zip";
+    const SETUP: &str = "FilesDownloadManager-9.9.9-setup.exe";
 
     /// A release on the fake GitHub: its repository, its tag, its files as (name, fixture).
     type FakeRelease<'a> = (&'a str, &'a str, &'a [(&'a str, &'a str)]);

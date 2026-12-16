@@ -1,4 +1,4 @@
-package com.misterdownloadmanager.android
+package com.filesdownloadmanager.android
 
 /**
  * The browser's calls into libmdm.so (crates/android/src/browser.rs): the app's words, the

@@ -1,7 +1,7 @@
 // Stacks checked against the release they claim to come from. CI publishes, beside each release's
 // symbols, a small index of its programs' functions (tools/installer/symbols.py):
 //
-//   MisterDownloadManager-<version>-functions-<platform>.json
+//   FilesDownloadManager-<version>-functions-<platform>.json
 //   { "schema": 1, "version", "platform",
 //     "modules": { "<file name>": { "ranges": base64(u32 LE start,end pairs, sorted),
 //                                   "names": base64(u32 LE FNV-1a hashes of trimmed names, sorted) } } }
@@ -26,7 +26,7 @@ export function platformOf(os, arch) {
 }
 
 export function indexUrl(repo, version, platform) {
-  return `https://github.com/${repo}/releases/download/v${version}/MisterDownloadManager-${version}-functions-${platform}.json`;
+  return `https://github.com/${repo}/releases/download/v${version}/FilesDownloadManager-${version}-functions-${platform}.json`;
 }
 
 function u32s(b64) {

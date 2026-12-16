@@ -20,7 +20,7 @@ use std::path::Path;
 use std::process::{Child, Command};
 use std::time::{Duration, Instant};
 
-const APP: &str = env!("CARGO_BIN_EXE_misterdownloadmanager");
+const APP: &str = env!("CARGO_BIN_EXE_filesdownloadmanager");
 
 /// How much slower the app's start is made: far past the channel's 2 s wait for an answer, and
 /// far past the moment this test asks (its channel opens before the slow part).

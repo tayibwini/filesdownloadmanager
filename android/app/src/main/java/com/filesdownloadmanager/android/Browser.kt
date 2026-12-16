@@ -1,4 +1,4 @@
-package com.misterdownloadmanager.android
+package com.filesdownloadmanager.android
 
 import android.content.Context
 import android.content.Intent
@@ -25,12 +25,12 @@ import java.util.concurrent.atomic.AtomicBoolean
  */
 object Browser {
     const val TAG = "mdm-browser"
-    const val EXTRA_URL = "com.misterdownloadmanager.android.BROWSER_URL"
+    const val EXTRA_URL = "com.filesdownloadmanager.android.BROWSER_URL"
     /** MainActivity: open the browser once the app runs (the browser was started before it). */
-    const val EXTRA_OPEN = "com.misterdownloadmanager.android.OPEN_BROWSER"
+    const val EXTRA_OPEN = "com.filesdownloadmanager.android.OPEN_BROWSER"
     const val PRIVATE_PROFILE = "mdm-private"
     /** BrowserActivity: open its settings page (`settings`), or that and the clear-data question (`clear`). */
-    const val EXTRA_SHOW = "com.misterdownloadmanager.android.BROWSER_SHOW"
+    const val EXTRA_SHOW = "com.filesdownloadmanager.android.BROWSER_SHOW"
 
     private lateinit var app: Context
 

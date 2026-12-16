@@ -4,7 +4,7 @@ title: Why the download manager can't connect, and the fix
 headline: When the browser connects and MDM can't, it tells you why.
 line: An antivirus, a firewall rule, a proxy, a DNS or a VPN in the way, named, with the steps to fix it.
 lede: A new program on your computer is often stopped by a security program that already lets your browser through. When MDM's connections fail, it works out what on your computer is in the way and shows the steps for that very program.
-description: When Mister Download Manager can't reach servers while the browser can, it finds out why on your computer (antivirus, firewall rule, proxy, DNS, VPN) and shows the fix.
+description: When Files Download Manager can't reach servers while the browser can, it finds out why on your computer (antivirus, firewall rule, proxy, DNS, VPN) and shows the fix.
 group: network
 order: 225
 since: 0.6

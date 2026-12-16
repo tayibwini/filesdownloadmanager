@@ -4,7 +4,7 @@ title: Per-site proxy, User-Agent and connection settings for downloads
 headline: Say it once, for that site.
 line: Give one site its own proxy, its own name, its own headers or fewer connections, and leave everything else alone.
 lede: Some sites want a proxy and the rest don't. Some turn away anything that isn't a browser. Some allow only a few connections. Site rules let you say what to do for each site once, so you stop changing settings back and forth.
-description: Site rules in Mister Download Manager: a proxy, a User-Agent, extra headers, a number of connections or a browser-like connection for one site only, with wildcards like *.example.com.
+description: Site rules in Files Download Manager: a proxy, a User-Agent, extra headers, a number of connections or a browser-like connection for one site only, with wildcards like *.example.com.
 group: network
 order: 225
 since: 0.6

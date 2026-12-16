@@ -1,12 +1,12 @@
 {
   "name": {
-    "message": "Mister Download Manager"
+    "message": "Files Download Manager"
   },
   "description": {
-    "message": "Odovzdá sťahovanie z prehliadača do Mister Download Manager."
+    "message": "Odovzdá sťahovanie z prehliadača do Files Download Manager."
   },
   "menu": {
-    "message": "Stiahnuť pomocou Mister Download Manager"
+    "message": "Stiahnuť pomocou Files Download Manager"
   },
   "video_download": {
     "message": "Stiahnuť video"
@@ -30,19 +30,19 @@
     "message": "Nastavenia tlačidla..."
   },
   "video_sent": {
-    "message": "Odoslané do Mister Download Manager"
+    "message": "Odoslané do Files Download Manager"
   },
   "menu_selected": {
-    "message": "Stiahnuť vybrané odkazy pomocou Mister Download Manager"
+    "message": "Stiahnuť vybrané odkazy pomocou Files Download Manager"
   },
   "menu_all": {
-    "message": "Stiahnuť všetky odkazy pomocou Mister Download Manager"
+    "message": "Stiahnuť všetky odkazy pomocou Files Download Manager"
   },
   "status_connected": {
-    "message": "Pripojené k Mister Download Manager"
+    "message": "Pripojené k Files Download Manager"
   },
   "status_connected_version": {
-    "message": "Pripojené k Mister Download Manager $version$",
+    "message": "Pripojené k Files Download Manager $version$",
     "placeholders": {
       "version": {
         "content": "$1",
@@ -57,22 +57,22 @@
     "message": "Na tomto webe pozastavené: jeho sťahovania zostávajú v prehliadači"
   },
   "status_not_installed": {
-    "message": "Mister Download Manager nie je nainštalovaný alebo jeho integrácia prehliadača nie je nastavená"
+    "message": "Files Download Manager nie je nainštalovaný alebo jeho integrácia prehliadača nie je nastavená"
   },
   "status_forbidden": {
-    "message": "Mister Download Manager neprijíma túto kópiu rozšírenia"
+    "message": "Files Download Manager neprijíma túto kópiu rozšírenia"
   },
   "status_not_running": {
-    "message": "Mister Download Manager sa nespustil včas"
+    "message": "Files Download Manager sa nespustil včas"
   },
   "status_host_failed": {
-    "message": "Pripojenie k aplikácii Mister Download Manager zlyhalo"
+    "message": "Pripojenie k aplikácii Files Download Manager zlyhalo"
   },
   "status_too_large": {
     "message": "Podrobnosti tohto sťahovania boli príliš veľké na odovzdanie"
   },
   "status_update_app": {
-    "message": "Aktualizujte aplikáciu Mister Download Manager, aby ste mohli používať všetko, čo toto rozšírenie ponúka"
+    "message": "Aktualizujte aplikáciu Files Download Manager, aby ste mohli používať všetko, čo toto rozšírenie ponúka"
   },
   "popup_take": {
     "message": "Preberať sťahovania z tohto prehliadača"
@@ -81,10 +81,10 @@
     "message": "Odosielať sťahovania cez proxy alebo rozšírenie VPN tohto prehliadača"
   },
   "popup_proxy_title": {
-    "message": "Aplikácia Mister Download Manager potom sťahuje cez rovnaký server proxy ako tento prehliadač. Prehliadač vás raz požiada o povolenie; vypnutím tejto možnosti sa povolenie odoberie."
+    "message": "Aplikácia Files Download Manager potom sťahuje cez rovnaký server proxy ako tento prehliadač. Prehliadač vás raz požiada o povolenie; vypnutím tejto možnosti sa povolenie odoberie."
   },
   "popup_proxy_title_chromium": {
-    "message": "Mister Download Manager potom sťahuje cez rovnaký server proxy ako tento prehliadač. Keď je táto možnosť vypnutá, rozšírenie nečíta server proxy prehliadača."
+    "message": "Files Download Manager potom sťahuje cez rovnaký server proxy ako tento prehliadač. Keď je táto možnosť vypnutá, rozšírenie nečíta server proxy prehliadača."
   },
   "popup_exclude_site": {
     "message": "Nikdy nepreberať sťahovania z webu $site$",
@@ -117,7 +117,7 @@
     "message": "Jeho sťahovania prevezme prehliadač, kým toto nevypnete alebo nezatvoríte prehliadač"
   },
   "popup_open": {
-    "message": "Otvoriť Mister Download Manager"
+    "message": "Otvoriť Files Download Manager"
   },
   "popup_options": {
     "message": "Možnosti..."
@@ -141,7 +141,7 @@
     "message": "Pridať z obchodu Chrome Web Store"
   },
   "popup_access": {
-    "message": "Tento prehliadač zatiaľ nedovoľuje Mister Download Manager čítať webové stránky, takže ich sťahovania zostávajú v prehliadači."
+    "message": "Tento prehliadač zatiaľ nedovoľuje Files Download Manager čítať webové stránky, takže ich sťahovania zostávajú v prehliadači."
   },
   "popup_access_allow": {
     "message": "Povoliť na všetkých weboch"
@@ -180,7 +180,7 @@
     "message": "Použiť rozšírenú integráciu prehliadača je vypnuté v Možnostiach → Všeobecné."
   },
   "declined_torrents": {
-    "message": "Je to torrent a možnosť Otvoriť magnetické odkazy a súbory .torrent pomocou Mister Download Manager je v nastaveniach torrentov vypnutá."
+    "message": "Je to torrent a možnosť Otvoriť magnetické odkazy a súbory .torrent pomocou Files Download Manager je v nastaveniach torrentov vypnutá."
   },
   "declined_site_access": {
     "message": "Rozšírenie nemá povolené čítať túto stránku (prístup prehliadača k stránke)."
@@ -225,16 +225,16 @@
     "message": "Tu nie je žiadne video na stiahnutie"
   },
   "video_playlist": {
-    "message": "Zoznam videí: vyberte ich v Mister Download Manager"
+    "message": "Zoznam videí: vyberte ich v Files Download Manager"
   },
   "video_no_ytdlp": {
-    "message": "Mister Download Manager potrebuje pre toto video yt-dlp"
+    "message": "Files Download Manager potrebuje pre toto video yt-dlp"
   },
   "video_too_long": {
     "message": "Vyhľadávanie trvalo príliš dlho"
   },
   "video_busy": {
-    "message": "Mister Download Manager je zaneprázdnený inými videami"
+    "message": "Files Download Manager je zaneprázdnený inými videami"
   },
   "video_queued": {
     "message": "Pridané do radu"
@@ -258,7 +258,7 @@
     "message": "Tento počítač"
   },
   "popup_send_remote": {
-    "message": "Iný Mister Download Manager (server)"
+    "message": "Iný Files Download Manager (server)"
   },
   "popup_remote_code": {
     "message": "Párovací kód"
@@ -270,7 +270,7 @@
     "message": "Spárovať"
   },
   "popup_remote_help": {
-    "message": "Otvorte jeho adresu raz a prijmite jeho certifikát, potom zadajte kód z jeho Možnosti, Vzdialené, Spárovať zariadenie (alebo misterdownloadmanager-cli pair)."
+    "message": "Otvorte jeho adresu raz a prijmite jeho certifikát, potom zadajte kód z jeho Možnosti, Vzdialené, Spárovať zariadenie (alebo filesdownloadmanager-cli pair)."
   },
   "status_remote": {
     "message": "Sťahovania idú na $address$",
@@ -415,7 +415,7 @@
     "message": "Stiahnuť časť odtiaľto..."
   },
   "video_failed": {
-    "message": "Mister Download Manager nie je nainštalovaný alebo sa nespustil"
+    "message": "Files Download Manager nie je nainštalovaný alebo sa nespustil"
   },
   "video_download_best": {
     "message": "Stiahnuť najlepšiu kvalitu"
@@ -442,7 +442,7 @@
     "message": "Zabudnúť"
   },
   "popup_gear": {
-    "message": "Možnosti v aplikácii Mister Download Manager"
+    "message": "Možnosti v aplikácii Files Download Manager"
   },
   "popup_tabs": {
     "message": "Sekcie kontextovej ponuky"
@@ -475,7 +475,7 @@
     "message": "Pozastavené"
   },
   "popup_conn_update": {
-    "message": "Aktualizovať Mister Download Manager"
+    "message": "Aktualizovať Files Download Manager"
   },
   "popup_conn_remote": {
     "message": "Odosiela sa na $server$",
@@ -526,7 +526,7 @@
     }
   },
   "popup_dl_remote": {
-    "message": "Toto sú sťahovania aplikácie Mister Download Manager na $server$. Otvorte ich súbory tam.",
+    "message": "Toto sú sťahovania aplikácie Files Download Manager na $server$. Otvorte ich súbory tam.",
     "placeholders": {
       "server": {
         "content": "$1",
@@ -535,7 +535,7 @@
     }
   },
   "popup_dl_more": {
-    "message": "Najnovších $shown$ z $total$. Mister Download Manager ich zobrazuje všetky.",
+    "message": "Najnovších $shown$ z $total$. Files Download Manager ich zobrazuje všetky.",
     "placeholders": {
       "shown": {
         "content": "$1",
@@ -606,7 +606,7 @@
     "message": "Zatiaľ žiadne sťahovania"
   },
   "popup_dl_none_text": {
-    "message": "To, čo stiahnete pomocou aplikácie Mister Download Manager, sa zobrazí tu."
+    "message": "To, čo stiahnete pomocou aplikácie Files Download Manager, sa zobrazí tu."
   },
   "popup_dl_no_match": {
     "message": "Nič sa nezhoduje"
@@ -624,28 +624,28 @@
     "message": "Zobraziť všetky sťahovania"
   },
   "popup_list_off": {
-    "message": "Mister Download Manager nie je spustený"
+    "message": "Files Download Manager nie je spustený"
   },
   "popup_list_off_text": {
     "message": "Spustite ho, aby ste tu videli svoje sťahovania."
   },
   "popup_list_start": {
-    "message": "Spustiť Mister Download Manager"
+    "message": "Spustiť Files Download Manager"
   },
   "popup_list_old": {
-    "message": "Aktualizovať Mister Download Manager"
+    "message": "Aktualizovať Files Download Manager"
   },
   "popup_list_old_text": {
     "message": "Táto verzia zatiaľ nemôže zobraziť svoje sťahovania."
   },
   "popup_list_busy": {
-    "message": "Aplikácia Mister Download Manager je zaneprázdnená. Skúša sa znova..."
+    "message": "Aplikácia Files Download Manager je zaneprázdnená. Skúša sa znova..."
   },
   "popup_list_unreached": {
-    "message": "Nedá sa pripojiť k Mister Download Manager"
+    "message": "Nedá sa pripojiť k Files Download Manager"
   },
   "popup_list_remote_unreachable": {
-    "message": "Nedá sa pripojiť k aplikácii Mister Download Manager na serveri $server$",
+    "message": "Nedá sa pripojiť k aplikácii Files Download Manager na serveri $server$",
     "placeholders": {
       "server": {
         "content": "$1",
@@ -828,10 +828,10 @@
     "message": "Tento systém to nedokáže."
   },
   "popup_act_off": {
-    "message": "Mister Download Manager nie je spustený."
+    "message": "Files Download Manager nie je spustený."
   },
   "popup_act_busy": {
-    "message": "Mister Download Manager neodpovedal včas. Skúste to znova."
+    "message": "Files Download Manager neodpovedal včas. Skúste to znova."
   },
   "popup_act_failed": {
     "message": "Nepodarilo sa. Skúste to znova."

@@ -1,12 +1,12 @@
 {
   "name": {
-    "message": "Mister Download Manager"
+    "message": "Files Download Manager"
   },
   "description": {
-    "message": "브라우저에서 Mister Download Manager으로 다운로드를 전달합니다."
+    "message": "브라우저에서 Files Download Manager으로 다운로드를 전달합니다."
   },
   "menu": {
-    "message": "Mister Download Manager으로 다운로드"
+    "message": "Files Download Manager으로 다운로드"
   },
   "video_download": {
     "message": "비디오 다운로드"
@@ -30,19 +30,19 @@
     "message": "단추 설정..."
   },
   "video_sent": {
-    "message": "Mister Download Manager으로 보냄"
+    "message": "Files Download Manager으로 보냄"
   },
   "menu_selected": {
-    "message": "Mister Download Manager으로 선택한 링크 다운로드"
+    "message": "Files Download Manager으로 선택한 링크 다운로드"
   },
   "menu_all": {
-    "message": "Mister Download Manager으로 모든 링크 다운로드"
+    "message": "Files Download Manager으로 모든 링크 다운로드"
   },
   "status_connected": {
-    "message": "Mister Download Manager에 연결됨"
+    "message": "Files Download Manager에 연결됨"
   },
   "status_connected_version": {
-    "message": "Mister Download Manager $version$에 연결됨",
+    "message": "Files Download Manager $version$에 연결됨",
     "placeholders": {
       "version": {
         "content": "$1",
@@ -57,22 +57,22 @@
     "message": "이 사이트에서 일시 중지됨: 다운로드는 브라우저에 남아 있습니다"
   },
   "status_not_installed": {
-    "message": "Mister Download Manager이(가) 설치되지 않았거나 브라우저 통합이 설정되지 않았습니다."
+    "message": "Files Download Manager이(가) 설치되지 않았거나 브라우저 통합이 설정되지 않았습니다."
   },
   "status_forbidden": {
-    "message": "Mister Download Manager이(가) 이 확장 프로그램 복사본을 허용하지 않습니다."
+    "message": "Files Download Manager이(가) 이 확장 프로그램 복사본을 허용하지 않습니다."
   },
   "status_not_running": {
-    "message": "Mister Download Manager이(가) 제시간에 시작되지 않았습니다."
+    "message": "Files Download Manager이(가) 제시간에 시작되지 않았습니다."
   },
   "status_host_failed": {
-    "message": "Mister Download Manager에 대한 연결에 실패했습니다."
+    "message": "Files Download Manager에 대한 연결에 실패했습니다."
   },
   "status_too_large": {
     "message": "이 다운로드의 세부 정보가 너무 커서 전달할 수 없습니다."
   },
   "status_update_app": {
-    "message": "이 확장에서 제공하는 모든 기능을 사용하려면 Mister Download Manager을(를) 업데이트하세요."
+    "message": "이 확장에서 제공하는 모든 기능을 사용하려면 Files Download Manager을(를) 업데이트하세요."
   },
   "popup_take": {
     "message": "이 브라우저에서 다운로드 가져오기"
@@ -81,10 +81,10 @@
     "message": "이 브라우저의 프록시 또는 VPN 확장을 통해 다운로드 보내기"
   },
   "popup_proxy_title": {
-    "message": "Mister Download Manager이 이 브라우저와 동일한 프록시를 통해 다운로드합니다. 브라우저에서 한 번 허용할지 묻습니다. 이 기능을 끄면 해당 권한이 취소됩니다."
+    "message": "Files Download Manager이 이 브라우저와 동일한 프록시를 통해 다운로드합니다. 브라우저에서 한 번 허용할지 묻습니다. 이 기능을 끄면 해당 권한이 취소됩니다."
   },
   "popup_proxy_title_chromium": {
-    "message": "Mister Download Manager이(가) 이 브라우저와 동일한 프록시를 통해 다운로드합니다. 이 옵션이 꺼져 있으면 확장 프로그램이 브라우저의 프록시를 읽지 않습니다."
+    "message": "Files Download Manager이(가) 이 브라우저와 동일한 프록시를 통해 다운로드합니다. 이 옵션이 꺼져 있으면 확장 프로그램이 브라우저의 프록시를 읽지 않습니다."
   },
   "popup_exclude_site": {
     "message": "$site$에서 다운로드하지 않음",
@@ -117,7 +117,7 @@
     "message": "이 옵션을 끄거나 브라우저를 닫을 때까지 이 사이트의 다운로드는 브라우저로 갑니다"
   },
   "popup_open": {
-    "message": "Mister Download Manager 열기"
+    "message": "Files Download Manager 열기"
   },
   "popup_options": {
     "message": "옵션..."
@@ -141,7 +141,7 @@
     "message": "Chrome 웹 스토어에서 추가"
   },
   "popup_access": {
-    "message": "이 브라우저는 아직 Mister Download Manager가 웹사이트를 읽도록 허용하지 않으므로 해당 다운로드는 브라우저에 남습니다."
+    "message": "이 브라우저는 아직 Files Download Manager가 웹사이트를 읽도록 허용하지 않으므로 해당 다운로드는 브라우저에 남습니다."
   },
   "popup_access_allow": {
     "message": "모든 사이트에서 허용"
@@ -180,7 +180,7 @@
     "message": "옵션 → 일반에서 고급 브라우저 통합 사용이 꺼져 있습니다."
   },
   "declined_torrents": {
-    "message": "토렌트이며, 토렌트 설정에서 Mister Download Manager으로 마그넷 링크 및 .torrent 파일 열기가 꺼져 있습니다."
+    "message": "토렌트이며, 토렌트 설정에서 Files Download Manager으로 마그넷 링크 및 .torrent 파일 열기가 꺼져 있습니다."
   },
   "declined_site_access": {
     "message": "확장 프로그램이 이 사이트를 읽을 수 없습니다(브라우저의 사이트 액세스)."
@@ -225,16 +225,16 @@
     "message": "여기에는 다운로드할 비디오가 없습니다"
   },
   "video_playlist": {
-    "message": "비디오 목록: Mister Download Manager에서 선택하세요"
+    "message": "비디오 목록: Files Download Manager에서 선택하세요"
   },
   "video_no_ytdlp": {
-    "message": "이 비디오에는 Mister Download Manager에 yt-dlp가 필요합니다"
+    "message": "이 비디오에는 Files Download Manager에 yt-dlp가 필요합니다"
   },
   "video_too_long": {
     "message": "찾는 데 시간이 너무 오래 걸렸습니다"
   },
   "video_busy": {
-    "message": "Mister Download Manager가 다른 비디오를 처리하는 중입니다"
+    "message": "Files Download Manager가 다른 비디오를 처리하는 중입니다"
   },
   "video_queued": {
     "message": "대기열에 추가되었습니다"
@@ -258,7 +258,7 @@
     "message": "이 컴퓨터"
   },
   "popup_send_remote": {
-    "message": "다른 Mister Download Manager (서버)"
+    "message": "다른 Files Download Manager (서버)"
   },
   "popup_remote_code": {
     "message": "페어링 코드"
@@ -270,7 +270,7 @@
     "message": "페어링"
   },
   "popup_remote_help": {
-    "message": "해당 주소를 한 번 열고 인증서를 수락한 다음, 옵션, 원격, 장치 페어링(또는 misterdownloadmanager-cli pair)에서 코드를 입력하세요."
+    "message": "해당 주소를 한 번 열고 인증서를 수락한 다음, 옵션, 원격, 장치 페어링(또는 filesdownloadmanager-cli pair)에서 코드를 입력하세요."
   },
   "status_remote": {
     "message": "$address$으로 다운로드",
@@ -415,7 +415,7 @@
     "message": "여기부터 일부 다운로드..."
   },
   "video_failed": {
-    "message": "Mister Download Manager이(가) 설치되지 않았거나 시작되지 않았습니다."
+    "message": "Files Download Manager이(가) 설치되지 않았거나 시작되지 않았습니다."
   },
   "video_download_best": {
     "message": "최고 품질 다운로드"
@@ -442,7 +442,7 @@
     "message": "삭제"
   },
   "popup_gear": {
-    "message": "Mister Download Manager 옵션"
+    "message": "Files Download Manager 옵션"
   },
   "popup_tabs": {
     "message": "팝업 섹션"
@@ -475,7 +475,7 @@
     "message": "일시 중지됨"
   },
   "popup_conn_update": {
-    "message": "Mister Download Manager 업데이트"
+    "message": "Files Download Manager 업데이트"
   },
   "popup_conn_remote": {
     "message": "$server$(으)로 전송 중",
@@ -526,7 +526,7 @@
     }
   },
   "popup_dl_remote": {
-    "message": "이것은 $server$에 있는 Mister Download Manager의 다운로드입니다. 거기에서 파일을 여세요.",
+    "message": "이것은 $server$에 있는 Files Download Manager의 다운로드입니다. 거기에서 파일을 여세요.",
     "placeholders": {
       "server": {
         "content": "$1",
@@ -535,7 +535,7 @@
     }
   },
   "popup_dl_more": {
-    "message": "$total$개 중 최신 $shown$개입니다. Mister Download Manager에 모두 나열됩니다.",
+    "message": "$total$개 중 최신 $shown$개입니다. Files Download Manager에 모두 나열됩니다.",
     "placeholders": {
       "shown": {
         "content": "$1",
@@ -606,7 +606,7 @@
     "message": "아직 다운로드 없음"
   },
   "popup_dl_none_text": {
-    "message": "Mister Download Manager으로 다운로드한 항목이 여기에 표시됩니다."
+    "message": "Files Download Manager으로 다운로드한 항목이 여기에 표시됩니다."
   },
   "popup_dl_no_match": {
     "message": "일치하는 항목 없음"
@@ -624,28 +624,28 @@
     "message": "모든 다운로드 표시"
   },
   "popup_list_off": {
-    "message": "Mister Download Manager이(가) 실행 중이 아님"
+    "message": "Files Download Manager이(가) 실행 중이 아님"
   },
   "popup_list_off_text": {
     "message": "여기에서 다운로드를 보려면 시작하세요."
   },
   "popup_list_start": {
-    "message": "Mister Download Manager 시작"
+    "message": "Files Download Manager 시작"
   },
   "popup_list_old": {
-    "message": "Mister Download Manager 업데이트"
+    "message": "Files Download Manager 업데이트"
   },
   "popup_list_old_text": {
     "message": "이 버전은 아직 여기에서 다운로드를 나열할 수 없습니다."
   },
   "popup_list_busy": {
-    "message": "Mister Download Manager이(가) 사용 중입니다. 다시 시도하는 중..."
+    "message": "Files Download Manager이(가) 사용 중입니다. 다시 시도하는 중..."
   },
   "popup_list_unreached": {
-    "message": "Mister Download Manager에 연결할 수 없음"
+    "message": "Files Download Manager에 연결할 수 없음"
   },
   "popup_list_remote_unreachable": {
-    "message": "$server$의 Mister Download Manager에 연결할 수 없음",
+    "message": "$server$의 Files Download Manager에 연결할 수 없음",
     "placeholders": {
       "server": {
         "content": "$1",
@@ -828,10 +828,10 @@
     "message": "이 시스템에서는 이 작업을 수행할 수 없습니다."
   },
   "popup_act_off": {
-    "message": "Mister Download Manager이(가) 실행 중이 아닙니다."
+    "message": "Files Download Manager이(가) 실행 중이 아닙니다."
   },
   "popup_act_busy": {
-    "message": "Mister Download Manager이(가) 제때 응답하지 않았습니다. 다시 시도하세요."
+    "message": "Files Download Manager이(가) 제때 응답하지 않았습니다. 다시 시도하세요."
   },
   "popup_act_failed": {
     "message": "작업이 실패했습니다. 다시 시도하세요."

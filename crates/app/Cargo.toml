@@ -9,7 +9,7 @@ authors.workspace = true
 publish.workspace = true
 
 [[bin]]
-name = "misterdownloadmanager"
+name = "filesdownloadmanager"
 path = "src/main.rs"
 
 [features]
@@ -42,7 +42,7 @@ egui_extras.workspace = true
 skrifa.workspace = true
 image.workspace = true
 craft-i18n.workspace = true
-# misterdownloadmanager-cli's commands: its launcher runs this program for them (main.rs).
+# filesdownloadmanager-cli's commands: its launcher runs this program for them (main.rs).
 mdm-cli.workspace = true
 mdm-engine.workspace = true
 mdm-extract.workspace = true

@@ -3634,7 +3634,7 @@ mod tests {
         // Mesa's own DLLs count as OpenGL's driver in a freeze's or a crash's stack.
         let stack = [
             Some("libgallium_wgl.dll"),
-            Some("misterdownloadmanager.exe"),
+            Some("filesdownloadmanager.exe"),
         ];
         assert_eq!(
             gl_driver_frame(stack, None).as_deref(),
@@ -3657,7 +3657,7 @@ mod tests {
     /// program's own code, WARP, or OpenGL's driver (#847).
     #[test]
     fn a_freeze_inside_a_direct3d_12_driver() {
-        let mdm = "misterdownloadmanager.exe";
+        let mdm = "filesdownloadmanager.exe";
         let at = |m: &[&'static str]| m.iter().map(|m| Some(*m)).collect::<Vec<_>>();
         let intel = at(&[
             "ntdll.dll",
@@ -3706,7 +3706,7 @@ mod tests {
     #[test]
     fn a_freeze_inside_an_opengl_driver() {
         let at = |modules: &[&'static str]| modules.iter().map(|m| Some(*m)).collect::<Vec<_>>();
-        let mdm = "misterdownloadmanager.exe";
+        let mdm = "filesdownloadmanager.exe";
         // Intel HD 5500 (#871), AMD (#860), Windows' own OpenGL showing a frame, NVIDIA: above
         // MDM's own code.
         for (stack, driver) in [
@@ -3758,7 +3758,7 @@ mod tests {
     /// anywhere else.
     #[test]
     fn a_crash_inside_an_opengl_driver() {
-        let mdm = "misterdownloadmanager.exe";
+        let mdm = "filesdownloadmanager.exe";
         let at = |modules: &[&'static str]| {
             modules
                 .iter()

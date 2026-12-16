@@ -125,13 +125,13 @@ val editions = mapOf(
 )
 
 android {
-    namespace = "com.misterdownloadmanager.android"
+    namespace = "com.filesdownloadmanager.android"
     compileSdk = 36
     // The NDK cargo-ndk builds libmdm.so with; AGP strips the libraries with its tools.
     ndkVersion = "28.2.13676358"
 
     defaultConfig {
-        applicationId = "com.misterdownloadmanager.android"
+        applicationId = "com.filesdownloadmanager.android"
         minSdk = 26
         targetSdk = 36
         versionCode = mdmVersionCode

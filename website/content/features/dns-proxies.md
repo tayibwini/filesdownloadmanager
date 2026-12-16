@@ -4,7 +4,7 @@ title: Proxy, SOCKS5, SOCKS4, PAC and DNS settings, and per-site proxies
 headline: Your network's rules, followed to the letter.
 line: The system's proxy, your own, a SOCKS proxy or your network's auto-config script.
 lede: MDM goes through the proxy your network needs: the one set in Windows, one you type, a SOCKS proxy or the auto-config script your network gives. You can also choose who looks up names, and give one site a proxy of its own.
-description: Proxy settings in Mister Download Manager: the system proxy, HTTP, HTTPS, SOCKS5 and SOCKS4, PAC scripts, a different proxy for one site, and a DNS of your choice over HTTPS or TLS.
+description: Proxy settings in Files Download Manager: the system proxy, HTTP, HTTPS, SOCKS5 and SOCKS4, PAC scripts, a different proxy for one site, and a DNS of your choice over HTTPS or TLS.
 group: network
 order: 220
 since: 0.1.0

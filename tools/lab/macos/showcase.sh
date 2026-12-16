@@ -6,7 +6,7 @@
 # item, and a short screen recording. Nothing personal is on a runner; nothing of another
 # program shows but macOS's own menu bar and wallpaper.
 #
-#   showcase.sh <Mister Download Manager.app> <labserver program> <out folder>
+#   showcase.sh <Files Download Manager.app> <labserver program> <out folder>
 #
 # <out>/runner.txt says what the runner had (macOS, processor, displays, what this process may
 # do); <out>/light, <out>/dark: the windows (screencapture -l: one window, at the display's own
@@ -19,7 +19,7 @@ set -u
 APP=$1; LABSRV=$2; OUT=$3
 WORK="$HOME/Demo"
 rm -rf "$WORK"; mkdir -p "$WORK" "$OUT"
-MDM_EXE="$APP/Contents/MacOS/misterdownloadmanager"
+MDM_EXE="$APP/Contents/MacOS/filesdownloadmanager"
 . "$(dirname "$0")/lib.sh"
 SHADOW=1
 

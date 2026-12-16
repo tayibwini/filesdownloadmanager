@@ -19,7 +19,7 @@ export const BUILD_INFO = "build-info.json";
  * part is "play" for the AAB, else the ABI (or "universal") of a full-edition APK.
  */
 export function releasePackages({ versionName, abis, unsigned }) {
-  const prefix = `MisterDownloadManager-${versionName}-android`;
+  const prefix = `FilesDownloadManager-${versionName}-android`;
   const suffix = unsigned ? "-unsigned" : "";
   const list = [{ name: `${prefix}-play${suffix}.aab`, kind: "aab", part: "play" }];
   // One ABI builds no splits: a single APK, named for its ABI.

@@ -6,6 +6,6 @@ RUN rustup toolchain install nightly-2026-11-12 --profile minimal
 ENV RUSTUP_TOOLCHAIN=nightly-2026-11-12
 # aws-lc's build (the TLS and signature crypto).
 RUN apt-get update && apt-get install -y --no-install-recommends cmake
-COPY . $SRC/misterdownloadmanager
-WORKDIR $SRC/misterdownloadmanager
+COPY . $SRC/filesdownloadmanager
+WORKDIR $SRC/filesdownloadmanager
 COPY .clusterfuzzlite/build.sh $SRC/

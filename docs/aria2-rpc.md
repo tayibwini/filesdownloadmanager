@@ -61,7 +61,7 @@ AriaNg shows MDM's list: what is downloading, waiting and paused, and what finis
 was removed. Pause, resume and remove work on MDM's downloads, and MDM's speed limit for all
 downloads and its main queue's downloads at once are AriaNg's **Global Download Speed Limit**
 and **Max Concurrent Downloads**. Its **Aria2 Status** page says the version is 1.37.0, and among
-the features, **Mister Download Manager** and its version.
+the features, **Files Download Manager** and its version.
 
 ## Browser add-ons made for aria2
 

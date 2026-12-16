@@ -22,8 +22,8 @@ ROOT = Path(__file__).resolve().parents[3]
 AWK = ROOT / "tools" / "android" / "media-forgot.awk"
 SMOKE = ROOT / "tools" / "android" / "smoke.sh"
 
-RELEASE = "com.misterdownloadmanager.android"
-DEBUG = "com.misterdownloadmanager.android.debug"
+RELEASE = "com.filesdownloadmanager.android"
+DEBUG = "com.filesdownloadmanager.android.debug"
 DB = "/data/user/0/com.google.android.providers.media.module/databases/external.db"
 BEGIN = ("I MediaProvider: Begin Intent { act=android.intent.action.PACKAGE_FULLY_REMOVED "
          "dat=package: flg=0x5000010 cmp=com.google.android.providers.media.module/"

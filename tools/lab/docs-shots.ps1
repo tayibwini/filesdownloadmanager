@@ -3,14 +3,14 @@
 # GitHub's Windows runner (.github/workflows/docs-shots.yml), a stock Windows whose file icons are
 # Windows' own; a run here shows this PC's. At 1x: MDM_ZOOM=2 draws the content
 # twice as large but Windows keeps the title bar at the display's scale, out of proportion. Runs its
-# own Mister Download Manager instance (its own data folder, MDM_DATA_DIR) and its own labserver,
+# own Files Download Manager instance (its own data folder, MDM_DATA_DIR) and its own labserver,
 # both addressed by process id: the user's own instance and anything else running are never
 # touched. Nothing shows on the screen: with MDM_OFFSCREEN=1 the app opens every window far off
 # the screens, without focus, taskbar button, tray icon or sound, and PrintWindow captures them
 # there (cap-own.ps1). Dialogs open through the app's
 # own command line (/show <window>), so nothing is clicked or typed on the screen.
 #
-#   tools\lab\docs-shots.ps1 -Exe target\release\misterdownloadmanager.exe -Server target\release\labserver.exe
+#   tools\lab\docs-shots.ps1 -Exe target\release\filesdownloadmanager.exe -Server target\release\labserver.exe
 #   tools\lab\docs-shots.ps1 ... -Lang ar -Only arabic-main
 param(
   [Parameter(Mandatory)][string]$Exe,
@@ -179,8 +179,8 @@ function Follow {
   if (-not $n) { throw "MDM ended" }
   Write-Warning "MDM started again (pid $($n.ProcessId)); the shots go on there"
   $script:app = Get-Process -Id $n.ProcessId
-  Wait-Until -What "the main window of the new copy" -Seconds 30 -Test { @(Titles $script:app.Id | Where-Object { $_ -like "Mister Download Manager*" }).Count -gt 0 }
-  $script:main = @(Titles $script:app.Id | Where-Object { $_ -like "Mister Download Manager*" })[0]
+  Wait-Until -What "the main window of the new copy" -Seconds 30 -Test { @(Titles $script:app.Id | Where-Object { $_ -like "Files Download Manager*" }).Count -gt 0 }
+  $script:main = @(Titles $script:app.Id | Where-Object { $_ -like "Files Download Manager*" })[0]
 }
 $srv = $null; $app = $null
 try {
@@ -229,8 +229,8 @@ try {
   # runs only, scheduler.rs).
   $env:MDM_LAB_TODAY = "2026-06-01"
   $app = Start-Process -PassThru $Exe
-  Wait-Until -What "the main window" -Seconds 60 -Test { @(Titles $app.Id | Where-Object { $_ -like "Mister Download Manager*" }).Count -gt 0 }
-  $main = @(Titles $app.Id | Where-Object { $_ -like "Mister Download Manager*" })[0]
+  Wait-Until -What "the main window" -Seconds 60 -Test { @(Titles $app.Id | Where-Object { $_ -like "Files Download Manager*" }).Count -gt 0 }
+  $main = @(Titles $app.Id | Where-Object { $_ -like "Files Download Manager*" })[0]
   if ($Mesa -and -not ((Get-Process -Id $app.Id).Modules | Where-Object { $_.ModuleName -eq "libgallium_wgl.dll" })) {
     throw "MDM isn't drawing with Mesa's llvmpipe (MDM_RENDERER=$env:MDM_RENDERER)"
   }
@@ -253,11 +253,11 @@ try {
   # the main window.
   for ($i = 0; $i -lt 25; $i++) {
     Start-Sleep 1
-    [DS]::Of([uint32]$app.Id) | Where-Object { $_.Value -notlike "Mister Download Manager*" } |
+    [DS]::Of([uint32]$app.Id) | Where-Object { $_.Value -notlike "Files Download Manager*" } |
       ForEach-Object { [DS]::PostMessage($_.Key, 0x10, [IntPtr]::Zero, [IntPtr]::Zero) | Out-Null }
   }
   Start-Sleep 2
-  $main = @(Titles $app.Id | Where-Object { $_ -like "Mister Download Manager*" })[0]
+  $main = @(Titles $app.Id | Where-Object { $_ -like "Files Download Manager*" })[0]
 
   # Each window opened by name through the app's own command line (/show, mdm_ipc), so no
   # click or key ever goes to the screen. name = /show argument. These are the README's and the
@@ -339,11 +339,11 @@ try {
     }
     if ($what -like "@menu:*") {
       & $Exe /show $what.Substring(6)
-      for ($i = 0; $i -lt 50 -and -not (@(Titles $app.Id) -like "misterdownloadmanager menu*"); $i++) { Start-Sleep -Milliseconds 200 }
+      for ($i = 0; $i -lt 50 -and -not (@(Titles $app.Id) -like "filesdownloadmanager menu*"); $i++) { Start-Sleep -Milliseconds 200 }
       Start-Sleep -Milliseconds 1200
       Shot $app.Id "" $name -All
       # The menu's windows are ours: closed like any other.
-      Close-Ours $app.Id "misterdownloadmanager menu*"
+      Close-Ours $app.Id "filesdownloadmanager menu*"
       Start-Sleep -Milliseconds 800
       continue
     }
@@ -352,10 +352,10 @@ try {
       # window(s) opened first ("@download:...+@open:combo-open:category"): every window of
       # ours composed, then the popup and those windows closed.
       & $Exe /show $what.Substring(6)
-      for ($i = 0; $i -lt 50 -and -not (@(Titles $app.Id) -like "misterdownloadmanager menu*"); $i++) { Start-Sleep -Milliseconds 200 }
+      for ($i = 0; $i -lt 50 -and -not (@(Titles $app.Id) -like "filesdownloadmanager menu*"); $i++) { Start-Sleep -Milliseconds 200 }
       Start-Sleep -Milliseconds 1200
       Shot $app.Id "" $name -All
-      Close-Ours $app.Id "misterdownloadmanager menu*"
+      Close-Ours $app.Id "filesdownloadmanager menu*"
       foreach ($w in $first) { Close-Ours $app.Id ([WildcardPattern]::Escape($w)) }
       Start-Sleep -Milliseconds 800
       continue
@@ -418,7 +418,7 @@ try {
   $crashShot = if ($dark) { "crash-report-dark" } else { "crash-report" }
   if (Want $crashShot) {
     & $Exe /show "crash-test:freeze" | Out-Null
-    $title = "Mister Download Manager crash report"
+    $title = "Files Download Manager crash report"
     $mon = 0
     for ($i = 0; $i -lt 60 -and -not $mon; $i++) {
       Start-Sleep -Milliseconds 500

@@ -4,7 +4,7 @@ title: Back up your download list and restore it anywhere
 headline: Your whole list, in one file.
 line: Save every download, queue, category and setting in one file, and bring them back here or on another computer, never twice.
 lede: Moving to a new computer, or reinstalling? Save your whole download list in one file and import it there. Every download comes back with its address, folder, file name, category, queue and state, and nothing already in the list is changed.
-description: Mister Download Manager saves the whole download list, its queues, categories and settings in one file, and imports it on another computer without duplicates and without passwords.
+description: Files Download Manager saves the whole download list, its queues, categories and settings in one file, and imports it on another computer without duplicates and without passwords.
 group: organising
 order: 165
 since: 0.6

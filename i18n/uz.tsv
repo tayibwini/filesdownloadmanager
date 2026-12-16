@@ -9736,7 +9736,7 @@
 #, machine
 	the FTP server answered {code} {reply}	FTP serveri {code} {reply} deb javob berdi
 #. text in extension.rs
-#. a check of Test browser integration: the browsers are set up, but the small helper program they start (misterdownloadmanager-nmhost) is gone
+#. a check of Test browser integration: the browsers are set up, but the small helper program they start (filesdownloadmanager-nmhost) is gone
 #, machine
 	The helper program the browsers start is missing	Brauzerlar ishga tushiradigan yordamchi dastur yoʻq
 #. message or event log entry in the main window; text in the Options window
@@ -13243,9 +13243,9 @@ extension	Open	Ochish
 #, machine
 extension	Open it	Ochish
 #. text in the browser extension
-#. help under the pairing boxes; Options, Remote and Pair a device are the app's window, tab and button; keep misterdownloadmanager-cli pair as it is
+#. help under the pairing boxes; Options, Remote and Pair a device are the app's window, tab and button; keep filesdownloadmanager-cli pair as it is
 #, machine
-extension	Open its address once and accept its certificate, then enter a code from its Options, Remote, Pair a device (or misterdownloadmanager-cli pair).	Uning manzilini bir marta oching va sertifikatini qabul qiling, soʻng uning Parametrlar, Masofaviy, Qurilmani ulash (yoki misterdownloadmanager-cli pair) boʻlimidan kodni kiriting.
+extension	Open its address once and accept its certificate, then enter a code from its Options, Remote, Pair a device (or filesdownloadmanager-cli pair).	Uning manzilini bir marta oching va sertifikatini qabul qiling, soʻng uning Parametrlar, Masofaviy, Qurilmani ulash (yoki filesdownloadmanager-cli pair) boʻlimidan kodni kiriting.
 #. text in the browser extension
 #. button at the foot of the Downloads tab in the toolbar button's popup when downloads go to another Files Download Manager (a server): opens that server's own web page
 #, machine

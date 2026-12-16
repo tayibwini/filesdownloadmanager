@@ -170,7 +170,7 @@ mod zippreview;
 /// `StartupWMClass=` names it (tools/installer/build-linux.sh, in the AppImage and the packages),
 /// so a window pinned to the taskbar or the dock is the launcher's, whatever name an AppImage
 /// manager gave the entry (#940). Also the entry's own name and the program's.
-pub const APP_ID: &str = "misterdownloadmanager";
+pub const APP_ID: &str = "filesdownloadmanager";
 
 /// A new window's builder: every window of ours starts from it, so each carries [`APP_ID`]
 /// (eframe gives the main window its app name, a dialog nothing). Without it a dialog had no
@@ -183,6 +183,8 @@ pub fn window_builder() -> egui::ViewportBuilder {
 
 /// The main window's title (dialogs find their owner by it).
 pub const MAIN_TITLE: &str = concat!("Files Download Manager ", env!("CARGO_PKG_VERSION"));
+/// The notification-area (tray) icon's tip: a short name.
+pub const TRAY_TITLE: &str = "Download Manager";
 
 /// The app icon (art/, made with ChatGPT; sizes by tools/icon/build_icon.py), for windows that
 /// show one as IDM's do: the 256 px size, which the system scales down for the title bar, the
@@ -538,9 +540,9 @@ pub fn main() -> std::process::ExitCode {
     // not. Linux and macOS have no such switch, only their own fixed limits (naming::Limits).
     #[cfg(windows)]
     mdm_engine::naming::set_long_paths(win32::long_paths_enabled());
-    // misterdownloadmanager-cli's commands (crates/cli): its launcher starts this program for
+    // filesdownloadmanager-cli's commands (crates/cli): its launcher starts this program for
     // them. Nothing of the app's runs: no window, instance, crash monitor or crash log.
-    // `misterdownloadmanager --version` (or `--help`) alone is the command line's too: it prints
+    // `filesdownloadmanager --version` (or `--help`) alone is the command line's too: it prints
     // and ends, instead of starting the app with whatever data folder it was given (#2650: a
     // `--version` started a second MDM, whose "can't open its windows" box came after the first).
     let args_os: Vec<std::ffi::OsString> = std::env::args_os().collect();
@@ -651,7 +653,7 @@ fn app() -> eframe::Result {
         return crashui::monitor_main(m);
     }
 
-    // A windowed app has no console: record panics in %APPDATA%\misterdownloadmanager\crash.log.
+    // A windowed app has no console: record panics in %APPDATA%\filesdownloadmanager\crash.log.
     let default_hook = std::panic::take_hook();
     std::panic::set_hook(Box::new(move |info| {
         if let Some(dir) = mdm_ipc::data_dir() {

@@ -17,7 +17,7 @@ use mdm_labserver::{Config, Faults, LabServer};
 use serde_json::{Value, json};
 use tokio_tungstenite::tungstenite::Message;
 
-const APP: &str = env!("CARGO_BIN_EXE_misterdownloadmanager");
+const APP: &str = env!("CARGO_BIN_EXE_filesdownloadmanager");
 const SECRET: &str = "integration-test-secret";
 /// A deadlock breaker for waits on the app, never the time a check is about.
 const STUCK: Duration = Duration::from_secs(120);

@@ -1,7 +1,7 @@
 ---
 name: What's new in 0.6
-title: What's new in Mister Download Manager 0.6
-description: Everything new in Mister Download Manager 0.6, grouped by what it does for you: downloads that don't die, videos in the quality you pick, torrents, Android, Send to, site rules and more.
+title: What's new in Files Download Manager 0.6
+description: Everything new in Files Download Manager 0.6, grouped by what it does for you: downloads that don't die, videos in the quality you pick, torrents, Android, Send to, site rules and more.
 since: 0.6
 ---
 

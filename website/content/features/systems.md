@@ -4,7 +4,7 @@ title: Download manager for Windows, Linux and macOS
 headline: Made for Windows, Linux and the Mac.
 line: Runs on Windows 10 and 11, installed or portable, on Linux, and on macOS (Apple Silicon and Intel).
 lede: MDM is built for 64-bit Windows 10 and 11, as an installer, a portable copy or a plain zip, and for Linux, checked on four desktops. Builds for macOS come with every release too.
-description: Mister Download Manager runs on Windows 10 and 11, installed or portable, with Linux (AppImage, .deb, .rpm, .tar.gz) and macOS (.dmg) builds.
+description: Files Download Manager runs on Windows 10 and 11, installed or portable, with Linux (AppImage, .deb, .rpm, .tar.gz) and macOS (.dmg) builds.
 group: app
 order: 340
 since: 0.1.0

@@ -1,5 +1,5 @@
 //! For whoever reads a crash report: a `.dmp` attached to an issue, made readable with that
-//! release's symbols (the `MisterDownloadManager-<version>-symbols-<platform>.zip` beside its
+//! release's symbols (the `FilesDownloadManager-<version>-symbols-<platform>.zip` beside its
 //! downloads, or a folder it was unzipped to).
 //!
 //!     cargo run -p mdm-crash --bin mdm-symbolicate -- <file.dmp> [<symbols.zip | folder> ...]

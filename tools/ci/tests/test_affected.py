@@ -239,7 +239,7 @@ class OtherJobs(unittest.TestCase):
             self.assertEqual(run(f).outputs()["store"], "true", f)
         # Android runs, the audit doesn't: Kotlin, the app's Rust, the build tools; nor a full run
         # for something else (a Cargo.lock bump, another workflow).
-        for f in ("android/app/src/main/java/com/misterdownloadmanager/android/MainActivity.kt",
+        for f in ("android/app/src/main/java/com/filesdownloadmanager/android/MainActivity.kt",
                   "android/app/src/main/res/values/colors.xml", "crates/app/src/phonekit.rs",
                   "tools/android/build-android.mjs", "Cargo.lock", ".github/workflows/ci.yml"):
             o = run(f).outputs()

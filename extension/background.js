@@ -1,8 +1,8 @@
-// Mister Download Manager's browser extension: the background part (Chrome, Edge, Brave, Opera
+// Files Download Manager's browser extension: the background part (Chrome, Edge, Brave, Opera
 // and Vivaldi run it as a service worker, Firefox as a background script; one file for both, see
 // manifest.json and manifest.firefox.json).
 //
-// Downloads of the file types Mister Download Manager takes are handed to it: the browser's own
+// Downloads of the file types Files Download Manager takes are handed to it: the browser's own
 // download is cancelled, and the address, referrer, cookies, User-Agent, file name, size, type
 // and (for a form) the posted body go to the app through the native messaging host
 // (crates/nmhost). When it can't be reached the download stays with the browser, so nothing is
@@ -11,7 +11,7 @@
 // (the rules, the status, the pause) is kept in storage, not in memory.
 
 const ext = globalThis.browser ?? globalThis.chrome;
-const HOST = "com.misterdownloadmanager.host";
+const HOST = "com.filesdownloadmanager.host";
 // The version as people read it ("0.6.0-pre.1", "0.6.0"): sent to the app with every message and
 // shown in the popup.
 const VERSION = displayVersion(ext.runtime.getManifest());
@@ -38,7 +38,7 @@ const t = (key, ...subs) => ext.i18n.getMessage(key, subs) || key;
 
 // ---- the native host ---------------------------------------------------------------------
 
-// How long an answer may take: the host starts Mister Download Manager when it isn't running
+// How long an answer may take: the host starts Files Download Manager when it isn't running
 // and waits for it (crates/nmhost START_WAIT); the browser's download waits meanwhile.
 const HOST_WAIT = 30000;
 
@@ -3351,7 +3351,7 @@ async function link(url, referrer, incognito, name) {
 }
 
 // Does the app take a plain click on a magnet link (#2025)? Only Torrent settings' "Open magnet
-// links and .torrent files with Mister Download Manager" says so (`magnets`), not "Save .torrent
+// links and .torrent files with Files Download Manager" says so (`magnets`), not "Save .torrent
 // links as a normal download" (#1958); rules stored before `magnets` follow `torrents`.
 function takesMagnets(r) {
   return r.magnets === undefined ? r.torrents !== false : r.magnets !== false;

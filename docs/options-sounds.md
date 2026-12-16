@@ -9,7 +9,7 @@ The **Sounds** page of **Options** plays a sound when something happens: a downl
 
 ## Play a sound when a download finishes {#download-complete-sound}
 
-**Select sounds for Mister Download Manager events** lists four events, each with its **Sound file**:
+**Select sounds for Files Download Manager events** lists four events, each with its **Sound file**:
 
 - **Download complete**
 - **Download failed**

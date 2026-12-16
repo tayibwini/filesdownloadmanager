@@ -12,9 +12,9 @@ Every version is on the [Releases](https://github.com/anefzaoui/misterdownloadma
 
 | File | What it is |
 |---|---|
-| `MisterDownloadManager-<version>-setup.exe` | The installer. Pick this one unless you have a reason not to. It can set up browser integration and open `.torrent` files and magnet links with MDM. |
-| `MisterDownloadManager-<version>-portable.zip` | A portable copy. The download list and settings stay in a `data` folder next to the program, and nothing is written to the registry. Browser integration needs the installer. See [Portable mode](portable.md). |
-| `MisterDownloadManager-<version>-x64.zip` | The same programs without an installer. It keeps its data in `%APPDATA%\misterdownloadmanager`, like an installed copy. |
+| `FilesDownloadManager-<version>-setup.exe` | The installer. Pick this one unless you have a reason not to. It can set up browser integration and open `.torrent` files and magnet links with MDM. |
+| `FilesDownloadManager-<version>-portable.zip` | A portable copy. The download list and settings stay in a `data` folder next to the program, and nothing is written to the registry. Browser integration needs the installer. See [Portable mode](portable.md). |
+| `FilesDownloadManager-<version>-x64.zip` | The same programs without an installer. It keeps its data in `%APPDATA%\filesdownloadmanager`, like an installed copy. |
 
 These three are for 64-bit Windows on an Intel or AMD processor (x64), the usual PC. From
 version 0.6.0, each comes for two more kinds of PC too, with the processor in its name:
@@ -38,8 +38,8 @@ its windows (a graphics driver missing or too old), the setup explains what to d
 MDM is also in [WinGet](https://learn.microsoft.com/windows/package-manager/winget/), Windows' package manager. In a terminal, the first line installs MDM and the second updates it to the latest version:
 
 ```
-winget install AhmedNefzaoui.MisterDownloadManager
-winget upgrade AhmedNefzaoui.MisterDownloadManager
+winget install AhmedNefzaoui.FilesDownloadManager
+winget upgrade AhmedNefzaoui.FilesDownloadManager
 ```
 
 WinGet downloads the setup and installs MDM without the setup's questions.
@@ -105,28 +105,28 @@ And on the other desktops it was checked on:
 
 #### Uninstall on Linux {#uninstall-linux}
 
-`sudo apt remove misterdownloadmanager` (or `sudo dnf remove misterdownloadmanager`) removes the
+`sudo apt remove filesdownloadmanager` (or `sudo dnf remove filesdownloadmanager`) removes the
 programs, and the small files that tell your browsers where MDM's helper is: the .deb and .rpm
 install those for everyone (in `/etc` and `/usr/lib`), for Chrome, Chromium, Edge, Brave, Vivaldi,
 Helium and Firefox (the Snap too), so MDM doesn't write them in your home folder. For the AppImage
 or the tar.gz, delete the file or the folder.
 
 What MDM keeps in your home folder stays, as with any package: your list and settings
-(`~/.local/share/misterdownloadmanager`), the AppImage's and the tar.gz's browser files, and
+(`~/.local/share/filesdownloadmanager`), the AppImage's and the tar.gz's browser files, and
 those of the browsers that read them only there (Opera, Helium, Thorium, and Firefox's forks:
 Zen, LibreWolf, Floorp, Waterfox). A package can't remove those: it never touches
 home folders. Without MDM they lead nowhere, so the extension says it can't reach MDM. To remove
 them as well, run this as each user who used MDM, **before** uninstalling:
 
 ```sh
-misterdownloadmanager-nmhost --unregister
+filesdownloadmanager-nmhost --unregister
 ```
 
-(From the AppImage: `~/.local/share/misterdownloadmanager/browser-host/misterdownloadmanager-nmhost --unregister`.)
+(From the AppImage: `~/.local/share/filesdownloadmanager/browser-host/filesdownloadmanager-nmhost --unregister`.)
 Already uninstalled? This removes the same files:
 
 ```sh
-find ~/.mozilla ~/.librewolf ~/.config -name com.misterdownloadmanager.host.json -delete 2>/dev/null
+find ~/.mozilla ~/.librewolf ~/.config -name com.filesdownloadmanager.host.json -delete 2>/dev/null
 ```
 
 ### On a Mac
@@ -137,7 +137,7 @@ so you'd be among the first. Please
 
 | File | What it is |
 |---|---|
-| `...-macos-arm64.dmg` | For a Mac with Apple Silicon (M1 or later: **Apple menu → About This Mac** shows a *Chip*). Open it and drag Mister Download Manager to Applications. macOS asks before its first start, because the app isn't notarized by Apple: right-click it and choose **Open** (on macOS 15 and later: **System Settings → Privacy & Security → Open Anyway**). |
+| `...-macos-arm64.dmg` | For a Mac with Apple Silicon (M1 or later: **Apple menu → About This Mac** shows a *Chip*). Open it and drag Files Download Manager to Applications. macOS asks before its first start, because the app isn't notarized by Apple: right-click it and choose **Open** (on macOS 15 and later: **System Settings → Privacy & Security → Open Anyway**). |
 | `...-macos-x86_64.dmg` | The same, for a Mac with an Intel processor (About This Mac shows a *Processor*). |
 
 Up to version 0.5.2, their names end in `-experimental`.
@@ -146,13 +146,13 @@ Browser integration is set up by MDM itself at each start (the browsers installe
 
 ## Install with the setup
 
-1. Run `MisterDownloadManager-<version>-setup.exe`.
+1. Run `FilesDownloadManager-<version>-setup.exe`.
 2. Choose the language. Windows' display language is already selected. The setup offers every language MDM has, and MDM starts in the one you pick.
-3. Choose whether to install for you only or for everyone on the computer. For you only needs no administrator rights and goes to `%LOCALAPPDATA%\Programs\Mister Download Manager`. For everyone goes to `Program Files`.
+3. Choose whether to install for you only or for everyone on the computer. For you only needs no administrator rights and goes to `%LOCALAPPDATA%\Programs\Files Download Manager`. For everyone goes to `Program Files`.
 4. Pick what the setup should do:
    - **Set up browser integration (Chrome, Edge, Brave, Firefox)**
-   - **Open .torrent files and magnet links with Mister Download Manager**
-   - **Start Mister Download Manager when Windows starts**
+   - **Open .torrent files and magnet links with Files Download Manager**
+   - **Start Files Download Manager when Windows starts**
    - **Create a desktop shortcut** (off unless you tick it)
 5. Click **Install**, then **Finish** to start MDM.
 
@@ -167,13 +167,13 @@ Uninstall MDM from Windows **Settings → Apps**. The uninstaller asks whether t
 ## Use a zip copy
 
 1. Unzip the file to a folder you can write to (not straight into `Program Files`).
-2. Run `misterdownloadmanager.exe`.
+2. Run `filesdownloadmanager.exe`.
 
-The zips hold the same programs as the setup: the app, `misterdownloadmanager-cli.exe` (downloads from the command line; see [Command line and automation](command-line.md)) and the `extension` folder.
+The zips hold the same programs as the setup: the app, `filesdownloadmanager-cli.exe` (downloads from the command line; see [Command line and automation](command-line.md)) and the `extension` folder.
 
 ## First start and the language
 
-On its first start MDM opens one **Welcome to Mister Download Manager** window that walks you
+On its first start MDM opens one **Welcome to Files Download Manager** window that walks you
 through what it needs, a step at a time: the steps are named on top, **Back** and **Next** move
 between them, and **Finish** on the last one closes it. Each step can be passed with **Next**
 without doing anything, **Close** or the window's × ends the setup at any step, and once it is
@@ -292,18 +292,18 @@ used, and how to make and share one.
 
 Closing the main window doesn't quit MDM. It hides in the notification area, and downloads, queues and schedules carry on. To make closing quit (a portable copy's folder can then be deleted), untick **Options → General → Keep running when closing the window**. If there is no icon for MDM at all — not in the notification area, nor behind the ^ hidden icons — the window minimizes to the taskbar instead, so downloads continue and there is a way back. An icon behind ^ can be clicked to bring the window back, and starting MDM again always does. On macOS the Dock icon stays visible by default. To hide it as well, enable **Options → General → Hide the Dock icon when closing the main window**. Reopening the main window restores the Dock icon. If macOS cannot place the menu bar icon, the Dock provides a way back. **Cmd+Q** quits MDM.
 
-On macOS, **Options → General → Launch Mister Download Manager on startup** starts MDM in the menu bar when you sign in, with its main window hidden. Turn the option off to skip the login launch.
+On macOS, **Options → General → Launch Files Download Manager on startup** starts MDM in the menu bar when you sign in, with its main window hidden. Turn the option off to skip the login launch.
 
-On macOS, right-click the menu bar icon and choose **Open Mister Download Manager** or a running download. Each download shows its file name and, when the total size is known, its percentage. Choosing a download opens its progress window and keeps the main window hidden if you closed it. Download complete can appear there too, according to your completion dialog and snooze settings.
+On macOS, right-click the menu bar icon and choose **Open Files Download Manager** or a running download. Each download shows its file name and, when the total size is known, its percentage. Choosing a download opens its progress window and keeps the main window hidden if you closed it. Download complete can appear there too, according to your completion dialog and snooze settings.
 
 On Linux this needs a tray, which most desktops have (KDE Plasma, Xfce, Cinnamon, Ubuntu's GNOME or GNOME with the AppIndicator extension, waybar's tray). On a desktop without one (some tiling window managers), closing the window quits MDM, since there would be nowhere to bring it back from.
 
-On KDE Plasma and GNOME the icon takes the panel's colour, light on a dark panel and dark on a light one, like the other icons there. It comes with the .deb and .rpm packages. The AppImage, the tar.gz (until you copy its `misterdownloadmanager-symbolic.svg` into `~/.local/share/icons/hicolor/scalable/apps/`), a Flatpak and other desktops show MDM's colour icon.
+On KDE Plasma and GNOME the icon takes the panel's colour, light on a dark panel and dark on a light one, like the other icons there. It comes with the .deb and .rpm packages. The AppImage, the tar.gz (until you copy its `filesdownloadmanager-symbolic.svg` into `~/.local/share/icons/hicolor/scalable/apps/`), a Flatpak and other desktops show MDM's colour icon.
 
-![MDM's icon in the top bar of Ubuntu's GNOME, its menu open: Open Mister Download Manager, Add new download, Add batch download, Downloads in progress, Speed Limiter, Scheduler, the main queue, Options and Exit](images/tray-linux.webp)
+![MDM's icon in the top bar of Ubuntu's GNOME, its menu open: Open Files Download Manager, Add new download, Add batch download, Downloads in progress, Speed Limiter, Scheduler, the main queue, Options and Exit](images/tray-linux.webp)
 *The tray icon's menu on Ubuntu's GNOME.*
 
-- Click the tray icon to see what is downloading: a small panel over the icon lists each running download with its progress bar, how far it is (its share, how much has come of how much), its speed and the time left, and the progress window's **Pause** (then **Resume**; **Stop and save** for a live stream being recorded) and **Cancel** beside it. **Open Mister Download Manager** at its bottom brings the window back. Its **×**, **Esc**, a click elsewhere or another click on the icon closes it.
+- Click the tray icon to see what is downloading: a small panel over the icon lists each running download with its progress bar, how far it is (its share, how much has come of how much), its speed and the time left, and the progress window's **Pause** (then **Resume**; **Stop and save** for a live stream being recorded) and **Cancel** beside it. **Open Files Download Manager** at its bottom brings the window back. Its **×**, **Esc**, a click elsewhere or another click on the icon closes it.
 - Double-click the tray icon to bring the window back straight away (Windows).
 - Right-click it for **Mini mode** (below), **Add new download**, **Add batch download**, **Downloads in progress**, **Speed Limiter**, **Scheduler**, the main download queue, **Options** and **Exit**.
 - On Windows and Linux, **Downloads in progress** lists the running downloads. On macOS they are at the top of the menu. Choose one to see its progress window.
@@ -325,7 +325,7 @@ To quit, choose **Tasks → Exit**, press **Cmd+Q** on macOS, or choose **Exit**
 Mini mode is a small window of the running downloads that stays open while the main window is hidden in the notification area. Open it with **View → Mini mode** or **Mini mode** in the tray icon's menu (the menu bar icon's on macOS). It doesn't replace the main window: both can be open, and mini mode stays when you hide the main window.
 
 - Each running download has a row with its name, its progress bar, how far it is (its share, how much has come of how much), its speed and the time left, with **Pause** (then **Resume**) and **Cancel** beside it. A download paused there stays in the list, with **Resume**, until it is resumed, cancelled or finished. Rows are added and removed as downloads start and stop; when more run than the window has room for, the line under them says how many more.
-- **Open Mister Download Manager** at its bottom brings the main window back. Mini mode stays open.
+- **Open Files Download Manager** at its bottom brings the main window back. Mini mode stays open.
 - Drag its title to move it, and its bottom-right corner to make it larger or smaller. MDM remembers where it was, its size and whether it was open, for the next start.
 - It stays on top of other windows. To let other windows cover it, untick **Stay on top** in its menu: right-click it, or click its **⋯** button. **Mini mode** in the tray icon's menu then brings it to the front.
 - Its **×**, or **Close mini mode** in its menu, closes it. MDM keeps running where it was (in the notification area while the main window is hidden there). **View → Mini mode** closes it too.
@@ -338,16 +338,16 @@ On Linux in a native Wayland session the compositor decides where windows go, so
 
 - **Help contents** opens these help pages on the website, in MDM's language when the website has it; **Tutorials**, **Scheduler and queues** and **Video downloads** open those pages.
 - **Keyboard shortcuts** lists every key the main window answers ([Keyboard shortcuts](keyboard-shortcuts.md)).
-- **Mister Download Manager Home Page** opens the website.
+- **Files Download Manager Home Page** opens the website.
 - **Report a problem** opens a new issue on GitHub with your version, system and how MDM was installed filled in.
 - **Check for updates...** checks now; **Check for updates at every start** is in that window ([Updates](troubleshooting.md#updates)).
 - **Statistics...** shows what MDM has downloaded for you ([Statistics](download-list.md#statistics)).
-- **About Mister Download Manager** shows the version you have.
+- **About Files Download Manager** shows the version you have.
 - **Tell a friend** gives you a few lines about MDM to send to someone; **Support MDM** opens its maker's GitHub Sponsors page.
 
 ## Where MDM keeps its data
 
-The download list and settings are in `%APPDATA%\misterdownloadmanager` (`downloads.json`); on Linux in `~/.local/share/misterdownloadmanager`, on a Mac in `~/Library/Application Support/misterdownloadmanager`. A portable copy keeps them in its `data` folder instead. Downloaded files go to your **Downloads** folder, sorted into a folder per category; you can change that in **Options → Save to**.
+The download list and settings are in `%APPDATA%\filesdownloadmanager` (`downloads.json`); on Linux in `~/.local/share/filesdownloadmanager`, on a Mac in `~/Library/Application Support/filesdownloadmanager`. A portable copy keeps them in its `data` folder instead. Downloaded files go to your **Downloads** folder, sorted into a folder per category; you can change that in **Options → Save to**.
 
 The installed desktop app prepares missing category folders on its first start and when you add
 a category, without waiting for a download. It follows the folders configured in **Options → Save

@@ -281,7 +281,7 @@ impl StartCheck {
             crate::moved::Notice::helpers(
                 &data.join("tools"),
                 &std::env::temp_dir()
-                    .join("misterdownloadmanager")
+                    .join("filesdownloadmanager")
                     .join("tools"),
             )
         };

@@ -798,7 +798,7 @@
         },
         "pair": {
           "default": false,
-          "description": "The remote control (#157, `misterdownloadmanager-cli pair`): show a new pairing code;\nanswered with it, the page's addresses and a QR code to scan ([`api::PairAnswer`]).",
+          "description": "The remote control (#157, `filesdownloadmanager-cli pair`): show a new pairing code;\nanswered with it, the page's addresses and a QR code to scan ([`api::PairAnswer`]).",
           "type": "boolean"
         },
         "panel_hide_site": {
@@ -912,7 +912,7 @@
               "type": "null"
             }
           ],
-          "description": "Send to device (#2141, `misterdownloadmanager-cli devices`, `pair-with`, `send`,\n`unpair`; automation API): the MDMs this one sends to, pairing with one, sending\ndownloads to one, unpairing ([`api::DevicesAnswer`])."
+          "description": "Send to device (#2141, `filesdownloadmanager-cli devices`, `pair-with`, `send`,\n`unpair`; automation API): the MDMs this one sends to, pairing with one, sending\ndownloads to one, unpairing ([`api::DevicesAnswer`])."
         },
         "show": {
           "default": null,
@@ -1432,5 +1432,5 @@
   "$ref": "#/$defs/Request",
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "description": "One JSON line to the port in ipc.json (on 127.0.0.1), one line back. A request is `Request`. A command (an address to add, start_queue) is answered `ok`; a question is answered with the JSON object for it (`ListAnswer`, `ActAnswer`, `ApiAnswer`) or an `ErrorAnswer`. A wrong token is answered `denied`, an app that doesn't answer within 2 seconds `timeout`. The browser's quality menu (`video_lookup`, `video_poll`, `video_pick`, sent by its native host) is answered with a `VideoLookupAnswer`; the browser popup's list (`recent`, `recent_act`, sent by its native host too, #1496) with a `RecentAnswer` or a `RecentActAnswer`. Guide: https://misterdownloadmanager.com/help/command-line.html#the-automation-api",
-  "title": "Mister Download Manager automation API"
+  "title": "Files Download Manager automation API"
 }

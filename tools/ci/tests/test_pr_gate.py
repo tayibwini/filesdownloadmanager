@@ -33,7 +33,7 @@ def pull(body=LOOPHOLE, *, login="someone", association="CONTRIBUTOR", draft=Fal
     return {"number": 7, "node_id": "PR_node", "state": state, "draft": draft, "body": body,
             "author_association": association, "user": {"login": login, "type": kind},
             "labels": [{"name": n} for n in labels], "head": {
-                "sha": "abc123", "repo": {"full_name": "someone/misterdownloadmanager" if fork else REPO}}}
+                "sha": "abc123", "repo": {"full_name": "someone/filesdownloadmanager" if fork else REPO}}}
 
 
 class FakeGh:

@@ -1,12 +1,12 @@
 {
   "name": {
-    "message": "Mister Download Manager"
+    "message": "Files Download Manager"
   },
   "description": {
-    "message": "உலாவியிலிருந்து பதிவிறக்கங்களை Mister Download Managerக்கு அனுப்புகிறது."
+    "message": "உலாவியிலிருந்து பதிவிறக்கங்களை Files Download Managerக்கு அனுப்புகிறது."
   },
   "menu": {
-    "message": "Mister Download Manager மூலம் பதிவிறக்கவும்"
+    "message": "Files Download Manager மூலம் பதிவிறக்கவும்"
   },
   "video_download": {
     "message": "வீடியோவைப் பதிவிறக்கவும்"
@@ -30,19 +30,19 @@
     "message": "பொத்தான் அமைப்புகள்..."
   },
   "video_sent": {
-    "message": "Mister Download Managerக்கு அனுப்பப்பட்டது"
+    "message": "Files Download Managerக்கு அனுப்பப்பட்டது"
   },
   "menu_selected": {
-    "message": "Mister Download Manager மூலம் தேர்ந்தெடுக்கப்பட்ட இணைப்புகளைப் பதிவிறக்கவும்"
+    "message": "Files Download Manager மூலம் தேர்ந்தெடுக்கப்பட்ட இணைப்புகளைப் பதிவிறக்கவும்"
   },
   "menu_all": {
-    "message": "Mister Download Manager மூலம் அனைத்து இணைப்புகளையும் பதிவிறக்கவும்"
+    "message": "Files Download Manager மூலம் அனைத்து இணைப்புகளையும் பதிவிறக்கவும்"
   },
   "status_connected": {
-    "message": "Mister Download Manager உடன் இணைக்கப்பட்டுள்ளது"
+    "message": "Files Download Manager உடன் இணைக்கப்பட்டுள்ளது"
   },
   "status_connected_version": {
-    "message": "Mister Download Manager $version$ உடன் இணைக்கப்பட்டுள்ளது",
+    "message": "Files Download Manager $version$ உடன் இணைக்கப்பட்டுள்ளது",
     "placeholders": {
       "version": {
         "content": "$1",
@@ -57,22 +57,22 @@
     "message": "இந்தத் தளத்தில் இடைநிறுத்தப்பட்டது: அதன் பதிவிறக்கங்கள் உலாவியிலேயே இருக்கும்"
   },
   "status_not_installed": {
-    "message": "Mister Download Manager நிறுவப்படவில்லை, அல்லது அதன் உலாவி ஒருங்கிணைப்பு அமைக்கப்படவில்லை"
+    "message": "Files Download Manager நிறுவப்படவில்லை, அல்லது அதன் உலாவி ஒருங்கிணைப்பு அமைக்கப்படவில்லை"
   },
   "status_forbidden": {
-    "message": "Mister Download Manager இந்த நீட்டிப்பின் நகலை ஏற்கவில்லை"
+    "message": "Files Download Manager இந்த நீட்டிப்பின் நகலை ஏற்கவில்லை"
   },
   "status_not_running": {
-    "message": "Mister Download Manager சரியான நேரத்தில் தொடங்கவில்லை"
+    "message": "Files Download Manager சரியான நேரத்தில் தொடங்கவில்லை"
   },
   "status_host_failed": {
-    "message": "Mister Download Manager உடனான இணைப்பு தோல்வியடைந்தது"
+    "message": "Files Download Manager உடனான இணைப்பு தோல்வியடைந்தது"
   },
   "status_too_large": {
     "message": "இந்தப் பதிவிறக்கத்தின் விவரங்கள் ஒப்படைக்க முடியாத அளவுக்குப் பெரியதாக இருந்தன"
   },
   "status_update_app": {
-    "message": "இந்த நீட்டிப்பு வழங்கும் அனைத்தையும் பயன்படுத்த Mister Download Managerஐப் புதுப்பிக்கவும்"
+    "message": "இந்த நீட்டிப்பு வழங்கும் அனைத்தையும் பயன்படுத்த Files Download Managerஐப் புதுப்பிக்கவும்"
   },
   "popup_take": {
     "message": "இந்த உலாவியிலிருந்து பதிவிறக்கங்களைப் பெறவும்"
@@ -81,10 +81,10 @@
     "message": "இந்த உலாவியின் ப்ராக்ஸி அல்லது VPN நீட்டிப்பு வழியாகப் பதிவிறக்கங்களை அனுப்பவும்"
   },
   "popup_proxy_title": {
-    "message": "Mister Download Manager இந்த உலாவியின் அதே ப்ராக்ஸி வழியாகப் பதிவிறக்கும். அதை அனுமதிக்க உலாவி ஒருமுறை கேட்கும்; இதை அணைத்தால் அந்த அனுமதி திரும்பப் பெறப்படும்."
+    "message": "Files Download Manager இந்த உலாவியின் அதே ப்ராக்ஸி வழியாகப் பதிவிறக்கும். அதை அனுமதிக்க உலாவி ஒருமுறை கேட்கும்; இதை அணைத்தால் அந்த அனுமதி திரும்பப் பெறப்படும்."
   },
   "popup_proxy_title_chromium": {
-    "message": "Mister Download Manager இந்த உலாவியின் அதே ப்ராக்ஸி வழியாக பதிவிறக்குகிறது. இது முடக்கப்பட்டிருக்கும்போது, நீட்டிப்பு உலாவியின் ப்ராக்ஸியைப் படிக்காது."
+    "message": "Files Download Manager இந்த உலாவியின் அதே ப்ராக்ஸி வழியாக பதிவிறக்குகிறது. இது முடக்கப்பட்டிருக்கும்போது, நீட்டிப்பு உலாவியின் ப்ராக்ஸியைப் படிக்காது."
   },
   "popup_exclude_site": {
     "message": "$site$ இலிருந்து பதிவிறக்கங்களை இனி எடுக்க வேண்டாம்",
@@ -117,7 +117,7 @@
     "message": "இதை அணைக்கும் வரை அல்லது உலாவியை மூடும் வரை அதன் பதிவிறக்கங்கள் உலாவிக்குச் செல்லும்"
   },
   "popup_open": {
-    "message": "Mister Download Managerஐத் திறக்கவும்"
+    "message": "Files Download Managerஐத் திறக்கவும்"
   },
   "popup_options": {
     "message": "விருப்பங்கள்..."
@@ -141,7 +141,7 @@
     "message": "Chrome Web Store இலிருந்து சேர்க்கவும்"
   },
   "popup_access": {
-    "message": "இந்த உலாவி இன்னும் Mister Download Manager-ஐ இணையதளங்களைப் படிக்க அனுமதிக்கவில்லை, எனவே அவற்றின் பதிவிறக்கங்கள் உலாவியிலேயே இருக்கும்."
+    "message": "இந்த உலாவி இன்னும் Files Download Manager-ஐ இணையதளங்களைப் படிக்க அனுமதிக்கவில்லை, எனவே அவற்றின் பதிவிறக்கங்கள் உலாவியிலேயே இருக்கும்."
   },
   "popup_access_allow": {
     "message": "எல்லா தளங்களிலும் அனுமதி"
@@ -180,7 +180,7 @@
     "message": "மேம்பட்ட உலாவி ஒருங்கிணைப்பைப் பயன்படுத்து விருப்பத்தேர்வுகள் → பொது என்பதில் முடக்கப்பட்டுள்ளது."
   },
   "declined_torrents": {
-    "message": "இது ஒரு டோரண்ட், மேலும் Mister Download Manager உடன் காந்த இணைப்புகள் மற்றும் .torrent கோப்புகளைத் திறப்பது டோரண்ட் அமைப்புகளில் முடக்கப்பட்டுள்ளது."
+    "message": "இது ஒரு டோரண்ட், மேலும் Files Download Manager உடன் காந்த இணைப்புகள் மற்றும் .torrent கோப்புகளைத் திறப்பது டோரண்ட் அமைப்புகளில் முடக்கப்பட்டுள்ளது."
   },
   "declined_site_access": {
     "message": "இந்த தளத்தைப் படிக்க நீட்டிப்புக்கு அனுமதி இல்லை (உலாவியின் தள அணுகல்)."
@@ -225,16 +225,16 @@
     "message": "இங்கே பதிவிறக்க வீடியோ எதுவும் இல்லை"
   },
   "video_playlist": {
-    "message": "வீடியோக்களின் பட்டியல்: அவற்றை Mister Download Manager இல் தேர்ந்தெடுக்கவும்"
+    "message": "வீடியோக்களின் பட்டியல்: அவற்றை Files Download Manager இல் தேர்ந்தெடுக்கவும்"
   },
   "video_no_ytdlp": {
-    "message": "இந்த வீடியோவுக்கு Mister Download Manager க்கு yt-dlp தேவை"
+    "message": "இந்த வீடியோவுக்கு Files Download Manager க்கு yt-dlp தேவை"
   },
   "video_too_long": {
     "message": "தேட மிக அதிக நேரம் ஆனது"
   },
   "video_busy": {
-    "message": "Mister Download Manager பிற வீடியோக்களில் பிஸியாக உள்ளது"
+    "message": "Files Download Manager பிற வீடியோக்களில் பிஸியாக உள்ளது"
   },
   "video_queued": {
     "message": "வரிசையில் சேர்க்கப்பட்டது"
@@ -258,7 +258,7 @@
     "message": "இந்தக் கணினி"
   },
   "popup_send_remote": {
-    "message": "மற்றொரு Mister Download Manager (ஒரு சர்வர்)"
+    "message": "மற்றொரு Files Download Manager (ஒரு சர்வர்)"
   },
   "popup_remote_code": {
     "message": "இணைக்கும் குறியீடு"
@@ -270,7 +270,7 @@
     "message": "இணை"
   },
   "popup_remote_help": {
-    "message": "அதன் முகவரியை ஒருமுறை திறந்து அதன் சான்றிதழை ஏற்றுக்கொண்டு, அதன் விருப்பத்தேர்வுகள், ரிமோட், சாதனத்தை இணை (அல்லது misterdownloadmanager-cli pair) என்பதிலிருந்து ஒரு குறியீட்டை உள்ளிடவும்."
+    "message": "அதன் முகவரியை ஒருமுறை திறந்து அதன் சான்றிதழை ஏற்றுக்கொண்டு, அதன் விருப்பத்தேர்வுகள், ரிமோட், சாதனத்தை இணை (அல்லது filesdownloadmanager-cli pair) என்பதிலிருந்து ஒரு குறியீட்டை உள்ளிடவும்."
   },
   "status_remote": {
     "message": "பதிவிறக்கங்கள் $address$ க்குச் செல்கின்றன",
@@ -415,7 +415,7 @@
     "message": "இங்கிருந்து ஒரு பகுதியைப் பதிவிறக்கவும்..."
   },
   "video_failed": {
-    "message": "Mister Download Manager நிறுவப்படவில்லை அல்லது தொடங்கவில்லை"
+    "message": "Files Download Manager நிறுவப்படவில்லை அல்லது தொடங்கவில்லை"
   },
   "video_download_best": {
     "message": "சிறந்ததை பதிவிறக்கவும்"
@@ -442,7 +442,7 @@
     "message": "மறந்துவிடு"
   },
   "popup_gear": {
-    "message": "Mister Download Manager இல் விருப்பத்தேர்வுகள்"
+    "message": "Files Download Manager இல் விருப்பத்தேர்வுகள்"
   },
   "popup_tabs": {
     "message": "பாப்அப் பிரிவுகள்"
@@ -475,7 +475,7 @@
     "message": "இடைநிறுத்தப்பட்டது"
   },
   "popup_conn_update": {
-    "message": "Mister Download Managerஐப் புதுப்பிக்கவும்"
+    "message": "Files Download Managerஐப் புதுப்பிக்கவும்"
   },
   "popup_conn_remote": {
     "message": "$server$க்கு அனுப்புகிறது",
@@ -526,7 +526,7 @@
     }
   },
   "popup_dl_remote": {
-    "message": "இவை $server$ இல் உள்ள Mister Download Manager இன் பதிவிறக்கங்கள். அவற்றின் கோப்புகளை அங்கே திறக்கவும்.",
+    "message": "இவை $server$ இல் உள்ள Files Download Manager இன் பதிவிறக்கங்கள். அவற்றின் கோப்புகளை அங்கே திறக்கவும்.",
     "placeholders": {
       "server": {
         "content": "$1",
@@ -535,7 +535,7 @@
     }
   },
   "popup_dl_more": {
-    "message": "$total$ இல் புதிய $shown$. Mister Download Manager அனைத்தையும் பட்டியலிடுகிறது.",
+    "message": "$total$ இல் புதிய $shown$. Files Download Manager அனைத்தையும் பட்டியலிடுகிறது.",
     "placeholders": {
       "shown": {
         "content": "$1",
@@ -606,7 +606,7 @@
     "message": "இதுவரை பதிவிறக்கங்கள் இல்லை"
   },
   "popup_dl_none_text": {
-    "message": "Mister Download Manager மூலம் நீங்கள் பதிவிறக்குவது இங்கே காட்டப்படும்."
+    "message": "Files Download Manager மூலம் நீங்கள் பதிவிறக்குவது இங்கே காட்டப்படும்."
   },
   "popup_dl_no_match": {
     "message": "எதுவும் பொருந்தவில்லை"
@@ -624,28 +624,28 @@
     "message": "அனைத்துப் பதிவிறக்கங்களையும் காட்டு"
   },
   "popup_list_off": {
-    "message": "Mister Download Manager இயங்கவில்லை"
+    "message": "Files Download Manager இயங்கவில்லை"
   },
   "popup_list_off_text": {
     "message": "உங்கள் பதிவிறக்கங்களை இங்கே பார்க்க அதைத் தொடங்கவும்."
   },
   "popup_list_start": {
-    "message": "Mister Download Managerஐத் தொடங்கு"
+    "message": "Files Download Managerஐத் தொடங்கு"
   },
   "popup_list_old": {
-    "message": "Mister Download Managerஐப் புதுப்பிக்கவும்"
+    "message": "Files Download Managerஐப் புதுப்பிக்கவும்"
   },
   "popup_list_old_text": {
     "message": "இந்த பதிப்பு அதன் பதிவிறக்கங்களை இங்கே இன்னும் பட்டியலிட முடியாது."
   },
   "popup_list_busy": {
-    "message": "Mister Download Manager பிஸியாக உள்ளது. மீண்டும் முயற்சிக்கிறது..."
+    "message": "Files Download Manager பிஸியாக உள்ளது. மீண்டும் முயற்சிக்கிறது..."
   },
   "popup_list_unreached": {
-    "message": "Mister Download Manager ஐ அணுக முடியவில்லை"
+    "message": "Files Download Manager ஐ அணுக முடியவில்லை"
   },
   "popup_list_remote_unreachable": {
-    "message": "$server$ இல் உள்ள Mister Download Manager ஐ அணுக முடியவில்லை",
+    "message": "$server$ இல் உள்ள Files Download Manager ஐ அணுக முடியவில்லை",
     "placeholders": {
       "server": {
         "content": "$1",
@@ -828,10 +828,10 @@
     "message": "இந்த சிஸ்டத்தால் அதைச் செய்ய முடியாது."
   },
   "popup_act_off": {
-    "message": "Mister Download Manager இயங்கவில்லை."
+    "message": "Files Download Manager இயங்கவில்லை."
   },
   "popup_act_busy": {
-    "message": "Mister Download Manager சரியான நேரத்தில் பதிலளிக்கவில்லை. மீண்டும் முயற்சிக்கவும்."
+    "message": "Files Download Manager சரியான நேரத்தில் பதிலளிக்கவில்லை. மீண்டும் முயற்சிக்கவும்."
   },
   "popup_act_failed": {
     "message": "அது வேலை செய்யவில்லை. மீண்டும் முயற்சிக்கவும்."

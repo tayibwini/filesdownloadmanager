@@ -1,12 +1,12 @@
 {
   "name": {
-    "message": "Mister Download Manager"
+    "message": "Files Download Manager"
   },
   "description": {
-    "message": "Preuzimanja iz preglednika prosljeđuje u Mister Download Manager."
+    "message": "Preuzimanja iz preglednika prosljeđuje u Files Download Manager."
   },
   "menu": {
-    "message": "Preuzmi pomoću Mister Download Manager"
+    "message": "Preuzmi pomoću Files Download Manager"
   },
   "video_download": {
     "message": "Preuzmi videozapis"
@@ -30,19 +30,19 @@
     "message": "Postavke gumba..."
   },
   "video_sent": {
-    "message": "Poslano aplikaciji Mister Download Manager"
+    "message": "Poslano aplikaciji Files Download Manager"
   },
   "menu_selected": {
-    "message": "Preuzmi odabrane veze s Mister Download Manager"
+    "message": "Preuzmi odabrane veze s Files Download Manager"
   },
   "menu_all": {
-    "message": "Preuzmi sve veze s Mister Download Manager"
+    "message": "Preuzmi sve veze s Files Download Manager"
   },
   "status_connected": {
-    "message": "Povezano s Mister Download Manager"
+    "message": "Povezano s Files Download Manager"
   },
   "status_connected_version": {
-    "message": "Povezano s Mister Download Manager $version$",
+    "message": "Povezano s Files Download Manager $version$",
     "placeholders": {
       "version": {
         "content": "$1",
@@ -57,22 +57,22 @@
     "message": "Pauzirano na ovoj stranici: njezina preuzimanja ostaju u pregledniku"
   },
   "status_not_installed": {
-    "message": "Mister Download Manager nije instaliran ili njegova integracija preglednika nije postavljena"
+    "message": "Files Download Manager nije instaliran ili njegova integracija preglednika nije postavljena"
   },
   "status_forbidden": {
-    "message": "Mister Download Manager ne prihvaća ovu kopiju proširenja"
+    "message": "Files Download Manager ne prihvaća ovu kopiju proširenja"
   },
   "status_not_running": {
-    "message": "Mister Download Manager se nije pokrenuo na vrijeme"
+    "message": "Files Download Manager se nije pokrenuo na vrijeme"
   },
   "status_host_failed": {
-    "message": "Veza s aplikacijom Mister Download Manager nije uspjela"
+    "message": "Veza s aplikacijom Files Download Manager nije uspjela"
   },
   "status_too_large": {
     "message": "Pojedinosti o ovom preuzimanju bile su prevelike za prijenos"
   },
   "status_update_app": {
-    "message": "Ažurirajte Mister Download Manager da biste koristili sve što nudi ovo proširenje"
+    "message": "Ažurirajte Files Download Manager da biste koristili sve što nudi ovo proširenje"
   },
   "popup_take": {
     "message": "Preuzimaj datoteke iz ovog preglednika"
@@ -81,10 +81,10 @@
     "message": "Šalji preuzimanja putem proxyja ili VPN proširenja ovog preglednika"
   },
   "popup_proxy_title": {
-    "message": "Mister Download Manager zatim preuzima putem istog proxyja kao i ovaj preglednik. Preglednik će vas jednom pitati želite li to dopustiti; isključivanjem ove opcije to se poništava."
+    "message": "Files Download Manager zatim preuzima putem istog proxyja kao i ovaj preglednik. Preglednik će vas jednom pitati želite li to dopustiti; isključivanjem ove opcije to se poništava."
   },
   "popup_proxy_title_chromium": {
-    "message": "Mister Download Manager zatim preuzima putem istog proxyja kao i ovaj preglednik. Dok je ovo isključeno, proširenje ne čita proxy preglednika."
+    "message": "Files Download Manager zatim preuzima putem istog proxyja kao i ovaj preglednik. Dok je ovo isključeno, proširenje ne čita proxy preglednika."
   },
   "popup_exclude_site": {
     "message": "Nikad ne preuzimaj s $site$",
@@ -117,7 +117,7 @@
     "message": "Njegova preuzimanja idu pregledniku dok ovo ne isključite ili ne zatvorite preglednik"
   },
   "popup_open": {
-    "message": "Otvori Mister Download Manager"
+    "message": "Otvori Files Download Manager"
   },
   "popup_options": {
     "message": "Mogućnosti..."
@@ -141,7 +141,7 @@
     "message": "Dodajte ga iz Chrome web-trgovine"
   },
   "popup_access": {
-    "message": "Ovaj preglednik još ne dopušta Mister Download Manageru čitanje web-mjesta, pa njihova preuzimanja ostaju u pregledniku."
+    "message": "Ovaj preglednik još ne dopušta Files Download Manageru čitanje web-mjesta, pa njihova preuzimanja ostaju u pregledniku."
   },
   "popup_access_allow": {
     "message": "Dopusti na svim web-mjestima"
@@ -180,7 +180,7 @@
     "message": "Opcija „Koristi naprednu integraciju preglednika” isključena je u Mogućnosti → Općenito."
   },
   "declined_torrents": {
-    "message": "To je torrent, a opcija Otvori magnetne veze i .torrent datoteke s Mister Download Manager isključena je u postavkama torrenta."
+    "message": "To je torrent, a opcija Otvori magnetne veze i .torrent datoteke s Files Download Manager isključena je u postavkama torrenta."
   },
   "declined_site_access": {
     "message": "Proširenje ne smije čitati ovu stranicu (pristup stranici preglednika)."
@@ -225,16 +225,16 @@
     "message": "Ovdje nema videozapisa za preuzimanje"
   },
   "video_playlist": {
-    "message": "Popis videozapisa: odaberite ih u Mister Download Manager"
+    "message": "Popis videozapisa: odaberite ih u Files Download Manager"
   },
   "video_no_ytdlp": {
-    "message": "Mister Download Manager treba yt-dlp za ovaj videozapis"
+    "message": "Files Download Manager treba yt-dlp za ovaj videozapis"
   },
   "video_too_long": {
     "message": "Traženje je trajalo predugo"
   },
   "video_busy": {
-    "message": "Mister Download Manager je zauzet drugim videozapisima"
+    "message": "Files Download Manager je zauzet drugim videozapisima"
   },
   "video_queued": {
     "message": "Dodano u red čekanja"
@@ -258,7 +258,7 @@
     "message": "Ovo računalo"
   },
   "popup_send_remote": {
-    "message": "Drugi Mister Download Manager (poslužitelj)"
+    "message": "Drugi Files Download Manager (poslužitelj)"
   },
   "popup_remote_code": {
     "message": "Kôd za uparivanje"
@@ -270,7 +270,7 @@
     "message": "Uparivanje"
   },
   "popup_remote_help": {
-    "message": "Otvorite njegovu adresu jednom i prihvatite njegov certifikat, a zatim unesite kôd iz njegovih Mogućnosti, Daljinski, Uparite uređaj (ili misterdownloadmanager-cli pair)."
+    "message": "Otvorite njegovu adresu jednom i prihvatite njegov certifikat, a zatim unesite kôd iz njegovih Mogućnosti, Daljinski, Uparite uređaj (ili filesdownloadmanager-cli pair)."
   },
   "status_remote": {
     "message": "Preuzimanja idu na $address$",
@@ -415,7 +415,7 @@
     "message": "Preuzmi dio odavde..."
   },
   "video_failed": {
-    "message": "Mister Download Manager nije instaliran ili se nije pokrenuo"
+    "message": "Files Download Manager nije instaliran ili se nije pokrenuo"
   },
   "video_download_best": {
     "message": "Preuzmi najbolje"
@@ -442,7 +442,7 @@
     "message": "Zaboravi"
   },
   "popup_gear": {
-    "message": "Mogućnosti u aplikaciji Mister Download Manager"
+    "message": "Mogućnosti u aplikaciji Files Download Manager"
   },
   "popup_tabs": {
     "message": "Odjeljci skočnog prozora"
@@ -475,7 +475,7 @@
     "message": "Pauzirano"
   },
   "popup_conn_update": {
-    "message": "Ažuriraj Mister Download Manager"
+    "message": "Ažuriraj Files Download Manager"
   },
   "popup_conn_remote": {
     "message": "Šalje se na $server$",
@@ -526,7 +526,7 @@
     }
   },
   "popup_dl_remote": {
-    "message": "Ovo su preuzimanja aplikacije Mister Download Manager na poslužitelju $server$. Otvorite njihove datoteke tamo.",
+    "message": "Ovo su preuzimanja aplikacije Files Download Manager na poslužitelju $server$. Otvorite njihove datoteke tamo.",
     "placeholders": {
       "server": {
         "content": "$1",
@@ -535,7 +535,7 @@
     }
   },
   "popup_dl_more": {
-    "message": "Najnovijih $shown$ od $total$. Mister Download Manager ih sve navodi.",
+    "message": "Najnovijih $shown$ od $total$. Files Download Manager ih sve navodi.",
     "placeholders": {
       "shown": {
         "content": "$1",
@@ -606,7 +606,7 @@
     "message": "Još nema preuzimanja"
   },
   "popup_dl_none_text": {
-    "message": "Ovdje se prikazuje ono što preuzimate pomoću aplikacije Mister Download Manager."
+    "message": "Ovdje se prikazuje ono što preuzimate pomoću aplikacije Files Download Manager."
   },
   "popup_dl_no_match": {
     "message": "Nema podudaranja"
@@ -624,28 +624,28 @@
     "message": "Prikaži sva preuzimanja"
   },
   "popup_list_off": {
-    "message": "Mister Download Manager nije pokrenut"
+    "message": "Files Download Manager nije pokrenut"
   },
   "popup_list_off_text": {
     "message": "Pokrenite ga da biste ovdje vidjeli svoja preuzimanja."
   },
   "popup_list_start": {
-    "message": "Pokreni Mister Download Manager"
+    "message": "Pokreni Files Download Manager"
   },
   "popup_list_old": {
-    "message": "Ažuriraj Mister Download Manager"
+    "message": "Ažuriraj Files Download Manager"
   },
   "popup_list_old_text": {
     "message": "Ova verzija još ne može ovdje navesti svoja preuzimanja."
   },
   "popup_list_busy": {
-    "message": "Mister Download Manager je zauzet. Ponovni pokušaj..."
+    "message": "Files Download Manager je zauzet. Ponovni pokušaj..."
   },
   "popup_list_unreached": {
-    "message": "Nije moguće doći do Mister Download Manager"
+    "message": "Nije moguće doći do Files Download Manager"
   },
   "popup_list_remote_unreachable": {
-    "message": "Nije moguće doći do Mister Download Manager na $server$",
+    "message": "Nije moguće doći do Files Download Manager na $server$",
     "placeholders": {
       "server": {
         "content": "$1",
@@ -828,10 +828,10 @@
     "message": "Ovaj sustav to ne može učiniti."
   },
   "popup_act_off": {
-    "message": "Mister Download Manager nije pokrenut."
+    "message": "Files Download Manager nije pokrenut."
   },
   "popup_act_busy": {
-    "message": "Mister Download Manager nije odgovorio na vrijeme. Pokušajte ponovno."
+    "message": "Files Download Manager nije odgovorio na vrijeme. Pokušajte ponovno."
   },
   "popup_act_failed": {
     "message": "To nije uspjelo. Pokušajte ponovno."

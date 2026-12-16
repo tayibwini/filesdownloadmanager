@@ -1,12 +1,12 @@
 {
   "name": {
-    "message": "Mister Download Manager"
+    "message": "Files Download Manager"
   },
   "description": {
-    "message": "Geeft downloads van de browser door aan Mister Download Manager."
+    "message": "Geeft downloads van de browser door aan Files Download Manager."
   },
   "menu": {
-    "message": "Downloaden met Mister Download Manager"
+    "message": "Downloaden met Files Download Manager"
   },
   "video_download": {
     "message": "Video downloaden"
@@ -30,19 +30,19 @@
     "message": "Knopinstellingen..."
   },
   "video_sent": {
-    "message": "Verzonden naar Mister Download Manager"
+    "message": "Verzonden naar Files Download Manager"
   },
   "menu_selected": {
-    "message": "Geselecteerde koppelingen downloaden met Mister Download Manager"
+    "message": "Geselecteerde koppelingen downloaden met Files Download Manager"
   },
   "menu_all": {
-    "message": "Alle koppelingen downloaden met Mister Download Manager"
+    "message": "Alle koppelingen downloaden met Files Download Manager"
   },
   "status_connected": {
-    "message": "Verbonden met Mister Download Manager"
+    "message": "Verbonden met Files Download Manager"
   },
   "status_connected_version": {
-    "message": "Verbonden met Mister Download Manager $version$",
+    "message": "Verbonden met Files Download Manager $version$",
     "placeholders": {
       "version": {
         "content": "$1",
@@ -57,22 +57,22 @@
     "message": "Gepauzeerd op deze site: de downloads blijven bij de browser"
   },
   "status_not_installed": {
-    "message": "Mister Download Manager is niet geïnstalleerd, of de browserintegratie is niet ingesteld"
+    "message": "Files Download Manager is niet geïnstalleerd, of de browserintegratie is niet ingesteld"
   },
   "status_forbidden": {
-    "message": "Mister Download Manager accepteert deze kopie van de extensie niet"
+    "message": "Files Download Manager accepteert deze kopie van de extensie niet"
   },
   "status_not_running": {
-    "message": "Mister Download Manager is niet op tijd gestart"
+    "message": "Files Download Manager is niet op tijd gestart"
   },
   "status_host_failed": {
-    "message": "De verbinding met Mister Download Manager is mislukt"
+    "message": "De verbinding met Files Download Manager is mislukt"
   },
   "status_too_large": {
     "message": "De details van deze download waren te groot om over te dragen"
   },
   "status_update_app": {
-    "message": "Update Mister Download Manager om alles te gebruiken wat deze extensie biedt"
+    "message": "Update Files Download Manager om alles te gebruiken wat deze extensie biedt"
   },
   "popup_take": {
     "message": "Downloads van deze browser overnemen"
@@ -81,10 +81,10 @@
     "message": "Downloads verzenden via de proxy- of VPN-extensie van deze browser"
   },
   "popup_proxy_title": {
-    "message": "Mister Download Manager downloadt dan via dezelfde proxy als deze browser. De browser vraagt u eenmalig om dit toe te staan; als u dit uitschakelt, wordt die toestemming ingetrokken."
+    "message": "Files Download Manager downloadt dan via dezelfde proxy als deze browser. De browser vraagt u eenmalig om dit toe te staan; als u dit uitschakelt, wordt die toestemming ingetrokken."
   },
   "popup_proxy_title_chromium": {
-    "message": "Mister Download Manager downloadt dan via dezelfde proxy als deze browser. Als dit is uitgeschakeld, leest de extensie de proxy van de browser niet."
+    "message": "Files Download Manager downloadt dan via dezelfde proxy als deze browser. Als dit is uitgeschakeld, leest de extensie de proxy van de browser niet."
   },
   "popup_exclude_site": {
     "message": "Nooit downloads van $site$ overnemen",
@@ -117,7 +117,7 @@
     "message": "De downloads gaan naar de browser tot je dit uitzet of de browser sluit"
   },
   "popup_open": {
-    "message": "Mister Download Manager openen"
+    "message": "Files Download Manager openen"
   },
   "popup_options": {
     "message": "Opties..."
@@ -141,7 +141,7 @@
     "message": "Toevoegen via de Chrome Web Store"
   },
   "popup_access": {
-    "message": "Deze browser laat Mister Download Manager nog geen websites lezen, dus hun downloads blijven in de browser."
+    "message": "Deze browser laat Files Download Manager nog geen websites lezen, dus hun downloads blijven in de browser."
   },
   "popup_access_allow": {
     "message": "Toestaan op alle sites"
@@ -180,7 +180,7 @@
     "message": "Geavanceerde browserintegratie gebruiken is uitgeschakeld in Opties → Algemeen."
   },
   "declined_torrents": {
-    "message": "Het is een torrent, en 'Magnetlinks en .torrent-bestanden openen met Mister Download Manager' is uitgeschakeld in de Torrent-instellingen."
+    "message": "Het is een torrent, en 'Magnetlinks en .torrent-bestanden openen met Files Download Manager' is uitgeschakeld in de Torrent-instellingen."
   },
   "declined_site_access": {
     "message": "De extensie mag deze site niet lezen (site-toegang van de browser)."
@@ -225,16 +225,16 @@
     "message": "Geen video om hier te downloaden"
   },
   "video_playlist": {
-    "message": "Een lijst met video's: kies ze in Mister Download Manager"
+    "message": "Een lijst met video's: kies ze in Files Download Manager"
   },
   "video_no_ytdlp": {
-    "message": "Mister Download Manager heeft yt-dlp nodig voor deze video"
+    "message": "Files Download Manager heeft yt-dlp nodig voor deze video"
   },
   "video_too_long": {
     "message": "Opzoeken duurde te lang"
   },
   "video_busy": {
-    "message": "Mister Download Manager is bezig met andere video's"
+    "message": "Files Download Manager is bezig met andere video's"
   },
   "video_queued": {
     "message": "Toegevoegd aan de wachtrij"
@@ -258,7 +258,7 @@
     "message": "Deze computer"
   },
   "popup_send_remote": {
-    "message": "Een andere Mister Download Manager (een server)"
+    "message": "Een andere Files Download Manager (een server)"
   },
   "popup_remote_code": {
     "message": "Koppelingscode"
@@ -270,7 +270,7 @@
     "message": "Koppelen"
   },
   "popup_remote_help": {
-    "message": "Open het adres eenmaal en accepteer het certificaat, voer daarna een code in via de Opties, Extern, Een apparaat koppelen (of misterdownloadmanager-cli pair)."
+    "message": "Open het adres eenmaal en accepteer het certificaat, voer daarna een code in via de Opties, Extern, Een apparaat koppelen (of filesdownloadmanager-cli pair)."
   },
   "status_remote": {
     "message": "Downloads gaan naar $address$",
@@ -415,7 +415,7 @@
     "message": "Een deel vanaf hier downloaden..."
   },
   "video_failed": {
-    "message": "Mister Download Manager is niet geïnstalleerd of is niet gestart"
+    "message": "Files Download Manager is niet geïnstalleerd of is niet gestart"
   },
   "video_download_best": {
     "message": "Beste downloaden"
@@ -442,7 +442,7 @@
     "message": "Vergeten"
   },
   "popup_gear": {
-    "message": "Opties in Mister Download Manager"
+    "message": "Opties in Files Download Manager"
   },
   "popup_tabs": {
     "message": "Pop-upsecties"
@@ -475,7 +475,7 @@
     "message": "Gepauzeerd"
   },
   "popup_conn_update": {
-    "message": "Update Mister Download Manager"
+    "message": "Update Files Download Manager"
   },
   "popup_conn_remote": {
     "message": "Verzenden naar $server$",
@@ -526,7 +526,7 @@
     }
   },
   "popup_dl_remote": {
-    "message": "Dit zijn de downloads van de Mister Download Manager op $server$. Open de bestanden daar.",
+    "message": "Dit zijn de downloads van de Files Download Manager op $server$. Open de bestanden daar.",
     "placeholders": {
       "server": {
         "content": "$1",
@@ -535,7 +535,7 @@
     }
   },
   "popup_dl_more": {
-    "message": "De nieuwste $shown$ van $total$. Mister Download Manager toont ze allemaal.",
+    "message": "De nieuwste $shown$ van $total$. Files Download Manager toont ze allemaal.",
     "placeholders": {
       "shown": {
         "content": "$1",
@@ -606,7 +606,7 @@
     "message": "Nog geen downloads"
   },
   "popup_dl_none_text": {
-    "message": "Wat u downloadt met Mister Download Manager wordt hier weergegeven."
+    "message": "Wat u downloadt met Files Download Manager wordt hier weergegeven."
   },
   "popup_dl_no_match": {
     "message": "Niets komt overeen"
@@ -624,28 +624,28 @@
     "message": "Alle downloads weergeven"
   },
   "popup_list_off": {
-    "message": "Mister Download Manager is niet actief"
+    "message": "Files Download Manager is niet actief"
   },
   "popup_list_off_text": {
     "message": "Start de app om hier uw downloads te zien."
   },
   "popup_list_start": {
-    "message": "Start Mister Download Manager"
+    "message": "Start Files Download Manager"
   },
   "popup_list_old": {
-    "message": "Update Mister Download Manager"
+    "message": "Update Files Download Manager"
   },
   "popup_list_old_text": {
     "message": "Deze versie kan de downloads hier nog niet weergeven."
   },
   "popup_list_busy": {
-    "message": "Mister Download Manager is bezig. Opnieuw proberen..."
+    "message": "Files Download Manager is bezig. Opnieuw proberen..."
   },
   "popup_list_unreached": {
-    "message": "Kan Mister Download Manager niet bereiken"
+    "message": "Kan Files Download Manager niet bereiken"
   },
   "popup_list_remote_unreachable": {
-    "message": "Kan de Mister Download Manager op $server$ niet bereiken",
+    "message": "Kan de Files Download Manager op $server$ niet bereiken",
     "placeholders": {
       "server": {
         "content": "$1",
@@ -828,10 +828,10 @@
     "message": "Dit systeem kan dat niet doen."
   },
   "popup_act_off": {
-    "message": "Mister Download Manager is niet actief."
+    "message": "Files Download Manager is niet actief."
   },
   "popup_act_busy": {
-    "message": "Mister Download Manager heeft niet op tijd geantwoord. Probeer het opnieuw."
+    "message": "Files Download Manager heeft niet op tijd geantwoord. Probeer het opnieuw."
   },
   "popup_act_failed": {
     "message": "Dat is mislukt. Probeer het opnieuw."

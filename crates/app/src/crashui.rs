@@ -162,7 +162,7 @@ pub fn monitor_main(m: MonitorArgs) -> eframe::Result {
     // What goes once the window is gone (an automatic report with its note), set by the window.
     let after_close: Arc<Mutex<Option<Payload>>> = Arc::default();
     let to_send = after_close.clone();
-    let shown = crate::renderer::run("misterdownloadmanager-crash", &plan, options, move |cc| {
+    let shown = crate::renderer::run("filesdownloadmanager-crash", &plan, options, move |cc| {
         crate::scale::start(&cc.egui_ctx, zoom);
         crate::theme::select(&crate::theme::startup_id(&settings.theme), &cc.egui_ctx);
         crate::theme::apply(&cc.egui_ctx);
@@ -358,7 +358,7 @@ fn prepare(job: &Job, shared: Arc<Mutex<Shared>>, ctx: egui::Context) {
         let Ok(http) = mdm_engine::tls::configure(mdm_engine::net::with_system_proxy(
             reqwest::Client::builder(),
         ))
-        .user_agent(concat!("MisterDownloadManager/", env!("CARGO_PKG_VERSION")))
+        .user_agent(concat!("FilesDownloadManager/", env!("CARGO_PKG_VERSION")))
         .timeout(Duration::from_secs(120))
         .build() else {
             return;
@@ -1273,7 +1273,7 @@ mod tests {
     /// on a card (#807's Intel stack), never on WARP, never a crash, never OpenGL's session.
     #[test]
     fn a_freeze_inside_a_direct3d_12_driver_is_noted() {
-        let mdm = "misterdownloadmanager.exe";
+        let mdm = "filesdownloadmanager.exe";
         let card = "Direct3D 12 on Intel(R) Iris(R) Xe Graphics (driver 32.0.101.6881)";
         let stack = [
             "ntdll.dll",
@@ -1297,7 +1297,7 @@ mod tests {
     /// then; MDM's own crash doesn't, unless a test copy's crash stands for the driver's.
     #[test]
     fn a_crash_inside_the_opengl_driver_is_noted() {
-        let mdm = "misterdownloadmanager.exe";
+        let mdm = "filesdownloadmanager.exe";
         let crashed = |m: &str| Some(GlFailure::Crashed(m.to_owned()));
         // #1205, #1939: NVIDIA's Direct3D 11 thread under OpenGL.
         let d3d11 = report(Kind::Crash, NVIDIA_GL, &["d3d11.dll", "?"]);
@@ -1361,7 +1361,7 @@ mod tests {
     /// #847: a freeze inside OpenGL's driver, as before; Direct3D 11 counts for a crash only.
     #[test]
     fn a_freeze_inside_the_opengl_driver_is_noted() {
-        let mdm = "misterdownloadmanager.exe";
+        let mdm = "filesdownloadmanager.exe";
         let froze = report(Kind::Freeze, NVIDIA_GL, &["ntdll.dll", "nvoglv64.dll", mdm]);
         assert_eq!(
             gl_failure(&froze, false, false),

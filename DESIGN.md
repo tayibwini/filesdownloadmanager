@@ -1,5 +1,5 @@
 ---
-name: Mister Download Manager website
+name: Files Download Manager website
 description: A download is a delivery. The site is the file's waybill, stuck on the real app window.
 colors:
   board: "#1f63d6"
@@ -198,7 +198,7 @@ components:
     padding: "6px 10px 6px 8px"
 ---
 
-# Design System: Mister Download Manager website
+# Design System: Files Download Manager website
 
 ## Overview
 

@@ -1,5 +1,5 @@
 ---
-name: Mister Download Manager rules
+name: Files Download Manager rules
 alwaysApply: true
 ---
 

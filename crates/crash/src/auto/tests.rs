@@ -21,7 +21,7 @@ fn own(function: &str, offset: u64) -> Frame {
         function: Some(function.into()),
         file: Some(r"D:\a\mdm\crates\app\src\winui.rs".into()),
         line: Some(2088),
-        module: Some("misterdownloadmanager.exe".into()),
+        module: Some("filesdownloadmanager.exe".into()),
         offset,
     }
 }
@@ -37,7 +37,7 @@ fn session(os_version: &str, renderer: &str) -> Session {
         language: "ar".into(),
         dark: true,
         pid: 4242,
-        exe: format!(r"{HOME}\AppData\Local\Programs\MDM\misterdownloadmanager.exe"),
+        exe: format!(r"{HOME}\AppData\Local\Programs\MDM\filesdownloadmanager.exe"),
         started: 1_764_700_000,
         renderer: renderer.into(),
     }
@@ -88,7 +88,7 @@ fn issue_2549() -> Made {
             ],
         }],
         modules: vec![ModuleInfo {
-            name: "misterdownloadmanager.exe".into(),
+            name: "filesdownloadmanager.exe".into(),
             ..Default::default()
         }],
         ..Default::default()
@@ -115,7 +115,7 @@ fn issue_2549() -> Made {
         notes,
         Some(analysis),
         vec![
-            "INFO main misterdownloadmanager::dialogs: window \"استعد لتنزيلات الفيديو\" shown"
+            "INFO main filesdownloadmanager::dialogs: window \"استعد لتنزيلات الفيديو\" shown"
                 .into(),
             format!(
                 "INFO main saving to {HOME}\\Downloads\\holiday.mp4 from https://example.com/v.mp4"
@@ -225,15 +225,15 @@ fn mdms_own_functions_go_trimmed_and_the_systems_dont() {
                     0x1200,
                 ),
                 own(
-                    "misterdownloadmanager::winui::combo_edit::{{closure}}",
+                    "filesdownloadmanager::winui::combo_edit::{{closure}}",
                     0x2010,
                 ),
                 own("<T as core::fmt::Debug>::fmt", 0x2020),
-                own("misterdownloadmanager::dialogs::AddUrl::show", 0x9050),
+                own("filesdownloadmanager::dialogs::AddUrl::show", 0x9050),
             ],
         }],
         modules: vec![ModuleInfo {
-            name: "misterdownloadmanager.exe".into(),
+            name: "filesdownloadmanager.exe".into(),
             ..Default::default()
         }],
         ..Default::default()
@@ -260,7 +260,7 @@ fn mdms_own_functions_go_trimmed_and_the_systems_dont() {
     let p = payload(&m, &id(), true).unwrap();
     assert_eq!(
         p.signature,
-        "freeze in misterdownloadmanager::winui::combo_edit"
+        "freeze in filesdownloadmanager::winui::combo_edit"
     );
     let names: Vec<Option<&str>> = p.frames.iter().map(|f| f.function.as_deref()).collect();
     assert_eq!(
@@ -269,9 +269,9 @@ fn mdms_own_functions_go_trimmed_and_the_systems_dont() {
             None, // the system's: module and offset only
             Some("parking_lot::raw_rwlock::RawRwLock::lock_exclusive_slow"),
             Some("egui::context::Context::write"),
-            Some("misterdownloadmanager::winui::combo_edit"),
+            Some("filesdownloadmanager::winui::combo_edit"),
             None, // "T as core::fmt::Debug" has spaces: no name, the frame stays
-            Some("misterdownloadmanager::dialogs::AddUrl::show"),
+            Some("filesdownloadmanager::dialogs::AddUrl::show"),
         ]
     );
     assert_eq!(p.freeze.unwrap().verdict, "waiting");
@@ -357,7 +357,7 @@ fn personal_shapes() {
         "Windows 11 Pro 26H1 (build 28000)",
         "Ubuntu 24.04.1 LTS",
         "OpenGL on AMD Radeon HD 7470 (3.3.13399 Core Profile Context 15.201.1201.0)",
-        "misterdownloadmanager::app::impl$2::ui",
+        "filesdownloadmanager::app::impl$2::ui",
         "freeze in CoreUIComponents.dll+0x1aa2a",
     ] {
         assert!(!looks_personal(s), "{s}");
@@ -592,7 +592,7 @@ fn a_filed_report_is_remembered_with_its_issue() {
     assert_eq!(r.len(), 1);
     assert_eq!((r[0].id.as_str(), r[0].issue), (p.id.as_str(), 2549));
     assert_eq!(r[0].signature, p.signature);
-    assert!(issue_url(2549).ends_with("/misterdownloadmanager/issues/2549"));
+    assert!(issue_url(2549).ends_with("/filesdownloadmanager/issues/2549"));
 
     // Turned off: what waits is dropped unsent.
     queue(dir.path(), &p).unwrap();

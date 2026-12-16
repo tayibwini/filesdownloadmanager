@@ -4,11 +4,11 @@ title: Download manager command line and automation API
 headline: Scripts welcome. IDM's switches included.
 line: IDM's command-line switches, a terminal downloader with JSON output, and a local API for other programs.
 lede: MDM takes IDM's command-line switches, so scripts written for IDM can hand it their downloads. A separate tool downloads in a terminal, and a local API lets other programs see and control the running app.
-description: Mister Download Manager's command line: IDM's /d /p /f /a /n /s switches, a terminal downloader with --json, and a local automation API.
+description: Files Download Manager's command line: IDM's /d /p /f /a /n /s switches, a terminal downloader with --json, and a local automation API.
 group: app
 order: 360
 since: 0.1.0
-where: `misterdownloadmanager-cli`, in MDM's folder
+where: `filesdownloadmanager-cli`, in MDM's folder
 help: command-line.md
 ---
 
@@ -20,7 +20,7 @@ window, and `/s` to start the main download queue. A batch file or another progr
 IDM this way can drive MDM by changing the program's name.
 
 ```
-misterdownloadmanager.exe /d https://example.com/files/report.pdf /p D:\Reports /n
+filesdownloadmanager.exe /d https://example.com/files/report.pdf /p D:\Reports /n
 ```
 
 If MDM is running, the command goes to it; if not, MDM starts and carries it out. On macOS and
@@ -28,11 +28,11 @@ Linux the program has the same name, without `.exe`.
 
 ## A downloader for the terminal
 
-`misterdownloadmanager-cli` comes with every download of MDM and works without the app running.
+`filesdownloadmanager-cli` comes with every download of MDM and works without the app running.
 `get` downloads a file over several connections with a progress line, **Ctrl+C** pauses it and
 `resume` carries on later. `video-get` downloads a video, and `torrent-get` a torrent or only some
 of its files. `video-info` and `torrent-info` say what there is to choose before you download.
-`misterdownloadmanager-cli help <command>` lists every option, and a command that fails exits
+`filesdownloadmanager-cli help <command>` lists every option, and a command that fails exits
 with code 1.
 
 ## JSON for scripts and programs
@@ -48,7 +48,7 @@ listed command by command.
 Other programs can ask the running app for its downloads, as JSON, and pause, start, remove or
 delete them. They connect to a port on this computer only, with a secret token that changes at
 every start and that only your own programs can read. The API is off until you turn it on with
-`misterdownloadmanager-cli api on`, and `status`, `pause`, `start`, `remove` and `delete` use it
+`filesdownloadmanager-cli api on`, and `status`, `pause`, `start`, `remove` and `delete` use it
 from the command line.
 
 Every request and answer is described field by field in a [JSON

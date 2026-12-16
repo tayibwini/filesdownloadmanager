@@ -1,6 +1,6 @@
 # Run MDM on a server
 
-Run Mister Download Manager on a home server or a NAS (Docker, Unraid, any Linux machine) without
+Run Files Download Manager on a home server or a NAS (Docker, Unraid, any Linux machine) without
 a window, and send it downloads from your phone or your browser: the server downloads them into
 its own folders, such as a network share.
 
@@ -26,8 +26,8 @@ Or build the image yourself from MDM's source:
 
 ```sh
 git clone https://github.com/anefzaoui/misterdownloadmanager
-cd misterdownloadmanager
-docker build -t misterdownloadmanager .
+cd filesdownloadmanager
+docker build -t filesdownloadmanager .
 ```
 
 The first build is long (up to an hour on a small server: the whole program is optimised as
@@ -48,7 +48,7 @@ docker run -d --name mdm --restart unless-stopped \
   ghcr.io/anefzaoui/misterdownloadmanager:<version>
 ```
 
-(Replace `ghcr.io/anefzaoui/misterdownloadmanager:<version>` with `misterdownloadmanager` if
+(Replace `ghcr.io/anefzaoui/misterdownloadmanager:<version>` with `filesdownloadmanager` if
 you built the image yourself.)
 
 - `/config` keeps the list, the settings, the certificate and the paired devices.
@@ -76,7 +76,7 @@ and the log and the QR code show that one. Then pair as
 time:
 
 ```sh
-docker exec mdm misterdownloadmanager-cli pair
+docker exec mdm filesdownloadmanager-cli pair
 ```
 
 To open the page by the server's name (`https://nas.local:8463/`), give MDM that name:
@@ -87,18 +87,18 @@ no web page can reach MDM through a name of its own.
 
 [docker/unraid.xml](../docker/unraid.xml) is a template: copy it to
 `/boot/config/plugins/dockerMan/templates-user/` on the flash drive, then **Docker → Add
-Container** and pick **misterdownloadmanager**. It maps `/config` to `appdata`, `/downloads` to a
+Container** and pick **filesdownloadmanager**. It maps `/config` to `appdata`, `/downloads` to a
 share, the port 8463, and runs as `nobody:users` (99:100), as Unraid's shares expect. The image
 must be built first (above), on the server or pushed to a registry you use. If the container's
 log says a folder belongs to another user, give it to `nobody:users` once:
-`chown -R 99:100 /mnt/user/appdata/misterdownloadmanager`.
+`chown -R 99:100 /mnt/user/appdata/filesdownloadmanager`.
 
 ## Without Docker
 
 On any Linux machine with MDM installed (the `.deb`, `.rpm`, AppImage or `tar.gz`):
 
 ```sh
-misterdownloadmanager --headless --data ~/mdm-server --downloads /srv/downloads
+filesdownloadmanager --headless --data ~/mdm-server --downloads /srv/downloads
 ```
 
 | Flag | Or the variable | What it sets |
@@ -124,20 +124,20 @@ its list, when the system stops it (`docker stop`, systemd, Ctrl+C). It works on
 macOS too, the same way.
 
 The command line talks to it as to a desktop MDM, with the same data folder:
-`MDM_DATA_DIR=~/mdm-server misterdownloadmanager-cli status` (once `api on`), `pair`, and adding
-an address: `misterdownloadmanager /d https://example.com/file.zip`.
+`MDM_DATA_DIR=~/mdm-server filesdownloadmanager-cli status` (once `api on`), `pair`, and adding
+an address: `filesdownloadmanager /d https://example.com/file.zip`.
 
 ## Send downloads from your browser
 
 In the browser extension's menu, under **Send downloads to**:
 
-- Select **Another Mister Download Manager (a server)**: type the server's address,
+- Select **Another Files Download Manager (a server)**: type the server's address,
   open it once in that browser to accept its certificate, then enter a pairing code (`pair`
   above).
 - The extension remembers paired servers: switch between any paired server and **This computer**
   with a single click without having to re-pair. Switching back leaves the browser paired; click
   **×** next to a server to unpair and forget it on both sides.
-- Downloads the extension catches, **Download with Mister Download Manager** on a link, and
+- Downloads the extension catches, **Download with Files Download Manager** on a link, and
   **Download all links** / **Download selected links**, then go to the server instead of this
   computer. On the server, links are added and started right away (rather than opened in Link
   grabber). Only links matching the file types MDM catches (or its default types) are sent,

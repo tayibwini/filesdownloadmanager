@@ -1,6 +1,6 @@
 # Contributing
 
-Thanks for helping with Mister Download Manager. Bug reports, ideas, translation fixes and pull
+Thanks for helping with Files Download Manager. Bug reports, ideas, translation fixes and pull
 requests are all welcome.
 
 MDM is used by a lot of people every day, and the rules below keep every change reviewable and

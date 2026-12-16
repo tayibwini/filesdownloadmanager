@@ -8,7 +8,7 @@ time.
 
 | Component | Its version is set in | Licence | Text |
 | --- | --- | --- | --- |
-| Mister Download Manager | `Cargo.toml` (the workspace's version) | GPL-3.0-or-later | `LICENSE` at the repository root, copied as `GPL-3.0.txt` |
+| Files Download Manager | `Cargo.toml` (the workspace's version) | GPL-3.0-or-later | `LICENSE` at the repository root, copied as `GPL-3.0.txt` |
 | Python (standard library, inside `libpython.zip.so`) | `build.gradle.kts` (3.12, as youtubedl-android builds it) | PSF License Agreement | `Python-3.12.txt` |
 | QuickJS (`libqjs.so`) | `build.gradle.kts` (as youtubedl-android builds it) | MIT | `QuickJS.txt` |
 | yt-dlp | `build.gradle.kts`'s `ytDlpVersion` (frozen in the Play edition; the full edition installs its own) | Unlicense | `yt-dlp.txt` |

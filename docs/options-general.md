@@ -9,14 +9,14 @@ The **General** page of **Options** says how MDM starts and closes, what it take
 
 ## Start MDM with Windows {#launch-on-startup}
 
-**Launch Mister Download Manager on startup** starts MDM when you sign in. Off by default.
+**Launch Files Download Manager on startup** starts MDM when you sign in. Off by default.
 
 It starts in the notification area with its window hidden, and its queues, Scheduler and unfinished downloads carry on as before; click its icon there (or start MDM again) to show the window. On Linux and macOS it starts with your session the same way. Where no notification area shows MDM's icon (some Linux desktops), it starts minimized instead, and the box's tooltip says so. MDM waits up to 30 seconds for the notification area to appear, as a desktop's can come up after MDM at sign-in.
 
 Turn it on when MDM should catch your browser's downloads and run the Scheduler without you starting it. It is greyed in a [portable copy](portable.md), which writes nothing to the system.
 
-![Options, General: the arrow points at Launch Mister Download Manager on startup](images/help/general-startup.webp)
-*Tick Launch Mister Download Manager on startup.*
+![Options, General: the arrow points at Launch Files Download Manager on startup](images/help/general-startup.webp)
+*Tick Launch Files Download Manager on startup.*
 
 ## Download links I copy to the clipboard {#clipboard}
 
@@ -96,7 +96,7 @@ Unticked, the crash report window offers **Send automatically** beside **Send ma
 2. Press the combination: two or three keys, at least one of them Ctrl, Alt, Shift (or Cmd on a Mac), such as **Ctrl+Alt+D**.
 3. Click **OK**.
 
-**Esc** while the box waits leaves the shortcut as it was; **Backspace** or **Delete** there, or the **Clear** button, removes it. When another program already uses the combination, the line under the box says **This shortcut is already in use**: choose another. The shortcut works on Windows and macOS; on Linux the box is greyed and says **Windows and macOS** (a shortcut made in your desktop's own keyboard settings that starts `misterdownloadmanager` brings its window to the front).
+**Esc** while the box waits leaves the shortcut as it was; **Backspace** or **Delete** there, or the **Clear** button, removes it. When another program already uses the combination, the line under the box says **This shortcut is already in use**: choose another. The shortcut works on Windows and macOS; on Linux the box is greyed and says **Windows and macOS** (a shortcut made in your desktop's own keyboard settings that starts `filesdownloadmanager` brings its window to the front).
 
 ![Options, General: Shortcut to show or hide window, its box and the Clear button](images/help/general-shortcut.webp)
 *Click the box, press two or three keys, then OK; Clear removes the shortcut.*

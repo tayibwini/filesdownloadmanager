@@ -1,7 +1,7 @@
 # Instructions for AI coding agents
 
 These rules apply to any AI assistant or bot (Codex, Copilot, Cursor, Gemini, Claude, Devin and
-others) writing code or pull requests for Mister Download Manager. Read
+others) writing code or pull requests for Files Download Manager. Read
 [CONTRIBUTING.md](CONTRIBUTING.md) in full before you start; what follows are the rules agents
 most often skip. A pull request that breaks them is not merged.
 

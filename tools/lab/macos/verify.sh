@@ -7,7 +7,7 @@
 # the progress window, MDM's log, and MDM quit with /exit, timed: once with only the main window,
 # once with a dialog open and the main window minimized (#1651).
 #
-#   verify.sh <Mister Download Manager.app> <labserver program> <out folder>
+#   verify.sh <Files Download Manager.app> <labserver program> <out folder>
 #
 # <out>/verify.txt is the summary, one PASS or FAIL line a check; the exit code is 1 when any
 # check failed.
@@ -15,7 +15,7 @@ set -u
 APP=$1; LABSRV=$2; OUT=$3
 WORK="$HOME/Verify"
 rm -rf "$WORK"; mkdir -p "$WORK" "$OUT"
-MDM_EXE="$APP/Contents/MacOS/misterdownloadmanager"
+MDM_EXE="$APP/Contents/MacOS/filesdownloadmanager"
 . "$(dirname "$0")/lib.sh"
 sum="$OUT/verify.txt"; : >"$sum"
 failed=0

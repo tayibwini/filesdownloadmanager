@@ -2,7 +2,7 @@
 
 [← Back to docs index](README.md)
 
-Short answers to the questions people ask about Mister Download Manager, each with the steps to follow and a picture of the window, the control to use ringed. They are grouped by task. Every guide links to the full help page for the details.
+Short answers to the questions people ask about Files Download Manager, each with the steps to follow and a picture of the window, the control to use ringed. They are grouped by task. Every guide links to the full help page for the details.
 
 ## Catching browser downloads
 

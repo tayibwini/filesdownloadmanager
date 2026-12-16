@@ -1,17 +1,9 @@
-# Emerald: one of Files Download Manager's built-in themes, and an example of a theme file.
-# A white canvas, one near-black ink, a ladder of neutral greys for structure, and emerald as the
-# one chromatic event.
-#
-# Emerald is a fill here, never small text on white (1.75:1), so the roles that must be read
-# against the canvas — focus rings, links, success — take the deeper green instead. A green fill
-# carries near-black text, never white. Corners stay at 6, buttons included: a pill is the one
-# shape this look never draws.
-#
-# A theme file names only what it changes. A few seeds per variant derive every other colour
-# (`crate::derive`), so a role MDM adds later arrives in this look rather than the classic one.
-# The icons are Metro's: one-colour line art where the default look has pictures.
+# Windows 11: Files Download Manager's default look (kept under the id "emerald", whose file this
+# was). Windows 11's dark and light surfaces, its blue accent, one-colour line icons (Metro's set:
+# no pictures in the category tree), rounded controls, roomier list rows and the tree without
+# its dotted connectors.
 
-name = "Emerald"
+name = "Windows 11"
 icons = "mono"
 icon-set = "metro"
 
@@ -24,86 +16,81 @@ scroll = "overlay"
 caption = "metro"
 focus = "ring"
 
-# Its own title bar: Windows 11's buttons (nothing at rest, no red Close), the title centred.
 [chrome]
 base = "windows11"
-
-[chrome.caption]
-align = "centre"
 
 [sizes]
 radius = 6
 "radius.button" = 6
 "radius.part" = 4
 "radius.check" = 4
-"radius.flyout" = 10
+"radius.flyout" = 8
 "radius.menu-item" = 6
 "radius.egui" = 6
 "radius.popup" = 8
 border = 1
 "focus-line" = 2
-"list.row" = 19
-"list.header" = 26
+"list.row" = 26
+"list.header" = 30
 
 [seeds.light]
-background = "#ffffff"
-surface = "#ffffff"
-header = "#fafafa"
-text = "#171717"
-accent = "#17a673"
-selection = "#3ecf8e"
-error = "#d1004f"
-warning = "#8a6100"
-success = "#0e7a55"
+background = "#f3f3f3"
+surface = "#fbfbfb"
+header = "#f3f3f3"
+text = "#1b1b1b"
+accent = "#005fb8"
+selection = "#cce4f7"
+error = "#c42b1c"
+warning = "#9d5d00"
+success = "#0f7b0f"
 
 [seeds.dark]
-background = "#1c1c1c"
-surface = "#202020"
+background = "#202020"
+surface = "#272727"
 header = "#202020"
 text = "#ffffff"
-accent = "#3ecf8e"
-selection = "#3ecf8e"
-error = "#ff8095"
-warning = "#ffdb13"
-success = "#3ecf8e"
+accent = "#4cc2ff"
+selection = "#2d2d2d"
+error = "#ff99a4"
+warning = "#fce100"
+success = "#6ccb5f"
 
 [light]
-# The accent's fills are painted in the light emerald, which carries near-black text; the seed's
-# deeper green stays on the lines and labels that must be read against white.
-"button.accent" = "#3ecf8e"
-"button.accent.hot" = "#4ade80"
-"button.accent.pressed" = "#35c283"
-"button.accent.bottom" = "#24b47e"
-"button.accent.text" = "#171717"
-"button.accent.text.pressed" = "#171717"
-"check.on" = "#3ecf8e"
-"check.on.hot" = "#4ade80"
-"check.on.pressed" = "#35c283"
-"check.mark" = "#171717"
-"progress.bar" = "#3ecf8e"
-"progress.track" = "#ededed"
-
-# The focus ring in the seed's green rather than a grey: the one accent, seen at 3:1.
-"focus.ring" = "#17a673"
-
-# Text on a selection: the ink, so the emerald stays a fill and not a colour that inks other text.
-"selection.text" = "#171717"
-
-# Dotted tree connectors, quiet enough to read as structure rather than as ink.
-"tree.lines" = "#dedede"
-
-# Kind chips: a soft fill with the ink on it, so one text colour works on both hues.
-"chip.web" = "#d9f6e7"
+"button.accent" = "#005fb8"
+"button.accent.hot" = "#196ebf"
+"button.accent.pressed" = "#3183ca"
+"button.accent.bottom" = "#003e92"
+"button.accent.text" = "#ffffff"
+"button.accent.text.pressed" = "#ffffff"
+"check.on" = "#005fb8"
+"check.on.hot" = "#196ebf"
+"check.on.pressed" = "#3183ca"
+"check.mark" = "#ffffff"
+"progress.bar" = "#005fb8"
+"progress.track" = "#e0e0e0"
+"focus.ring" = "#005fb8"
+"selection.text" = "#1b1b1b"
+"tree.lines" = "#f3f3f3"
+"chip.web" = "#dbeafa"
 "chip.torrent" = "#ece6fa"
-"chip.text" = "#171717"
+"chip.text" = "#1b1b1b"
 
 [dark]
-# These seeds already paint the accent's fills in emerald with near-black text, so only the
-# roles derived from the wrong seed would show.
-"progress.track" = "#333333"
-"focus.ring" = "#3ecf8e"
-"selection.text" = "#171717"
-"tree.lines" = "#2e2e2e"
-"chip.web" = "#12352a"
+"button.accent" = "#4cc2ff"
+"button.accent.hot" = "#47b1e8"
+"button.accent.pressed" = "#42a1d2"
+"button.accent.bottom" = "#3aa0d6"
+"button.accent.text" = "#000000"
+"button.accent.text.pressed" = "#000000"
+"check.on" = "#4cc2ff"
+"check.on.hot" = "#47b1e8"
+"check.on.pressed" = "#42a1d2"
+"check.mark" = "#000000"
+"progress.bar" = "#4cc2ff"
+"progress.track" = "#474747"
+"focus.ring" = "#4cc2ff"
+"selection.text" = "#ffffff"
+"tree.lines" = "#202020"
+"chip.web" = "#163447"
 "chip.torrent" = "#211a33"
 "chip.text" = "#e6e6e6"

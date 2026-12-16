@@ -4,7 +4,7 @@ title: Watch a video or play a song while it is still downloading
 headline: Start watching. It's still downloading.
 line: Open a video or a song in your player from the start, while MDM goes on downloading the rest.
 lede: You don't have to wait for the end. Right-click a download that isn't finished, choose Preview, and your player opens the file from its start while MDM keeps downloading.
-description: Preview a video or song in your player while Mister Download Manager is still downloading it, from the start and in order. Works for files, torrents and streamed (HLS, DASH) videos.
+description: Preview a video or song in your player while Files Download Manager is still downloading it, from the start and in order. Works for files, torrents and streamed (HLS, DASH) videos.
 group: downloading
 order: 55
 since: 0.6

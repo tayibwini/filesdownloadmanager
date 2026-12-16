@@ -60,7 +60,7 @@ proxy set in **Options → Proxy / Socks** (passive then, always; `ftps://` can'
 yet), and connects to the server directly when the proxy is an HTTP one.
 
 Browsers no longer download `ftp://` links themselves. Right-click one and choose **Download with
-Mister Download Manager**, or copy it and use **Add URL**.
+Files Download Manager**, or copy it and use **Add URL**.
 
 ## Google Drive links
 
@@ -80,7 +80,7 @@ it as **Download anyway** does.
 size is unknown until they arrive and they can't be resumed: a cut-off download starts again.
 
 **Files that aren't shared with everyone.** Right-click the link in the browser and choose
-**Download with Mister Download Manager**, or use Drive's own **Download** button: the extension
+**Download with Files Download Manager**, or use Drive's own **Download** button: the extension
 passes your browser's Google sign-in with the download. MDM never asks for or keeps your
 password. Without a sign-in, MDM says the file **needs you to sign in**.
 
@@ -95,7 +95,7 @@ can't open, gets **no access**.
 smaller copies.
 
 **Folders:** paste a shared folder's link (`https://drive.google.com/drive/folders/…`) in **Add
-URL**, or right-click it in the browser and choose **Download with Mister Download Manager**, and
+URL**, or right-click it in the browser and choose **Download with Files Download Manager**, and
 Link grabber lists its files and its subfolders' to download into the same folders. See
 [Google Drive folders](link-grabber.md#google-drive-folders).
 
@@ -180,7 +180,7 @@ Copied several links at once, a list or a whole forum post? Choose **Tasks → A
 1. Choose **Tasks → Show drop target**. A small box with the MDM icon appears and stays on top of other windows.
 2. Drag a link from your browser onto it. MDM adds it as if you had used **Add URL**.
 
-You can also drop magnet links, `.torrent` files and internet shortcuts on it: Windows' `.url` files and a Linux desktop's links (`.desktop` files of the Link type). A shortcut that points to a file on your computer or a script is not followed; MDM says why. Drag the box to move it, and double-click it to bring the main window back. Right-click it for **Show Mister Download Manager**, **Add new download** and **Hide drop target**.
+You can also drop magnet links, `.torrent` files and internet shortcuts on it: Windows' `.url` files and a Linux desktop's links (`.desktop` files of the Link type). A shortcut that points to a file on your computer or a script is not followed; MDM says why. Drag the box to move it, and double-click it to bring the main window back. Right-click it for **Show Files Download Manager**, **Add new download** and **Hide drop target**.
 
 ## Batch download: many numbered files
 

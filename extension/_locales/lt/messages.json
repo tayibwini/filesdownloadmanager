@@ -1,12 +1,12 @@
 {
   "name": {
-    "message": "Mister Download Manager"
+    "message": "Files Download Manager"
   },
   "description": {
-    "message": "Perduoda atsisiuntimus iš naršyklės į „Mister Download Manager“."
+    "message": "Perduoda atsisiuntimus iš naršyklės į „Files Download Manager“."
   },
   "menu": {
-    "message": "Atsisiųsti naudojant „Mister Download Manager“"
+    "message": "Atsisiųsti naudojant „Files Download Manager“"
   },
   "video_download": {
     "message": "Atsisiųsti vaizdo įrašą"
@@ -30,19 +30,19 @@
     "message": "Mygtuko parametrai..."
   },
   "video_sent": {
-    "message": "Išsiųsta į Mister Download Manager"
+    "message": "Išsiųsta į Files Download Manager"
   },
   "menu_selected": {
-    "message": "Atsisiųsti pasirinktas nuorodas su Mister Download Manager"
+    "message": "Atsisiųsti pasirinktas nuorodas su Files Download Manager"
   },
   "menu_all": {
-    "message": "Atsisiųsti visas nuorodas su Mister Download Manager"
+    "message": "Atsisiųsti visas nuorodas su Files Download Manager"
   },
   "status_connected": {
-    "message": "Prijungta prie Mister Download Manager"
+    "message": "Prijungta prie Files Download Manager"
   },
   "status_connected_version": {
-    "message": "Prijungta prie Mister Download Manager $version$",
+    "message": "Prijungta prie Files Download Manager $version$",
     "placeholders": {
       "version": {
         "content": "$1",
@@ -57,22 +57,22 @@
     "message": "Šioje svetainėje pristabdyta: jos atsisiuntimai lieka naršyklėje"
   },
   "status_not_installed": {
-    "message": "Mister Download Manager neįdiegta arba jos naršyklės integracija nenustatyta"
+    "message": "Files Download Manager neįdiegta arba jos naršyklės integracija nenustatyta"
   },
   "status_forbidden": {
-    "message": "Mister Download Manager nepriima šios plėtinio kopijos"
+    "message": "Files Download Manager nepriima šios plėtinio kopijos"
   },
   "status_not_running": {
-    "message": "Mister Download Manager nepasileido laiku"
+    "message": "Files Download Manager nepasileido laiku"
   },
   "status_host_failed": {
-    "message": "Ryšys su Mister Download Manager nepavyko"
+    "message": "Ryšys su Files Download Manager nepavyko"
   },
   "status_too_large": {
     "message": "Šio atsisiuntimo duomenys buvo per dideli, kad juos būtų galima perduoti"
   },
   "status_update_app": {
-    "message": "Atnaujinkite Mister Download Manager, kad galėtumėte naudotis visomis šio plėtinio funkcijomis"
+    "message": "Atnaujinkite Files Download Manager, kad galėtumėte naudotis visomis šio plėtinio funkcijomis"
   },
   "popup_take": {
     "message": "Perimti atsisiuntimus iš šios naršyklės"
@@ -81,10 +81,10 @@
     "message": "Siųsti atsisiuntimus per šios naršyklės tarpinio serverio arba VPN plėtinį"
   },
   "popup_proxy_title": {
-    "message": "Tada „Mister Download Manager“ atsisiunčia per tą patį tarpinį serverį, kurį naudoja ši naršyklė. Naršyklė vieną kartą paprašys jūsų tai leisti; išjungus šią parinktį, leidimas atšaukiamas."
+    "message": "Tada „Files Download Manager“ atsisiunčia per tą patį tarpinį serverį, kurį naudoja ši naršyklė. Naršyklė vieną kartą paprašys jūsų tai leisti; išjungus šią parinktį, leidimas atšaukiamas."
   },
   "popup_proxy_title_chromium": {
-    "message": "Tada Mister Download Manager atsisiunčia naudodama tą patį tarpinį serverį kaip ir ši naršyklė. Kai ši funkcija išjungta, plėtinys neskaito naršyklės tarpinio serverio."
+    "message": "Tada Files Download Manager atsisiunčia naudodama tą patį tarpinį serverį kaip ir ši naršyklė. Kai ši funkcija išjungta, plėtinys neskaito naršyklės tarpinio serverio."
   },
   "popup_exclude_site": {
     "message": "Niekada nepaimti atsisiuntimų iš $site$",
@@ -117,7 +117,7 @@
     "message": "Jos atsisiuntimai atitenka naršyklei, kol tai išjungsite arba uždarysite naršyklę"
   },
   "popup_open": {
-    "message": "Atidaryti Mister Download Manager"
+    "message": "Atidaryti Files Download Manager"
   },
   "popup_options": {
     "message": "Parinktys..."
@@ -141,7 +141,7 @@
     "message": "Pridėti iš „Chrome“ internetinės parduotuvės"
   },
   "popup_access": {
-    "message": "Ši naršyklė dar neleidžia Mister Download Manager skaityti svetainių, todėl jų atsisiuntimai lieka naršyklėje."
+    "message": "Ši naršyklė dar neleidžia Files Download Manager skaityti svetainių, todėl jų atsisiuntimai lieka naršyklėje."
   },
   "popup_access_allow": {
     "message": "Leisti visose svetainėse"
@@ -180,7 +180,7 @@
     "message": "Parinktyse „Bendra“ išjungta „Naudoti išplėstinę naršyklės integraciją“."
   },
   "declined_torrents": {
-    "message": "Tai torrentas, o „Atidaryti magnetines nuorodas ir .torrent failus su Mister Download Manager“ yra išjungta torrentų nustatymuose."
+    "message": "Tai torrentas, o „Atidaryti magnetines nuorodas ir .torrent failus su Files Download Manager“ yra išjungta torrentų nustatymuose."
   },
   "declined_site_access": {
     "message": "Plėtiniui neleidžiama skaityti šios svetainės (naršyklės prieiga prie svetainės)."
@@ -225,16 +225,16 @@
     "message": "Čia nėra vaizdo įrašo, kurį būtų galima atsisiųsti"
   },
   "video_playlist": {
-    "message": "Vaizdo įrašų sąrašas: pasirinkite juos programoje Mister Download Manager"
+    "message": "Vaizdo įrašų sąrašas: pasirinkite juos programoje Files Download Manager"
   },
   "video_no_ytdlp": {
-    "message": "Mister Download Manager šiam vaizdo įrašui reikia yt-dlp"
+    "message": "Files Download Manager šiam vaizdo įrašui reikia yt-dlp"
   },
   "video_too_long": {
     "message": "Paieška užtruko per ilgai"
   },
   "video_busy": {
-    "message": "Mister Download Manager užsiėmusi kitais vaizdo įrašais"
+    "message": "Files Download Manager užsiėmusi kitais vaizdo įrašais"
   },
   "video_queued": {
     "message": "Pridėta į eilę"
@@ -258,7 +258,7 @@
     "message": "Šis kompiuteris"
   },
   "popup_send_remote": {
-    "message": "Kitas „Mister Download Manager“ (serveris)"
+    "message": "Kitas „Files Download Manager“ (serveris)"
   },
   "popup_remote_code": {
     "message": "Susiejimo kodas"
@@ -270,7 +270,7 @@
     "message": "Susieti"
   },
   "popup_remote_help": {
-    "message": "Atidarykite jo adresą vieną kartą ir priimkite jo sertifikatą, tada įveskite kodą iš „Parinktys“, „Nuotolinis“, „Susieti įrenginį“ (arba „misterdownloadmanager-cli pair“)."
+    "message": "Atidarykite jo adresą vieną kartą ir priimkite jo sertifikatą, tada įveskite kodą iš „Parinktys“, „Nuotolinis“, „Susieti įrenginį“ (arba „filesdownloadmanager-cli pair“)."
   },
   "status_remote": {
     "message": "Atsisiuntimai siunčiami į $address$",
@@ -415,7 +415,7 @@
     "message": "Atsisiųsti dalį nuo čia..."
   },
   "video_failed": {
-    "message": "Mister Download Manager neįdiegta arba nepasileido"
+    "message": "Files Download Manager neįdiegta arba nepasileido"
   },
   "video_download_best": {
     "message": "Atsisiųsti geriausią"
@@ -442,7 +442,7 @@
     "message": "Pamiršti"
   },
   "popup_gear": {
-    "message": "Parinktys programoje Mister Download Manager"
+    "message": "Parinktys programoje Files Download Manager"
   },
   "popup_tabs": {
     "message": "Iššokančiojo lango sekcijos"
@@ -475,7 +475,7 @@
     "message": "Pristabdyta"
   },
   "popup_conn_update": {
-    "message": "Atnaujinti Mister Download Manager"
+    "message": "Atnaujinti Files Download Manager"
   },
   "popup_conn_remote": {
     "message": "Siunčiama į $server$",
@@ -526,7 +526,7 @@
     }
   },
   "popup_dl_remote": {
-    "message": "Tai yra Mister Download Manager atsisiuntimai iš $server$. Atidarykite jų failus ten.",
+    "message": "Tai yra Files Download Manager atsisiuntimai iš $server$. Atidarykite jų failus ten.",
     "placeholders": {
       "server": {
         "content": "$1",
@@ -535,7 +535,7 @@
     }
   },
   "popup_dl_more": {
-    "message": "Naujausi $shown$ iš $total$. Mister Download Manager pateikia visus.",
+    "message": "Naujausi $shown$ iš $total$. Files Download Manager pateikia visus.",
     "placeholders": {
       "shown": {
         "content": "$1",
@@ -606,7 +606,7 @@
     "message": "Kol kas nėra atsisiuntimų"
   },
   "popup_dl_none_text": {
-    "message": "Tai, ką atsisiunčiate su Mister Download Manager, rodoma čia."
+    "message": "Tai, ką atsisiunčiate su Files Download Manager, rodoma čia."
   },
   "popup_dl_no_match": {
     "message": "Nieko nerasta"
@@ -624,28 +624,28 @@
     "message": "Rodyti visus atsisiuntimus"
   },
   "popup_list_off": {
-    "message": "Mister Download Manager neveikia"
+    "message": "Files Download Manager neveikia"
   },
   "popup_list_off_text": {
     "message": "Paleiskite, kad matytumėte atsisiuntimus čia."
   },
   "popup_list_start": {
-    "message": "Paleisti Mister Download Manager"
+    "message": "Paleisti Files Download Manager"
   },
   "popup_list_old": {
-    "message": "Atnaujinti Mister Download Manager"
+    "message": "Atnaujinti Files Download Manager"
   },
   "popup_list_old_text": {
     "message": "Ši versija dar negali čia pateikti savo atsisiuntimų."
   },
   "popup_list_busy": {
-    "message": "Mister Download Manager užimta. Bandoma dar kartą..."
+    "message": "Files Download Manager užimta. Bandoma dar kartą..."
   },
   "popup_list_unreached": {
-    "message": "Nepavyksta pasiekti Mister Download Manager"
+    "message": "Nepavyksta pasiekti Files Download Manager"
   },
   "popup_list_remote_unreachable": {
-    "message": "Nepavyksta pasiekti Mister Download Manager serveryje $server$",
+    "message": "Nepavyksta pasiekti Files Download Manager serveryje $server$",
     "placeholders": {
       "server": {
         "content": "$1",
@@ -828,10 +828,10 @@
     "message": "Ši sistema to negali padaryti."
   },
   "popup_act_off": {
-    "message": "Mister Download Manager neveikia."
+    "message": "Files Download Manager neveikia."
   },
   "popup_act_busy": {
-    "message": "Mister Download Manager neatsakė laiku. Bandykite dar kartą."
+    "message": "Files Download Manager neatsakė laiku. Bandykite dar kartą."
   },
   "popup_act_failed": {
     "message": "Nepavyko. Bandykite dar kartą."

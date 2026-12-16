@@ -4,7 +4,7 @@ title: Download one file from several servers at once with mirrors
 headline: The same file, from more than one place.
 line: Give a download extra addresses for the same file, and MDM takes parts from all of them at once.
 lede: Many projects publish a file on several servers. Give MDM those extra addresses, and it pulls parts from each one side by side. If one is slow or fails, the others carry on.
-description: Mirrors in Mister Download Manager: add other addresses for the same file and download from several servers at once. MDM checks they hold the very same file, and drops any that fail.
+description: Mirrors in Files Download Manager: add other addresses for the same file and download from several servers at once. MDM checks they hold the very same file, and drops any that fail.
 group: downloading
 order: 15
 since: 0.6

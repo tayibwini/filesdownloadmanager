@@ -656,7 +656,7 @@ def translate_jsonld(doc: str, cat: Catalog, missing) -> str:
 
 HREFLANG = {c: h for c, h, *_ in LANGS}
 # An address of one of the site's own pages in structured data: (origin, path).
-LD_PAGE = re.compile(r"^(https://misterdownloadmanager\.com)(/(?:[\w./-]*/)?(?:[\w.-]+\.html)?)$")
+LD_PAGE = re.compile(r"^(https://filesdownloadmanager\.com)(/(?:[\w./-]*/)?(?:[\w.-]+\.html)?)$")
 
 
 # ---- Strings outside the pages: the scripts' and the language menu's -------------------------------

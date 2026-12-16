@@ -136,7 +136,7 @@ RULES = [
     Rule("tools/safari/**", crates=("mdm-nmhost",), flags=("macos",), why="Safari's relay, tested on macOS"),
     # Android: the Gradle project and its tools.
     # phonebrowser.rs' tests check every text the browser's Kotlin side shows is translated.
-    Rule("android/app/src/main/java/com/misterdownloadmanager/android/*.kt", crates=("mdm-app",),
+    Rule("android/app/src/main/java/com/filesdownloadmanager/android/*.kt", crates=("mdm-app",),
          flags=("android", "phone-shots"), why="phonebrowser.rs' tests read the browser's texts"),
     Rule("android/**", flags=("android", "phone-shots"), why="the Android project",
          unless=("**/*.md",)),
@@ -260,7 +260,7 @@ INERT = [
 
 # Lines of a diff that change a help link: help.rs' test reads every crate's and the extension's
 # sources for links to the guide, so such a line anywhere is the app's.
-HELP_LINK = re.compile(r"misterdownloadmanager\.com/help/|open_page\(|HelpPage\(")
+HELP_LINK = re.compile(r"filesdownloadmanager\.com/help/|open_page\(|HelpPage\(")
 # A platform gate: #[cfg(...)], cfg!(...), #[cfg_attr(...)], [target.'cfg(...)'.dependencies].
 CFG = re.compile(r"cfg(?:_attr)?!?\s*\(([^\n]*)")
 GATED_MOD = re.compile(

@@ -33,7 +33,7 @@ STARS_FILE = CONTENT / "stars.json"
 CWS_ID = "ejoleppdfgjdndddcjoehopknmlglojp"
 CWS_PAGE = f"https://chromewebstore.google.com/detail/mister-download-manager/{CWS_ID}?hl=en"
 AMO_API = "https://addons.mozilla.org/api/v5/addons/addon/mister-download-manager/"
-UA = "misterdownloadmanager-site-build"
+UA = "filesdownloadmanager-site-build"
 RELEASES_API = "https://api.github.com/repos/anefzaoui/misterdownloadmanager/releases?per_page=100&page="
 
 

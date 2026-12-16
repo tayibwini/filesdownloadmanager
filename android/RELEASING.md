@@ -1,17 +1,17 @@
 # Releasing the Android app
 
-How the maintainer builds, signs and checks a release of Mister Download Manager for Android.
+How the maintainer builds, signs and checks a release of Files Download Manager for Android.
 Building from source for yourself needs none of this: see [README.md](README.md).
 
 ## What a release is
 
 | File | Edition | For |
 |---|---|---|
-| `MisterDownloadManager-<version>-android-play.aab` | `play` | Google Play (an app bundle: Play makes each phone's APK from it) |
-| `MisterDownloadManager-<version>-android-arm64-v8a.apk` | `full` | most phones (64-bit ARM) |
-| `MisterDownloadManager-<version>-android-armeabi-v7a.apk` | `full` | older 32-bit ARM phones |
-| `MisterDownloadManager-<version>-android-x86_64.apk` | `full` | the emulator, x86 Chromebooks and tablets |
-| `MisterDownloadManager-<version>-android-universal.apk` | `full` | any of them (all three, the largest) |
+| `FilesDownloadManager-<version>-android-play.aab` | `play` | Google Play (an app bundle: Play makes each phone's APK from it) |
+| `FilesDownloadManager-<version>-android-arm64-v8a.apk` | `full` | most phones (64-bit ARM) |
+| `FilesDownloadManager-<version>-android-armeabi-v7a.apk` | `full` | older 32-bit ARM phones |
+| `FilesDownloadManager-<version>-android-x86_64.apk` | `full` | the emulator, x86 Chromebooks and tablets |
+| `FilesDownloadManager-<version>-android-universal.apk` | `full` | any of them (all three, the largest) |
 | `release-name.txt`, `release-notes.txt` | | the Play Console's release name and notes |
 | `SHA256SUMS.txt` | | every file's SHA-256 |
 
@@ -88,7 +88,7 @@ must print this certificate SHA-256 digest.
 ```
 SHA-256: C6:E3:0C:28:EF:5A:F7:5F:9B:DE:5B:73:43:76:93:7C:69:65:15:5E:EC:E7:B5:AD:0F:49:C6:3B:6E:91:C3:62
 SHA-1:   D8:FD:CF:B5:19:25:80:D2:52:E1:88:E0:59:D5:9B:1D:46:CF:2F:3D
-Owner:   CN=Ahmed Nefzaoui, O=Mister Download Manager, C=AE
+Owner:   CN=Ahmed Nefzaoui, O=Files Download Manager, C=AE
 ```
 
 ```
@@ -138,7 +138,7 @@ computer's own debug key:
 node tools/android/build-android.mjs dev --install
 ```
 
-It writes `target/android-dev/MisterDownloadManager-<version>-android-play-arm64-v8a-dev.apk`
+It writes `target/android-dev/FilesDownloadManager-<version>-android-play-arm64-v8a-dev.apk`
 and, with `--install`, puts it on the phone `adb` sees (USB debugging on; `--device <serial>`
 picks one of several). Its app id ends in `.debug`, so it installs beside a release, never over
 it. `--edition full`, `--abi x86_64` (the emulator) and `--cargo-profile` change what it builds;

@@ -1158,7 +1158,7 @@ mod tests {
         let of = |s: &str| Source::of(&url(s));
         let gh = |tag: Option<&str>| Source::GitHub {
             owner: "anefzaoui".into(),
-            repo: "misterdownloadmanager".into(),
+            repo: "filesdownloadmanager".into(),
             tag: tag.map(str::to_owned),
         };
         assert_eq!(

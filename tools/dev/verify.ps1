@@ -370,7 +370,7 @@ function Step-Smoke {
     if (-not $targetDir) { Stop-VerifyStep 'cargo metadata did not say where the build is' $log }
     $debug = Join-Path $targetDir 'debug'
     $lab = Join-Path $debug 'labserver.exe'
-    $app = Join-Path $debug 'misterdownloadmanager.exe'
+    $app = Join-Path $debug 'filesdownloadmanager.exe'
     foreach ($binary in $lab, $app) { if (-not (Test-Path -LiteralPath $binary)) { Stop-VerifyStep "the build has no $binary" } }
     $script:Facts.TargetDir = $targetDir
 
@@ -507,7 +507,7 @@ try {
     foreach ($child in @($script:Children)) { Stop-VerifyProcessTree $child }
     if ($script:Facts.ContainsKey('TargetDir')) {
         $prefix = [string]$script:Facts.TargetDir
-        foreach ($name in 'labserver', 'misterdownloadmanager') {
+        foreach ($name in 'labserver', 'filesdownloadmanager') {
             foreach ($stray in @(Get-Process -Name $name -ErrorAction SilentlyContinue)) {
                 try {
                     if ($stray.Path -and $stray.Path.StartsWith($prefix, [StringComparison]::OrdinalIgnoreCase)) { Stop-VerifyProcessTree $stray }

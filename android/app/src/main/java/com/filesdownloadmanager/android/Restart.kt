@@ -1,4 +1,4 @@
-package com.misterdownloadmanager.android
+package com.filesdownloadmanager.android
 
 import android.app.Activity
 import android.content.Context
@@ -53,8 +53,8 @@ class Restart : Activity() {
     }
 
     companion object {
-        private const val PID = "com.misterdownloadmanager.android.RESTART_PID"
-        private const val AGAIN = "com.misterdownloadmanager.android.RESTART_INTENT"
+        private const val PID = "com.filesdownloadmanager.android.RESTART_PID"
+        private const val AGAIN = "com.filesdownloadmanager.android.RESTART_INTENT"
 
         /** No second start this soon after the last: a relaunch that comes back at once would loop. */
         private const val AGAIN_AFTER_MS = 10_000L

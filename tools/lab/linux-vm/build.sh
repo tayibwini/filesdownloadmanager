@@ -49,7 +49,7 @@ status=${PIPESTATUS[0]}
 if [ "$status" = 0 ]; then
   out=$CARGO_TARGET_DIR/$profile; [ "$profile" = dev ] && out=$CARGO_TARGET_DIR/debug
   mkdir -p "$HOME/lab/bin/$label"
-  cp "$out"/misterdownloadmanager{,-nmhost,-cli} "$out"/labserver "$HOME/lab/bin/$label/"
+  cp "$out"/filesdownloadmanager{,-nmhost,-cli} "$out"/labserver "$HOME/lab/bin/$label/"
 fi
 echo "== exit $status after $(( $(date +%s) - start )) s" | tee -a "$log"
 cp "$log" "$HOME/lab/build.log"

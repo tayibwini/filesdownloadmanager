@@ -1,9 +1,9 @@
-# Mister Download Manager in Nepali (नेपाली), made from i18n/ne.tsv by
+# Files Download Manager in Nepali (नेपाली), made from i18n/ne.tsv by
 # tools/i18n/po.py. Translate it on https://hosted.weblate.org/projects/mister-download-manager/,
 # or edit i18n/ne.tsv (see CONTRIBUTING.md).
 msgid ""
 msgstr ""
-"Project-Id-Version: Mister Download Manager\n"
+"Project-Id-Version: Files Download Manager\n"
 "Report-Msgid-Bugs-To: https://github.com/anefzaoui/misterdownloadmanager/issues\n"
 "Language: ne\n"
 "MIME-Version: 1.0\n"
@@ -65,10 +65,10 @@ msgstr[1] "र {n} वटा अन्य फाइल।"
 #. never shown for a single download
 #. {n} = a number (keep the braces as they are)
 msgctxt "@plural"
-msgid "Are you sure you want to delete {n} download from Mister Download Manager list of downloads?"
-msgid_plural "Are you sure you want to delete these {n} downloads from Mister Download Manager list of downloads?"
-msgstr[0] "के तपाईं Mister Download Manager को डाउनलोड सूचीबाट {n} वटा डाउनलोड मेटाउन चाहनुहुन्छ?"
-msgstr[1] "के तपाईं Mister Download Manager को डाउनलोड सूचीबाट यी {n} वटा डाउनलोड मेटाउन चाहनुहुन्छ?"
+msgid "Are you sure you want to delete {n} download from Files Download Manager list of downloads?"
+msgid_plural "Are you sure you want to delete these {n} downloads from Files Download Manager list of downloads?"
+msgstr[0] "के तपाईं Files Download Manager को डाउनलोड सूचीबाट {n} वटा डाउनलोड मेटाउन चाहनुहुन्छ?"
+msgstr[1] "के तपाईं Files Download Manager को डाउनलोड सूचीबाट यी {n} वटा डाउनलोड मेटाउन चाहनुहुन्छ?"
 
 #. count in a download's progress window
 #. a connection closed because the user lowered the download's number of connections while it ran (what it received is kept)
@@ -283,10 +283,10 @@ msgstr[1] "{n} मध्ये {chosen} फाइलहरू · {size}"
 #. Import download list: what the file holds; {file} = its name; {version} = the MDM that saved it (like 0.6.0); {n} = how many downloads
 #. {version} = a version number; {n} = a number (keep the braces as they are)
 msgctxt "@plural"
-msgid "{file} was saved by Mister Download Manager {version} and holds {n} download."
-msgid_plural "{file} was saved by Mister Download Manager {version} and holds {n} downloads."
-msgstr[0] "{file} लाई Mister Download Manager {version} द्वारा सुरक्षित गरिएको थियो र यसमा {n} वटा डाउनलोड छ।"
-msgstr[1] "{file} लाई Mister Download Manager {version} द्वारा सुरक्षित गरिएको थियो र यसमा {n} वटा डाउनलोडहरू छन्।"
+msgid "{file} was saved by Files Download Manager {version} and holds {n} download."
+msgid_plural "{file} was saved by Files Download Manager {version} and holds {n} downloads."
+msgstr[0] "{file} लाई Files Download Manager {version} द्वारा सुरक्षित गरिएको थियो र यसमा {n} वटा डाउनलोड छ।"
+msgstr[1] "{file} लाई Files Download Manager {version} द्वारा सुरक्षित गरिएको थियो र यसमा {n} वटा डाउनलोडहरू छन्।"
 
 #. count in a download's progress window
 #. a connection closed because the server allows only that many
@@ -1218,8 +1218,8 @@ msgid "About"
 msgstr "बारेमा"
 
 #. window title in the Help menu's windows (About, updates, shortcuts, Tell a friend)
-msgid "About Mister Download Manager"
-msgstr "Mister Download Manager को बारेमा"
+msgid "About Files Download Manager"
+msgstr "Files Download Manager को बारेमा"
 
 #. text in whereis.rs
 #. a download's server's round trip: {ms} a number of milliseconds, {reach} near, medium or far
@@ -1404,8 +1404,8 @@ msgstr "धेरै डाउनलोडहरू थप्नुहोस्"
 
 #. window title in extension.rs
 #. title of the window that offers the browser extension
-msgid "Add Mister Download Manager to your browser"
-msgstr "Mister Download Manager लाई आफ्नो ब्राउजरमा थप्नुहोस्"
+msgid "Add Files Download Manager to your browser"
+msgstr "Files Download Manager लाई आफ्नो ब्राउजरमा थप्नुहोस्"
 
 #. message or event log entry in the main window; text in the tray icon's menu
 #. link in the empty download list: opens Add URL
@@ -1652,8 +1652,8 @@ msgstr "केही पटक गलत पासवर्ड प्रवि�
 
 #. text in a dialog box
 #. the Exit when done window, under "Waiting for 2 downloads to finish.": after they finish, MDM closes
-msgid "After that, Mister Download Manager will exit."
-msgstr "त्यसपछि, Mister Download Manager बन्द हुनेछ।"
+msgid "After that, Files Download Manager will exit."
+msgstr "त्यसपछि, Files Download Manager बन्द हुनेछ।"
 
 #. text in a dialog box
 #. the Turn off computer window, under "Waiting for 2 downloads to finish.": after they finish, a countdown of {n} seconds, then sleep
@@ -1880,8 +1880,8 @@ msgid "Always into a folder named after it"
 msgstr "सधैँ यसको नाममा राखिएको फोल्डरमा"
 
 #. checkbox in a dialog box; text in settingsnames.rs
-msgid "Always turn on Speed Limiter on Mister Download Manager startup"
-msgstr "Mister Download Manager सुरु हुँदा सधैं गति सीमितकर्ता अन गर्नुहोस्"
+msgid "Always turn on Speed Limiter on Files Download Manager startup"
+msgstr "Files Download Manager सुरु हुँदा सधैं गति सीमितकर्ता अन गर्नुहोस्"
 
 #. text in regional.rs; text in the Scheduler window
 #. before noon, after a time of day (12-hour clock). Its pair is "PM": write both the same way (this language's own short marks, or both kept as AM and PM)
@@ -2056,8 +2056,8 @@ msgstr "अभिलेख र लिङ्क ग्राबर"
 
 #. text in a dialog box; text in phonekit.rs
 #. {name} = a file name (keep the braces as they are)
-msgid "Are you sure you want to delete \"{name}\" from Mister Download Manager list of downloads?"
-msgstr "के तपाईं Mister Download Manager को डाउनलोड सूचीबाट \"{name}\" मेटाउन निश्चित हुनुहुन्छ?"
+msgid "Are you sure you want to delete \"{name}\" from Files Download Manager list of downloads?"
+msgstr "के तपाईं Files Download Manager को डाउनलोड सूचीबाट \"{name}\" मेटाउन निश्चित हुनुहुन्छ?"
 
 #. text in countries.rs
 #. a country's name (where a download's server is)
@@ -2409,8 +2409,8 @@ msgstr "के {names} लाई तिनीहरू पठाइएका ब
 
 #. text in the Options window
 #. Options → Export / Import settings: above Import from a file... and Paste text
-msgid "Bring settings from another Mister Download Manager: choose its file, or copy its text there and paste it here. You see every change before it is made."
-msgstr "अर्को Mister Download Manager बाट सेटिङहरू ल्याउनुहोस्: यसको फाइल छान्नुहोस्, वा त्यहाँ यसको पाठ प्रतिलिपि गर्नुहोस् र यहाँ टाँस्नुहोस्। तपाईंले परिवर्तन हुनुअघि प्रत्येक परिवर्तन देख्न सक्नुहुन्छ।"
+msgid "Bring settings from another Files Download Manager: choose its file, or copy its text there and paste it here. You see every change before it is made."
+msgstr "अर्को Files Download Manager बाट सेटिङहरू ल्याउनुहोस्: यसको फाइल छान्नुहोस्, वा त्यहाँ यसको पाठ प्रतिलिपि गर्नुहोस् र यहाँ टाँस्नुहोस्। तपाईंले परिवर्तन हुनुअघि प्रत्येक परिवर्तन देख्न सक्नुहुन्छ।"
 
 #. text in countries.rs
 #. a country's name (where a download's server is)
@@ -2444,8 +2444,8 @@ msgid "Browser extension"
 msgstr "ब्राउजर एक्सटेन्सन"
 
 #. text in extension.rs
-msgid "Browser integration isn't set up on this computer, so no browser can reach Mister Download Manager yet."
-msgstr "यस कम्प्युटरमा ब्राउजर एकीकरण सेटअप गरिएको छैन, त्यसैले कुनै पनि ब्राउजरले Mister Download Manager मा पुग्न सक्दैन।"
+msgid "Browser integration isn't set up on this computer, so no browser can reach Files Download Manager yet."
+msgstr "यस कम्प्युटरमा ब्राउजर एकीकरण सेटअप गरिएको छैन, त्यसैले कुनै पनि ब्राउजरले Files Download Manager मा पुग्न सक्दैन।"
 
 #. text in settingsnames.rs
 #. Import settings: Options → Downloads → Cookies for video sites: the browser's profile
@@ -2942,8 +2942,8 @@ msgid "Choose the cookie file: until then, no cookies are used."
 msgstr "कुकी फाइल छान्नुहोस्: त्यतिन्जेलसम्म कुनै पनि कुकी प्रयोग गरिने छैन।"
 
 #. text in langpick.rs
-msgid "Choose the language Mister Download Manager shows its windows in:"
-msgstr "Mister Download Manager ले आफ्ना विन्डोहरू देखाउने भाषा छान्नुहोस्:"
+msgid "Choose the language Files Download Manager shows its windows in:"
+msgstr "Files Download Manager ले आफ्ना विन्डोहरू देखाउने भाषा छान्नुहोस्:"
 
 #. text in the Options window
 #. Options → Sites Logins → Cookies for video sites: the title of the window, and the tooltip of the button, that pick a browser profile's folder
@@ -3004,8 +3004,8 @@ msgstr "खाली गरियो"
 
 #. text in netcheck.rs
 #. the network notice's steps (#2545) for LuLu (macOS); Rules, Show..., Edit Rule, Allow are LuLu's own names
-msgid "Click LuLu's icon in the menu bar → Rules → Show..., find Mister Download Manager, and edit its rule (Edit Rule) to Allow."
-msgstr "मेनु पट्टीमा LuLu को प्रतिमा → Rules → Show... मा क्लिक गर्नुहोस्, Mister Download Manager फेला पार्नुहोस्, र यसको नियम (Edit Rule) लाई Allow मा सम्पादन गर्नुहोस्।"
+msgid "Click LuLu's icon in the menu bar → Rules → Show..., find Files Download Manager, and edit its rule (Edit Rule) to Allow."
+msgstr "मेनु पट्टीमा LuLu को प्रतिमा → Rules → Show... मा क्लिक गर्नुहोस्, Files Download Manager फेला पार्नुहोस्, र यसको नियम (Edit Rule) लाई Allow मा सम्पादन गर्नुहोस्।"
 
 #. message or event log entry in the main window; window title in cnl.rs
 #. title of the notice when Click'n'Load couldn't start
@@ -4220,7 +4220,7 @@ msgid "Downloads complete"
 msgstr "डाउनलोडहरू पूरा भए"
 
 #. text in win32.rs
-#. Windows' Settings → Default apps: what Mister Download Manager is
+#. Windows' Settings → Default apps: what Files Download Manager is
 msgid "Downloads files, videos and torrents"
 msgstr "फाइल, भिडियो र टोरेन्टहरू डाउनलोड गर्छ"
 
@@ -4565,8 +4565,8 @@ msgid "Exit MDM when all downloads finish"
 msgstr "सबै डाउनलोड पूरा भएपछि MDM बन्द हुन्छ"
 
 #. checkbox in a download's progress window; checkbox in the Scheduler window
-msgid "Exit Mister Download Manager when done"
-msgstr "सम्पन्न भएपछि Mister Download Manager बाट बाहिरिनुहोस्"
+msgid "Exit Files Download Manager when done"
+msgstr "सम्पन्न भएपछि Files Download Manager बाट बाहिरिनुहोस्"
 
 #. text in a dialog box
 #. button, the Exit when done window's countdown (#2487): MDM exits at once
@@ -5235,8 +5235,8 @@ msgstr "aria2 कार्यक्रमबाट"
 
 #. text in phonesystem.rs
 #. the phone's first start: under "Share a link to it"
-msgid "From any app, Share a link and choose Mister Download Manager."
-msgstr "कुनै पनि एपबाट, लिङ्क सेयर गर्नुहोस् र Mister Download Manager छान्नुहोस्।"
+msgid "From any app, Share a link and choose Files Download Manager."
+msgstr "कुनै पनि एपबाट, लिङ्क सेयर गर्नुहोस् र Files Download Manager छान्नुहोस्।"
 
 #. option (radio button) in the Options window
 #. Options → Sites Logins → Cookies for video sites: read the cookies of the browser chosen in the list after it
@@ -5591,8 +5591,8 @@ msgid "History"
 msgstr "इतिहास"
 
 #. text in the Options window
-msgid "Hold Alt while clicking a link to let the browser download it instead of Mister Download Manager."
-msgstr "लिङ्कमा क्लिक गर्दा Alt थिच्नुहोस् ताकि ब्राउजरले Mister Download Manager को सट्टा यसलाई डाउनलोड गरोस्।"
+msgid "Hold Alt while clicking a link to let the browser download it instead of Files Download Manager."
+msgstr "लिङ्कमा क्लिक गर्दा Alt थिच्नुहोस् ताकि ब्राउजरले Files Download Manager को सट्टा यसलाई डाउनलोड गरोस्।"
 
 #. text in phone.rs; text in phonebrowser.rs
 #. the phone's bottom bar: the dashboard page (the speed, the counts, the storage)
@@ -5679,8 +5679,8 @@ msgid "Hungary"
 msgstr "हंगेरी"
 
 #. text in the Help menu's windows (About, updates, shortcuts, Tell a friend)
-msgid "I download with Mister Download Manager: fast, free, and it looks like the download manager you already know. {link}"
-msgstr "म Mister Download Manager मार्फत डाउनलोड गर्छु: छिटो, नि:शुल्क, र यो तपाईंले पहिले नै थाहा पाएको डाउनलोड प्रबन्धक जस्तो देखिन्छ। {link}"
+msgid "I download with Files Download Manager: fast, free, and it looks like the download manager you already know. {link}"
+msgstr "म Files Download Manager मार्फत डाउनलोड गर्छु: छिटो, नि:शुल्क, र यो तपाईंले पहिले नै थाहा पाएको डाउनलोड प्रबन्धक जस्तो देखिन्छ। {link}"
 
 #. text in countries.rs
 #. a country's name (where a download's server is)
@@ -5701,9 +5701,9 @@ msgid "If it can't be reached, use the system's DNS"
 msgstr "यदि यो पुग्न सकिँदैन भने, प्रणालीको DNS प्रयोग गर्नुहोस्"
 
 #. text in extension.rs
-#. under "macOS keeps Mister Download Manager out of …'s folder" (Test browser integration, the browser extension's window): how to allow it. The quoted words and System Settings → Privacy & Security → Full Disk Access are macOS's own: use Apple's words in this language, or keep the English ones when unsure
-msgid "If macOS asks whether it may access data from other apps, allow it. Or turn on Mister Download Manager in System Settings → Privacy & Security → Full Disk Access. Then press Set it up."
-msgstr "यदि macOS ले अन्य एपहरूबाट डेटा पहुँच गर्न अनुमति दिने हो कि भनेर सोधेमा, अनुमति दिनुहोस्। वा System Settings → Privacy & Security → Full Disk Access मा Mister Download Manager अन गर्नुहोस्। त्यसपछि Set it up थिच्नुहोस्।"
+#. under "macOS keeps Files Download Manager out of …'s folder" (Test browser integration, the browser extension's window): how to allow it. The quoted words and System Settings → Privacy & Security → Full Disk Access are macOS's own: use Apple's words in this language, or keep the English ones when unsure
+msgid "If macOS asks whether it may access data from other apps, allow it. Or turn on Files Download Manager in System Settings → Privacy & Security → Full Disk Access. Then press Set it up."
+msgstr "यदि macOS ले अन्य एपहरूबाट डेटा पहुँच गर्न अनुमति दिने हो कि भनेर सोधेमा, अनुमति दिनुहोस्। वा System Settings → Privacy & Security → Full Disk Access मा Files Download Manager अन गर्नुहोस्। त्यसपछि Set it up थिच्नुहोस्।"
 
 #. text in errors.rs
 #. what to do when a helper's server couldn't be reached; {proxy} = the Options tab Proxy / Socks; {name} = yt-dlp, ffmpeg or gallery-dl; {helpers} and {other} = the buttons Helpers and Use another program
@@ -5752,7 +5752,7 @@ msgid "In a queue"
 msgstr "एक लाममा"
 
 #. text in phonesystem.rs
-#. the phone's first start: under "Open links with Mister Download Manager"
+#. the phone's first start: under "Open links with Files Download Manager"
 msgid "In Android's settings: Open by default"
 msgstr "एन्ड्रोइडको सेटिङहरूमा: पूर्वनिर्धारित रूपमा खोल्नुहोस्"
 
@@ -5762,8 +5762,8 @@ msgstr "हरेकमा"
 
 #. text in netcheck.rs
 #. the network notice's steps (#2545) for Little Snitch (macOS); Network Monitor and Allow are its own names
-msgid "In Little Snitch, allow Mister Download Manager: choose Allow for its connections in Network Monitor, or add a rule (+) for it with Allow."
-msgstr "Little Snitch मा, Mister Download Manager लाई अनुमति दिनुहोस्: Network Monitor मा यसका जडानहरूका लागि Allow छान्नुहोस्, वा यसका लागि Allow सहित नियम (+) थप्नुहोस्।"
+msgid "In Little Snitch, allow Files Download Manager: choose Allow for its connections in Network Monitor, or add a rule (+) for it with Allow."
+msgstr "Little Snitch मा, Files Download Manager लाई अनुमति दिनुहोस्: Network Monitor मा यसका जडानहरूका लागि Allow छान्नुहोस्, वा यसका लागि Allow सहित नियम (+) थप्नुहोस्।"
 
 #. text in netcheck.rs
 #. the network notice's steps (#2545) for OpenSnitch (Linux); {program} = MDM's program file
@@ -6445,8 +6445,8 @@ msgid "Latvia"
 msgstr "लाटभिया"
 
 #. text in the Options window; text in settingsnames.rs
-msgid "Launch Mister Download Manager on startup"
-msgstr "कम्प्युटर सुरु हुँदा Mister Download Manager सुरु गर्नुहोस्"
+msgid "Launch Files Download Manager on startup"
+msgstr "कम्प्युटर सुरु हुँदा Files Download Manager सुरु गर्नुहोस्"
 
 #. text in settingsnames.rs; checkbox in the Add torrent window
 #. Torrent settings: MDM doesn't take magnet links (from the browser or the system); another torrent program gets them
@@ -6471,8 +6471,8 @@ msgstr "लेसोथो"
 
 #. message or event log entry in the main window
 #. the Windows Firewall question's headline: may other torrent users' computers (peers) connect to MDM?
-msgid "Let other peers connect to Mister Download Manager?"
-msgstr "अन्य peer हरूलाई Mister Download Manager मा जडान गर्न दिने?"
+msgid "Let other peers connect to Files Download Manager?"
+msgstr "अन्य peer हरूलाई Files Download Manager मा जडान गर्न दिने?"
 
 #. checkbox in the Options window; text in settingsnames.rs
 #. Options → Remote check box (off by default)
@@ -6566,8 +6566,8 @@ msgstr "लाइन {line}: हेडरको नाममा अक्षर�
 #. text in requestedit.rs
 #. Site rule / a download's Connection settings: a header MDM sets itself for each request (Range, Host…) can't be typed; {line} is the line's number, {name} the header's name
 #. {name} = a file name (keep the braces as they are)
-msgid "Line {line}: Mister Download Manager sets {name} itself"
-msgstr "लाइन {line}: Mister Download Manager ले {name} आफैँ सेट गर्छ"
+msgid "Line {line}: Files Download Manager sets {name} itself"
+msgstr "लाइन {line}: Files Download Manager ले {name} आफैँ सेट गर्छ"
 
 #. text in requestedit.rs
 #. Site rule / a download's Connection settings: a header's value (or the User-Agent) holds a control character; {line} is the line's number
@@ -6767,13 +6767,13 @@ msgstr "macOS ले यसरी चिन्ह लगाइएका फा�
 
 #. text in extension.rs
 #. a check of Test browser integration, and the browser extension's window (macOS): macOS refused to let MDM read or write a browser's folder (where the browser finds MDM's helper)
-msgid "macOS keeps Mister Download Manager out of a browser's folder."
-msgstr "macOS ले Mister Download Manager लाई ब्राउजरको फोल्डरमा पहुँच गर्न दिँदैन।"
+msgid "macOS keeps Files Download Manager out of a browser's folder."
+msgstr "macOS ले Files Download Manager लाई ब्राउजरको फोल्डरमा पहुँच गर्न दिँदैन।"
 
 #. text in extension.rs
 #. a check of Test browser integration, and the browser extension's window (macOS): macOS refused to let MDM read or write {browser}'s folder (where the browser finds MDM's helper); {browser} is a browser's name
-msgid "macOS keeps Mister Download Manager out of {browser}'s folder."
-msgstr "macOS ले Mister Download Manager लाई {browser} को फोल्डरमा पहुँच गर्न दिँदैन।"
+msgid "macOS keeps Files Download Manager out of {browser}'s folder."
+msgstr "macOS ले Files Download Manager लाई {browser} को फोल्डरमा पहुँच गर्न दिँदैन।"
 
 #. text in countries.rs
 #. a country's name (where a download's server is)
@@ -7249,115 +7249,115 @@ msgid "Missing"
 msgstr "हराइरहेको"
 
 #. message or event log entry in the main window; window title in a dialog box; text in the Help menu's windows (About, updates, shortcuts, Tell a friend); text in phoneoptions.rs
-msgid "Mister Download Manager"
-msgstr "Mister Download Manager"
+msgid "Files Download Manager"
+msgstr "Files Download Manager"
 
 #. text in unix.rs
 #. Linux, at start, on the terminal and in a message box: a library the window needs isn't installed; {libraries} = its file names (libxkbcommon-x11.so.0…), left as they are
-msgid "Mister Download Manager can't open its window: this system lacks {libraries}."
-msgstr "Mister Download Manager ले आफ्नो विन्डो खोल्न सक्दैन: यो प्रणालीमा {libraries} छैन।"
+msgid "Files Download Manager can't open its window: this system lacks {libraries}."
+msgstr "Files Download Manager ले आफ्नो विन्डो खोल्न सक्दैन: यो प्रणालीमा {libraries} छैन।"
 
 #. text in lib.rs
-#. Windows 10 and 11: a message box when Mister Download Manager can't draw its windows at all: none of the ways it draws them (Direct3D 12, Windows' software renderer for it, OpenGL) started on this computer; {details} = the system's error, in English
+#. Windows 10 and 11: a message box when Files Download Manager can't draw its windows at all: none of the ways it draws them (Direct3D 12, Windows' software renderer for it, OpenGL) started on this computer; {details} = the system's error, in English
 #. \\n starts a new line: break lines where they fit the translation
-msgid "Mister Download Manager can't open its windows: none of the ways it draws them worked on this computer. Install or update your graphics card's driver (from its maker or Windows Update), then start Mister Download Manager again.\n\n{details}"
-msgstr "Mister Download Manager ले आफ्ना सञ्झ्यालहरू खोल्न सक्दैन: यसले तिनीहरूलाई रेन्डर गर्ने कुनै पनि तरिकाले यो कम्प्युटरमा काम गरेन। आफ्नो ग्राफिक्स कार्डको ड्राइभर स्थापना वा अद्यावधिक गर्नुहोस् (यसको निर्माता वा Windows Update बाट), त्यसपछि Mister Download Manager फेरि सुरु गर्नुहोस्।\n\n{details}"
+msgid "Files Download Manager can't open its windows: none of the ways it draws them worked on this computer. Install or update your graphics card's driver (from its maker or Windows Update), then start Files Download Manager again.\n\n{details}"
+msgstr "Files Download Manager ले आफ्ना सञ्झ्यालहरू खोल्न सक्दैन: यसले तिनीहरूलाई रेन्डर गर्ने कुनै पनि तरिकाले यो कम्प्युटरमा काम गरेन। आफ्नो ग्राफिक्स कार्डको ड्राइभर स्थापना वा अद्यावधिक गर्नुहोस् (यसको निर्माता वा Windows Update बाट), त्यसपछि Files Download Manager फेरि सुरु गर्नुहोस्।\n\n{details}"
 
 #. text in softgl.rs
-#. Windows 7: a system message box (Yes / No) when Mister Download Manager can't draw its windows because this computer's graphics driver has no OpenGL 2.1 (a PC without its graphics card's driver, a virtual machine, Remote Desktop); Mesa's software renderer (llvmpipe, keep the name) can draw them instead; {size} = its download's size (e.g. 66.3 MB); {details} = the system's error, in English
+#. Windows 7: a system message box (Yes / No) when Files Download Manager can't draw its windows because this computer's graphics driver has no OpenGL 2.1 (a PC without its graphics card's driver, a virtual machine, Remote Desktop); Mesa's software renderer (llvmpipe, keep the name) can draw them instead; {size} = its download's size (e.g. 66.3 MB); {details} = the system's error, in English
 #. {size} = a file size such as "4.2 MB" (keep the braces as they are)
 #. \\n starts a new line: break lines where they fit the translation
-msgid "Mister Download Manager can't open its windows: on Windows 7 it needs a graphics driver with OpenGL 2.1 or later, and this computer's has none.\n\nMesa's software renderer (llvmpipe) can draw them without one. Download it now ({size}, from Mesa's builds on GitHub)? Mister Download Manager then starts again and draws with it.\n\nOr choose No, install your graphics card's driver (from its maker or Windows Update), and start Mister Download Manager again.\n\n{details}"
-msgstr "Mister Download Manager ले आफ्ना सञ्झ्यालहरू खोल्न सक्दैन: Windows 7 मा यसलाई OpenGL 2.1 वा पछिल्लो संस्करण भएको ग्राफिक्स ड्राइभर चाहिन्छ, र यो कम्प्युटरमा त्यो छैन।\n\nMesa को सफ्टवेयर रेन्डरर (llvmpipe) ले यस बिना पनि तिनीहरूलाई रेन्डर गर्न सक्छ। यसलाई अहिले डाउनलोड गर्ने हो ({size}, GitHub मा Mesa का बिल्डहरूबाट)? त्यसपछि Mister Download Manager फेरि सुरु हुन्छ र यसैमार्फत रेन्डर गर्छ।\n\nअथवा होइन रोज्नुहोस्, आफ्नो ग्राफिक्स कार्डको ड्राइभर स्थापना गर्नुहोस् (यसको निर्माता वा Windows Update बाट), र Mister Download Manager फेरि सुरु गर्नुहोस्।\n\n{details}"
+msgid "Files Download Manager can't open its windows: on Windows 7 it needs a graphics driver with OpenGL 2.1 or later, and this computer's has none.\n\nMesa's software renderer (llvmpipe) can draw them without one. Download it now ({size}, from Mesa's builds on GitHub)? Files Download Manager then starts again and draws with it.\n\nOr choose No, install your graphics card's driver (from its maker or Windows Update), and start Files Download Manager again.\n\n{details}"
+msgstr "Files Download Manager ले आफ्ना सञ्झ्यालहरू खोल्न सक्दैन: Windows 7 मा यसलाई OpenGL 2.1 वा पछिल्लो संस्करण भएको ग्राफिक्स ड्राइभर चाहिन्छ, र यो कम्प्युटरमा त्यो छैन।\n\nMesa को सफ्टवेयर रेन्डरर (llvmpipe) ले यस बिना पनि तिनीहरूलाई रेन्डर गर्न सक्छ। यसलाई अहिले डाउनलोड गर्ने हो ({size}, GitHub मा Mesa का बिल्डहरूबाट)? त्यसपछि Files Download Manager फेरि सुरु हुन्छ र यसैमार्फत रेन्डर गर्छ।\n\nअथवा होइन रोज्नुहोस्, आफ्नो ग्राफिक्स कार्डको ड्राइभर स्थापना गर्नुहोस् (यसको निर्माता वा Windows Update बाट), र Files Download Manager फेरि सुरु गर्नुहोस्।\n\n{details}"
 
 #. text in lib.rs
-#. Windows 7: a message box when Mister Download Manager can't draw its windows at all: Windows 7 has only OpenGL for it, and this computer's graphics driver has no OpenGL 2.1 or later (a PC without its graphics card's driver, a virtual machine, Remote Desktop); {details} = the system's error, in English
+#. Windows 7: a message box when Files Download Manager can't draw its windows at all: Windows 7 has only OpenGL for it, and this computer's graphics driver has no OpenGL 2.1 or later (a PC without its graphics card's driver, a virtual machine, Remote Desktop); {details} = the system's error, in English
 #. \\n starts a new line: break lines where they fit the translation
-msgid "Mister Download Manager can't open its windows: on Windows 7 it needs a graphics driver with OpenGL 2.1 or later, and this computer's has none. Install your graphics card's driver (from its maker or Windows Update), then start Mister Download Manager again.\n\n{details}"
-msgstr "Mister Download Manager ले आफ्ना सञ्झ्यालहरू खोल्न सक्दैन: Windows 7 मा यसलाई OpenGL 2.1 वा पछिल्लो संस्करण भएको ग्राफिक्स ड्राइभर चाहिन्छ, र यो कम्प्युटरमा त्यो छैन। आफ्नो ग्राफिक्स कार्डको ड्राइभर स्थापना गर्नुहोस् (यसको निर्माता वा Windows Update बाट), त्यसपछि Mister Download Manager फेरि सुरु गर्नुहोस्।\n\n{details}"
+msgid "Files Download Manager can't open its windows: on Windows 7 it needs a graphics driver with OpenGL 2.1 or later, and this computer's has none. Install your graphics card's driver (from its maker or Windows Update), then start Files Download Manager again.\n\n{details}"
+msgstr "Files Download Manager ले आफ्ना सञ्झ्यालहरू खोल्न सक्दैन: Windows 7 मा यसलाई OpenGL 2.1 वा पछिल्लो संस्करण भएको ग्राफिक्स ड्राइभर चाहिन्छ, र यो कम्प्युटरमा त्यो छैन। आफ्नो ग्राफिक्स कार्डको ड्राइभर स्थापना गर्नुहोस् (यसको निर्माता वा Windows Update बाट), त्यसपछि Files Download Manager फेरि सुरु गर्नुहोस्।\n\n{details}"
 
 #. text in softgl.rs
-#. 32-bit Windows 10 and 11: a system message box (Yes / No) when Mister Download Manager can't draw its windows: no graphics driver it can draw with (a PC without its graphics card's driver, a virtual machine, Remote Desktop), and on 32-bit Windows, Windows' own software renderer can't draw them either; Mesa's software renderer (llvmpipe, keep the name) can draw them instead; {size} = its download's size (e.g. 66.3 MB); {details} = the system's error, in English
+#. 32-bit Windows 10 and 11: a system message box (Yes / No) when Files Download Manager can't draw its windows: no graphics driver it can draw with (a PC without its graphics card's driver, a virtual machine, Remote Desktop), and on 32-bit Windows, Windows' own software renderer can't draw them either; Mesa's software renderer (llvmpipe, keep the name) can draw them instead; {size} = its download's size (e.g. 66.3 MB); {details} = the system's error, in English
 #. {size} = a file size such as "4.2 MB" (keep the braces as they are)
 #. \\n starts a new line: break lines where they fit the translation
-msgid "Mister Download Manager can't open its windows: this computer has no graphics driver it can draw them with, and on 32-bit Windows, Windows' own software renderer can't draw them either.\n\nMesa's software renderer (llvmpipe) can draw them without one. Download it now ({size}, from Mesa's builds on GitHub)? Mister Download Manager then starts again and draws with it.\n\nOr choose No, install your graphics card's driver (from its maker or Windows Update), and start Mister Download Manager again.\n\n{details}"
-msgstr "Mister Download Manager ले आफ्ना सञ्झ्यालहरू खोल्न सक्दैन: यो कम्प्युटरमा यसले कोर्न सक्ने कुनै ग्राफिक्स ड्राइभर छैन, र 32-bit Windows मा, Windows को आफ्नै सफ्टवेयर रेन्डररले पनि तिनीहरूलाई कोर्न सक्दैन।\n\nMesa को सफ्टवेयर रेन्डरर (llvmpipe) ले त्यस बिना नै कोर्न सक्छ। के यसलाई अहिले डाउनलोड गर्ने (GitHub मा Mesa को बिल्डहरूबाट {size})? त्यसपछि Mister Download Manager पुन: सुरु हुन्छ र यसको मद्दतले कोर्छ।\n\nवा ‘होइन’ रोज्नुहोस्, आफ्नो ग्राफिक्स कार्डको ड्राइभर स्थापना गर्नुहोस् (यसको निर्माता वा Windows Update बाट), र Mister Download Manager पुन: सुरु गर्नुहोस्।\n\n{details}"
+msgid "Files Download Manager can't open its windows: this computer has no graphics driver it can draw them with, and on 32-bit Windows, Windows' own software renderer can't draw them either.\n\nMesa's software renderer (llvmpipe) can draw them without one. Download it now ({size}, from Mesa's builds on GitHub)? Files Download Manager then starts again and draws with it.\n\nOr choose No, install your graphics card's driver (from its maker or Windows Update), and start Files Download Manager again.\n\n{details}"
+msgstr "Files Download Manager ले आफ्ना सञ्झ्यालहरू खोल्न सक्दैन: यो कम्प्युटरमा यसले कोर्न सक्ने कुनै ग्राफिक्स ड्राइभर छैन, र 32-bit Windows मा, Windows को आफ्नै सफ्टवेयर रेन्डररले पनि तिनीहरूलाई कोर्न सक्दैन।\n\nMesa को सफ्टवेयर रेन्डरर (llvmpipe) ले त्यस बिना नै कोर्न सक्छ। के यसलाई अहिले डाउनलोड गर्ने (GitHub मा Mesa को बिल्डहरूबाट {size})? त्यसपछि Files Download Manager पुन: सुरु हुन्छ र यसको मद्दतले कोर्छ।\n\nवा ‘होइन’ रोज्नुहोस्, आफ्नो ग्राफिक्स कार्डको ड्राइभर स्थापना गर्नुहोस् (यसको निर्माता वा Windows Update बाट), र Files Download Manager पुन: सुरु गर्नुहोस्।\n\n{details}"
 
 #. text in crashui.rs
 #. crash report window heading: MDM crashed and is gone
-msgid "Mister Download Manager closed unexpectedly"
-msgstr "Mister Download Manager अप्रत्याशित रूपमा बन्द भयो"
+msgid "Files Download Manager closed unexpectedly"
+msgstr "Files Download Manager अप्रत्याशित रूपमा बन्द भयो"
 
 #. text in phonesystem.rs
 #. the phone's crash report: what happened last time
-msgid "Mister Download Manager closed unexpectedly last time. Sending the report helps fix it: it opens GitHub's form, filled in, and you send it there."
-msgstr "अघिल्लो पटक Mister Download Manager अप्रत्याशित रूपमा बन्द भयो। रिपोर्ट पठाउँदा यसलाई ठीक गर्न मद्दत मिल्छ: GitHub को फारम खुल्छ, जसमा विवरण भरिएको हुन्छ, र तपाईंले त्यो त्यहाँ पठाउनुहुन्छ।"
+msgid "Files Download Manager closed unexpectedly last time. Sending the report helps fix it: it opens GitHub's form, filled in, and you send it there."
+msgstr "अघिल्लो पटक Files Download Manager अप्रत्याशित रूपमा बन्द भयो। रिपोर्ट पठाउँदा यसलाई ठीक गर्न मद्दत मिल्छ: GitHub को फारम खुल्छ, जसमा विवरण भरिएको हुन्छ, र तपाईंले त्यो त्यहाँ पठाउनुहुन्छ।"
 
 #. text in the Options window
 #. window title: the Options window
-msgid "Mister Download Manager Configuration"
-msgstr "Mister Download Manager कन्फिगरेसन"
+msgid "Files Download Manager Configuration"
+msgstr "Files Download Manager कन्फिगरेसन"
 
 #. text in crashui.rs
-msgid "Mister Download Manager crash report"
-msgstr "Mister Download Manager क्र्यास रिपोर्ट"
+msgid "Files Download Manager crash report"
+msgstr "Files Download Manager क्र्यास रिपोर्ट"
 
 #. text in crashui.rs; text in the Help menu's windows (About, updates, shortcuts, Tell a friend)
 #. crash report window heading: an internal error, MDM still running
-msgid "Mister Download Manager hit an internal error"
-msgstr "Mister Download Manager मा आन्तरिक त्रुटि भयो"
+msgid "Files Download Manager hit an internal error"
+msgstr "Files Download Manager मा आन्तरिक त्रुटि भयो"
 
 #. text in wake.rs
 #. why the computer isn't going to sleep, in the system's list of programs that keep it awake (Windows' power requests, Linux's inhibitors)
-msgid "Mister Download Manager is downloading"
-msgstr "Mister Download Manager डाउनलोड गर्दैछ"
+msgid "Files Download Manager is downloading"
+msgstr "Files Download Manager डाउनलोड गर्दैछ"
 
 #. text in wake.rs
 #. why the computer isn't going to sleep, in the system's list of programs that keep it awake; {queue} = the queue's name
 #. {queue} = a queue name such as "Main queue" (keep the braces as they are)
-msgid "Mister Download Manager is running the queue \"{queue}\""
-msgstr "Mister Download Manager ले \"{queue}\" कतार चलाइरहेको छ"
+msgid "Files Download Manager is running the queue \"{queue}\""
+msgstr "Files Download Manager ले \"{queue}\" कतार चलाइरहेको छ"
 
 #. text in setup.rs
 #. the first start's setup window, under "Choose a language"
-msgid "Mister Download Manager shows every window in it. View → Language changes it later."
-msgstr "Mister Download Manager ले हरेक विन्डो यसमा देखाउँछ। पछि हेर्नुहोस् → भाषा परिवर्तन गर्नुहोस्।"
+msgid "Files Download Manager shows every window in it. View → Language changes it later."
+msgstr "Files Download Manager ले हरेक विन्डो यसमा देखाउँछ। पछि हेर्नुहोस् → भाषा परिवर्तन गर्नुहोस्।"
 
 #. text in crashui.rs
 #. crash report window heading: MDM's window doesn't answer (frozen)
-msgid "Mister Download Manager stopped responding"
-msgstr "Mister Download Manager ले प्रतिक्रिया दिन छोड्यो"
+msgid "Files Download Manager stopped responding"
+msgstr "Files Download Manager ले प्रतिक्रिया दिन छोड्यो"
 
 #. text in crashui.rs
-msgid "Mister Download Manager stopped responding for a while"
-msgstr "Mister Download Manager ले केही समयदेखि प्रतिक्रिया दिएको छैन"
+msgid "Files Download Manager stopped responding for a while"
+msgstr "Files Download Manager ले केही समयदेखि प्रतिक्रिया दिएको छैन"
 
 #. text in a dialog box
 #. the Exit when done window (#2487), once every download has finished: a countdown, Cancel keeps MDM open
 #. {n} = a number (keep the braces as they are)
-msgid "Mister Download Manager will exit in {n} seconds."
-msgstr "Mister Download Manager {n} सेकेन्डमा बन्द हुनेछ।"
+msgid "Files Download Manager will exit in {n} seconds."
+msgstr "Files Download Manager {n} सेकेन्डमा बन्द हुनेछ।"
 
 #. text in the Options window
 #. \\n starts a new line: break lines where they fit the translation
-msgid "Mister Download Manager writes every connection straight into the final\nfile (a sparse part file next to it), so no temporary directory and no\nassembling step are needed."
-msgstr "Mister Download Manager ले प्रत्येक जडानलाई सिधै अन्तिम फाइलमा लेख्छ\n(यसको छेउमा एउटा स्पार्स पार्ट फाइल), त्यसैले कुनै अस्थायी डाइरेक्टरी र\nकुनै एसेम्बल गर्ने चरण आवश्यक पर्दैन।"
+msgid "Files Download Manager writes every connection straight into the final\nfile (a sparse part file next to it), so no temporary directory and no\nassembling step are needed."
+msgstr "Files Download Manager ले प्रत्येक जडानलाई सिधै अन्तिम फाइलमा लेख्छ\n(यसको छेउमा एउटा स्पार्स पार्ट फाइल), त्यसैले कुनै अस्थायी डाइरेक्टरी र\nकुनै एसेम्बल गर्ने चरण आवश्यक पर्दैन।"
 
 #. text in the Help menu's windows (About, updates, shortcuts, Tell a friend); text in phonesystem.rs
 #. {version} = a version number (keep the braces as they are)
-msgid "Mister Download Manager {version} is available (released {date})."
-msgstr "Mister Download Manager {version} उपलब्ध छ ({date} मा जारी गरियो)।"
+msgid "Files Download Manager {version} is available (released {date})."
+msgstr "Files Download Manager {version} उपलब्ध छ ({date} मा जारी गरियो)।"
 
 #. text in helpers.rs
 #. Video helpers: {version} = the version of MDM's own copy
 #. {version} = a version number (keep the braces as they are)
-msgid "Mister Download Manager's own copy, version {version}"
-msgstr "Mister Download Manager को आफ्नै प्रतिलिपि, संस्करण {version}"
+msgid "Files Download Manager's own copy, version {version}"
+msgstr "Files Download Manager को आफ्नै प्रतिलिपि, संस्करण {version}"
 
 #. text in unix.rs
 #. Linux, at start, on the terminal: the libraries an X11 window needs aren't installed, so the window opens through Wayland instead, where menus can't be placed under what was clicked; {libraries} = their file names, left as they are
-msgid "Mister Download Manager's X11 window needs {libraries}, which this system lacks: it opens on Wayland instead, where its menus may open away from their titles."
-msgstr "Mister Download Manager को X11 विन्डोलाई {libraries} चाहिन्छ, जुन यो प्रणालीमा छैन: यो Wayland मा खुल्छ, जहाँ यसका मेनुहरू तिनीहरूका शीर्षकहरूबाट टाढा खुल्न सक्छन्।"
+msgid "Files Download Manager's X11 window needs {libraries}, which this system lacks: it opens on Wayland instead, where its menus may open away from their titles."
+msgstr "Files Download Manager को X11 विन्डोलाई {libraries} चाहिन्छ, जुन यो प्रणालीमा छैन: यो Wayland मा खुल्छ, जहाँ यसका मेनुहरू तिनीहरूका शीर्षकहरूबाट टाढा खुल्न सक्छन्।"
 
 #. text in phonefiletree.rs
 #. a torrent folder's download priority when its files have different ones
@@ -8765,8 +8765,8 @@ msgstr "टोरेन्ट फाइल खोल्नुहोस्"
 
 #. text in netcheck.rs
 #. the network notice's steps (#2545) for Avast; Protection, Firewall, Settings, View Firewall rules, Application rules, Apps, Blocked, Unblock are Avast's own names
-msgid "Open Avast → Protection → Firewall → Settings → View Firewall rules → Application rules, and let Mister Download Manager connect. If it is listed under Firewall → Apps → Blocked, choose Unblock."
-msgstr "Avast → Protection → Firewall → Settings → View Firewall rules → Application rules खोल्नुहोस्, र Mister Download Manager लाई जडान गर्न दिनुहोस्। यदि यो Firewall → Apps → Blocked अन्तर्गत सूचीबद्ध छ भने, Unblock रोज्नुहोस्।"
+msgid "Open Avast → Protection → Firewall → Settings → View Firewall rules → Application rules, and let Files Download Manager connect. If it is listed under Firewall → Apps → Blocked, choose Unblock."
+msgstr "Avast → Protection → Firewall → Settings → View Firewall rules → Application rules खोल्नुहोस्, र Files Download Manager लाई जडान गर्न दिनुहोस्। यदि यो Firewall → Apps → Blocked अन्तर्गत सूचीबद्ध छ भने, Unblock रोज्नुहोस्।"
 
 #. text in netcheck.rs
 #. the network notice's steps (#2545) for AVG; Menu, Settings, Basic Protection, Enhanced Firewall, View Firewall Rules, Application Rules, More, Allow new app are AVG's own names; {program} = MDM's program file
@@ -8819,32 +8819,32 @@ msgstr "ब्राउजर ट्याबमा यसको पृष्ठ
 
 #. text in netcheck.rs
 #. the network notice's steps (#2545) for Kaspersky; Settings, Security settings, Firewall, Application rules, Details and rules, Allow are Kaspersky's own names
-msgid "Open Kaspersky → Settings → Security settings → Firewall → Application rules, find Mister Download Manager, open Details and rules, and set its network rules to Allow."
-msgstr "Kaspersky → Settings → Security settings → Firewall → Application rules खोल्नुहोस्, Mister Download Manager फेला पार्नुहोस्, Details and rules खोल्नुहोस्, र यसका नेटवर्क नियमहरू Allow मा सेट गर्नुहोस्।"
+msgid "Open Kaspersky → Settings → Security settings → Firewall → Application rules, find Files Download Manager, open Details and rules, and set its network rules to Allow."
+msgstr "Kaspersky → Settings → Security settings → Firewall → Application rules खोल्नुहोस्, Files Download Manager फेला पार्नुहोस्, Details and rules खोल्नुहोस्, र यसका नेटवर्क नियमहरू Allow मा सेट गर्नुहोस्।"
 
 #. text in phonesystem.rs
 #. the phone's first start: a row that opens Android's "Open by default" settings of MDM
-msgid "Open links with Mister Download Manager"
-msgstr "Mister Download Manager बाट लिङ्कहरू खोल्नुहोस्"
+msgid "Open links with Files Download Manager"
+msgstr "Files Download Manager बाट लिङ्कहरू खोल्नुहोस्"
 
 #. checkbox in the Add torrent window
-msgid "Open magnet links and .torrent files with Mister Download Manager"
-msgstr "Mister Download Manager सँग म्याग्नेट लिङ्कहरू र .torrent फाइलहरू खोल्नुहोस्"
+msgid "Open magnet links and .torrent files with Files Download Manager"
+msgstr "Files Download Manager सँग म्याग्नेट लिङ्कहरू र .torrent फाइलहरू खोल्नुहोस्"
 
 #. text in netcheck.rs
 #. the network notice's steps (#2545) for McAfee; Firewall, Settings, Internet Connections for Programs, Add are McAfee's own names; {program} = MDM's program file
-msgid "Open McAfee → Firewall → Settings → Internet Connections for Programs, and give Mister Download Manager full access (or Add {program})."
-msgstr "McAfee → Firewall → Settings → Internet Connections for Programs खोल्नुहोस्, र Mister Download Manager लाई पूर्ण पहुँच दिनुहोस् (वा {program} लाई Add गर्नुहोस्)।"
+msgid "Open McAfee → Firewall → Settings → Internet Connections for Programs, and give Files Download Manager full access (or Add {program})."
+msgstr "McAfee → Firewall → Settings → Internet Connections for Programs खोल्नुहोस्, र Files Download Manager लाई पूर्ण पहुँच दिनुहोस् (वा {program} लाई Add गर्नुहोस्)।"
 
 #. text in minimode.rs; text in the tray icon's menu; text in traypanel.rs
 #. the notification-area icon's panel (#1365): its button that opens the main window (also the tray menu's first item)
-msgid "Open Mister Download Manager"
-msgstr "Mister Download Manager खोल्नुहोस्"
+msgid "Open Files Download Manager"
+msgstr "Files Download Manager खोल्नुहोस्"
 
 #. text in netcheck.rs
 #. the network notice's steps (#2545) for Norton; Security, Advanced Security, Network, Smart Firewall, Program Control, Allow are Norton's own names
-msgid "Open Norton → Security → Advanced Security → Network → Smart Firewall → Program Control, choose Mister Download Manager and set its access to Allow."
-msgstr "Norton → Security → Advanced Security → Network → Smart Firewall → Program Control खोल्नुहोस्, Mister Download Manager रोज्नुहोस् र यसको पहुँच Allow मा सेट गर्नुहोस्।"
+msgid "Open Norton → Security → Advanced Security → Network → Smart Firewall → Program Control, choose Files Download Manager and set its access to Allow."
+msgstr "Norton → Security → Advanced Security → Network → Smart Firewall → Program Control खोल्नुहोस्, Files Download Manager रोज्नुहोस् र यसको पहुँच Allow मा सेट गर्नुहोस्।"
 
 #. button in the Refresh download address window
 #. verb: open the download's web page in the browser
@@ -9048,8 +9048,8 @@ msgstr "यन्त्र जोड्नुहोस्..."
 
 #. text in remote.rs
 #. remote control page (on a phone): title of the pairing screen
-msgid "Pair with Mister Download Manager"
-msgstr "Mister Download Manager सँग जोडा बनाउनुहोस्"
+msgid "Pair with Files Download Manager"
+msgstr "Files Download Manager सँग जोडा बनाउनुहोस्"
 
 #. text in the Options window
 #. column title: when the device was paired
@@ -10374,8 +10374,8 @@ msgid "Select or unselect the download with the dotted outline"
 msgstr "डटेड आउटलाइन भएको डाउनलोड चयन गर्नुहोस् वा अचयन गर्नुहोस्"
 
 #. group box title in the Options window
-msgid "Select sounds for Mister Download Manager events"
-msgstr "Mister Download Manager घटनाहरूका लागि ध्वनिहरू चयन गर्नुहोस्"
+msgid "Select sounds for Files Download Manager events"
+msgstr "Files Download Manager घटनाहरूका लागि ध्वनिहरू चयन गर्नुहोस्"
 
 #. what a keyboard shortcut does in the Help menu's windows (About, updates, shortcuts, Tell a friend)
 msgid "Select the downloads in the box"
@@ -10592,8 +10592,8 @@ msgstr "यसको लिङ्क सेयर गर्नुहोस्"
 
 #. text in phone.rs
 #. the phone's empty list, under "No downloads yet"
-msgid "Share a link to Mister Download Manager from any app, or copy it and tap Add link."
-msgstr "कुनै पनि एपबाट Mister Download Manager मा लिङ्क सेयर गर्नुहोस्, वा यसलाई प्रतिलिपि गर्नुहोस् र लिङ्क थप्नुहोस् ट्याप गर्नुहोस्।"
+msgid "Share a link to Files Download Manager from any app, or copy it and tap Add link."
+msgstr "कुनै पनि एपबाट Files Download Manager मा लिङ्क सेयर गर्नुहोस्, वा यसलाई प्रतिलिपि गर्नुहोस् र लिङ्क थप्नुहोस् ट्याप गर्नुहोस्।"
 
 #. text in phonedl.rs; window title in sharelimits.rs; text in sharelimits.rs
 #. the phone's selection menu: the torrent's own share limits
@@ -10629,8 +10629,8 @@ msgstr "साझेदारी अनुपात"
 
 #. text in phonesystem.rs
 #. the phone's Help page: the answer to "How do I download from another app?"
-msgid "Share the link (or the page) and choose Mister Download Manager. Or copy it, open the app and tap Add link."
-msgstr "लिङ्क (वा पृष्ठ) सेयर गर्नुहोस् र Mister Download Manager छान्नुहोस्। वा यसलाई प्रतिलिपि गर्नुहोस्, एप खोल्नुहोस् र लिङ्क थप्नुहोस् ट्याप गर्नुहोस्।"
+msgid "Share the link (or the page) and choose Files Download Manager. Or copy it, open the app and tap Add link."
+msgstr "लिङ्क (वा पृष्ठ) सेयर गर्नुहोस् र Files Download Manager छान्नुहोस्। वा यसलाई प्रतिलिपि गर्नुहोस्, एप खोल्नुहोस् र लिङ्क थप्नुहोस् ट्याप गर्नुहोस्।"
 
 #. text in phonetorrent.rs; text in a download's progress window
 #. a torrent's General tab: how long it has been shared once finished, in all
@@ -11295,8 +11295,8 @@ msgid "Start download at"
 msgstr "डाउनलोड सुरु गर्नुहोस्"
 
 #. checkbox in the Scheduler window
-msgid "Start download on Mister Download Manager startup"
-msgstr "Mister Download Manager सुरु गर्दा डाउनलोड सुरु गर्नुहोस्"
+msgid "Start download on Files Download Manager startup"
+msgstr "Files Download Manager सुरु गर्दा डाउनलोड सुरु गर्नुहोस्"
 
 #. checkbox in the Options window; text in settingsnames.rs
 msgid "Start downloading immediately while displaying \"Download File Info\" dialog"
@@ -11383,7 +11383,7 @@ msgid "Started with the computer, it starts minimized: no notification area show
 msgstr "कम्प्युटरसँगै सुरु भएपछि, यो सानो पारिन्छ: यहाँ यसको आइकन सूचना क्षेत्रमा देखिँदैन"
 
 #. text in the Options window
-#. tooltip of "Launch Mister Download Manager on startup": started with the computer, MDM's window stays hidden, its icon in the notification area (system tray)
+#. tooltip of "Launch Files Download Manager on startup": started with the computer, MDM's window stays hidden, its icon in the notification area (system tray)
 msgid "Started with the computer, it waits in the notification area"
 msgstr "कम्प्युटरसँगै सुरु भएपछि, यो सूचना क्षेत्रमा पर्खन्छ"
 
@@ -11393,7 +11393,7 @@ msgid "Started with yt-dlp {version} ({format})"
 msgstr "yt-dlp {version} ({format}) सँग सुरु भयो"
 
 #. text in android.rs
-#. the phone's notification while Mister Download Manager, closed, waits a moment for a queue's start time to start it; {queue} = the queue's name
+#. the phone's notification while Files Download Manager, closed, waits a moment for a queue's start time to start it; {queue} = the queue's name
 #. {queue} = a queue name such as "Main queue" (keep the braces as they are)
 msgid "Starting the queue \"{queue}\" at its start time"
 msgstr "\"{queue}\" कतार तोकिएको समयमा सुरु हुँदै छ"
@@ -11780,7 +11780,7 @@ msgid "Tap to open it and try again"
 msgstr "यसलाई खोल्न र फेरि प्रयास गर्न ट्याप गर्नुहोस्"
 
 #. text in android.rs
-#. the phone's notice at a queue's start time, under "The queue … is due to start": a tap opens Mister Download Manager and starts the queue
+#. the phone's notice at a queue's start time, under "The queue … is due to start": a tap opens Files Download Manager and starts the queue
 msgid "Tap to start it now"
 msgstr "यसलाई अहिले सुरु गर्न ट्याप गर्नुहोस्"
 
@@ -11986,13 +11986,13 @@ msgstr "ब्राउजरहरू हटाइएको प्रतिल�
 
 #. text in extension.rs
 #. a check of Test browser integration: the browsers find MDM's helper program
-msgid "The browsers can find Mister Download Manager"
-msgstr "ब्राउजरहरूले Mister Download Manager फेला पार्न सक्छन्"
+msgid "The browsers can find Files Download Manager"
+msgstr "ब्राउजरहरूले Files Download Manager फेला पार्न सक्छन्"
 
 #. text in extension.rs
 #. under "An older registry entry is in the way" (Test browser integration, Windows): the entry is in the part of the registry 32-bit programs use, which the browsers read before the right entry; it leads to another copy of MDM or to one that was deleted; then what the Set it up button does about it
-msgid "The browsers read it before the right one, and it leads to another copy of Mister Download Manager or to one that is gone. Set it up gives your account an entry of its own, which the browsers read first."
-msgstr "ब्राउजरहरूले यसलाई सही प्रविष्टि अघि पढ्छन्, र यसले Mister Download Manager को अर्को प्रतिलिपि वा हराएको प्रतिलिपिमा लैजान्छ। Set it up ले तपाईंको खातालाई आफ्नै प्रविष्टि दिन्छ, जुन ब्राउजरहरूले पहिले पढ्छन्।"
+msgid "The browsers read it before the right one, and it leads to another copy of Files Download Manager or to one that is gone. Set it up gives your account an entry of its own, which the browsers read first."
+msgstr "ब्राउजरहरूले यसलाई सही प्रविष्टि अघि पढ्छन्, र यसले Files Download Manager को अर्को प्रतिलिपि वा हराएको प्रतिलिपिमा लैजान्छ। Set it up ले तपाईंको खातालाई आफ्नै प्रविष्टि दिन्छ, जुन ब्राउजरहरूले पहिले पढ्छन्।"
 
 #. text in phonebrowser.rs
 #. the phone's browser, the lock's sheet: why a site's certificate isn't valid
@@ -12080,8 +12080,8 @@ msgstr "कम्प्युटर बन्द गर्न सकिएन: {
 
 #. text in the Scheduler window
 #. tooltip on the Scheduler's "Wake the computer to run this queue"
-msgid "The computer is woken a minute before the start time and kept awake while the queue runs. Mister Download Manager has to be running (it can wait in the notification area)."
-msgstr "कम्प्युटरलाई सुरु हुने समयभन्दा एक मिनेटअघि जगाइन्छ र कतार चलिरहँदा जागा राखिन्छ। Mister Download Manager चलिरहेको हुनुपर्छ (यो सूचना क्षेत्रमा पर्खन सक्छ)।"
+msgid "The computer is woken a minute before the start time and kept awake while the queue runs. Files Download Manager has to be running (it can wait in the notification area)."
+msgstr "कम्प्युटरलाई सुरु हुने समयभन्दा एक मिनेटअघि जगाइन्छ र कतार चलिरहँदा जागा राखिन्छ। Files Download Manager चलिरहेको हुनुपर्छ (यो सूचना क्षेत्रमा पर्खन सक्छ)।"
 
 #. text in the Scheduler window
 #. the Scheduler, under "Wake the computer to run this queue": when it will happen; {date} = e.g. 06/11/2026, {time} = e.g. 22:59:00
@@ -12416,7 +12416,7 @@ msgid "the FTP server answered {code} {reply}"
 msgstr "FTP सर्भरले {code} {reply} जवाफ दियो"
 
 #. text in extension.rs
-#. a check of Test browser integration: the browsers are set up, but the small helper program they start (misterdownloadmanager-nmhost) is gone
+#. a check of Test browser integration: the browsers are set up, but the small helper program they start (filesdownloadmanager-nmhost) is gone
 msgid "The helper program the browsers start is missing"
 msgstr "ब्राउजरहरूले सुरु गर्ने सहयोगी कार्यक्रम हराइरहेको छ"
 
@@ -12496,7 +12496,7 @@ msgid "The proxy's user name and password can't hold line breaks or tabs"
 msgstr "प्रोक्सीको प्रयोगकर्ता नाम र पासवर्डमा लाइन ब्रेक वा ट्याबहरू हुन सक्दैनन्"
 
 #. text in android.rs
-#. the phone's notice at a queue's start time when Android doesn't let Mister Download Manager start it while it is closed; {queue} = the queue's name
+#. the phone's notice at a queue's start time when Android doesn't let Files Download Manager start it while it is closed; {queue} = the queue's name
 #. {queue} = a queue name such as "Main queue" (keep the braces as they are)
 msgid "The queue \"{queue}\" is due to start"
 msgstr "लाम “{queue}” सुरु हुने बेला भयो"
@@ -12589,8 +12589,8 @@ msgstr "{host} मा सुरक्षित जडान असफल भय�
 
 #. text in a dialog box
 #. \\n starts a new line: break lines where they fit the translation
-msgid "The selected download is not complete. Are you sure you want to delete\nit from Mister Download Manager list of downloads?"
-msgstr "चयन गरिएको डाउनलोड पूरा भएको छैन। के तपाईं यसलाई Mister Download Manager को डाउनलोड सूचीबाट\nमेटाउन चाहनुहुन्छ?"
+msgid "The selected download is not complete. Are you sure you want to delete\nit from Files Download Manager list of downloads?"
+msgstr "चयन गरिएको डाउनलोड पूरा भएको छैन। के तपाईं यसलाई Files Download Manager को डाउनलोड सूचीबाट\nमेटाउन चाहनुहुन्छ?"
 
 #. text in the Download video window
 msgid "The selected quality is no longer available. Choose another quality."
@@ -13005,8 +13005,8 @@ msgstr "\"डाउनलोड पूरा भएको संवाद दे
 
 #. text in the Options window; text in phonesettings.rs
 #. Import settings: the settings were exported by a newer version of MDM
-msgid "They come from a newer Mister Download Manager: what this version doesn't know is kept for when it is updated."
-msgstr "यी नयाँ Mister Download Manager बाट आएका हुन्: यो संस्करणलाई थाहा नभएका कुराहरू यसलाई अद्यावधिक गर्दाका लागि राखिन्छ।"
+msgid "They come from a newer Files Download Manager: what this version doesn't know is kept for when it is updated."
+msgstr "यी नयाँ Files Download Manager बाट आएका हुन्: यो संस्करणलाई थाहा नभएका कुराहरू यसलाई अद्यावधिक गर्दाका लागि राखिन्छ।"
 
 #. text in partpack.rs
 #. Export unfinished download, under "Include request headers and cookies": why they are left out unless ticked
@@ -13076,8 +13076,8 @@ msgstr "यो कम्प्युटरले MDM को जडान अस�
 
 #. text in the Help menu's windows (About, updates, shortcuts, Tell a friend)
 #. Check for updates, offered once by the copy of MDM made for Windows 7 when it runs on Windows 10 or 11: what it is
-msgid "This copy of Mister Download Manager is made for Windows 7, and this PC runs a newer Windows."
-msgstr "Mister Download Manager को यो प्रतिलिपि Windows 7 का लागि बनाइएको हो, र यो PC मा नयाँ Windows चलिरहेको छ।"
+msgid "This copy of Files Download Manager is made for Windows 7, and this PC runs a newer Windows."
+msgstr "Files Download Manager को यो प्रतिलिपि Windows 7 का लागि बनाइएको हो, र यो PC मा नयाँ Windows चलिरहेको छ।"
 
 #. text in extension.rs
 #. a check of Test browser integration: MDM was started from inside a zip (or from the temporary folder), which is deleted after it quits, so it can't be connected to the browsers
@@ -13106,14 +13106,14 @@ msgstr "यो डाउनलोडको आफ्नै कुनै अन�
 
 #. text in phonebrowser.rs
 #. the phone's browser: a page's download MDM can't take (made by the page itself, a blob: or data: address)
-msgid "This download is made by the page itself, and can't be handed to Mister Download Manager."
-msgstr "यो डाउनलोड पृष्ठ आफैले बनाएको हो, र Mister Download Manager लाई हस्तान्तरण गर्न सकिँदैन।"
+msgid "This download is made by the page itself, and can't be handed to Files Download Manager."
+msgstr "यो डाउनलोड पृष्ठ आफैले बनाएको हो, र Files Download Manager लाई हस्तान्तरण गर्न सकिँदैन।"
 
 #. text in listbackup.rs
 #. Import download list: the file was saved by a newer version of MDM whose list this one can't read; {version} = that version, like 0.9.0
 #. {version} = a version number (keep the braces as they are)
-msgid "This download list was saved by a newer Mister Download Manager ({version}), and this version can't read its downloads. Update MDM, then import it again."
-msgstr "यो डाउनलोड सूची नयाँ Mister Download Manager ({version}) द्वारा सुरक्षित गरिएको थियो, र यो संस्करणले यसका डाउनलोडहरू पढ्न सक्दैन। MDM अद्यावधिक गर्नुहोस्, अनि यसलाई फेरि आयात गर्नुहोस्।"
+msgid "This download list was saved by a newer Files Download Manager ({version}), and this version can't read its downloads. Update MDM, then import it again."
+msgstr "यो डाउनलोड सूची नयाँ Files Download Manager ({version}) द्वारा सुरक्षित गरिएको थियो, र यो संस्करणले यसका डाउनलोडहरू पढ्न सक्दैन। MDM अद्यावधिक गर्नुहोस्, अनि यसलाई फेरि आयात गर्नुहोस्।"
 
 #. text in rssdlg.rs
 #. RSS feeds window: in the empty list of articles of a feed that has none
@@ -13157,13 +13157,13 @@ msgstr "यो फाइल टोरेन्ट हुनको लागि �
 
 #. text in listbackup.rs
 #. Import download list: the file picked is something else than a download list saved with Tasks → Export → Download list backup...
-msgid "This file isn't a Mister Download Manager download list. Save one with Tasks → Export → Download list backup... in the other MDM."
-msgstr "यो फाइल Mister Download Manager डाउनलोड सूची होइन। अर्को MDM मा कार्यहरू → निर्यात गर्नुहोस् → डाउनलोड सूची ब्याकअप... मार्फत एउटा सुरक्षित गर्नुहोस्।"
+msgid "This file isn't a Files Download Manager download list. Save one with Tasks → Export → Download list backup... in the other MDM."
+msgstr "यो फाइल Files Download Manager डाउनलोड सूची होइन। अर्को MDM मा कार्यहरू → निर्यात गर्नुहोस् → डाउनलोड सूची ब्याकअप... मार्फत एउटा सुरक्षित गर्नुहोस्।"
 
 #. text in partpack.rs
 #. Import unfinished download: the file picked isn't one (not made by Export unfinished download, or cut short while it was copied)
-msgid "This file isn't an unfinished download exported by Mister Download Manager, or it is cut short."
-msgstr "यो फाइल Mister Download Manager द्वारा निर्यात गरिएको अधुरो डाउनलोड होइन, वा यसको केही भाग छुटेको छ।"
+msgid "This file isn't an unfinished download exported by Files Download Manager, or it is cut short."
+msgstr "यो फाइल Files Download Manager द्वारा निर्यात गरिएको अधुरो डाउनलोड होइन, वा यसको केही भाग छुटेको छ।"
 
 #. text in torrent downloads
 #. Rename inside a torrent: the file or folder isn't in it (any more)
@@ -13173,8 +13173,8 @@ msgstr "यो फाइल टोरेन्टमा छैन"
 #. text in partpack.rs
 #. Import unfinished download: the file was made by a newer MDM; {version} is its version number (like 0.7.0)
 #. {version} = a version number (keep the braces as they are)
-msgid "This file was exported by a newer Mister Download Manager ({version}): update this one to import it."
-msgstr "यो फाइल नयाँ Mister Download Manager ({version}) द्वारा निर्यात गरिएको थियो: यसलाई आयात गर्न यो संस्करण अद्यावधिक गर्नुहोस्।"
+msgid "This file was exported by a newer Files Download Manager ({version}): update this one to import it."
+msgstr "यो फाइल नयाँ Files Download Manager ({version}) द्वारा निर्यात गरिएको थियो: यसलाई आयात गर्न यो संस्करण अद्यावधिक गर्नुहोस्।"
 
 #. message or event log entry in the main window
 #. a download's log: its folder can't be written, so it goes on in another folder; {folder} = that folder
@@ -13202,8 +13202,8 @@ msgstr "यो Google Drive फाइललाई तपाईंले सा�
 
 #. text in the Link grabber window
 #. Link grabber, the hover tip of a Google Drive folder's status: the folder isn't shared with everyone; how to send it with the browser's sign-in (the browser's right-click command, keep its name as the browser extension shows it)
-msgid "This Google Drive folder needs you to sign in: sign in to Google in your browser, then right-click the folder's link there and choose Download with Mister Download Manager."
-msgstr "यो Google Drive फोल्डरलाई तपाईंले साइन इन गर्न आवश्यक छ: आफ्नो ब्राउजरमा Google मा साइन इन गर्नुहोस्, त्यसपछि त्यहाँ फोल्डरको लिङ्कमा दायाँ क्लिक गर्नुहोस् र Mister Download Manager सँग डाउनलोड गर्नुहोस् छान्नुहोस्।"
+msgid "This Google Drive folder needs you to sign in: sign in to Google in your browser, then right-click the folder's link there and choose Download with Files Download Manager."
+msgstr "यो Google Drive फोल्डरलाई तपाईंले साइन इन गर्न आवश्यक छ: आफ्नो ब्राउजरमा Google मा साइन इन गर्नुहोस्, त्यसपछि त्यहाँ फोल्डरको लिङ्कमा दायाँ क्लिक गर्नुहोस् र Files Download Manager सँग डाउनलोड गर्नुहोस् छान्नुहोस्।"
 
 #. text in errors.rs
 #. a download's error: the address is a Google Drive folder, which isn't one file
@@ -13225,8 +13225,8 @@ msgid "This is the installed copy, not a portable one"
 msgstr "यो स्थापित प्रतिलिपि हो, पोर्टेबल होइन"
 
 #. text in settingsio.rs
-msgid "This is too large to be Mister Download Manager settings."
-msgstr "यो Mister Download Manager सेटिङहरू हुन निकै ठूलो छ।"
+msgid "This is too large to be Files Download Manager settings."
+msgstr "यो Files Download Manager सेटिङहरू हुन निकै ठूलो छ।"
 
 #. text in errors.rs
 #. Zip preview (#1775): the address isn't a ZIP archive whose list of files MDM can read on the server
@@ -13234,9 +13234,9 @@ msgid "this isn't a ZIP archive MDM can look inside on the server: download the 
 msgstr "यो ZIP अभिलेखभित्रका फाइलहरू MDM ले सर्भरबाट हेर्न सक्दैन: सम्पूर्ण फाइल डाउनलोड गर्नुहोस्"
 
 #. text in settingsio.rs
-#. Options → Export / Import settings: what was pasted or picked is something else than settings copied or exported from Mister Download Manager
-msgid "This isn't Mister Download Manager settings. Copy them with Copy as text, or save them with Export to a file, in the other MDM."
-msgstr "यो Mister Download Manager का सेटिङहरू होइन। अर्को MDM मा पाठको रूपमा प्रतिलिपि गर्नुहोस् वा फाइलमा निर्यात गर्नुहोस्।"
+#. Options → Export / Import settings: what was pasted or picked is something else than settings copied or exported from Files Download Manager
+msgid "This isn't Files Download Manager settings. Copy them with Copy as text, or save them with Export to a file, in the other MDM."
+msgstr "यो Files Download Manager का सेटिङहरू होइन। अर्को MDM मा पाठको रूपमा प्रतिलिपि गर्नुहोस् वा फाइलमा निर्यात गर्नुहोस्।"
 
 #. text in playlistdlg.rs
 #. in Download video, a playlist or channel that lists no video
@@ -13380,8 +13380,8 @@ msgstr "यो टोरेन्टको गन्तव्य फोल्ड
 #. text in edition.rs
 #. why the Google Play version of MDM doesn't download an address; {site} = the site ("youtube.com")
 #. {site} = a web site's name such as "example.com" (keep the braces as they are)
-msgid "This version of Mister Download Manager, from Google Play, doesn't download from {site}."
-msgstr "Google Play बाट Mister Download Manager को यो संस्करणले {site} बाट डाउनलोड गर्दैन।"
+msgid "This version of Files Download Manager, from Google Play, doesn't download from {site}."
+msgstr "Google Play बाट Files Download Manager को यो संस्करणले {site} बाट डाउनलोड गर्दैन।"
 
 #. text in errors.rs
 msgid "this version's helpers come with the app and are updated with it"
@@ -13540,8 +13540,8 @@ msgstr "सम्मको समय बाटको समयभन्दा �
 
 #. text in phonesystem.rs
 #. the phone's dialog after a queue's start time is set, when Android's "Alarms & reminders" doesn't allow MDM's alarms; "Alarms & reminders" is the name of Android's setting
-msgid "To start the queue at its start time while Mister Download Manager is closed, Android needs it allowed in Alarms & reminders. Without it, the queue starts by itself only while the app is open; otherwise a notice around the start time lets you start it."
-msgstr "Mister Download Manager बन्द हुँदा यसको सुरु हुने समयमा लाम सुरु गर्न, Android को Alarms & reminders मा यसलाई अनुमति दिनुपर्छ। यसो नगरेमा, एप खुला हुँदा मात्र लाम आफैँ सुरु हुन्छ; अन्यथा सुरु हुने समयतिर आउने सूचनाबाट तपाईंले सुरु गर्न सक्नुहुन्छ।"
+msgid "To start the queue at its start time while Files Download Manager is closed, Android needs it allowed in Alarms & reminders. Without it, the queue starts by itself only while the app is open; otherwise a notice around the start time lets you start it."
+msgstr "Files Download Manager बन्द हुँदा यसको सुरु हुने समयमा लाम सुरु गर्न, Android को Alarms & reminders मा यसलाई अनुमति दिनुपर्छ। यसो नगरेमा, एप खुला हुँदा मात्र लाम आफैँ सुरु हुन्छ; अन्यथा सुरु हुने समयतिर आउने सूचनाबाट तपाईंले सुरु गर्न सक्नुहुन्छ।"
 
 #. text in the Batch download window; text in batchphone.rs
 msgid "To:"
@@ -13810,8 +13810,8 @@ msgstr "“Allow unsigned extensions” सक्रिय गर्नुहो
 
 #. text in extension.rs
 #. step 8 of turning on the Safari extension
-msgid "Turn on \"Mister Download Manager\" and allow it on all websites."
-msgstr "“Mister Download Manager” सक्रिय गर्नुहोस् र सबै वेबसाइटमा अनुमति दिनुहोस्।"
+msgid "Turn on \"Files Download Manager\" and allow it on all websites."
+msgstr "“Files Download Manager” सक्रिय गर्नुहोस् र सबै वेबसाइटमा अनुमति दिनुहोस्।"
 
 #. text in extension.rs
 #. step 4 of turning on the Safari extension; the quoted switch name is what Safari's settings show in this language: use Apple's own words for it, or keep the English name when unsure
@@ -14033,8 +14033,8 @@ msgstr "MDM पुन: सुरु नभएसम्म"
 
 #. text in phone.rs
 #. the phone's Browser page, under "The browser is coming soon"
-msgid "Until then, share a link from any browser to Mister Download Manager, or copy it and tap Add link."
-msgstr "त्यतिन्जेलसम्म, कुनै पनि ब्राउजरबाट Mister Download Manager मा लिङ्क सेयर गर्नुहोस्, वा यसलाई प्रतिलिपि गर्नुहोस् र लिङ्क थप्नुहोस् ट्याप गर्नुहोस्।"
+msgid "Until then, share a link from any browser to Files Download Manager, or copy it and tap Add link."
+msgstr "त्यतिन्जेलसम्म, कुनै पनि ब्राउजरबाट Files Download Manager मा लिङ्क सेयर गर्नुहोस्, वा यसलाई प्रतिलिपि गर्नुहोस् र लिङ्क थप्नुहोस् ट्याप गर्नुहोस्।"
 
 #. button in the Options window; text in phoneoptions.rs
 #. button (short): move the account up the list (accounts are asked in the list's order)
@@ -14667,8 +14667,8 @@ msgstr "सप्ताहान्त"
 
 #. text in phonesystem.rs; text in setup.rs
 #. title of the first start's setup window (the language, the video helpers, the browser extension)
-msgid "Welcome to Mister Download Manager"
-msgstr "Mister Download Manager मा स्वागत छ"
+msgid "Welcome to Files Download Manager"
+msgstr "Files Download Manager मा स्वागत छ"
 
 #. text in countries.rs
 #. a country's name (where a download's server is)
@@ -14876,9 +14876,9 @@ msgid "Windows says {kb} isn't for this computer, so it wasn't installed."
 msgstr "Windows ले भन्छ कि {kb} यो कम्प्युटरको लागि होइन, त्यसैले यो स्थापना भएन।"
 
 #. message or event log entry in the main window
-#. after ticking "Open magnet links and .torrent files with Mister Download Manager", when Windows' Default apps keeps another app; {apps}: their names. "MAGNET" as Windows' Default apps lists it
-msgid "Windows still opens magnet links or .torrent files with {apps}, chosen in Windows' Default apps, where only you can change it. Settings opens there now: pick Mister Download Manager for MAGNET and .torrent."
-msgstr "Windows ले अझै पनि {apps} सँग म्याग्नेट लिङ्क वा .torrent फाइलहरू खोल्छ, जुन Windows को पूर्वनिर्धारित एपहरूमा छनोट गरिएको छ, जहाँ तपाईंले मात्र यसलाई परिवर्तन गर्न सक्नुहुन्छ। सेटिङहरू अब त्यहाँ खुल्छन्: MAGNET र .torrent को लागि Mister Download Manager छान्नुहोस्।"
+#. after ticking "Open magnet links and .torrent files with Files Download Manager", when Windows' Default apps keeps another app; {apps}: their names. "MAGNET" as Windows' Default apps lists it
+msgid "Windows still opens magnet links or .torrent files with {apps}, chosen in Windows' Default apps, where only you can change it. Settings opens there now: pick Files Download Manager for MAGNET and .torrent."
+msgstr "Windows ले अझै पनि {apps} सँग म्याग्नेट लिङ्क वा .torrent फाइलहरू खोल्छ, जुन Windows को पूर्वनिर्धारित एपहरूमा छनोट गरिएको छ, जहाँ तपाईंले मात्र यसलाई परिवर्तन गर्न सक्नुहुन्छ। सेटिङहरू अब त्यहाँ खुल्छन्: MAGNET र .torrent को लागि Files Download Manager छान्नुहोस्।"
 
 #. text in the Scheduler window
 #. the Scheduler, under "Wake the computer to run this queue" (Windows): its power option "Allow wake timers" is off
@@ -14990,8 +14990,8 @@ msgstr "तपाईंले यसलाई Torrent सेटिङहरू�
 
 #. text in the Help menu's windows (About, updates, shortcuts, Tell a friend); text in phonesystem.rs
 #. {version} = a version number (keep the braces as they are)
-msgid "You have the latest version of Mister Download Manager ({version})."
-msgstr "तपाईंसँग Mister Download Manager ({version}) को नवीनतम संस्करण छ।"
+msgid "You have the latest version of Files Download Manager ({version})."
+msgstr "तपाईंसँग Files Download Manager ({version}) को नवीनतम संस्करण छ।"
 
 #. text in the Help menu's windows (About, updates, shortcuts, Tell a friend)
 #. Check for updates, under the new version's line, when MDM was installed by the Linux system's package manager (pacman, ...), which MDM can't update itself
@@ -15407,8 +15407,8 @@ msgstr "{file}: MDM ले यी फाइलहरू सिर्जना �
 #. text in partpack.rs
 #. Import unfinished download: what the file holds; {file} = the download's name; {so_far} = like "1.20 GB of 2.00 GB (60%)"; {site} = the site it comes from (like example.com); {version} = the MDM that exported it (like 0.6.0)
 #. {site} = a web site's name such as "example.com"; {version} = a version number (keep the braces as they are)
-msgid "{file}: {so_far} downloaded from {site}, exported by Mister Download Manager {version}."
-msgstr "{file}: {site} बाट {so_far} डाउनलोड गरियो, Mister Download Manager {version} द्वारा एक्सपोर्ट गरियो।"
+msgid "{file}: {so_far} downloaded from {site}, exported by Files Download Manager {version}."
+msgstr "{file}: {site} बाट {so_far} डाउनलोड गरियो, Files Download Manager {version} द्वारा एक्सपोर्ट गरियो।"
 
 #. text in partpack.rs
 #. Export unfinished download: the download and how much of it is on the disk; {file} = its name; {so_far} = like "1.20 GB of 2.00 GB (60%)"
@@ -15823,8 +15823,8 @@ msgstr "{runtime}, MDM को पहिलेको प्रतिलिपि:
 
 #. text in helpers.rs
 #. Video helpers: MDM's own Node.js is the JavaScript runtime; {runtime} = "Node.js" and its version
-msgid "{runtime}, Mister Download Manager's own copy"
-msgstr "{runtime}, Mister Download Manager को आफ्नै प्रतिलिपि"
+msgid "{runtime}, Files Download Manager's own copy"
+msgstr "{runtime}, Files Download Manager को आफ्नै प्रतिलिपि"
 
 #. text in helpers.rs
 #. Video helpers: the JavaScript runtime the person chose; {runtime} = its name and version ("Node.js 24.11.0"), {path} = where it is
@@ -16142,10 +16142,10 @@ msgid "Upload speed"
 msgstr "अपलोड गति"
 
 #. text in the browser extension
-#. in the menu under the download button over a video: the page is a list of videos (a playlist), whose videos are chosen in the app's window; keep the name Mister Download Manager as it is
+#. in the menu under the download button over a video: the page is a list of videos (a playlist), whose videos are chosen in the app's window; keep the name Files Download Manager as it is
 msgctxt "extension"
-msgid "A list of videos: choose them in Mister Download Manager"
-msgstr "भिडियोहरूको सूची: तिनीहरूलाई Mister Download Manager मा चयन गर्नुहोस्"
+msgid "A list of videos: choose them in Files Download Manager"
+msgstr "भिडियोहरूको सूची: तिनीहरूलाई Files Download Manager मा चयन गर्नुहोस्"
 
 #. text in the browser extension
 #. link after popup_by_hand_firefox in the toolbar button's popup: opens the add-on's page on addons.mozilla.org (Firefox's add-ons store), whose copy Firefox keeps and updates; keep addons.mozilla.org as it is
@@ -16172,7 +16172,7 @@ msgid "Added to the queue"
 msgstr "क्यूमा थपियो"
 
 #. text in the browser extension
-#. filter in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads): every download; short
+#. filter in the Downloads tab of the toolbar button's popup (the list of Files Download Manager's newest downloads): every download; short
 #. chip in the menu of the download button over a video, filtering the list of qualities: show every quality (or any file type, any codec); short, one word
 msgctxt "extension"
 msgid "All"
@@ -16192,10 +16192,10 @@ msgid "Allow on all sites"
 msgstr "सबै साइटहरूमा अनुमति दिनुहोस्"
 
 #. text in the browser extension
-#. choice under Send downloads to: an MDM running on another computer of the network, such as a home server; keep the name Mister Download Manager as it is
+#. choice under Send downloads to: an MDM running on another computer of the network, such as a home server; keep the name Files Download Manager as it is
 msgctxt "extension"
-msgid "Another Mister Download Manager (a server)"
-msgstr "अर्को Mister Download Manager (सर्भर)"
+msgid "Another Files Download Manager (a server)"
+msgstr "अर्को Files Download Manager (सर्भर)"
 
 #. text in the browser extension
 #. tab above the list of qualities in the menu under the download button over a video: the choices that are sound only (MP3, Opus and the like); short, one word
@@ -16228,7 +16228,7 @@ msgid "Browser extension"
 msgstr "ब्राउजर एक्सटेन्सन"
 
 #. text in the browser extension
-#. menu command of the download button over a video: opens its settings in Mister Download Manager
+#. menu command of the download button over a video: opens its settings in Files Download Manager
 #. the trailing ... means it is still going on: keep it
 msgctxt "extension"
 msgid "Button settings..."
@@ -16241,16 +16241,16 @@ msgid "can't be saved"
 msgstr "बचत गर्न सकिँदैन"
 
 #. text in the browser extension
-#. in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads) when the browser can't reach the app (why is said below it); keep the name Mister Download Manager as it is
+#. in the Downloads tab of the toolbar button's popup (the list of Files Download Manager's newest downloads) when the browser can't reach the app (why is said below it); keep the name Files Download Manager as it is
 msgctxt "extension"
-msgid "Can't reach Mister Download Manager"
-msgstr "Mister Download Manager सम्म पुग्न सकिएन"
+msgid "Can't reach Files Download Manager"
+msgstr "Files Download Manager सम्म पुग्न सकिएन"
 
 #. text in the browser extension
-#. in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads) when the other Mister Download Manager (a server) doesn't answer; keep the name Mister Download Manager as it is
+#. in the Downloads tab of the toolbar button's popup (the list of Files Download Manager's newest downloads) when the other Files Download Manager (a server) doesn't answer; keep the name Files Download Manager as it is
 msgctxt "extension"
-msgid "Can't reach the Mister Download Manager at {server}"
-msgstr "{server} मा रहेको Mister Download Manager सम्म पुग्न सकिएन"
+msgid "Can't reach the Files Download Manager at {server}"
+msgstr "{server} मा रहेको Files Download Manager सम्म पुग्न सकिएन"
 
 #. text in the browser extension
 #. shown briefly on the download button when nothing on the page says which video the player is playing, so nothing was sent
@@ -16265,25 +16265,25 @@ msgid "Cancel"
 msgstr "रद्द गर्नुहोस्"
 
 #. text in the browser extension
-#. in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads) when the other Mister Download Manager (a server) doesn't answer; Settings, Send downloads to and Open it are the names of a tab, a section and a button of the popup
+#. in the Downloads tab of the toolbar button's popup (the list of Files Download Manager's newest downloads) when the other Files Download Manager (a server) doesn't answer; Settings, Send downloads to and Open it are the names of a tab, a section and a button of the popup
 msgctxt "extension"
 msgid "Check that it's running, and that this browser accepts its certificate (Settings → Send downloads to → Open it)."
 msgstr "यो चलिरहेको छ भनी जाँच गर्नुहोस्, र यो ब्राउजरले यसको प्रमाणपत्र स्वीकार गर्छ भनी सुनिश्चित गर्नुहोस् (सेटिङहरू → डाउनलोडहरू पठाउनुहोस् → यसलाई खोल्नुहोस्)।"
 
 #. text in the browser extension
-#. button of the question in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads): takes the finished downloads off the list; verb
+#. button of the question in the Downloads tab of the toolbar button's popup (the list of Files Download Manager's newest downloads): takes the finished downloads off the list; verb
 msgctxt "extension"
 msgid "Clear"
 msgstr "खाली गर्नुहोस्"
 
 #. text in the browser extension
-#. button in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads): takes the finished downloads off the list (their files stay); short
+#. button in the Downloads tab of the toolbar button's popup (the list of Files Download Manager's newest downloads): takes the finished downloads off the list (their files stay); short
 msgctxt "extension"
 msgid "Clear finished"
 msgstr "पूरा भएका खाली गर्नुहोस्"
 
 #. text in the browser extension
-#. title of the question in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads) before the finished downloads are taken off the list
+#. title of the question in the Downloads tab of the toolbar button's popup (the list of Files Download Manager's newest downloads) before the finished downloads are taken off the list
 msgctxt "extension"
 msgid "Clear finished downloads?"
 msgstr "पूरा भएका डाउनलोडहरू खाली गर्ने?"
@@ -16301,17 +16301,17 @@ msgid "Connected"
 msgstr "जडान भयो"
 
 #. text in the browser extension
-#. the toolbar button's status when the browser reaches the app; keep the name Mister Download Manager as it is
+#. the toolbar button's status when the browser reaches the app; keep the name Files Download Manager as it is
 msgctxt "extension"
-msgid "Connected to Mister Download Manager"
-msgstr "Mister Download Manager मा जडान भयो"
+msgid "Connected to Files Download Manager"
+msgstr "Files Download Manager मा जडान भयो"
 
 #. text in the browser extension
-#. the toolbar button's status when the browser reaches the app, with the app's version number; keep the name Mister Download Manager as it is
+#. the toolbar button's status when the browser reaches the app, with the app's version number; keep the name Files Download Manager as it is
 #. {version} = a version number (keep the braces as they are)
 msgctxt "extension"
-msgid "Connected to Mister Download Manager {version}"
-msgstr "Mister Download Manager {version} मा जडान भयो"
+msgid "Connected to Files Download Manager {version}"
+msgstr "Files Download Manager {version} मा जडान भयो"
 
 #. text in the browser extension
 #. under the extension's name in the toolbar button's popup: the browser reaches the app; its version follows; short
@@ -16321,19 +16321,19 @@ msgid "Connected · {version}"
 msgstr "जडान भयो · {version}"
 
 #. text in the browser extension
-#. said briefly in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads) after Copy file
+#. said briefly in the Downloads tab of the toolbar button's popup (the list of Files Download Manager's newest downloads) after Copy file
 msgctxt "extension"
 msgid "Copied {file}. Paste it into a folder, a chat or a message."
 msgstr "{file} प्रतिलिपि गरियो। यसलाई फोल्डर, च्याट वा सन्देशमा टाँस्नुहोस्।"
 
 #. text in the browser extension
-#. command in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads): puts the file itself on the clipboard, to paste it into a folder, a chat or a message
+#. command in the Downloads tab of the toolbar button's popup (the list of Files Download Manager's newest downloads): puts the file itself on the clipboard, to paste it into a folder, a chat or a message
 msgctxt "extension"
 msgid "Copy file"
 msgstr "फाइल प्रतिलिपि गर्नुहोस्"
 
 #. text in the browser extension
-#. command in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads): copies the download's address
+#. command in the Downloads tab of the toolbar button's popup (the list of Files Download Manager's newest downloads): copies the download's address
 msgctxt "extension"
 msgid "Copy link"
 msgstr "लिङ्क प्रतिलिपि गर्नुहोस्"
@@ -16345,27 +16345,27 @@ msgid "Could not look it up"
 msgstr "खोज्न सकिएन"
 
 #. text in the browser extension
-#. button of the question in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads): deletes the file; verb
+#. button of the question in the Downloads tab of the toolbar button's popup (the list of Files Download Manager's newest downloads): deletes the file; verb
 msgctxt "extension"
 msgid "Delete"
 msgstr "मेटाउनुहोस्"
 
 #. text in the browser extension
-#. command in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads): takes the download off the list and deletes its file from the disk (it asks first)
+#. command in the Downloads tab of the toolbar button's popup (the list of Files Download Manager's newest downloads): takes the download off the list and deletes its file from the disk (it asks first)
 #. the trailing ... means it is still going on: keep it
 msgctxt "extension"
 msgid "Delete file..."
 msgstr "फाइल मेटाउनुहोस्..."
 
 #. text in the browser extension
-#. title of the question in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads) before a download's file is deleted
+#. title of the question in the Downloads tab of the toolbar button's popup (the list of Files Download Manager's newest downloads) before a download's file is deleted
 msgctxt "extension"
 msgid "Delete the file?"
 msgstr "फाइल मेटाउने?"
 
 #. text in the browser extension
-#. filter in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads): the finished downloads; short
-#. a download's line in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads): it has just finished; short
+#. filter in the Downloads tab of the toolbar button's popup (the list of Files Download Manager's newest downloads): the finished downloads; short
+#. a download's line in the Downloads tab of the toolbar button's popup (the list of Files Download Manager's newest downloads): it has just finished; short
 msgctxt "extension"
 msgid "Done"
 msgstr "सकियो"
@@ -16384,16 +16384,16 @@ msgid "Download a part from here..."
 msgstr "यहाँबाट एउटा भाग डाउनलोड गर्नुहोस्..."
 
 #. text in the browser extension
-#. command in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads): downloads the file again from the start
+#. command in the Downloads tab of the toolbar button's popup (the list of Files Download Manager's newest downloads): downloads the file again from the start
 msgctxt "extension"
 msgid "Download again"
 msgstr "फेरि डाउनलोड गर्नुहोस्"
 
 #. text in the browser extension
-#. command in the browser's right-click menu on a page: download the links of the whole page; keep the name Mister Download Manager as it is
+#. command in the browser's right-click menu on a page: download the links of the whole page; keep the name Files Download Manager as it is
 msgctxt "extension"
-msgid "Download all links with Mister Download Manager"
-msgstr "Mister Download Manager मार्फत सबै लिङ्कहरू डाउनलोड गर्नुहोस्"
+msgid "Download all links with Files Download Manager"
+msgstr "Files Download Manager मार्फत सबै लिङ्कहरू डाउनलोड गर्नुहोस्"
 
 #. text in the browser extension
 #. first line of the list under the download button over a video: downloads the best quality at once; the quality, its file type and size follow on the same line; short
@@ -16408,10 +16408,10 @@ msgid "Download button over videos"
 msgstr "भिडियोहरूमाथि डाउनलोड बटन"
 
 #. text in the browser extension
-#. command in the browser's right-click menu on selected text: download the links in the selection; keep the name Mister Download Manager as it is
+#. command in the browser's right-click menu on selected text: download the links in the selection; keep the name Files Download Manager as it is
 msgctxt "extension"
-msgid "Download selected links with Mister Download Manager"
-msgstr "Mister Download Manager मार्फत चयन गरिएका लिङ्कहरू डाउनलोड गर्नुहोस्"
+msgid "Download selected links with Files Download Manager"
+msgstr "Files Download Manager मार्फत चयन गरिएका लिङ्कहरू डाउनलोड गर्नुहोस्"
 
 #. text in the browser extension
 #. first line of the tooltip of the download button over a video while the app is still finding its qualities
@@ -16426,10 +16426,10 @@ msgid "Download video"
 msgstr "भिडियो डाउनलोड गर्नुहोस्"
 
 #. text in the browser extension
-#. command in the browser's right-click menu on a link, picture, video or sound; keep the name Mister Download Manager as it is
+#. command in the browser's right-click menu on a link, picture, video or sound; keep the name Files Download Manager as it is
 msgctxt "extension"
-msgid "Download with Mister Download Manager"
-msgstr "Mister Download Manager मार्फत डाउनलोड गर्नुहोस्"
+msgid "Download with Files Download Manager"
+msgstr "Files Download Manager मार्फत डाउनलोड गर्नुहोस्"
 
 #. text in the browser extension
 #. first line of the tooltip of the download button over a video: what one click downloads; $what$ is a quality, a file type and a size, e.g. '1080p MP4 · 412 MB'
@@ -16438,7 +16438,7 @@ msgid "Download {what}"
 msgstr "{what} डाउनलोड गर्नुहोस्"
 
 #. text in the browser extension
-#. said briefly in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads) after Download again
+#. said briefly in the Downloads tab of the toolbar button's popup (the list of Files Download Manager's newest downloads) after Download again
 msgctxt "extension"
 msgid "Downloading {file} again"
 msgstr "{file} फेरि डाउनलोड गर्दै"
@@ -16451,7 +16451,7 @@ msgid "Downloading: {count}"
 msgstr "डाउनलोड गर्दै: {count}"
 
 #. text in the browser extension
-#. tab in the toolbar button's popup: the list of Mister Download Manager's newest downloads; noun, short
+#. tab in the toolbar button's popup: the list of Files Download Manager's newest downloads; noun, short
 msgctxt "extension"
 msgid "Downloads"
 msgstr "डाउनलोडहरू"
@@ -16482,20 +16482,20 @@ msgid "Enter its https:// address."
 msgstr "यसको https:// ठेगाना प्रविष्ट गर्नुहोस्।"
 
 #. text in the browser extension
-#. filter in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads): the downloads that failed; short
-#. a download's line in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads): it failed; short
+#. filter in the Downloads tab of the toolbar button's popup (the list of Files Download Manager's newest downloads): the downloads that failed; short
+#. a download's line in the Downloads tab of the toolbar button's popup (the list of Files Download Manager's newest downloads): it failed; short
 msgctxt "extension"
 msgid "Failed"
 msgstr "असफल भयो"
 
 #. text in the browser extension
-#. a download's line in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads): it failed, and why (the app's words)
+#. a download's line in the Downloads tab of the toolbar button's popup (the list of Files Download Manager's newest downloads): it failed, and why (the app's words)
 msgctxt "extension"
 msgid "Failed: {why}"
 msgstr "असफल भयो: {why}"
 
 #. text in the browser extension
-#. a finished download's line in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads) when its file is no longer where it was saved
+#. a finished download's line in the Downloads tab of the toolbar button's popup (the list of Files Download Manager's newest downloads) when its file is no longer where it was saved
 msgctxt "extension"
 msgid "File deleted or moved"
 msgstr "फाइल मेटाइयो वा सारियो"
@@ -16519,7 +16519,7 @@ msgid "Find this page's pictures at the largest size it lists, then send the one
 msgstr "यस पृष्ठका चित्रहरूलाई यसले सूचीकृत गरेको सबैभन्दा ठूलो आकारमा फेला पार्नुहोस्, त्यसपछि तपाईंले चाहेका चित्रहरूलाई लिङ्क ग्राबरमा पठाउनुहोस्।"
 
 #. text in the browser extension
-#. said briefly in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads) after Clear finished
+#. said briefly in the Downloads tab of the toolbar button's popup (the list of Files Download Manager's newest downloads) after Clear finished
 msgctxt "extension"
 msgid "Finished downloads cleared"
 msgstr "पूरा भएका डाउनलोडहरू खाली गरियो"
@@ -16537,10 +16537,10 @@ msgid "Get MDM"
 msgstr "MDM पाउनुहोस्"
 
 #. text in the browser extension
-#. the extension's description in the browser's list of extensions; keep the name Mister Download Manager as it is
+#. the extension's description in the browser's list of extensions; keep the name Files Download Manager as it is
 msgctxt "extension"
-msgid "Hands downloads from the browser to Mister Download Manager."
-msgstr "ब्राउजरबाट Mister Download Manager मा डाउनलोडहरू हस्तान्तरण गर्दछ।"
+msgid "Hands downloads from the browser to Files Download Manager."
+msgstr "ब्राउजरबाट Files Download Manager मा डाउनलोडहरू हस्तान्तरण गर्दछ।"
 
 #. text in the browser extension
 #. link in the toolbar button's popup to the help page
@@ -16597,10 +16597,10 @@ msgid "It shows no code now: click Pair a device there first."
 msgstr "यसले अहिले कुनै कोड देखाउँदैन: पहिले त्यहाँ यन्त्र जोडा बनाउनुहोस् क्लिक गर्नुहोस्।"
 
 #. text in the browser extension
-#. why a download stayed with the browser: it is a .torrent file and the app's Torrent settings don't open torrents with Mister Download Manager, so the browser keeps it for the user's own torrent program; keep the setting's name as the app shows it
+#. why a download stayed with the browser: it is a .torrent file and the app's Torrent settings don't open torrents with Files Download Manager, so the browser keeps it for the user's own torrent program; keep the setting's name as the app shows it
 msgctxt "extension"
-msgid "It's a torrent, and Open magnet links and .torrent files with Mister Download Manager is off in Torrent settings."
-msgstr "यो एउटा टोरेन्ट हो, र Mister Download Manager सँग चुम्बक लिङ्कहरू र .torrent फाइलहरू खोल्नुहोस् टोरेन्ट सेटिङहरूमा बन्द छ।"
+msgid "It's a torrent, and Open magnet links and .torrent files with Files Download Manager is off in Torrent settings."
+msgstr "यो एउटा टोरेन्ट हो, र Files Download Manager सँग चुम्बक लिङ्कहरू र .torrent फाइलहरू खोल्नुहोस् टोरेन्ट सेटिङहरूमा बन्द छ।"
 
 #. text in the browser extension
 #. why a download stayed with the browser: the file is smaller than the app's minimum size setting
@@ -16621,7 +16621,7 @@ msgid "Its downloads go to the browser until you turn this off or close the brow
 msgstr "तपाईंले यसलाई बन्द नगरेसम्म वा ब्राउजर बन्द नगरेसम्म यसका डाउनलोडहरू ब्राउजरमा जान्छन्"
 
 #. text in the browser extension
-#. said briefly in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads) when a download's file can't be opened, copied or shared
+#. said briefly in the Downloads tab of the toolbar button's popup (the list of Files Download Manager's newest downloads) when a download's file can't be opened, copied or shared
 msgctxt "extension"
 msgid "Its file is no longer where it was saved (moved or deleted)."
 msgstr "यसको फाइल जहाँ सुरक्षित गरिएको थियो, त्यहाँ छैन (सारियो वा मेटाइयो)।"
@@ -16639,13 +16639,13 @@ msgid "Its type isn't in Options → File types."
 msgstr "यसको प्रकार विकल्पहरू → फाइल प्रकारहरूमा छैन।"
 
 #. text in the browser extension
-#. a finished download's line in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads): it finished less than a minute ago; lower case where the language allows
+#. a finished download's line in the Downloads tab of the toolbar button's popup (the list of Files Download Manager's newest downloads): it finished less than a minute ago; lower case where the language allows
 msgctxt "extension"
 msgid "just now"
 msgstr "भर्खरै"
 
 #. text in the browser extension
-#. in the This page tab in the toolbar button's popup, under the switch Never take downloads from this site, when a pattern in Mister Download Manager's Options excludes the site (the switch can't be turned off here)
+#. in the This page tab in the toolbar button's popup, under the switch Never take downloads from this site, when a pattern in Files Download Manager's Options excludes the site (the switch can't be turned off here)
 msgctxt "extension"
 msgid "Left to the browser by a rule in Options"
 msgstr "विकल्पहरूमा रहेको नियमद्वारा ब्राउजरमा छोडियो"
@@ -16658,7 +16658,7 @@ msgid "Left to the browser: {name}"
 msgstr "ब्राउजरमा छोडियो: {name}"
 
 #. text in the browser extension
-#. said briefly in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads) after Copy link
+#. said briefly in the Downloads tab of the toolbar button's popup (the list of Files Download Manager's newest downloads) after Copy link
 msgctxt "extension"
 msgid "Link copied"
 msgstr "लिङ्क प्रतिलिपि गरियो"
@@ -16702,7 +16702,7 @@ msgid "Live"
 msgstr "प्रत्यक्ष"
 
 #. text in the browser extension
-#. in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads), while it asks the app for them
+#. in the Downloads tab of the toolbar button's popup (the list of Files Download Manager's newest downloads), while it asks the app for them
 #. the trailing ... means it is still going on: keep it
 msgctxt "extension"
 msgid "Looking for downloads..."
@@ -16733,92 +16733,92 @@ msgid "Media on this page"
 msgstr "यस पृष्ठका मिडिया"
 
 #. text in the browser extension
-#. the extension's name in the browser's list of extensions and on its toolbar button; keep the name Mister Download Manager as it is
+#. the extension's name in the browser's list of extensions and on its toolbar button; keep the name Files Download Manager as it is
 msgctxt "extension"
-msgid "Mister Download Manager"
-msgstr "Mister Download Manager"
+msgid "Files Download Manager"
+msgstr "Files Download Manager"
 
 #. text in the browser extension
-#. said briefly in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads) when the app didn't answer in time; keep the name Mister Download Manager as it is
+#. said briefly in the Downloads tab of the toolbar button's popup (the list of Files Download Manager's newest downloads) when the app didn't answer in time; keep the name Files Download Manager as it is
 msgctxt "extension"
-msgid "Mister Download Manager didn't answer in time. Try again."
-msgstr "Mister Download Manager ले समयमा जवाफ दिएन। फेरि प्रयास गर्नुहोस्।"
+msgid "Files Download Manager didn't answer in time. Try again."
+msgstr "Files Download Manager ले समयमा जवाफ दिएन। फेरि प्रयास गर्नुहोस्।"
 
 #. text in the browser extension
-#. status when the app was started for a download but didn't answer in time; keep the name Mister Download Manager as it is
+#. status when the app was started for a download but didn't answer in time; keep the name Files Download Manager as it is
 msgctxt "extension"
-msgid "Mister Download Manager didn't start in time"
-msgstr "Mister Download Manager समयमा सुरु भएन"
+msgid "Files Download Manager didn't start in time"
+msgstr "Files Download Manager समयमा सुरु भएन"
 
 #. text in the browser extension
-#. status when the app refuses this copy of the extension (another copy is installed, or it came from another store); keep the name Mister Download Manager as it is
+#. status when the app refuses this copy of the extension (another copy is installed, or it came from another store); keep the name Files Download Manager as it is
 msgctxt "extension"
-msgid "Mister Download Manager doesn't accept this copy of the extension"
-msgstr "Mister Download Manager ले एक्सटेन्सनको यो प्रतिलिपि स्वीकार गर्दैन"
+msgid "Files Download Manager doesn't accept this copy of the extension"
+msgstr "Files Download Manager ले एक्सटेन्सनको यो प्रतिलिपि स्वीकार गर्दैन"
 
 #. text in the browser extension
-#. in the menu under the download button over a video: the app is already looking up other videos and can't look this one up now; keep the name Mister Download Manager as it is
+#. in the menu under the download button over a video: the app is already looking up other videos and can't look this one up now; keep the name Files Download Manager as it is
 msgctxt "extension"
-msgid "Mister Download Manager is busy with other videos"
-msgstr "Mister Download Manager अन्य भिडियोहरूसँग व्यस्त छ"
+msgid "Files Download Manager is busy with other videos"
+msgstr "Files Download Manager अन्य भिडियोहरूसँग व्यस्त छ"
 
 #. text in the browser extension
-#. in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads) when the app didn't answer in time; keep the name Mister Download Manager as it is
+#. in the Downloads tab of the toolbar button's popup (the list of Files Download Manager's newest downloads) when the app didn't answer in time; keep the name Files Download Manager as it is
 #. the trailing ... means it is still going on: keep it
 msgctxt "extension"
-msgid "Mister Download Manager is busy. Trying again..."
-msgstr "Mister Download Manager व्यस्त छ। फेरि प्रयास गर्दै..."
+msgid "Files Download Manager is busy. Trying again..."
+msgstr "Files Download Manager व्यस्त छ। फेरि प्रयास गर्दै..."
 
 #. text in the browser extension
-#. shown briefly on the download button when the app could not be reached; keep the name Mister Download Manager as it is
+#. shown briefly on the download button when the app could not be reached; keep the name Files Download Manager as it is
 msgctxt "extension"
-msgid "Mister Download Manager isn't installed or didn't start"
-msgstr "Mister Download Manager स्थापित छैन वा सुरु भएन"
+msgid "Files Download Manager isn't installed or didn't start"
+msgstr "Files Download Manager स्थापित छैन वा सुरु भएन"
 
 #. text in the browser extension
-#. status when the browser can't find the app's connection; keep the name Mister Download Manager as it is
+#. status when the browser can't find the app's connection; keep the name Files Download Manager as it is
 msgctxt "extension"
-msgid "Mister Download Manager isn't installed, or its browser integration isn't set up"
-msgstr "Mister Download Manager स्थापित छैन, वा यसको ब्राउजर एकीकरण सेटअप गरिएको छैन"
+msgid "Files Download Manager isn't installed, or its browser integration isn't set up"
+msgstr "Files Download Manager स्थापित छैन, वा यसको ब्राउजर एकीकरण सेटअप गरिएको छैन"
 
 #. text in the browser extension
-#. in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads) when the app isn't running; keep the name Mister Download Manager as it is
+#. in the Downloads tab of the toolbar button's popup (the list of Files Download Manager's newest downloads) when the app isn't running; keep the name Files Download Manager as it is
 msgctxt "extension"
-msgid "Mister Download Manager isn't running"
-msgstr "Mister Download Manager चलिरहेको छैन"
+msgid "Files Download Manager isn't running"
+msgstr "Files Download Manager चलिरहेको छैन"
 
 #. text in the browser extension
-#. said briefly in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads) when the app isn't running; keep the name Mister Download Manager as it is
+#. said briefly in the Downloads tab of the toolbar button's popup (the list of Files Download Manager's newest downloads) when the app isn't running; keep the name Files Download Manager as it is
 msgctxt "extension"
-msgid "Mister Download Manager isn't running."
-msgstr "Mister Download Manager चलिरहेको छैन।"
+msgid "Files Download Manager isn't running."
+msgstr "Files Download Manager चलिरहेको छैन।"
 
 #. text in the browser extension
-#. in the menu under the download button over a video: the app needs the yt-dlp tool (a program's name, keep it as it is) to find this video's qualities, and it isn't installed; keep the name Mister Download Manager as it is
+#. in the menu under the download button over a video: the app needs the yt-dlp tool (a program's name, keep it as it is) to find this video's qualities, and it isn't installed; keep the name Files Download Manager as it is
 msgctxt "extension"
-msgid "Mister Download Manager needs yt-dlp for this video"
-msgstr "Mister Download Manager लाई यो भिडियोका लागि yt-dlp चाहिन्छ"
+msgid "Files Download Manager needs yt-dlp for this video"
+msgstr "Files Download Manager लाई यो भिडियोका लागि yt-dlp चाहिन्छ"
 
 #. text in the browser extension
-#. tooltip of the switch Send downloads through this browser's proxy or VPN extension; keep the name Mister Download Manager as it is
+#. tooltip of the switch Send downloads through this browser's proxy or VPN extension; keep the name Files Download Manager as it is
 msgctxt "extension"
-msgid "Mister Download Manager then downloads through the same proxy as this browser. The browser asks you once to allow it; turning this off takes that back."
-msgstr "Mister Download Manager ले त्यसपछि यो ब्राउजरको जस्तै प्रोक्सी मार्फत डाउनलोड गर्छ। ब्राउजरले तपाईंलाई एक पटक यसलाई अनुमति दिन सोध्छ; यसलाई बन्द गर्दा त्यो फिर्ता लिइन्छ।"
+msgid "Files Download Manager then downloads through the same proxy as this browser. The browser asks you once to allow it; turning this off takes that back."
+msgstr "Files Download Manager ले त्यसपछि यो ब्राउजरको जस्तै प्रोक्सी मार्फत डाउनलोड गर्छ। ब्राउजरले तपाईंलाई एक पटक यसलाई अनुमति दिन सोध्छ; यसलाई बन्द गर्दा त्यो फिर्ता लिइन्छ।"
 
 #. text in the browser extension
-#. tooltip of the switch Send downloads through this browser's proxy or VPN extension in Chrome, Edge and the other Chromium browsers (they ask for no permission at the switch); keep the name Mister Download Manager as it is
+#. tooltip of the switch Send downloads through this browser's proxy or VPN extension in Chrome, Edge and the other Chromium browsers (they ask for no permission at the switch); keep the name Files Download Manager as it is
 msgctxt "extension"
-msgid "Mister Download Manager then downloads through the same proxy as this browser. While this is off, the extension doesn't read the browser's proxy."
-msgstr "त्यसपछि Mister Download Manager ले यो ब्राउजरको जस्तै प्रोक्सी मार्फत डाउनलोड गर्छ। यो बन्द हुँदा, एक्सटेन्सनले ब्राउजरको प्रोक्सी पढ्दैन।"
+msgid "Files Download Manager then downloads through the same proxy as this browser. While this is off, the extension doesn't read the browser's proxy."
+msgstr "त्यसपछि Files Download Manager ले यो ब्राउजरको जस्तै प्रोक्सी मार्फत डाउनलोड गर्छ। यो बन्द हुँदा, एक्सटेन्सनले ब्राउजरको प्रोक्सी पढ्दैन।"
 
 #. text in the browser extension
-#. tooltip of the ⋯ button of a download in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads): opens its menu
+#. tooltip of the ⋯ button of a download in the Downloads tab of the toolbar button's popup (the list of Files Download Manager's newest downloads): opens its menu
 msgctxt "extension"
 msgid "More actions"
 msgstr "थप कार्यहरू"
 
 #. text in the browser extension
-#. screen readers' name of the ⋯ button of a download in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads)
+#. screen readers' name of the ⋯ button of a download in the Downloads tab of the toolbar button's popup (the list of Files Download Manager's newest downloads)
 msgctxt "extension"
 msgid "More actions for {file}"
 msgstr "{file} का लागि थप कार्यहरू"
@@ -16856,13 +16856,13 @@ msgid "No capturable links ({left} left out)"
 msgstr "कुनै क्याप्चर गर्न मिल्ने लिङ्कहरू छैनन् ({left} बाँकी)"
 
 #. text in the browser extension
-#. in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads) when no download matches the search; the words searched for follow
+#. in the Downloads tab of the toolbar button's popup (the list of Files Download Manager's newest downloads) when no download matches the search; the words searched for follow
 msgctxt "extension"
 msgid "No download's name or address has “{words}”."
 msgstr "कुनै पनि डाउनलोडको नाम वा ठेगानामा “{words}” छैन।"
 
 #. text in the browser extension
-#. in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads) when the app has no downloads
+#. in the Downloads tab of the toolbar button's popup (the list of Files Download Manager's newest downloads) when the app has no downloads
 msgctxt "extension"
 msgid "No downloads yet"
 msgstr "अहिलेसम्म कुनै डाउनलोड छैन"
@@ -16904,7 +16904,7 @@ msgid "Not reached. Open its address once in this browser and accept its certifi
 msgstr "पुगिएन। यस ब्राउजरमा एक पटक यसको ठेगाना खोल्नुहोस् र यसको प्रमाणपत्र स्वीकार गर्नुहोस्, त्यसपछि फेरि प्रयास गर्नुहोस्।"
 
 #. text in the browser extension
-#. in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads) when no download matches the search or the filter
+#. in the Downloads tab of the toolbar button's popup (the list of Files Download Manager's newest downloads) when no download matches the search or the filter
 msgctxt "extension"
 msgid "Nothing matches"
 msgstr "केही पनि मिलेन"
@@ -16916,7 +16916,7 @@ msgid "Off on this site"
 msgstr "यो साइटमा बन्द छ"
 
 #. text in the browser extension
-#. command in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads): opens the downloaded file; verb
+#. command in the Downloads tab of the toolbar button's popup (the list of Files Download Manager's newest downloads): opens the downloaded file; verb
 msgctxt "extension"
 msgid "Open"
 msgstr "खोल्नुहोस्"
@@ -16928,22 +16928,22 @@ msgid "Open it"
 msgstr "यसलाई खोल्नुहोस्"
 
 #. text in the browser extension
-#. help under the pairing boxes; Options, Remote and Pair a device are the app's window, tab and button; keep misterdownloadmanager-cli pair as it is
+#. help under the pairing boxes; Options, Remote and Pair a device are the app's window, tab and button; keep filesdownloadmanager-cli pair as it is
 msgctxt "extension"
-msgid "Open its address once and accept its certificate, then enter a code from its Options, Remote, Pair a device (or misterdownloadmanager-cli pair)."
-msgstr "यसको ठेगाना एक पटक खोल्नुहोस् र यसको प्रमाणपत्र स्वीकार गर्नुहोस्, त्यसपछि यसको विकल्पहरू, रिमोट, यन्त्र जोडा बनाउनुहोस् (वा misterdownloadmanager-cli pair) बाट कोड प्रविष्ट गर्नुहोस्।"
+msgid "Open its address once and accept its certificate, then enter a code from its Options, Remote, Pair a device (or filesdownloadmanager-cli pair)."
+msgstr "यसको ठेगाना एक पटक खोल्नुहोस् र यसको प्रमाणपत्र स्वीकार गर्नुहोस्, त्यसपछि यसको विकल्पहरू, रिमोट, यन्त्र जोडा बनाउनुहोस् (वा filesdownloadmanager-cli pair) बाट कोड प्रविष्ट गर्नुहोस्।"
 
 #. text in the browser extension
-#. button at the foot of the Downloads tab in the toolbar button's popup when downloads go to another Mister Download Manager (a server): opens that server's own web page
+#. button at the foot of the Downloads tab in the toolbar button's popup when downloads go to another Files Download Manager (a server): opens that server's own web page
 msgctxt "extension"
 msgid "Open its page"
 msgstr "यसको पृष्ठ खोल्नुहोस्"
 
 #. text in the browser extension
-#. button in the toolbar button's popup; keep the name Mister Download Manager as it is
+#. button in the toolbar button's popup; keep the name Files Download Manager as it is
 msgctxt "extension"
-msgid "Open Mister Download Manager"
-msgstr "Mister Download Manager खोल्नुहोस्"
+msgid "Open Files Download Manager"
+msgstr "Files Download Manager खोल्नुहोस्"
 
 #. text in the browser extension
 #. button on the download button over a video in a feed: opens the post the video belongs to in a new tab; verb; very short
@@ -16958,16 +16958,16 @@ msgid "Open the post to download it"
 msgstr "डाउनलोड गर्न पोस्ट खोल्नुहोस्"
 
 #. text in the browser extension
-#. screen readers' name of a finished download's name in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads): clicking it opens the file
+#. screen readers' name of a finished download's name in the Downloads tab of the toolbar button's popup (the list of Files Download Manager's newest downloads): clicking it opens the file
 msgctxt "extension"
 msgid "Open {file}"
 msgstr "{file} खोल्नुहोस्"
 
 #. text in the browser extension
-#. the gear button at the top of in the toolbar button's popup: opens Mister Download Manager's Options window; keep the name Mister Download Manager as it is
+#. the gear button at the top of in the toolbar button's popup: opens Files Download Manager's Options window; keep the name Files Download Manager as it is
 msgctxt "extension"
-msgid "Options in Mister Download Manager"
-msgstr "Mister Download Manager मा विकल्पहरू"
+msgid "Options in Files Download Manager"
+msgstr "Files Download Manager मा विकल्पहरू"
 
 #. text in the browser extension
 #. button in the toolbar button's popup: open the app's Options
@@ -17001,13 +17001,13 @@ msgid "Pairing code"
 msgstr "जोडा बनाउने कोड"
 
 #. text in the browser extension
-#. command in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads): stops a running download, to resume it later; verb
+#. command in the Downloads tab of the toolbar button's popup (the list of Files Download Manager's newest downloads): stops a running download, to resume it later; verb
 msgctxt "extension"
 msgid "Pause"
 msgstr "पज गर्नुहोस्"
 
 #. text in the browser extension
-#. said briefly in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads) when a running download can't be removed or downloaded again
+#. said briefly in the Downloads tab of the toolbar button's popup (the list of Files Download Manager's newest downloads) when a running download can't be removed or downloaded again
 msgctxt "extension"
 msgid "Pause it first."
 msgstr "पहिले यसलाई पज गर्नुहोस्।"
@@ -17020,14 +17020,14 @@ msgid "Pause on {site}"
 msgstr "{site} मा पज गर्नुहोस्"
 
 #. text in the browser extension
-#. screen readers' name of a running download's Pause button in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads)
+#. screen readers' name of a running download's Pause button in the Downloads tab of the toolbar button's popup (the list of Files Download Manager's newest downloads)
 msgctxt "extension"
 msgid "Pause {file}"
 msgstr "{file} पज गर्नुहोस्"
 
 #. text in the browser extension
 #. under the extension's name in the toolbar button's popup: taking downloads from this browser is paused; short
-#. a download's line in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads): stopped by the user, can be resumed; short
+#. a download's line in the Downloads tab of the toolbar button's popup (the list of Files Download Manager's newest downloads): stopped by the user, can be resumed; short
 msgctxt "extension"
 msgid "Paused"
 msgstr "पज गरियो"
@@ -17075,7 +17075,7 @@ msgid "Put the button back in its corner"
 msgstr "बटनलाई आफ्नै कुनामा फर्काउनुहोस्"
 
 #. text in the browser extension
-#. command in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads): takes the download off the list, its file stays
+#. command in the Downloads tab of the toolbar button's popup (the list of Files Download Manager's newest downloads): takes the download off the list, its file stays
 msgctxt "extension"
 msgid "Remove from list"
 msgstr "सूचीबाट हटाउनुहोस्"
@@ -17087,13 +17087,13 @@ msgid "Reset"
 msgstr "रिसेट गर्नुहोस्"
 
 #. text in the browser extension
-#. command in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads): goes on with a paused, waiting or failed download; verb
+#. command in the Downloads tab of the toolbar button's popup (the list of Files Download Manager's newest downloads): goes on with a paused, waiting or failed download; verb
 msgctxt "extension"
 msgid "Resume"
 msgstr "फेरि सुरु गर्नुहोस्"
 
 #. text in the browser extension
-#. screen readers' name of a download's Resume button in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads)
+#. screen readers' name of a download's Resume button in the Downloads tab of the toolbar button's popup (the list of Files Download Manager's newest downloads)
 msgctxt "extension"
 msgid "Resume {file}"
 msgstr "{file} फेरि सुरु गर्नुहोस्"
@@ -17105,13 +17105,13 @@ msgid "Retry"
 msgstr "फेरि प्रयास गर्नुहोस्"
 
 #. text in the browser extension
-#. filter in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads): the downloads downloading now; short
+#. filter in the Downloads tab of the toolbar button's popup (the list of Files Download Manager's newest downloads): the downloads downloading now; short
 msgctxt "extension"
 msgid "Running"
 msgstr "चलिरहेको"
 
 #. text in the browser extension
-#. placeholder of the search box in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads); it finds downloads by their name or address
+#. placeholder of the search box in the Downloads tab of the toolbar button's popup (the list of Files Download Manager's newest downloads); it finds downloads by their name or address
 msgctxt "extension"
 msgid "Search downloads"
 msgstr "डाउनलोडहरू खोज्नुहोस्"
@@ -17135,14 +17135,14 @@ msgid "Send to Link grabber"
 msgstr "लिङ्क ग्राबरमा पठाउनुहोस्"
 
 #. text in the browser extension
-#. on the download button over a video right after it was clicked, while the download goes to the app; MDM is Mister Download Manager's short name, keep it as it is; short
+#. on the download button over a video right after it was clicked, while the download goes to the app; MDM is Files Download Manager's short name, keep it as it is; short
 #. the trailing ... means it is still going on: keep it
 msgctxt "extension"
 msgid "Sending to MDM..."
 msgstr "MDM मा पठाउँदै..."
 
 #. text in the browser extension
-#. under the extension's name in the toolbar button's popup: downloads go to another Mister Download Manager, a server, at this address; short
+#. under the extension's name in the toolbar button's popup: downloads go to another Files Download Manager, a server, at this address; short
 msgctxt "extension"
 msgid "Sending to {server}"
 msgstr "{server} मा पठाउँदै"
@@ -17154,10 +17154,10 @@ msgid "Sent to Link grabber: tick the ones to download there."
 msgstr "लिङ्क ग्राबरमा पठाइयो: त्यहाँ डाउनलोड गर्नका लागि चयन गर्नुहोस्।"
 
 #. text in the browser extension
-#. shown briefly on the download button after it was clicked; keep the name Mister Download Manager as it is
+#. shown briefly on the download button after it was clicked; keep the name Files Download Manager as it is
 msgctxt "extension"
-msgid "Sent to Mister Download Manager"
-msgstr "Mister Download Manager मा पठाइयो"
+msgid "Sent to Files Download Manager"
+msgstr "Files Download Manager मा पठाइयो"
 
 #. text in the browser extension
 #. the toolbar button's status when the paired server does not answer
@@ -17172,7 +17172,7 @@ msgid "Settings"
 msgstr "सेटिङहरू"
 
 #. text in the browser extension
-#. command in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads): opens the system's share sheet for the file
+#. command in the Downloads tab of the toolbar button's popup (the list of Files Download Manager's newest downloads): opens the system's share sheet for the file
 #. the trailing ... means it is still going on: keep it
 msgctxt "extension"
 msgid "Share..."
@@ -17180,20 +17180,20 @@ msgstr "साझेदारी गर्नुहोस्..."
 
 #. text in the browser extension
 #. button on the download button over a video after a download was added: shows that download in the app's window; verb; very short
-#. name of the row of filters in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads) (All, Running, Done, Failed), read by screen readers; verb
+#. name of the row of filters in the Downloads tab of the toolbar button's popup (the list of Files Download Manager's newest downloads) (All, Running, Done, Failed), read by screen readers; verb
 #. label read by screen readers for the row of chips (All, Video, Audio only) that filters the list of qualities in the menu of the download button over a video; a verb, short
 msgctxt "extension"
 msgid "Show"
 msgstr "देखाउनुहोस्"
 
 #. text in the browser extension
-#. button in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads): clears the search and the filter
+#. button in the Downloads tab of the toolbar button's popup (the list of Files Download Manager's newest downloads): clears the search and the filter
 msgctxt "extension"
 msgid "Show all downloads"
 msgstr "सबै डाउनलोडहरू देखाउनुहोस्"
 
 #. text in the browser extension
-#. command in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads): opens the file's folder with the file selected
+#. command in the Downloads tab of the toolbar button's popup (the list of Files Download Manager's newest downloads): opens the file's folder with the file selected
 msgctxt "extension"
 msgid "Show in folder"
 msgstr "फोल्डरमा देखाउनुहोस्"
@@ -17205,7 +17205,7 @@ msgid "Show the download button over YouTube's miniplayer"
 msgstr "YouTube को मिनीप्लेयरमा डाउनलोड बटन देखाउनुहोस्"
 
 #. text in the browser extension
-#. screen readers' name of a download's Show in folder button in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads)
+#. screen readers' name of a download's Show in folder button in the Downloads tab of the toolbar button's popup (the list of Files Download Manager's newest downloads)
 msgctxt "extension"
 msgid "Show {file} in folder"
 msgstr "फोल्डरमा {file} देखाउनुहोस्"
@@ -17236,19 +17236,19 @@ msgid "Smallest width, in pixels"
 msgstr "सबैभन्दा सानो चौडाइ, पिक्सेलमा"
 
 #. text in the browser extension
-#. in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads) when the app isn't running
+#. in the Downloads tab of the toolbar button's popup (the list of Files Download Manager's newest downloads) when the app isn't running
 msgctxt "extension"
 msgid "Start it to see your downloads here."
 msgstr "यहाँ आफ्ना डाउनलोडहरू हेर्न यसलाई सुरु गर्नुहोस्।"
 
 #. text in the browser extension
-#. button in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads) when the app isn't running; keep the name Mister Download Manager as it is
+#. button in the Downloads tab of the toolbar button's popup (the list of Files Download Manager's newest downloads) when the app isn't running; keep the name Files Download Manager as it is
 msgctxt "extension"
-msgid "Start Mister Download Manager"
-msgstr "Mister Download Manager सुरु गर्नुहोस्"
+msgid "Start Files Download Manager"
+msgstr "Files Download Manager सुरु गर्नुहोस्"
 
 #. text in the browser extension
-#. a download's line in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads) when it has just started and nothing has come yet
+#. a download's line in the Downloads tab of the toolbar button's popup (the list of Files Download Manager's newest downloads) when it has just started and nothing has come yet
 #. the trailing ... means it is still going on: keep it
 msgctxt "extension"
 msgid "Starting..."
@@ -17273,19 +17273,19 @@ msgid "Take downloads from this browser"
 msgstr "यो ब्राउजरबाट डाउनलोडहरू लिनुहोस्"
 
 #. text in the browser extension
-#. said briefly in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads) when a button can't act on the download
+#. said briefly in the Downloads tab of the toolbar button's popup (the list of Files Download Manager's newest downloads) when a button can't act on the download
 msgctxt "extension"
 msgid "That can't be done to this download now."
 msgstr "यो डाउनलोडमा अहिले त्यो गर्न सकिँदैन।"
 
 #. text in the browser extension
-#. said briefly in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads) when a button's action failed
+#. said briefly in the Downloads tab of the toolbar button's popup (the list of Files Download Manager's newest downloads) when a button's action failed
 msgctxt "extension"
 msgid "That didn't work. Try again."
 msgstr "त्यो काम गरेन। फेरि प्रयास गर्नुहोस्।"
 
 #. text in the browser extension
-#. said briefly in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads) when a button's download was removed meanwhile
+#. said briefly in the Downloads tab of the toolbar button's popup (the list of Files Download Manager's newest downloads) when a button's download was removed meanwhile
 msgctxt "extension"
 msgid "That download is no longer in the list."
 msgstr "त्यो डाउनलोड अब सूचीमा छैन।"
@@ -17303,10 +17303,10 @@ msgid "The Chrome Web Store's rules keep this copy of the add-on away from this 
 msgstr "Chrome वेब स्टोरका नियमहरूले यस एड-अनको प्रतिलाई यस साइटका भिडियोहरूबाट टाढा राख्छन्। के गर्न सकिन्छ भन्ने कुरा मद्दतमा छ।"
 
 #. text in the browser extension
-#. status when the connection to the app broke off (often security software blocking it); keep the name Mister Download Manager as it is
+#. status when the connection to the app broke off (often security software blocking it); keep the name Files Download Manager as it is
 msgctxt "extension"
-msgid "The connection to Mister Download Manager failed"
-msgstr "Mister Download Manager मा जडान असफल भयो"
+msgid "The connection to Files Download Manager failed"
+msgstr "Files Download Manager मा जडान असफल भयो"
 
 #. text in the browser extension
 #. why a download stayed with the browser: the user limited the extension's access to web sites in the browser, so it can't pass the sign-in on
@@ -17321,29 +17321,29 @@ msgid "The last download was left to the browser."
 msgstr "अन्तिम डाउनलोड ब्राउजरमा छोडियो।"
 
 #. text in the browser extension
-#. under the list in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads) when there are more downloads than it shows; keep the name Mister Download Manager as it is
+#. under the list in the Downloads tab of the toolbar button's popup (the list of Files Download Manager's newest downloads) when there are more downloads than it shows; keep the name Files Download Manager as it is
 msgctxt "extension"
-msgid "The newest {shown} of {total}. Mister Download Manager lists them all."
-msgstr "{total} मध्ये नयाँ {shown}। Mister Download Manager ले ती सबैलाई सूचीकृत गर्छ।"
+msgid "The newest {shown} of {total}. Files Download Manager lists them all."
+msgstr "{total} मध्ये नयाँ {shown}। Files Download Manager ले ती सबैलाई सूचीकृत गर्छ।"
 
 #. text in the browser extension
-#. question in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads) before the finished downloads are taken off the list
+#. question in the Downloads tab of the toolbar button's popup (the list of Files Download Manager's newest downloads) before the finished downloads are taken off the list
 #. {count} = a number (keep the braces as they are)
 msgctxt "extension"
 msgid "The {count} finished downloads go off the list. Their files stay where they are."
 msgstr "{count} पूरा भएका डाउनलोडहरू सूचीबाट हट्छन्। तिनीहरूका फाइलहरू जहाँ छन् त्यहीँ रहन्छन्।"
 
 #. text in the browser extension
-#. note at the top of the list in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads) when downloads go to another Mister Download Manager (a server): the buttons that need the file on this computer are not offered; keep the name Mister Download Manager as it is
+#. note at the top of the list in the Downloads tab of the toolbar button's popup (the list of Files Download Manager's newest downloads) when downloads go to another Files Download Manager (a server): the buttons that need the file on this computer are not offered; keep the name Files Download Manager as it is
 msgctxt "extension"
-msgid "These are the downloads of the Mister Download Manager at {server}. Open their files there."
-msgstr "यी {server} मा रहेको Mister Download Manager का डाउनलोडहरू हुन्। तिनीहरूका फाइलहरू त्यहीँ खोल्नुहोस्।"
+msgid "These are the downloads of the Files Download Manager at {server}. Open their files there."
+msgstr "यी {server} मा रहेको Files Download Manager का डाउनलोडहरू हुन्। तिनीहरूका फाइलहरू त्यहीँ खोल्नुहोस्।"
 
 #. text in the browser extension
-#. one line at the top of the toolbar button's popup when the extension isn't allowed to read all web sites (older Firefox asks for it after the install; or the user limited the extension's site access); followed by the button popup_access_allow; keep the name Mister Download Manager as it is
+#. one line at the top of the toolbar button's popup when the extension isn't allowed to read all web sites (older Firefox asks for it after the install; or the user limited the extension's site access); followed by the button popup_access_allow; keep the name Files Download Manager as it is
 msgctxt "extension"
-msgid "This browser doesn't let Mister Download Manager read web sites yet, so their downloads stay with the browser."
-msgstr "यो ब्राउजरले Mister Download Manager लाई अहिलेसम्म वेबसाइटहरूमा पहुँच गर्न दिएको छैन, त्यसैले तिनीहरूका डाउनलोडहरू ब्राउजरमै रहनेछन्।"
+msgid "This browser doesn't let Files Download Manager read web sites yet, so their downloads stay with the browser."
+msgstr "यो ब्राउजरले Files Download Manager लाई अहिलेसम्म वेबसाइटहरूमा पहुँच गर्न दिएको छैन, त्यसैले तिनीहरूका डाउनलोडहरू ब्राउजरमै रहनेछन्।"
 
 #. text in the browser extension
 #. why a download stayed with the browser: the app's Options don't capture downloads from this browser (its box is unticked in the list of browsers)
@@ -17358,7 +17358,7 @@ msgid "This choice expired. Choose a quality again."
 msgstr "यो विकल्पको म्याद सकियो। फेरि गुणस्तर छान्नुहोस्।"
 
 #. text in the browser extension
-#. choice under Send downloads to: the Mister Download Manager on this computer
+#. choice under Send downloads to: the Files Download Manager on this computer
 msgctxt "extension"
 msgid "This computer"
 msgstr "यो कम्प्युटर"
@@ -17400,13 +17400,13 @@ msgid "This page's player streams its video in pieces, so there's no file to lis
 msgstr "यस पेजको प्लेयरले भिडियो टुक्राटुक्रामा स्ट्रिम गर्छ, त्यसैले सूचीमा देखाउने फाइल छैन। भिडियोमा कर्सर राखेर यसको “भिडियो डाउनलोड गर्नुहोस्” बटन प्रयोग गर्नुहोस्।"
 
 #. text in the browser extension
-#. said briefly in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads) when the system has no way to do it
+#. said briefly in the Downloads tab of the toolbar button's popup (the list of Files Download Manager's newest downloads) when the system has no way to do it
 msgctxt "extension"
 msgid "This system can't do that."
 msgstr "यो प्रणालीले त्यो गर्न सक्दैन।"
 
 #. text in the browser extension
-#. in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads) when the app is too old to list its downloads here
+#. in the Downloads tab of the toolbar button's popup (the list of Files Download Manager's newest downloads) when the app is too old to list its downloads here
 msgctxt "extension"
 msgid "This version can't list its downloads here yet."
 msgstr "यो संस्करणले यहाँ आफ्ना डाउनलोडहरू सूचीकृत गर्न सक्दैन।"
@@ -17418,17 +17418,17 @@ msgid "Turn on"
 msgstr "खोल्नुहोस्"
 
 #. text in the browser extension
-#. under the extension's name in the toolbar button's popup: the app is older than the extension; keep the name Mister Download Manager as it is; short
-#. in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads) when the app is too old to list its downloads here; keep the name Mister Download Manager as it is
+#. under the extension's name in the toolbar button's popup: the app is older than the extension; keep the name Files Download Manager as it is; short
+#. in the Downloads tab of the toolbar button's popup (the list of Files Download Manager's newest downloads) when the app is too old to list its downloads here; keep the name Files Download Manager as it is
 msgctxt "extension"
-msgid "Update Mister Download Manager"
-msgstr "Mister Download Manager अद्यावधिक गर्नुहोस्"
+msgid "Update Files Download Manager"
+msgstr "Files Download Manager अद्यावधिक गर्नुहोस्"
 
 #. text in the browser extension
-#. status when the app is older than the extension; keep the name Mister Download Manager as it is
+#. status when the app is older than the extension; keep the name Files Download Manager as it is
 msgctxt "extension"
-msgid "Update Mister Download Manager to use everything this extension offers"
-msgstr "यो एक्सटेन्सनले प्रदान गर्ने सबै कुरा प्रयोग गर्न Mister Download Manager अपडेट गर्नुहोस्"
+msgid "Update Files Download Manager to use everything this extension offers"
+msgstr "यो एक्सटेन्सनले प्रदान गर्ने सबै कुरा प्रयोग गर्न Files Download Manager अपडेट गर्नुहोस्"
 
 #. text in the browser extension
 #. why a download stayed with the browser: the app's setting 'Use advanced browser integration' is off; keep the setting's name as the app shows it
@@ -17461,16 +17461,16 @@ msgid "Wait a moment, then try again."
 msgstr "एक क्षण पर्खनुहोस्, त्यसपछि फेरि प्रयास गर्नुहोस्।"
 
 #. text in the browser extension
-#. a download's line in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads): waiting in a queue, never started; short
+#. a download's line in the Downloads tab of the toolbar button's popup (the list of Files Download Manager's newest downloads): waiting in a queue, never started; short
 msgctxt "extension"
 msgid "Waiting"
 msgstr "प्रतीक्षा गर्दै"
 
 #. text in the browser extension
-#. in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads) when the app has no downloads; keep the name Mister Download Manager as it is
+#. in the Downloads tab of the toolbar button's popup (the list of Files Download Manager's newest downloads) when the app has no downloads; keep the name Files Download Manager as it is
 msgctxt "extension"
-msgid "What you download with Mister Download Manager shows up here."
-msgstr "Mister Download Manager बाट डाउनलोड गर्नुभएको कुरा यहाँ देखिन्छ।"
+msgid "What you download with Files Download Manager shows up here."
+msgstr "Files Download Manager बाट डाउनलोड गर्नुभएको कुरा यहाँ देखिन्छ।"
 
 #. text in the browser extension
 #. toolbar button's popup, Settings: second line under 'Download button over videos', saying what Reset puts back: the places the user dragged the button to, and the filters chosen in its menu, remembered per web site
@@ -17498,26 +17498,26 @@ msgid "{count} downloading now"
 msgstr "{count} अहिले डाउनलोड हुँदैछन्"
 
 #. text in the browser extension
-#. a running download's line in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads): how much has come of its size
+#. a running download's line in the Downloads tab of the toolbar button's popup (the list of Files Download Manager's newest downloads): how much has come of its size
 #. {size} = a file size such as "4.2 MB" (keep the braces as they are)
 msgctxt "extension"
 msgid "{done} of {size}"
 msgstr "{size} मध्ये {done}"
 
 #. text in the browser extension
-#. said briefly in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads) after Delete file
+#. said briefly in the Downloads tab of the toolbar button's popup (the list of Files Download Manager's newest downloads) after Delete file
 msgctxt "extension"
 msgid "{file} deleted"
 msgstr "{file} मेटाइयो"
 
 #. text in the browser extension
-#. said briefly in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads) after Remove from list
+#. said briefly in the Downloads tab of the toolbar button's popup (the list of Files Download Manager's newest downloads) after Remove from list
 msgctxt "extension"
 msgid "{file} removed from the list"
 msgstr "{file} सूचीबाट हटाइयो"
 
 #. text in the browser extension
-#. question in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads) before a download's file is deleted
+#. question in the Downloads tab of the toolbar button's popup (the list of Files Download Manager's newest downloads) before a download's file is deleted
 msgctxt "extension"
 msgid "{file} will be deleted from your computer, and the download taken off the list. This can't be undone."
 msgstr "{file} तपाईंको कम्प्युटरबाट मेटाइनेछ, र डाउनलोड सूचीबाट हटाइनेछ। यो पूर्ववत गर्न सकिँदैन।"
@@ -17529,7 +17529,7 @@ msgid "{shown} of {total} selected"
 msgstr "{total} मध्ये {shown} चयन गरियो"
 
 #. text in the browser extension
-#. a running download's line in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads): the time left, as a clock (minutes:seconds)
+#. a running download's line in the Downloads tab of the toolbar button's popup (the list of Files Download Manager's newest downloads): the time left, as a clock (minutes:seconds)
 #. {time} = a time of day (keep the braces as they are)
 msgctxt "extension"
 msgid "{time} left"
@@ -17718,8 +17718,8 @@ msgstr "माथि / तल"
 #. menu command in the main window
 #. & marks the keyboard shortcut letter: keep one & before a letter of the translation
 msgctxt "menu"
-msgid "&About Mister Download Manager"
-msgstr "Mister Download Manager को बारेमा(&A)"
+msgid "&About Files Download Manager"
+msgstr "Files Download Manager को बारेमा(&A)"
 
 #. menu command in the main window
 #. & marks the keyboard shortcut letter: keep one & before a letter of the translation
@@ -18457,8 +18457,8 @@ msgstr "न्यू&नतम गर्नुहोस्"
 #. menu command in the main window
 #. & marks the keyboard shortcut letter: keep one & before a letter of the translation
 msgctxt "menu"
-msgid "Mister Download Manager &Home Page"
-msgstr "Mister Download Manager गृह पृष्ठ(&H)"
+msgid "Files Download Manager &Home Page"
+msgstr "Files Download Manager गृह पृष्ठ(&H)"
 
 #. menu command in the main window
 msgctxt "menu"
@@ -18708,8 +18708,8 @@ msgstr "ड्रप लक्ष्य देखाउनुहोस्(&d)"
 
 #. menu command in the main window
 msgctxt "menu"
-msgid "Show Mister Download Manager"
-msgstr "Mister Download Manager देखाउनुहोस्"
+msgid "Show Files Download Manager"
+msgstr "Files Download Manager देखाउनुहोस्"
 
 #. menu command in the main window
 #. View → Draw with: a choice; the processor draws MDM's windows (a software renderer) instead of the graphics card, for a graphics driver that draws them wrongly

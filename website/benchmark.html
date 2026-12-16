@@ -3,15 +3,15 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Benchmark: Mister Download Manager vs IDM, timed to the millisecond</title>
-  <meta name="description" content="Seven downloads, each run at least seven times by IDM 6.42 and Mister Download Manager from a local test server (loopback): MDM was 5.4× faster on 1 GiB and 106× on small files. Charts, raw data and the method.">
+  <title>Benchmark: Files Download Manager vs IDM, timed to the millisecond</title>
+  <meta name="description" content="Seven downloads, each run at least seven times by IDM 6.42 and Files Download Manager from a local test server (loopback): MDM was 5.4× faster on 1 GiB and 106× on small files. Charts, raw data and the method.">
   <meta name="theme-color" content="#1f63d6" media="(prefers-color-scheme: light)">
   <meta name="theme-color" content="#0c1a33" media="(prefers-color-scheme: dark)">
   <meta name="color-scheme" content="light dark">
   <link rel="canonical" href="{{SITE}}/benchmark.html">
   <meta property="og:type" content="article">
-  <meta property="og:site_name" content="Mister Download Manager">
-  <meta property="og:title" content="IDM vs Mister Download Manager, timed to the millisecond">
+  <meta property="og:site_name" content="Files Download Manager">
+  <meta property="og:title" content="IDM vs Files Download Manager, timed to the millisecond">
   <meta property="og:description" content="5.4× faster on 1 GiB, 106× on small files, 2 connections instead of 480. Every run, the raw data and the method.">
   <meta property="og:url" content="{{SITE}}/benchmark.html">
   <meta property="og:image" content="{{SITE}}/assets/social.png">
@@ -31,7 +31,7 @@
   <script src="/vendor/echarts.min.js" defer></script>
   <script src="/bench.js" defer></script>
   <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"{{SITE}}/"},{"@type":"ListItem","position":2,"name":"Benchmark","item":"{{SITE}}/benchmark.html"}]}</script>
-  <script type="application/ld+json">{"@context":"https://schema.org","@type":"Dataset","name":"IDM 6.42 vs Mister Download Manager download benchmark","description":"Seven download scenarios against a local fault-injecting test server, each run at least seven times per app in alternating order; end-to-end and server-side transfer times, connections, requests, CPU and memory.","url":"{{SITE}}/benchmark.html","license":"https://www.gnu.org/licenses/gpl-3.0.html","creator":{"@type":"Person","name":"Ahmed Nefzaoui"},"dateModified":"2026-10-29","distribution":[{"@type":"DataDownload","encodingFormat":"application/json","contentUrl":"{{SITE}}/bench/results.json"}]}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"Dataset","name":"IDM 6.42 vs Files Download Manager download benchmark","description":"Seven download scenarios against a local fault-injecting test server, each run at least seven times per app in alternating order; end-to-end and server-side transfer times, connections, requests, CPU and memory.","url":"{{SITE}}/benchmark.html","license":"https://www.gnu.org/licenses/gpl-3.0.html","creator":{"@type":"Person","name":"Ahmed Nefzaoui"},"dateModified":"2026-10-29","distribution":[{"@type":"DataDownload","encodingFormat":"application/json","contentUrl":"{{SITE}}/bench/results.json"}]}</script>
 </head>
 <body>
   <!--@header-->
@@ -53,7 +53,7 @@
             <button class="icon-btn race-replay" type="button" data-race-replay aria-label="Replay" title="Replay"><svg aria-hidden="true" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M4 12a8 8 0 1 0 2.4-5.7M4 4v4h4"/></svg></button>
           </div>
           <div class="lane" data-lane="mdm">
-            <div class="lane-name"><img src="/assets/logo-64.png" width="28" height="28" alt=""><b>Mister Download Manager</b></div>
+            <div class="lane-name"><img src="/assets/logo-64.png" width="28" height="28" alt=""><b>Files Download Manager</b></div>
             <div class="lane-time"><span data-time>0.00 s</span><small data-state>Ready</small></div>
             <div class="lane-track" aria-hidden="true"><i class="seg wait"></i><i class="seg run"></i><i class="seg end"></i><span class="stamp lane-stamp">Delivered</span></div>
             <ol class="lane-events"><li></li><li></li><li></li></ol>
@@ -157,9 +157,9 @@
           <a href="{{REPO}}/tree/main/docs/bench"><svg aria-hidden="true"><use href="#i-code"/></svg>Raw data and server logs</a>
           <a href="{{REPO}}/tree/main/tools/bench"><svg aria-hidden="true"><use href="#i-code"/></svg>The harness</a>
           <a href="/bench/results.json"><svg aria-hidden="true"><use href="#i-out"/></svg>results.json</a>
-          <a href="{{REPO}}/issues/new?template=website.yml&title=Benchmark%3A%20&page=https%3A%2F%2Fmisterdownloadmanager.com%2Fbenchmark.html"><svg aria-hidden="true"><use href="#i-issue"/></svg>Question a number</a>
+          <a href="{{REPO}}/issues/new?template=website.yml&title=Benchmark%3A%20&page=https%3A%2F%2Ffilesdownloadmanager.com%2Fbenchmark.html"><svg aria-hidden="true"><use href="#i-issue"/></svg>Question a number</a>
         </div>
-        <div class="cta-band"><p>See it for yourself: it's free.</p><a class="btn btn-go" href="/download.html">Download Mister Download Manager</a></div>
+        <div class="cta-band"><p>See it for yourself: it's free.</p><a class="btn btn-go" href="/download.html">Download Files Download Manager</a></div>
       </div>
     </section>
   </main>

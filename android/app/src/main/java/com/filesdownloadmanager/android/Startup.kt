@@ -1,4 +1,4 @@
-package com.misterdownloadmanager.android
+package com.filesdownloadmanager.android
 
 import android.content.ClipData
 import android.content.ClipboardManager
@@ -306,7 +306,7 @@ object Startup {
     private fun rawDiagnostics(a: MainActivity, m: StartupMachine): String {
         val time = SimpleDateFormat("yyyy-MM-dd HH:mm:ss", Locale.US).format(Date())
         val sb = StringBuilder()
-        sb.append("Mister Download Manager ").append(BuildConfig.VERSION_NAME)
+        sb.append("Files Download Manager ").append(BuildConfig.VERSION_NAME)
         if (BuildConfig.DEBUG) sb.append(" (debug)")
         sb.append('\n')
         sb.append("Android ").append(Build.VERSION.RELEASE).append(" (API ").append(Build.VERSION.SDK_INT).append(")\n")

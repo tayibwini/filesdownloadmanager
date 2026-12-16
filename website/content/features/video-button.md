@@ -4,7 +4,7 @@ title: Download videos from the button over the video in your browser
 headline: Click the button over a video. Pick a quality. Done.
 line: A button beside any video names its best quality; click it, or open its menu and pick another, and the download starts.
 lede: With the MDM add-on, point at a video and a small button appears. Click it and the best quality downloads. Open its menu to pick another. MDM's main window stays out of your way: only a small progress window shows.
-description: The Download video button of the Mister Download Manager browser add-on: pick a video's quality on the page, in one click, in Chrome, Edge, Brave, Opera, Vivaldi and Firefox.
+description: The Download video button of the Files Download Manager browser add-on: pick a video's quality on the page, in one click, in Chrome, Edge, Brave, Opera, Vivaldi and Firefox.
 group: downloading
 order: 25
 since: 0.6

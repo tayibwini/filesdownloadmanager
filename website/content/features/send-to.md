@@ -4,7 +4,7 @@ title: Send a download to your phone or another computer
 headline: Right-click. It downloads over there.
 line: Hand a download to your phone or another computer on your network, from the right-click menu.
 lede: Found a big file on your computer that you want on your phone? Right-click it, choose Send to, and pick the device. It downloads there, or the finished file is handed over. Nothing goes through the internet.
-description: Send a download from Mister Download Manager to your phone or another computer on the same network: right-click, Send to, pick the device. Paired once with a code; no account, no cloud.
+description: Send a download from Files Download Manager to your phone or another computer on the same network: right-click, Send to, pick the device. Paired once with a code; no account, no cloud.
 group: network
 order: 232
 since: 0.6

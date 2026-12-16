@@ -28,7 +28,7 @@ MDM installs an update only when it is signed by MDM's release key and the file 
 
 ## Which version do I have?
 
-**Help → About Mister Download Manager** shows it.
+**Help → About Files Download Manager** shows it.
 
 ## "Too many requests from your network"
 

@@ -331,11 +331,11 @@ def wanted(key, row, forms):
 
 def render_pot(en):
     header = header_block(
-        [("Project-Id-Version", "Mister Download Manager"),
+        [("Project-Id-Version", "Files Download Manager"),
          ("Report-Msgid-Bugs-To", "https://github.com/anefzaoui/misterdownloadmanager/issues"),
          ("Language", ""), ("MIME-Version", "1.0"), ("Content-Type", "text/plain; charset=UTF-8"),
          ("Content-Transfer-Encoding", "8bit"), ("Plural-Forms", "nplurals=2; plural=(n != 1);")],
-        ["# Mister Download Manager: every English text of the interface, made from i18n/en.tsv",
+        ["# Files Download Manager: every English text of the interface, made from i18n/en.tsv",
          "# by tools/i18n/po.py: the template Weblate starts a new language from."])
     body = [entry(key, cols, notes, [""] * (2 if key[0] in PLURALS else 1), False)
             for key, cols, notes in en]
@@ -348,12 +348,12 @@ def render_po(code, english_name, native, en, catalog, old_header):
         used = {len(r["text"].split("|")) for k, r in catalog.rows.items() if k[0] in PLURALS}
         forms = plural_forms(code, used.pop() if len(used) == 1 else None)
         header = header_block(
-            [("Project-Id-Version", "Mister Download Manager"),
+            [("Project-Id-Version", "Files Download Manager"),
              ("Report-Msgid-Bugs-To", "https://github.com/anefzaoui/misterdownloadmanager/issues"),
              ("Language", code), ("MIME-Version", "1.0"),
              ("Content-Type", "text/plain; charset=UTF-8"), ("Content-Transfer-Encoding", "8bit"),
              ("Plural-Forms", forms)],
-            [f"# Mister Download Manager in {english_name} ({native}), made from i18n/{code}.tsv by",
+            [f"# Files Download Manager in {english_name} ({native}), made from i18n/{code}.tsv by",
              f"# tools/i18n/po.py. Translate it on {WEBLATE},",
              f"# or edit i18n/{code}.tsv (see CONTRIBUTING.md)."])
     forms = nplurals(header)

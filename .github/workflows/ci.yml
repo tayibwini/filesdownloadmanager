@@ -253,7 +253,7 @@ jobs:
         if: runner.os == 'macOS'
         run: |
           cargo build --release -p mdm-nmhost
-          tools/safari/selftest.sh target/release/misterdownloadmanager-nmhost
+          tools/safari/selftest.sh target/release/filesdownloadmanager-nmhost
 
   # Windows 7 SP1's build (docs/windows-7.md): Rust's win7 targets with the pinned nightly and its
   # rust-src (tools/win7/toolchain.txt, -Zbuild-std through tools/win7/cargo.ps1). GitHub has no
@@ -320,7 +320,7 @@ jobs:
       - name: Windows 7 has every function the programs import
         shell: pwsh
         run: |
-          $programs = "misterdownloadmanager", "misterdownloadmanager-nmhost", "misterdownloadmanager-cli", "misterdownloadmanager-mcp" |
+          $programs = "filesdownloadmanager", "filesdownloadmanager-nmhost", "filesdownloadmanager-cli", "filesdownloadmanager-mcp" |
             ForEach-Object { "target/$env:TARGET/release/$_.exe" }
           python tools/win7/imports.py check @programs
           if ($LASTEXITCODE) { throw "a program imports a function Windows 7 doesn't have" }

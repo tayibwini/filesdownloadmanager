@@ -210,7 +210,7 @@ def check(event: dict, files: list[str], read=lambda path: "") -> list[Result]:
             "website: tools/shots/README.md says how to take them, CONTRIBUTING.md#screenshots how to show them; push them to the `pr-shots` "
             "branch as `<pr number>/<name>.png` and embed them as "
             "`![what it shows](https://raw.githubusercontent.com/anefzaoui/"
-            "misterdownloadmanager/pr-shots/<pr number>/<name>.png)`, or drop the images into "
+            "filesdownloadmanager/pr-shots/<pr number>/<name>.png)`, or drop the images into "
             "the description box on GitHub. A change with nothing to see (a text only the "
             "logs show, a hidden setting) says so in a line `Screenshots: none (<why>)`."))
     if login.lower() not in NO_ISSUE_NEEDED and not ISSUE_LINK.search(body):
@@ -283,7 +283,7 @@ THIS_REPO = "anefzaoui/misterdownloadmanager"
 def local_event(body: str, author: str, same_repo: bool) -> dict:
     """The event CI would see for a description written in a file: a fork's pull request by
     `author` (empty: an outside contributor), or a branch of this repository's."""
-    head = THIS_REPO if same_repo else "a-fork/misterdownloadmanager"
+    head = THIS_REPO if same_repo else "a-fork/filesdownloadmanager"
     return {"repository": {"full_name": THIS_REPO},
             "pull_request": {"body": body, "user": {"login": author, "type": "User"},
                              "head": {"repo": {"full_name": head}}}}

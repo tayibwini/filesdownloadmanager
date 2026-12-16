@@ -1,12 +1,12 @@
 {
   "name": {
-    "message": "Mister Download Manager"
+    "message": "Files Download Manager"
   },
   "description": {
-    "message": "دانلودها را از مرورگر به Mister Download Manager منتقل می‌کند."
+    "message": "دانلودها را از مرورگر به Files Download Manager منتقل می‌کند."
   },
   "menu": {
-    "message": "دانلود با Mister Download Manager"
+    "message": "دانلود با Files Download Manager"
   },
   "video_download": {
     "message": "دانلود ویدیو"
@@ -30,19 +30,19 @@
     "message": "تنظیمات دکمه..."
   },
   "video_sent": {
-    "message": "به Mister Download Manager ارسال شد"
+    "message": "به Files Download Manager ارسال شد"
   },
   "menu_selected": {
-    "message": "پیوندهای انتخاب شده را با Mister Download Manager بارگیری کن"
+    "message": "پیوندهای انتخاب شده را با Files Download Manager بارگیری کن"
   },
   "menu_all": {
-    "message": "همه پیوندها را با Mister Download Manager بارگیری کن"
+    "message": "همه پیوندها را با Files Download Manager بارگیری کن"
   },
   "status_connected": {
-    "message": "به Mister Download Manager متصل شد"
+    "message": "به Files Download Manager متصل شد"
   },
   "status_connected_version": {
-    "message": "به Mister Download Manager $version$ متصل شد",
+    "message": "به Files Download Manager $version$ متصل شد",
     "placeholders": {
       "version": {
         "content": "$1",
@@ -57,22 +57,22 @@
     "message": "در این سایت متوقف شد: بارگیری‌های آن در مرورگر می‌مانند"
   },
   "status_not_installed": {
-    "message": "Mister Download Manager نصب نشده است یا یکپارچه‌سازی آن با مرورگر تنظیم نشده است"
+    "message": "Files Download Manager نصب نشده است یا یکپارچه‌سازی آن با مرورگر تنظیم نشده است"
   },
   "status_forbidden": {
-    "message": "Mister Download Manager این نسخه از افزونه را نمی‌پذیرد"
+    "message": "Files Download Manager این نسخه از افزونه را نمی‌پذیرد"
   },
   "status_not_running": {
-    "message": "Mister Download Manager به موقع شروع نشد"
+    "message": "Files Download Manager به موقع شروع نشد"
   },
   "status_host_failed": {
-    "message": "اتصال به Mister Download Manager برقرار نشد"
+    "message": "اتصال به Files Download Manager برقرار نشد"
   },
   "status_too_large": {
     "message": "جزئیات این بارگیری برای واگذاری بیش از حد بزرگ بود"
   },
   "status_update_app": {
-    "message": "Mister Download Manager را به‌روزرسانی کنید تا از همه قابلیت‌های این افزونه استفاده کنید"
+    "message": "Files Download Manager را به‌روزرسانی کنید تا از همه قابلیت‌های این افزونه استفاده کنید"
   },
   "popup_take": {
     "message": "دریافت بارگیری‌ها از این مرورگر"
@@ -81,10 +81,10 @@
     "message": "بارگیری‌ها از طریق پروکسی یا افزونه VPN این مرورگر ارسال شوند"
   },
   "popup_proxy_title": {
-    "message": "Mister Download Manager سپس از طریق همان پروکسی این مرورگر بارگیری می‌کند. مرورگر یک‌بار از شما اجازه می‌گیرد؛ با خاموش کردن این گزینه، اجازه لغو می‌شود."
+    "message": "Files Download Manager سپس از طریق همان پروکسی این مرورگر بارگیری می‌کند. مرورگر یک‌بار از شما اجازه می‌گیرد؛ با خاموش کردن این گزینه، اجازه لغو می‌شود."
   },
   "popup_proxy_title_chromium": {
-    "message": "Mister Download Manager از طریق همان پراکسی این مرورگر بارگیری می‌کند. وقتی این گزینه خاموش باشد، افزونه پراکسی مرورگر را نمی‌خواند."
+    "message": "Files Download Manager از طریق همان پراکسی این مرورگر بارگیری می‌کند. وقتی این گزینه خاموش باشد، افزونه پراکسی مرورگر را نمی‌خواند."
   },
   "popup_exclude_site": {
     "message": "هرگز بارگیری‌های $site$ را دریافت نکنید",
@@ -117,7 +117,7 @@
     "message": "بارگیری‌های آن تا وقتی این را خاموش کنید یا مرورگر را ببندید به مرورگر می‌روند"
   },
   "popup_open": {
-    "message": "باز کردن Mister Download Manager"
+    "message": "باز کردن Files Download Manager"
   },
   "popup_options": {
     "message": "گزینه‌ها..."
@@ -141,7 +141,7 @@
     "message": "آن را از Chrome Web Store اضافه کنید"
   },
   "popup_access": {
-    "message": "این مرورگر هنوز به Mister Download Manager اجازه نمی‌دهد وب‌سایت‌ها را بخواند، بنابراین بارگیری‌های آن‌ها در مرورگر می‌ماند."
+    "message": "این مرورگر هنوز به Files Download Manager اجازه نمی‌دهد وب‌سایت‌ها را بخواند، بنابراین بارگیری‌های آن‌ها در مرورگر می‌ماند."
   },
   "popup_access_allow": {
     "message": "اجازه در همه سایت‌ها"
@@ -180,7 +180,7 @@
     "message": "«استفاده از یکپارچه‌سازی پیشرفته مرورگر» در گزینه‌ها ← عمومی خاموش است."
   },
   "declined_torrents": {
-    "message": "این یک تورنت است و «باز کردن پیوندهای مگنت و فایل‌های .torrent با Mister Download Manager» در تنظیمات تورنت خاموش است."
+    "message": "این یک تورنت است و «باز کردن پیوندهای مگنت و فایل‌های .torrent با Files Download Manager» در تنظیمات تورنت خاموش است."
   },
   "declined_site_access": {
     "message": "افزونه اجازه خواندن این سایت را ندارد (دسترسی سایت مرورگر)."
@@ -225,16 +225,16 @@
     "message": "ویدیویی برای دانلود در اینجا نیست"
   },
   "video_playlist": {
-    "message": "فهرستی از ویدیوها: آن‌ها را در Mister Download Manager انتخاب کنید"
+    "message": "فهرستی از ویدیوها: آن‌ها را در Files Download Manager انتخاب کنید"
   },
   "video_no_ytdlp": {
-    "message": "Mister Download Manager برای این ویدیو به yt-dlp نیاز دارد"
+    "message": "Files Download Manager برای این ویدیو به yt-dlp نیاز دارد"
   },
   "video_too_long": {
     "message": "جست‌وجو بیش از حد طول کشید"
   },
   "video_busy": {
-    "message": "Mister Download Manager با ویدیوهای دیگر مشغول است"
+    "message": "Files Download Manager با ویدیوهای دیگر مشغول است"
   },
   "video_queued": {
     "message": "به صف اضافه شد"
@@ -258,7 +258,7 @@
     "message": "این رایانه"
   },
   "popup_send_remote": {
-    "message": "یک Mister Download Manager دیگر (یک سرور)"
+    "message": "یک Files Download Manager دیگر (یک سرور)"
   },
   "popup_remote_code": {
     "message": "کد جفت‌سازی"
@@ -270,7 +270,7 @@
     "message": "جفت کردن"
   },
   "popup_remote_help": {
-    "message": "یک بار آدرس آن را باز کنید و گواهی آن را بپذیرید، سپس کدی را از گزینه‌ها، از راه دور، جفت کردن دستگاه (یا misterdownloadmanager-cli pair) وارد کنید."
+    "message": "یک بار آدرس آن را باز کنید و گواهی آن را بپذیرید، سپس کدی را از گزینه‌ها، از راه دور، جفت کردن دستگاه (یا filesdownloadmanager-cli pair) وارد کنید."
   },
   "status_remote": {
     "message": "دانلودها به $address$ می‌روند",
@@ -415,7 +415,7 @@
     "message": "بارگیری یک بخش از اینجا..."
   },
   "video_failed": {
-    "message": "Mister Download Manager نصب نشده است یا اجرا نشد"
+    "message": "Files Download Manager نصب نشده است یا اجرا نشد"
   },
   "video_download_best": {
     "message": "بارگیری بهترین کیفیت"
@@ -442,7 +442,7 @@
     "message": "فراموش کردن"
   },
   "popup_gear": {
-    "message": "گزینه‌ها در Mister Download Manager"
+    "message": "گزینه‌ها در Files Download Manager"
   },
   "popup_tabs": {
     "message": "بخش‌های بازشو"
@@ -475,7 +475,7 @@
     "message": "مکث شد"
   },
   "popup_conn_update": {
-    "message": "به‌روزرسانی Mister Download Manager"
+    "message": "به‌روزرسانی Files Download Manager"
   },
   "popup_conn_remote": {
     "message": "در حال ارسال به $server$",
@@ -526,7 +526,7 @@
     }
   },
   "popup_dl_remote": {
-    "message": "این‌ها بارگیری‌های Mister Download Manager در $server$ هستند. فایل‌هایشان را آنجا باز کنید.",
+    "message": "این‌ها بارگیری‌های Files Download Manager در $server$ هستند. فایل‌هایشان را آنجا باز کنید.",
     "placeholders": {
       "server": {
         "content": "$1",
@@ -535,7 +535,7 @@
     }
   },
   "popup_dl_more": {
-    "message": "جدیدترین $shown$ از $total$. Mister Download Manager همه آن‌ها را فهرست می‌کند.",
+    "message": "جدیدترین $shown$ از $total$. Files Download Manager همه آن‌ها را فهرست می‌کند.",
     "placeholders": {
       "shown": {
         "content": "$1",
@@ -606,7 +606,7 @@
     "message": "هنوز بارگیری‌ای وجود ندارد"
   },
   "popup_dl_none_text": {
-    "message": "آنچه با Mister Download Manager بارگیری می‌کنید، اینجا نمایش داده می‌شود."
+    "message": "آنچه با Files Download Manager بارگیری می‌کنید، اینجا نمایش داده می‌شود."
   },
   "popup_dl_no_match": {
     "message": "هیچ موردی مطابقت ندارد"
@@ -624,28 +624,28 @@
     "message": "نمایش همه بارگیری‌ها"
   },
   "popup_list_off": {
-    "message": "Mister Download Manager در حال اجرا نیست"
+    "message": "Files Download Manager در حال اجرا نیست"
   },
   "popup_list_off_text": {
     "message": "آن را اجرا کنید تا بارگیری‌هایتان را اینجا ببینید."
   },
   "popup_list_start": {
-    "message": "اجرای Mister Download Manager"
+    "message": "اجرای Files Download Manager"
   },
   "popup_list_old": {
-    "message": "به‌روزرسانی Mister Download Manager"
+    "message": "به‌روزرسانی Files Download Manager"
   },
   "popup_list_old_text": {
     "message": "این نسخه هنوز نمی‌تواند بارگیری‌هایش را اینجا فهرست کند."
   },
   "popup_list_busy": {
-    "message": "Mister Download Manager مشغول است. در حال تلاش مجدد..."
+    "message": "Files Download Manager مشغول است. در حال تلاش مجدد..."
   },
   "popup_list_unreached": {
-    "message": "امکان دسترسی به Mister Download Manager وجود ندارد"
+    "message": "امکان دسترسی به Files Download Manager وجود ندارد"
   },
   "popup_list_remote_unreachable": {
-    "message": "امکان دسترسی به Mister Download Manager در $server$ وجود ندارد",
+    "message": "امکان دسترسی به Files Download Manager در $server$ وجود ندارد",
     "placeholders": {
       "server": {
         "content": "$1",
@@ -828,10 +828,10 @@
     "message": "این سیستم نمی‌تواند این کار را انجام دهد."
   },
   "popup_act_off": {
-    "message": "Mister Download Manager در حال اجرا نیست."
+    "message": "Files Download Manager در حال اجرا نیست."
   },
   "popup_act_busy": {
-    "message": "Mister Download Manager به‌موقع پاسخ نداد. دوباره امتحان کنید."
+    "message": "Files Download Manager به‌موقع پاسخ نداد. دوباره امتحان کنید."
   },
   "popup_act_failed": {
     "message": "این کار انجام نشد. دوباره امتحان کنید."

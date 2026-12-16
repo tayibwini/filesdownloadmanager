@@ -4,7 +4,7 @@ title: Run in the notification area: start hidden, hide progress windows
 headline: Out of the way. Still downloading.
 line: Starts with the computer in the notification area, and hides progress windows there while they run.
 lede: MDM can start with your computer and wait in the notification area, its window closed and its downloads running. A download's progress window can go there too, with one click.
-description: Mister Download Manager starts with your computer in the notification area, hides progress windows there in one click, and uses little memory there.
+description: Files Download Manager starts with your computer in the notification area, hides progress windows there in one click, and uses little memory there.
 group: app
 order: 310
 since: 0.5
@@ -16,7 +16,7 @@ help: getting-started.md#the-tray-icon
 
 ## Starts with the computer, without getting in front
 
-Tick **Launch Mister Download Manager on startup** in **Options → General** and MDM starts
+Tick **Launch Files Download Manager on startup** in **Options → General** and MDM starts
 when you sign in, hidden, its icon in the notification area. Its downloads, queues, the
 **Scheduler** and downloads from the browser all run from there. Click the icon, or start MDM
 again, and the window opens as usual.
@@ -33,7 +33,7 @@ title bar's menu (Alt+Space). On Linux and macOS it is at the end of the tab row
 carries on.
 
 On macOS, right-click the menu bar icon and choose the file name to open its progress window. Each
-running download shows its percentage when available. **Open Mister Download Manager** opens the
+running download shows its percentage when available. **Open Files Download Manager** opens the
 main window. On Windows and Linux, right-click the tray icon and choose the download under
 **Downloads in progress**. Double-clicking the download in the list brings its window back
 too.
@@ -88,7 +88,7 @@ Click the tray icon and it lists every running download with its speed and time 
 running downloads with their progress, speed and time left, and **Pause**, **Resume** and
 **Cancel** on each. It stays open while the main window waits in the notification area, on top
 of other windows unless you untick **Stay on top** in its menu, and opens again where you left
-it, at its size. **Open Mister Download Manager** at its bottom brings the main window back
+it, at its size. **Open Files Download Manager** at its bottom brings the main window back
 ([how](getting-started.md#mini-mode)).
 
 ## One summary, not twenty pop-ups
