@@ -1713,7 +1713,7 @@ impl App {
                 note(
                     ui,
                     crate::i18n::t(
-                        "They come from a newer Mister Download Manager: what this version doesn't know is kept for when it is updated.",
+                        "They come from a newer Files Download Manager: what this version doesn't know is kept for when it is updated.",
                     ),
                     false,
                 );

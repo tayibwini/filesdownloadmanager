@@ -18,8 +18,8 @@ use serde_json::json;
 #[derive(Parser)]
 #[command(
     version,
-    about = "Mister Download Manager command line",
-    long_about = "Mister Download Manager command line: downloads, videos and torrents without the \
+    about = "Files Download Manager command line",
+    long_about = "Files Download Manager command line: downloads, videos and torrents without the \
                   window, and the running app's automation API. Guide: \
                   https://misterdownloadmanager.com/help/command-line.html"
 )]
@@ -716,7 +716,7 @@ impl std::error::Error for Reported {}
 /// `{"error"}` answer fails the command.
 fn ask(cmd: mdm_ipc::Command) -> anyhow::Result<()> {
     let answer = mdm_ipc::request(&cmd)
-        .map_err(|e| anyhow::anyhow!("Mister Download Manager isn't running ({e})"))?;
+        .map_err(|e| anyhow::anyhow!("Files Download Manager isn't running ({e})"))?;
     println!("{answer}");
     if serde_json::from_str::<mdm_ipc::api::ErrorAnswer>(&answer).is_ok() {
         return Err(Reported.into());
@@ -736,7 +736,7 @@ fn status_command(
         query: Some("list".into()),
         ..Default::default()
     })
-    .map_err(|e| anyhow::anyhow!("Mister Download Manager isn't running ({e})"))?;
+    .map_err(|e| anyhow::anyhow!("Files Download Manager isn't running ({e})"))?;
 
     if serde_json::from_str::<mdm_ipc::api::ErrorAnswer>(&answer).is_ok() {
         println!("{answer}");
@@ -871,7 +871,7 @@ fn pair(json: bool) -> anyhow::Result<()> {
         pair: true,
         ..Default::default()
     })
-    .map_err(|e| anyhow::anyhow!("Mister Download Manager isn't running ({e})"))?;
+    .map_err(|e| anyhow::anyhow!("Files Download Manager isn't running ({e})"))?;
     match mdm_ipc::api::parse::<mdm_ipc::api::PairAnswer>(&answer).map_err(anyhow::Error::msg)? {
         Ok(a) => {
             println!("{}", a.qr);
@@ -906,7 +906,7 @@ fn send_to(ask: mdm_ipc::SendTo) -> mdm_ipc::Command {
 fn pair_with(address: String, code: String) -> anyhow::Result<()> {
     let request = |cmd: &mdm_ipc::Command| {
         mdm_ipc::request(cmd)
-            .map_err(|e| anyhow::anyhow!("Mister Download Manager isn't running ({e})"))
+            .map_err(|e| anyhow::anyhow!("Files Download Manager isn't running ({e})"))
     };
     let first = request(&send_to(mdm_ipc::SendTo::Pair { address, code }))?;
     if serde_json::from_str::<mdm_ipc::api::ErrorAnswer>(&first).is_ok() {

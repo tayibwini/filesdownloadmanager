@@ -1,4 +1,4 @@
-//! Mister Download Manager updating itself: how this copy was installed, the release file that
+//! Files Download Manager updating itself: how this copy was installed, the release file that
 //! replaces it, and that file fetched and checked against the release's SHA256SUMS.txt, whose
 //! signature by MDM's release key ([`crate::signed_by_mdm`]) is checked first. Putting the file
 //! in place is the app's (`crates/app/src/update.rs`): it has to close itself to do it.
@@ -907,11 +907,11 @@ Connection: close
     #[test]
     fn bundles_on_a_mac() {
         let exe = Path::new(
-            "/Applications/Mister Download Manager.app/Contents/MacOS/misterdownloadmanager",
+            "/Applications/Files Download Manager.app/Contents/MacOS/misterdownloadmanager",
         );
         assert_eq!(
             app_bundle(exe).as_deref(),
-            Some(Path::new("/Applications/Mister Download Manager.app"))
+            Some(Path::new("/Applications/Files Download Manager.app"))
         );
         assert_eq!(
             app_bundle(Path::new("/usr/bin/misterdownloadmanager")),

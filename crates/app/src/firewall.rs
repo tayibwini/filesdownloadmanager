@@ -128,7 +128,7 @@ fn read() -> State {
 }
 
 /// `--firewall-allow`, started elevated by Allow (Windows' admin prompt): adds this program's
-/// two inbound rules (TCP, UDP), named "Mister Download Manager". It takes no path or rule from
+/// two inbound rules (TCP, UDP), named "Files Download Manager". It takes no path or rule from
 /// its command line: what it adds is decided here, from its own program file, so no caller can
 /// make it open another program. Exit code 0 when done, 2 when Windows refused. Touches no data.
 #[cfg(windows)]
@@ -143,7 +143,7 @@ pub fn allow_main() -> std::process::ExitCode {
 }
 
 /// `--firewall-remove`, from the uninstaller or Torrent settings' Remove: this program's own
-/// inbound rules go (those named "Mister Download Manager" for this very program file; another
+/// inbound rules go (those named "Files Download Manager" for this very program file; another
 /// copy's stay). None there: nothing to do, no prompt. Not elevated and Windows refuses: it
 /// starts itself elevated once (Windows' admin prompt). Exit code 0 when none is left, 2 if some
 /// stay. Touches no data.

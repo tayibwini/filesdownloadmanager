@@ -207,7 +207,7 @@ impl Setup {
             ctx,
             "setup",
             // i18n: title of the first start's setup window (the language, the video helpers, the browser extension)
-            "Welcome to Mister Download Manager",
+            "Welcome to Files Download Manager",
             [W, h],
             false,
             winui::BG(),
@@ -244,7 +244,7 @@ impl Setup {
                 crate::i18n::t("Choose a language"),
                 // i18n: the first start's setup window, under "Choose a language"
                 crate::i18n::t(
-                    "Mister Download Manager shows every window in it. View → Language changes it later.",
+                    "Files Download Manager shows every window in it. View → Language changes it later.",
                 ),
             ),
             Step::Helpers => match &self.helpers {

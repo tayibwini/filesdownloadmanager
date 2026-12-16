@@ -1,4 +1,4 @@
-//! Mister Download Manager as an aria2 RPC server (#2171): programs that hand downloads to
+//! Files Download Manager as an aria2 RPC server (#2171): programs that hand downloads to
 //! aria2 over its JSON-RPC (AriaNg and the other web front-ends, browser add-ons that send to
 //! aria2, NAS tools, scripts) hand them to MDM instead, with no change on their side.
 //!

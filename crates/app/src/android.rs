@@ -875,7 +875,7 @@ fn open_list(data: &std::path::Path, what: &str) -> crate::store::Loaded {
     }
     mdm_crash::logs::init(data, mdm_crash::logs::APP);
     tracing::info!(
-        "Mister Download Manager {} ({}) {what}",
+        "Files Download Manager {} ({}) {what}",
         crate::help::VERSION,
         crate::help::COMMIT
     );
@@ -1385,7 +1385,7 @@ fn hand(cmd: mdm_ipc::Command) {
     // or pasted address, the clipboard, a video page, a download's start) ask edition.rs too.
     if let Some(why) = cmd.url.as_deref().and_then(crate::edition::refused) {
         tracing::info!("an address this edition doesn't download from, not added");
-        crate::dialogs::tell("Mister Download Manager", why);
+        crate::dialogs::tell("Files Download Manager", why);
         #[cfg(target_os = "android")]
         if let Some(ctx) = CONTEXT.get() {
             ctx.request_repaint();
@@ -2247,16 +2247,16 @@ pub fn alarm_words(queue: &str) -> String {
     let name = [("queue", crate::i18n::t(queue))];
     serde_json::json!({
         "waiting": crate::i18n::fmt(
-            // i18n: the phone's notification while Mister Download Manager, closed, waits a moment for a queue's start time to start it; {queue} = the queue's name
+            // i18n: the phone's notification while Files Download Manager, closed, waits a moment for a queue's start time to start it; {queue} = the queue's name
             crate::i18n::t("Starting the queue \"{queue}\" at its start time"),
             &name,
         ),
         "due_title": crate::i18n::fmt(
-            // i18n: the phone's notice at a queue's start time when Android doesn't let Mister Download Manager start it while it is closed; {queue} = the queue's name
+            // i18n: the phone's notice at a queue's start time when Android doesn't let Files Download Manager start it while it is closed; {queue} = the queue's name
             crate::i18n::t("The queue \"{queue}\" is due to start"),
             &name,
         ),
-        // i18n: the phone's notice at a queue's start time, under "The queue … is due to start": a tap opens Mister Download Manager and starts the queue
+        // i18n: the phone's notice at a queue's start time, under "The queue … is due to start": a tap opens Files Download Manager and starts the queue
         "due_text": crate::i18n::t("Tap to start it now"),
     })
     .to_string()

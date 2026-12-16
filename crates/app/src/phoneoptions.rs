@@ -1622,7 +1622,7 @@ impl App {
         // The head: the icon, the name, the version.
         let name = kit::layout(
             ui,
-            crate::i18n::t("Mister Download Manager"),
+            crate::i18n::t("Files Download Manager"),
             kit::Type::TitleLarge.font(),
             t.on_surface,
             w - 2.0 * kit::dp::MARGIN - 64.0,

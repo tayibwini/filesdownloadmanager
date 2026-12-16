@@ -194,12 +194,12 @@ impl Refused {
         match self {
             Refused::NotPackage => t(
                 // i18n: Import unfinished download: the file picked isn't one (not made by Export unfinished download, or cut short while it was copied)
-                "This file isn't an unfinished download exported by Mister Download Manager, or it is cut short.",
+                "This file isn't an unfinished download exported by Files Download Manager, or it is cut short.",
             )
             .into(),
             Refused::Newer(version) => fmt(
                 // i18n: Import unfinished download: the file was made by a newer MDM; {version} is its version number (like 0.7.0)
-                t("This file was exported by a newer Mister Download Manager ({version}): update this one to import it."),
+                t("This file was exported by a newer Files Download Manager ({version}): update this one to import it."),
                 &[("version", &crate::i18n::ltr(version.as_deref().unwrap_or("?")))],
             ),
             Refused::Name => t(
@@ -859,7 +859,7 @@ impl ImportWindow {
         let mut out = vec![fmt(
             // i18n: Import unfinished download: what the file holds; {file} = the download's name; {so_far} = like "1.20 GB of 2.00 GB (60%)"; {site} = the site it comes from (like example.com); {version} = the MDM that exported it (like 0.6.0)
             t(
-                "{file}: {so_far} downloaded from {site}, exported by Mister Download Manager {version}.",
+                "{file}: {so_far} downloaded from {site}, exported by Files Download Manager {version}.",
             ),
             &[
                 ("file", &isolate(&inc.file_name)),

@@ -1,4 +1,4 @@
-# Mister Download Manager in Russian (Русский): tools/i18n/translate.py
+# Files Download Manager in Russian (Русский): tools/i18n/translate.py
 # writes the rows marked '#, machine'; a native speaker deletes that line after checking.
 # context	source	translation (craft-i18n format, rows as in en.tsv)
 @id	language.name	Русский
@@ -26,7 +26,7 @@
 #. count in a dialog box
 #. never shown for a single download
 #. {n} = a number (keep the braces as they are)
-@plural	Are you sure you want to delete {n} download from Mister Download Manager list of downloads?|Are you sure you want to delete these {n} downloads from Mister Download Manager list of downloads?	Удалить {n} загрузку из списка Mister Download Manager?|Удалить {n} загрузки из списка Mister Download Manager?|Удалить {n} загрузок из списка Mister Download Manager?
+@plural	Are you sure you want to delete {n} download from Files Download Manager list of downloads?|Are you sure you want to delete these {n} downloads from Files Download Manager list of downloads?	Удалить {n} загрузку из списка Files Download Manager?|Удалить {n} загрузки из списка Files Download Manager?|Удалить {n} загрузок из списка Files Download Manager?
 #. count in a download's progress window
 #. a connection closed because the user lowered the download's number of connections while it ran (what it received is kept)
 #. {n} = a number (keep the braces as they are)
@@ -134,7 +134,7 @@
 #. Import download list: what the file holds; {file} = its name; {version} = the MDM that saved it (like 0.6.0); {n} = how many downloads
 #. {version} = a version number; {n} = a number (keep the braces as they are)
 #, machine
-@plural	{file} was saved by Mister Download Manager {version} and holds {n} download.|{file} was saved by Mister Download Manager {version} and holds {n} downloads.	Файл {file} сохранён в Mister Download Manager {version} и содержит {n} загрузку.|Файл {file} сохранён в Mister Download Manager {version} и содержит {n} загрузки.|Файл {file} сохранён в Mister Download Manager {version} и содержит {n} загрузок.
+@plural	{file} was saved by Files Download Manager {version} and holds {n} download.|{file} was saved by Files Download Manager {version} and holds {n} downloads.	Файл {file} сохранён в Files Download Manager {version} и содержит {n} загрузку.|Файл {file} сохранён в Files Download Manager {version} и содержит {n} загрузки.|Файл {file} сохранён в Files Download Manager {version} и содержит {n} загрузок.
 #. count in a download's progress window
 #. a connection closed because the server allows only that many
 #. {host} = a server name such as "example.com"; {n} = a number (keep the braces as they are)
@@ -687,7 +687,7 @@
 #, machine
 	About	О программе
 #. window title in the Help menu's windows (About, updates, shortcuts, Tell a friend)
-	About Mister Download Manager	О программе Mister Download Manager
+	About Files Download Manager	О программе Files Download Manager
 #. text in whereis.rs
 #. a download's server's round trip: {ms} a number of milliseconds, {reach} near, medium or far
 	about {ms} ms ({reach})	около {ms} мс ({reach})
@@ -819,7 +819,7 @@
 	Add many downloads	Добавить много загрузок
 #. window title in extension.rs
 #. title of the window that offers the browser extension
-	Add Mister Download Manager to your browser	Добавить Mister Download Manager в браузер
+	Add Files Download Manager to your browser	Добавить Files Download Manager в браузер
 #. message or event log entry in the main window; text in the tray icon's menu
 #. link in the empty download list: opens Add URL
 	Add new download	Добавить новую загрузку
@@ -991,7 +991,7 @@
 #. text in a dialog box
 #. the Exit when done window, under "Waiting for 2 downloads to finish.": after they finish, MDM closes
 #, machine
-	After that, Mister Download Manager will exit.	После этого Mister Download Manager закроется.
+	After that, Files Download Manager will exit.	После этого Files Download Manager закроется.
 #. text in a dialog box
 #. the Turn off computer window, under "Waiting for 2 downloads to finish.": after they finish, a countdown of {n} seconds, then sleep
 #. {n} = a number (keep the braces as they are)
@@ -1151,7 +1151,7 @@
 #. Options → Archives: where extracted files go
 	Always into a folder named after it	Всегда в папку с именем архива
 #. checkbox in a dialog box; text in settingsnames.rs
-	Always turn on Speed Limiter on Mister Download Manager startup	Всегда включать ограничитель скорости при запуске Mister Download Manager
+	Always turn on Speed Limiter on Files Download Manager startup	Всегда включать ограничитель скорости при запуске Files Download Manager
 #. text in regional.rs; text in the Scheduler window
 #. before noon, after a time of day (12-hour clock). Its pair is "PM": write both the same way (this language's own short marks, or both kept as AM and PM)
 	AM	AM
@@ -1271,7 +1271,7 @@
 	Archives and Link grabber	Архивы и Перехват ссылок
 #. text in a dialog box; text in phonekit.rs
 #. {name} = a file name (keep the braces as they are)
-	Are you sure you want to delete "{name}" from Mister Download Manager list of downloads?	Вы действительно хотите удалить «{name}» из списка загрузок Mister Download Manager?
+	Are you sure you want to delete "{name}" from Files Download Manager list of downloads?	Вы действительно хотите удалить «{name}» из списка загрузок Files Download Manager?
 #. text in countries.rs
 #. a country's name (where a download's server is)
 	Argentina	Аргентина
@@ -1512,7 +1512,7 @@
 #. text in the Options window
 #. Options → Export / Import settings: above Import from a file... and Paste text
 #, machine
-	Bring settings from another Mister Download Manager: choose its file, or copy its text there and paste it here. You see every change before it is made.	Перенос параметров из другой копии Mister Download Manager: выберите её файл или скопируйте там текст и вставьте его здесь. Вы сможете увидеть каждое изменение перед его применением.
+	Bring settings from another Files Download Manager: choose its file, or copy its text there and paste it here. You see every change before it is made.	Перенос параметров из другой копии Files Download Manager: выберите её файл или скопируйте там текст и вставьте его здесь. Вы сможете увидеть каждое изменение перед его применением.
 #. text in countries.rs
 #. a country's name (where a download's server is)
 	British Indian Ocean Territory	Британская территория в Индийском океане
@@ -1536,7 +1536,7 @@
 #, machine
 	Browser extension	Расширение браузера
 #. text in extension.rs
-	Browser integration isn't set up on this computer, so no browser can reach Mister Download Manager yet.	Интеграция с браузерами на этом компьютере не настроена, поэтому браузеры пока не могут взаимодействовать с Mister Download Manager.
+	Browser integration isn't set up on this computer, so no browser can reach Files Download Manager yet.	Интеграция с браузерами на этом компьютере не настроена, поэтому браузеры пока не могут взаимодействовать с Files Download Manager.
 #. text in settingsnames.rs
 #. Import settings: Options → Downloads → Cookies for video sites: the browser's profile
 #, machine
@@ -1876,7 +1876,7 @@
 #, machine
 	Choose the cookie file: until then, no cookies are used.	Выберите файл cookie: пока он не выбран, файлы cookie не используются.
 #. text in langpick.rs
-	Choose the language Mister Download Manager shows its windows in:	Выберите язык интерфейса Mister Download Manager:
+	Choose the language Files Download Manager shows its windows in:	Выберите язык интерфейса Files Download Manager:
 #. text in the Options window
 #. Options → Sites Logins → Cookies for video sites: the title of the window, and the tooltip of the button, that pick a browser profile's folder
 	Choose the profile's folder	Выбор папки профиля
@@ -1922,7 +1922,7 @@
 #. text in netcheck.rs
 #. the network notice's steps (#2545) for LuLu (macOS); Rules, Show..., Edit Rule, Allow are LuLu's own names
 #, machine
-	Click LuLu's icon in the menu bar → Rules → Show..., find Mister Download Manager, and edit its rule (Edit Rule) to Allow.	Нажмите на значок LuLu в строке меню → Rules → Show..., найдите Mister Download Manager и измените правило (Edit Rule) на Allow.
+	Click LuLu's icon in the menu bar → Rules → Show..., find Files Download Manager, and edit its rule (Edit Rule) to Allow.	Нажмите на значок LuLu в строке меню → Rules → Show..., найдите Files Download Manager и измените правило (Edit Rule) на Allow.
 #. message or event log entry in the main window; window title in cnl.rs
 #. title of the notice when Click'n'Load couldn't start
 #. window title: a web page used Click'n'Load (a link site's button that sends its links to this program)
@@ -2745,7 +2745,7 @@
 #. title of the window that sums up downloads added together (a playlist, a batch) once all are done
 	Downloads complete	Загрузки завершены
 #. text in win32.rs
-#. Windows' Settings → Default apps: what Mister Download Manager is
+#. Windows' Settings → Default apps: what Files Download Manager is
 	Downloads files, videos and torrents	Загружает файлы, видео и торренты
 #. message or event log entry in the main window
 #. the notice shown once, the first time a download comes from a browser's private (incognito) window: it stays in MDM's list like any other, after a restart too; where to turn that off. {options} = the Options window, {general} = its General tab, {checkbox} = the checkbox "Keep private-window downloads in the list"
@@ -2970,7 +2970,7 @@
 #, machine
 	Exit MDM when all downloads finish	Закрывать MDM после завершения всех загрузок
 #. checkbox in a download's progress window; checkbox in the Scheduler window
-	Exit Mister Download Manager when done	Выйти из Mister Download Manager по завершении
+	Exit Files Download Manager when done	Выйти из Files Download Manager по завершении
 #. text in a dialog box
 #. button, the Exit when done window's countdown (#2487): MDM exits at once
 #, machine
@@ -3416,7 +3416,7 @@
 #. text in phonesystem.rs
 #. the phone's first start: under "Share a link to it"
 #, machine
-	From any app, Share a link and choose Mister Download Manager.	Из любого приложения поделитесь ссылкой и выберите Mister Download Manager.
+	From any app, Share a link and choose Files Download Manager.	Из любого приложения поделитесь ссылкой и выберите Files Download Manager.
 #. option (radio button) in the Options window
 #. Options → Sites Logins → Cookies for video sites: read the cookies of the browser chosen in the list after it
 	From browser:	Из браузера:
@@ -3648,7 +3648,7 @@
 #, machine
 	History	История
 #. text in the Options window
-	Hold Alt while clicking a link to let the browser download it instead of Mister Download Manager.	Удерживайте Alt при нажатии на ссылку, чтобы скачать файл через браузер, а не через Mister Download Manager.
+	Hold Alt while clicking a link to let the browser download it instead of Files Download Manager.	Удерживайте Alt при нажатии на ссылку, чтобы скачать файл через браузер, а не через Files Download Manager.
 #. text in phone.rs; text in phonebrowser.rs
 #. the phone's bottom bar: the dashboard page (the speed, the counts, the storage)
 #. the phone's browser: a button, the home page
@@ -3706,7 +3706,7 @@
 #. a country's name (where a download's server is)
 	Hungary	Венгрия
 #. text in the Help menu's windows (About, updates, shortcuts, Tell a friend)
-	I download with Mister Download Manager: fast, free, and it looks like the download manager you already know. {link}	Я пользуюсь Mister Download Manager: быстрый, бесплатный и с привычным интерфейсом менеджера загрузок. {link}
+	I download with Files Download Manager: fast, free, and it looks like the download manager you already know. {link}	Я пользуюсь Files Download Manager: быстрый, бесплатный и с привычным интерфейсом менеджера загрузок. {link}
 #. text in countries.rs
 #. a country's name (where a download's server is)
 	Iceland	Исландия
@@ -3718,9 +3718,9 @@
 #. Options → DNS settings: checkbox: when the chosen DNS can't be reached, use the system's instead
 	If it can't be reached, use the system's DNS	Если недоступен, использовать системный DNS
 #. text in extension.rs
-#. under "macOS keeps Mister Download Manager out of …'s folder" (Test browser integration, the browser extension's window): how to allow it. The quoted words and System Settings → Privacy & Security → Full Disk Access are macOS's own: use Apple's words in this language, or keep the English ones when unsure
+#. under "macOS keeps Files Download Manager out of …'s folder" (Test browser integration, the browser extension's window): how to allow it. The quoted words and System Settings → Privacy & Security → Full Disk Access are macOS's own: use Apple's words in this language, or keep the English ones when unsure
 #, machine
-	If macOS asks whether it may access data from other apps, allow it. Or turn on Mister Download Manager in System Settings → Privacy & Security → Full Disk Access. Then press Set it up.	Если macOS спросит, может ли приложение получить доступ к данным из других приложений, разрешите. Или включите Mister Download Manager в Системных настройках → Конфиденциальность и безопасность → Полный доступ к диску. Затем нажмите «Настроить».
+	If macOS asks whether it may access data from other apps, allow it. Or turn on Files Download Manager in System Settings → Privacy & Security → Full Disk Access. Then press Set it up.	Если macOS спросит, может ли приложение получить доступ к данным из других приложений, разрешите. Или включите Files Download Manager в Системных настройках → Конфиденциальность и безопасность → Полный доступ к диску. Затем нажмите «Настроить».
 #. text in errors.rs
 #. what to do when a helper's server couldn't be reached; {proxy} = the Options tab Proxy / Socks; {name} = yt-dlp, ffmpeg or gallery-dl; {helpers} and {other} = the buttons Helpers and Use another program
 #. {name} = a file name (keep the braces as they are)
@@ -3754,7 +3754,7 @@
 #. value in a column's filter list in the download list
 	In a queue	В очереди
 #. text in phonesystem.rs
-#. the phone's first start: under "Open links with Mister Download Manager"
+#. the phone's first start: under "Open links with Files Download Manager"
 #, machine
 	In Android's settings: Open by default	В настройках Android: Открывать по умолчанию
 #. text in phoneoptions.rs
@@ -3763,7 +3763,7 @@
 #. text in netcheck.rs
 #. the network notice's steps (#2545) for Little Snitch (macOS); Network Monitor and Allow are its own names
 #, machine
-	In Little Snitch, allow Mister Download Manager: choose Allow for its connections in Network Monitor, or add a rule (+) for it with Allow.	В Little Snitch разрешите Mister Download Manager: выберите Allow для его подключений в Network Monitor или добавьте разрешающее правило (+) с Allow.
+	In Little Snitch, allow Files Download Manager: choose Allow for its connections in Network Monitor, or add a rule (+) for it with Allow.	В Little Snitch разрешите Files Download Manager: выберите Allow для его подключений в Network Monitor или добавьте разрешающее правило (+) с Allow.
 #. text in netcheck.rs
 #. the network notice's steps (#2545) for OpenSnitch (Linux); {program} = MDM's program file
 #, machine
@@ -4229,7 +4229,7 @@
 #. a country's name (where a download's server is)
 	Latvia	Латвия
 #. text in the Options window; text in settingsnames.rs
-	Launch Mister Download Manager on startup	Запускать Mister Download Manager при запуске системы
+	Launch Files Download Manager on startup	Запускать Files Download Manager при запуске системы
 #. text in settingsnames.rs; checkbox in the Add torrent window
 #. Torrent settings: MDM doesn't take magnet links (from the browser or the system); another torrent program gets them
 #, machine
@@ -4248,7 +4248,7 @@
 #. message or event log entry in the main window
 #. the Windows Firewall question's headline: may other torrent users' computers (peers) connect to MDM?
 #, machine
-	Let other peers connect to Mister Download Manager?	Разрешить другим пирам подключаться к Mister Download Manager?
+	Let other peers connect to Files Download Manager?	Разрешить другим пирам подключаться к Files Download Manager?
 #. checkbox in the Options window; text in settingsnames.rs
 #. Options → Remote check box (off by default)
 	Let phones and computers on the local network control MDM	Разрешить телефонам и компьютерам в локальной сети управлять MDM
@@ -4314,7 +4314,7 @@
 #. Site rule / a download's Connection settings: a header MDM sets itself for each request (Range, Host…) can't be typed; {line} is the line's number, {name} the header's name
 #. {name} = a file name (keep the braces as they are)
 #, machine
-	Line {line}: Mister Download Manager sets {name} itself	Строка {line}: Mister Download Manager устанавливает {name} самостоятельно
+	Line {line}: Files Download Manager sets {name} itself	Строка {line}: Files Download Manager устанавливает {name} самостоятельно
 #. text in requestedit.rs
 #. Site rule / a download's Connection settings: a header's value (or the User-Agent) holds a control character; {line} is the line's number
 #, machine
@@ -4449,10 +4449,10 @@
 	macOS checks the files marked this way: Gatekeeper before a program first opens. Unticked, no download is marked.	macOS проверяет файлы с такой меткой: Gatekeeper — перед первым запуском программы. Если чекбокс снят, метка не ставится.
 #. text in extension.rs
 #. a check of Test browser integration, and the browser extension's window (macOS): macOS refused to let MDM read or write a browser's folder (where the browser finds MDM's helper)
-	macOS keeps Mister Download Manager out of a browser's folder.	macOS не позволяет Mister Download Manager получить доступ к папке браузера.
+	macOS keeps Files Download Manager out of a browser's folder.	macOS не позволяет Files Download Manager получить доступ к папке браузера.
 #. text in extension.rs
 #. a check of Test browser integration, and the browser extension's window (macOS): macOS refused to let MDM read or write {browser}'s folder (where the browser finds MDM's helper); {browser} is a browser's name
-	macOS keeps Mister Download Manager out of {browser}'s folder.	macOS не позволяет Mister Download Manager получить доступ к папке {browser}.
+	macOS keeps Files Download Manager out of {browser}'s folder.	macOS не позволяет Files Download Manager получить доступ к папке {browser}.
 #. text in countries.rs
 #. a country's name (where a download's server is)
 	Madagascar	Мадагаскар
@@ -4782,81 +4782,81 @@
 #. legend: pieces not downloaded yet
 	Missing	Отсутствует
 #. message or event log entry in the main window; window title in a dialog box; text in the Help menu's windows (About, updates, shortcuts, Tell a friend); text in phoneoptions.rs
-	Mister Download Manager	Mister Download Manager
+	Files Download Manager	Files Download Manager
 #. text in unix.rs
 #. Linux, at start, on the terminal and in a message box: a library the window needs isn't installed; {libraries} = its file names (libxkbcommon-x11.so.0…), left as they are
-	Mister Download Manager can't open its window: this system lacks {libraries}.	Mister Download Manager не может открыть окно: в этой системе отсутствуют библиотеки {libraries}.
+	Files Download Manager can't open its window: this system lacks {libraries}.	Files Download Manager не может открыть окно: в этой системе отсутствуют библиотеки {libraries}.
 #. text in lib.rs
-#. Windows 10 and 11: a message box when Mister Download Manager can't draw its windows at all: none of the ways it draws them (Direct3D 12, Windows' software renderer for it, OpenGL) started on this computer; {details} = the system's error, in English
+#. Windows 10 and 11: a message box when Files Download Manager can't draw its windows at all: none of the ways it draws them (Direct3D 12, Windows' software renderer for it, OpenGL) started on this computer; {details} = the system's error, in English
 #. \\n starts a new line: break lines where they fit the translation
 #, machine
-	Mister Download Manager can't open its windows: none of the ways it draws them worked on this computer. Install or update your graphics card's driver (from its maker or Windows Update), then start Mister Download Manager again.\n\n{details}	Mister Download Manager не удаётся открыть свои окна: на этом компьютере не сработал ни один из способов их отрисовки. Установите или обновите драйвер видеокарты (с сайта производителя или через Центр обновления Windows), затем снова запустите Mister Download Manager.\n\n{details}
+	Files Download Manager can't open its windows: none of the ways it draws them worked on this computer. Install or update your graphics card's driver (from its maker or Windows Update), then start Files Download Manager again.\n\n{details}	Files Download Manager не удаётся открыть свои окна: на этом компьютере не сработал ни один из способов их отрисовки. Установите или обновите драйвер видеокарты (с сайта производителя или через Центр обновления Windows), затем снова запустите Files Download Manager.\n\n{details}
 #. text in softgl.rs
-#. Windows 7: a system message box (Yes / No) when Mister Download Manager can't draw its windows because this computer's graphics driver has no OpenGL 2.1 (a PC without its graphics card's driver, a virtual machine, Remote Desktop); Mesa's software renderer (llvmpipe, keep the name) can draw them instead; {size} = its download's size (e.g. 66.3 MB); {details} = the system's error, in English
+#. Windows 7: a system message box (Yes / No) when Files Download Manager can't draw its windows because this computer's graphics driver has no OpenGL 2.1 (a PC without its graphics card's driver, a virtual machine, Remote Desktop); Mesa's software renderer (llvmpipe, keep the name) can draw them instead; {size} = its download's size (e.g. 66.3 MB); {details} = the system's error, in English
 #. {size} = a file size such as "4.2 MB" (keep the braces as they are)
 #. \\n starts a new line: break lines where they fit the translation
 #, machine
-	Mister Download Manager can't open its windows: on Windows 7 it needs a graphics driver with OpenGL 2.1 or later, and this computer's has none.\n\nMesa's software renderer (llvmpipe) can draw them without one. Download it now ({size}, from Mesa's builds on GitHub)? Mister Download Manager then starts again and draws with it.\n\nOr choose No, install your graphics card's driver (from its maker or Windows Update), and start Mister Download Manager again.\n\n{details}	Mister Download Manager не удаётся открыть свои окна: в Windows 7 требуется видеодрайвер с поддержкой OpenGL 2.1 или новее, а на этом компьютере он отсутствует.\n\nПрограммный отрисовщик Mesa (llvmpipe) может отрисовывать окна без него. Загрузить его сейчас ({size}, из сборок Mesa на GitHub)? После этого Mister Download Manager перезапустится и будет использовать его.\n\nИли нажмите «Нет», установите драйвер видеокарты (с сайта производителя или через Центр обновления Windows) и снова запустите Mister Download Manager.\n\n{details}
+	Files Download Manager can't open its windows: on Windows 7 it needs a graphics driver with OpenGL 2.1 or later, and this computer's has none.\n\nMesa's software renderer (llvmpipe) can draw them without one. Download it now ({size}, from Mesa's builds on GitHub)? Files Download Manager then starts again and draws with it.\n\nOr choose No, install your graphics card's driver (from its maker or Windows Update), and start Files Download Manager again.\n\n{details}	Files Download Manager не удаётся открыть свои окна: в Windows 7 требуется видеодрайвер с поддержкой OpenGL 2.1 или новее, а на этом компьютере он отсутствует.\n\nПрограммный отрисовщик Mesa (llvmpipe) может отрисовывать окна без него. Загрузить его сейчас ({size}, из сборок Mesa на GitHub)? После этого Files Download Manager перезапустится и будет использовать его.\n\nИли нажмите «Нет», установите драйвер видеокарты (с сайта производителя или через Центр обновления Windows) и снова запустите Files Download Manager.\n\n{details}
 #. text in lib.rs
-#. Windows 7: a message box when Mister Download Manager can't draw its windows at all: Windows 7 has only OpenGL for it, and this computer's graphics driver has no OpenGL 2.1 or later (a PC without its graphics card's driver, a virtual machine, Remote Desktop); {details} = the system's error, in English
+#. Windows 7: a message box when Files Download Manager can't draw its windows at all: Windows 7 has only OpenGL for it, and this computer's graphics driver has no OpenGL 2.1 or later (a PC without its graphics card's driver, a virtual machine, Remote Desktop); {details} = the system's error, in English
 #. \\n starts a new line: break lines where they fit the translation
 #, machine
-	Mister Download Manager can't open its windows: on Windows 7 it needs a graphics driver with OpenGL 2.1 or later, and this computer's has none. Install your graphics card's driver (from its maker or Windows Update), then start Mister Download Manager again.\n\n{details}	Mister Download Manager не удаётся открыть свои окна: в Windows 7 поддерживается только OpenGL, а на этом компьютере нет видеодрайвера с OpenGL 2.1 или новее. Установите драйвер видеокарты (с сайта производителя или через Центр обновления Windows), затем снова запустите Mister Download Manager.\n\n{details}
+	Files Download Manager can't open its windows: on Windows 7 it needs a graphics driver with OpenGL 2.1 or later, and this computer's has none. Install your graphics card's driver (from its maker or Windows Update), then start Files Download Manager again.\n\n{details}	Files Download Manager не удаётся открыть свои окна: в Windows 7 поддерживается только OpenGL, а на этом компьютере нет видеодрайвера с OpenGL 2.1 или новее. Установите драйвер видеокарты (с сайта производителя или через Центр обновления Windows), затем снова запустите Files Download Manager.\n\n{details}
 #. text in softgl.rs
-#. 32-bit Windows 10 and 11: a system message box (Yes / No) when Mister Download Manager can't draw its windows: no graphics driver it can draw with (a PC without its graphics card's driver, a virtual machine, Remote Desktop), and on 32-bit Windows, Windows' own software renderer can't draw them either; Mesa's software renderer (llvmpipe, keep the name) can draw them instead; {size} = its download's size (e.g. 66.3 MB); {details} = the system's error, in English
+#. 32-bit Windows 10 and 11: a system message box (Yes / No) when Files Download Manager can't draw its windows: no graphics driver it can draw with (a PC without its graphics card's driver, a virtual machine, Remote Desktop), and on 32-bit Windows, Windows' own software renderer can't draw them either; Mesa's software renderer (llvmpipe, keep the name) can draw them instead; {size} = its download's size (e.g. 66.3 MB); {details} = the system's error, in English
 #. {size} = a file size such as "4.2 MB" (keep the braces as they are)
 #. \\n starts a new line: break lines where they fit the translation
 #, machine
-	Mister Download Manager can't open its windows: this computer has no graphics driver it can draw them with, and on 32-bit Windows, Windows' own software renderer can't draw them either.\n\nMesa's software renderer (llvmpipe) can draw them without one. Download it now ({size}, from Mesa's builds on GitHub)? Mister Download Manager then starts again and draws with it.\n\nOr choose No, install your graphics card's driver (from its maker or Windows Update), and start Mister Download Manager again.\n\n{details}	Mister Download Manager не удаётся открыть свои окна: на этом компьютере нет видеодрайвера, с помощью которого их можно отобразить, а в 32-разрядной Windows собственный программный отрисовщик Windows также не может этого сделать.\n\nПрограммный отрисовщик Mesa (llvmpipe) может работать без него. Скачать его сейчас ({size}, из сборок Mesa на GitHub)? После этого Mister Download Manager перезапустится и будет использовать его.\n\nИли нажмите «Нет», установите драйвер видеокарты (от изготовителя или через Центр обновления Windows) и запустите Mister Download Manager снова.\n\n{details}
+	Files Download Manager can't open its windows: this computer has no graphics driver it can draw them with, and on 32-bit Windows, Windows' own software renderer can't draw them either.\n\nMesa's software renderer (llvmpipe) can draw them without one. Download it now ({size}, from Mesa's builds on GitHub)? Files Download Manager then starts again and draws with it.\n\nOr choose No, install your graphics card's driver (from its maker or Windows Update), and start Files Download Manager again.\n\n{details}	Files Download Manager не удаётся открыть свои окна: на этом компьютере нет видеодрайвера, с помощью которого их можно отобразить, а в 32-разрядной Windows собственный программный отрисовщик Windows также не может этого сделать.\n\nПрограммный отрисовщик Mesa (llvmpipe) может работать без него. Скачать его сейчас ({size}, из сборок Mesa на GitHub)? После этого Files Download Manager перезапустится и будет использовать его.\n\nИли нажмите «Нет», установите драйвер видеокарты (от изготовителя или через Центр обновления Windows) и запустите Files Download Manager снова.\n\n{details}
 #. text in crashui.rs
 #. crash report window heading: MDM crashed and is gone
-	Mister Download Manager closed unexpectedly	Mister Download Manager неожиданно закрылся
+	Files Download Manager closed unexpectedly	Files Download Manager неожиданно закрылся
 #. text in phonesystem.rs
 #. the phone's crash report: what happened last time
 #, machine
-	Mister Download Manager closed unexpectedly last time. Sending the report helps fix it: it opens GitHub's form, filled in, and you send it there.	Приложение Mister Download Manager неожиданно закрылось в прошлый раз. Отправка отчета помогает исправить это: открывается заполненная форма GitHub, и вы отправляете ее туда.
+	Files Download Manager closed unexpectedly last time. Sending the report helps fix it: it opens GitHub's form, filled in, and you send it there.	Приложение Files Download Manager неожиданно закрылось в прошлый раз. Отправка отчета помогает исправить это: открывается заполненная форма GitHub, и вы отправляете ее туда.
 #. text in the Options window
 #. window title: the Options window
-	Mister Download Manager Configuration	Параметры Mister Download Manager
+	Files Download Manager Configuration	Параметры Files Download Manager
 #. text in crashui.rs
-	Mister Download Manager crash report	Отчёт о сбое Mister Download Manager
+	Files Download Manager crash report	Отчёт о сбое Files Download Manager
 #. text in crashui.rs; text in the Help menu's windows (About, updates, shortcuts, Tell a friend)
 #. crash report window heading: an internal error, MDM still running
-	Mister Download Manager hit an internal error	В Mister Download Manager произошла внутренняя ошибка
+	Files Download Manager hit an internal error	В Files Download Manager произошла внутренняя ошибка
 #. text in wake.rs
 #. why the computer isn't going to sleep, in the system's list of programs that keep it awake (Windows' power requests, Linux's inhibitors)
-	Mister Download Manager is downloading	Mister Download Manager выполняет загрузку
+	Files Download Manager is downloading	Files Download Manager выполняет загрузку
 #. text in wake.rs
 #. why the computer isn't going to sleep, in the system's list of programs that keep it awake; {queue} = the queue's name
 #. {queue} = a queue name such as "Main queue" (keep the braces as they are)
-	Mister Download Manager is running the queue "{queue}"	Mister Download Manager выполняет очередь «{queue}»
+	Files Download Manager is running the queue "{queue}"	Files Download Manager выполняет очередь «{queue}»
 #. text in setup.rs
 #. the first start's setup window, under "Choose a language"
 #, machine
-	Mister Download Manager shows every window in it. View → Language changes it later.	Mister Download Manager отображает в нём все окна. Позже его можно изменить в меню «Вид» → «Язык».
+	Files Download Manager shows every window in it. View → Language changes it later.	Files Download Manager отображает в нём все окна. Позже его можно изменить в меню «Вид» → «Язык».
 #. text in crashui.rs
 #. crash report window heading: MDM's window doesn't answer (frozen)
-	Mister Download Manager stopped responding	Mister Download Manager перестал отвечать
+	Files Download Manager stopped responding	Files Download Manager перестал отвечать
 #. text in crashui.rs
-	Mister Download Manager stopped responding for a while	Mister Download Manager перестал отвечать на некоторое время
+	Files Download Manager stopped responding for a while	Files Download Manager перестал отвечать на некоторое время
 #. text in a dialog box
 #. the Exit when done window (#2487), once every download has finished: a countdown, Cancel keeps MDM open
 #. {n} = a number (keep the braces as they are)
 #, machine
-	Mister Download Manager will exit in {n} seconds.	Mister Download Manager завершит работу через {n} с.
+	Files Download Manager will exit in {n} seconds.	Files Download Manager завершит работу через {n} с.
 #. text in the Options window
 #. \\n starts a new line: break lines where they fit the translation
-	Mister Download Manager writes every connection straight into the final\nfile (a sparse part file next to it), so no temporary directory and no\nassembling step are needed.	Mister Download Manager записывает данные каждого потока напрямую в конечный\nфайл (используя разреженный файл-заготовку рядом с ним), поэтому временная папка и\nэтап сборки не требуются.
+	Files Download Manager writes every connection straight into the final\nfile (a sparse part file next to it), so no temporary directory and no\nassembling step are needed.	Files Download Manager записывает данные каждого потока напрямую в конечный\nфайл (используя разреженный файл-заготовку рядом с ним), поэтому временная папка и\nэтап сборки не требуются.
 #. text in the Help menu's windows (About, updates, shortcuts, Tell a friend); text in phonesystem.rs
 #. {version} = a version number (keep the braces as they are)
-	Mister Download Manager {version} is available (released {date}).	Доступна версия Mister Download Manager {version} (выпущена {date}).
+	Files Download Manager {version} is available (released {date}).	Доступна версия Files Download Manager {version} (выпущена {date}).
 #. text in helpers.rs
 #. Video helpers: {version} = the version of MDM's own copy
 #. {version} = a version number (keep the braces as they are)
-	Mister Download Manager's own copy, version {version}	Собственная копия Mister Download Manager, версия {version}
+	Files Download Manager's own copy, version {version}	Собственная копия Files Download Manager, версия {version}
 #. text in unix.rs
 #. Linux, at start, on the terminal: the libraries an X11 window needs aren't installed, so the window opens through Wayland instead, where menus can't be placed under what was clicked; {libraries} = their file names, left as they are
-	Mister Download Manager's X11 window needs {libraries}, which this system lacks: it opens on Wayland instead, where its menus may open away from their titles.	Окну Mister Download Manager для X11 требуются библиотеки {libraries}, которых нет в этой системе. Оно будет открыто в Wayland, где меню могут отображаться не рядом с заголовками.
+	Files Download Manager's X11 window needs {libraries}, which this system lacks: it opens on Wayland instead, where its menus may open away from their titles.	Окну Files Download Manager для X11 требуются библиотеки {libraries}, которых нет в этой системе. Оно будет открыто в Wayland, где меню могут отображаться не рядом с заголовками.
 #. text in phonefiletree.rs
 #. a torrent folder's download priority when its files have different ones
 #, machine
@@ -5889,7 +5889,7 @@
 #. text in netcheck.rs
 #. the network notice's steps (#2545) for Avast; Protection, Firewall, Settings, View Firewall rules, Application rules, Apps, Blocked, Unblock are Avast's own names
 #, machine
-	Open Avast → Protection → Firewall → Settings → View Firewall rules → Application rules, and let Mister Download Manager connect. If it is listed under Firewall → Apps → Blocked, choose Unblock.	Откройте Avast → «Защита» → «Брандмауэр» → «Настройки» → «Просмотр правил брандмауэра» → «Правила для приложений» и разрешите подключение для Mister Download Manager. Если программа есть в списке «Брандмауэр» → «Приложения» → «Блокированные», выберите «Разблокировать».
+	Open Avast → Protection → Firewall → Settings → View Firewall rules → Application rules, and let Files Download Manager connect. If it is listed under Firewall → Apps → Blocked, choose Unblock.	Откройте Avast → «Защита» → «Брандмауэр» → «Настройки» → «Просмотр правил брандмауэра» → «Правила для приложений» и разрешите подключение для Files Download Manager. Если программа есть в списке «Брандмауэр» → «Приложения» → «Блокированные», выберите «Разблокировать».
 #. text in netcheck.rs
 #. the network notice's steps (#2545) for AVG; Menu, Settings, Basic Protection, Enhanced Firewall, View Firewall Rules, Application Rules, More, Allow new app are AVG's own names; {program} = MDM's program file
 #, machine
@@ -5933,26 +5933,26 @@
 #. text in netcheck.rs
 #. the network notice's steps (#2545) for Kaspersky; Settings, Security settings, Firewall, Application rules, Details and rules, Allow are Kaspersky's own names
 #, machine
-	Open Kaspersky → Settings → Security settings → Firewall → Application rules, find Mister Download Manager, open Details and rules, and set its network rules to Allow.	Откройте Kaspersky → «Настройки» → «Настройки безопасности» → «Брандмауэр» → «Правила для приложений», найдите Mister Download Manager, откройте «Сведения и правила» и установите сетевые правила в значение «Разрешить».
+	Open Kaspersky → Settings → Security settings → Firewall → Application rules, find Files Download Manager, open Details and rules, and set its network rules to Allow.	Откройте Kaspersky → «Настройки» → «Настройки безопасности» → «Брандмауэр» → «Правила для приложений», найдите Files Download Manager, откройте «Сведения и правила» и установите сетевые правила в значение «Разрешить».
 #. text in phonesystem.rs
 #. the phone's first start: a row that opens Android's "Open by default" settings of MDM
 #, machine
-	Open links with Mister Download Manager	Открывать ссылки с помощью Mister Download Manager
+	Open links with Files Download Manager	Открывать ссылки с помощью Files Download Manager
 #. checkbox in the Add torrent window
 #, machine
-	Open magnet links and .torrent files with Mister Download Manager	Открывать magnet-ссылки и .torrent-файлы с помощью Mister Download Manager
+	Open magnet links and .torrent files with Files Download Manager	Открывать magnet-ссылки и .torrent-файлы с помощью Files Download Manager
 #. text in netcheck.rs
 #. the network notice's steps (#2545) for McAfee; Firewall, Settings, Internet Connections for Programs, Add are McAfee's own names; {program} = MDM's program file
 #, machine
-	Open McAfee → Firewall → Settings → Internet Connections for Programs, and give Mister Download Manager full access (or Add {program}).	Откройте McAfee → «Брандмауэр» → «Параметры» → «Интернет-соединения для программ» и предоставьте Mister Download Manager полный доступ (или нажмите «Добавить» и укажите {program}).
+	Open McAfee → Firewall → Settings → Internet Connections for Programs, and give Files Download Manager full access (or Add {program}).	Откройте McAfee → «Брандмауэр» → «Параметры» → «Интернет-соединения для программ» и предоставьте Files Download Manager полный доступ (или нажмите «Добавить» и укажите {program}).
 #. text in minimode.rs; text in the tray icon's menu; text in traypanel.rs
 #. the notification-area icon's panel (#1365): its button that opens the main window (also the tray menu's first item)
 #, machine
-	Open Mister Download Manager	Открыть Mister Download Manager
+	Open Files Download Manager	Открыть Files Download Manager
 #. text in netcheck.rs
 #. the network notice's steps (#2545) for Norton; Security, Advanced Security, Network, Smart Firewall, Program Control, Allow are Norton's own names
 #, machine
-	Open Norton → Security → Advanced Security → Network → Smart Firewall → Program Control, choose Mister Download Manager and set its access to Allow.	Откройте Norton → «Безопасность» → «Расширенная безопасность» → «Сеть» → «Умный брандмауэр» → «Управление программами», выберите Mister Download Manager и установите доступ в значение «Разрешить».
+	Open Norton → Security → Advanced Security → Network → Smart Firewall → Program Control, choose Files Download Manager and set its access to Allow.	Откройте Norton → «Безопасность» → «Расширенная безопасность» → «Сеть» → «Умный брандмауэр» → «Управление программами», выберите Files Download Manager и установите доступ в значение «Разрешить».
 #. button in the Refresh download address window
 #. verb: open the download's web page in the browser
 #, machine
@@ -6115,7 +6115,7 @@
 #. text in remote.rs
 #. remote control page (on a phone): title of the pairing screen
 #, machine
-	Pair with Mister Download Manager	Подключить к Mister Download Manager
+	Pair with Files Download Manager	Подключить к Files Download Manager
 #. text in the Options window
 #. column title: when the device was paired
 #, machine
@@ -7176,7 +7176,7 @@
 	Select or unselect the download with the dotted outline	Выбрать или отменить выбор загрузки с пунктирной рамкой
 #. group box title in the Options window
 #, machine
-	Select sounds for Mister Download Manager events	Выбрать звуки для событий Mister Download Manager
+	Select sounds for Files Download Manager events	Выбрать звуки для событий Files Download Manager
 #. what a keyboard shortcut does in the Help menu's windows (About, updates, shortcuts, Tell a friend)
 #, machine
 	Select the downloads in the box	Выбрать загрузки в поле
@@ -7351,7 +7351,7 @@
 #. text in phone.rs
 #. the phone's empty list, under "No downloads yet"
 #, machine
-	Share a link to Mister Download Manager from any app, or copy it and tap Add link.	Поделитесь ссылкой на Mister Download Manager из любого приложения или скопируйте её и нажмите «Добавить ссылку».
+	Share a link to Files Download Manager from any app, or copy it and tap Add link.	Поделитесь ссылкой на Files Download Manager из любого приложения или скопируйте её и нажмите «Добавить ссылку».
 #. text in phonedl.rs; window title in sharelimits.rs; text in sharelimits.rs
 #. the phone's selection menu: the torrent's own share limits
 #. Share limits window title (a torrent's own limits for sharing it once finished)
@@ -7381,7 +7381,7 @@
 #. text in phonesystem.rs
 #. the phone's Help page: the answer to "How do I download from another app?"
 #, machine
-	Share the link (or the page) and choose Mister Download Manager. Or copy it, open the app and tap Add link.	Поделитесь ссылкой (или страницей) и выберите Mister Download Manager. Или скопируйте её, откройте приложение и нажмите «Добавить ссылку».
+	Share the link (or the page) and choose Files Download Manager. Or copy it, open the app and tap Add link.	Поделитесь ссылкой (или страницей) и выберите Files Download Manager. Или скопируйте её, откройте приложение и нажмите «Добавить ссылку».
 #. text in phonetorrent.rs; text in a download's progress window
 #. a torrent's General tab: how long it has been shared once finished, in all
 #, machine
@@ -7911,7 +7911,7 @@
 	Start download at	Начать загрузку в
 #. checkbox in the Scheduler window
 #, machine
-	Start download on Mister Download Manager startup	Начать загрузку при запуске Mister Download Manager
+	Start download on Files Download Manager startup	Начать загрузку при запуске Files Download Manager
 #. checkbox in the Options window; text in settingsnames.rs
 #, machine
 	Start downloading immediately while displaying "Download File Info" dialog	Начать загрузку немедленно, отображая диалоговое окно «Информация о файле загрузки»
@@ -7980,7 +7980,7 @@
 #, machine
 	Started with the computer, it starts minimized: no notification area shows its icon here	Запускается вместе с компьютером в свёрнутом виде: значок в области уведомлений не отображается
 #. text in the Options window
-#. tooltip of "Launch Mister Download Manager on startup": started with the computer, MDM's window stays hidden, its icon in the notification area (system tray)
+#. tooltip of "Launch Files Download Manager on startup": started with the computer, MDM's window stays hidden, its icon in the notification area (system tray)
 #, machine
 	Started with the computer, it waits in the notification area	Запускается вместе с компьютером и ожидает в области уведомлений
 #. message or event log entry in the main window
@@ -7988,7 +7988,7 @@
 #, machine
 	Started with yt-dlp {version} ({format})	Запущено с yt-dlp {version} ({format})
 #. text in android.rs
-#. the phone's notification while Mister Download Manager, closed, waits a moment for a queue's start time to start it; {queue} = the queue's name
+#. the phone's notification while Files Download Manager, closed, waits a moment for a queue's start time to start it; {queue} = the queue's name
 #. {queue} = a queue name such as "Main queue" (keep the braces as they are)
 #, machine
 	Starting the queue "{queue}" at its start time	Запуск очереди «{queue}» по расписанию
@@ -8299,7 +8299,7 @@
 #, machine
 	Tap to open it and try again	Нажмите, чтобы открыть приложение и повторить попытку
 #. text in android.rs
-#. the phone's notice at a queue's start time, under "The queue … is due to start": a tap opens Mister Download Manager and starts the queue
+#. the phone's notice at a queue's start time, under "The queue … is due to start": a tap opens Files Download Manager and starts the queue
 #, machine
 	Tap to start it now	Нажмите, чтобы запустить сейчас
 #. text in phoneoptions.rs
@@ -8463,11 +8463,11 @@
 #. text in extension.rs
 #. a check of Test browser integration: the browsers find MDM's helper program
 #, machine
-	The browsers can find Mister Download Manager	Браузеры могут найти Mister Download Manager
+	The browsers can find Files Download Manager	Браузеры могут найти Files Download Manager
 #. text in extension.rs
 #. under "An older registry entry is in the way" (Test browser integration, Windows): the entry is in the part of the registry 32-bit programs use, which the browsers read before the right entry; it leads to another copy of MDM or to one that was deleted; then what the Set it up button does about it
 #, machine
-	The browsers read it before the right one, and it leads to another copy of Mister Download Manager or to one that is gone. Set it up gives your account an entry of its own, which the browsers read first.	Браузеры читают её раньше правильной, и она ведёт к другой копии Mister Download Manager или к той, которая уже удалена. Настройка создаёт собственную запись для вашей учётной записи, которую браузеры читают первой.
+	The browsers read it before the right one, and it leads to another copy of Files Download Manager or to one that is gone. Set it up gives your account an entry of its own, which the browsers read first.	Браузеры читают её раньше правильной, и она ведёт к другой копии Files Download Manager или к той, которая уже удалена. Настройка создаёт собственную запись для вашей учётной записи, которую браузеры читают первой.
 #. text in phonebrowser.rs
 #. the phone's browser, the lock's sheet: why a site's certificate isn't valid
 #, machine
@@ -8538,7 +8538,7 @@
 #. text in the Scheduler window
 #. tooltip on the Scheduler's "Wake the computer to run this queue"
 #, machine
-	The computer is woken a minute before the start time and kept awake while the queue runs. Mister Download Manager has to be running (it can wait in the notification area).	Компьютер выводится из спящего режима за минуту до времени начала и остается активным, пока выполняется очередь. Mister Download Manager должен быть запущен (он может ожидать в области уведомлений).
+	The computer is woken a minute before the start time and kept awake while the queue runs. Files Download Manager has to be running (it can wait in the notification area).	Компьютер выводится из спящего режима за минуту до времени начала и остается активным, пока выполняется очередь. Files Download Manager должен быть запущен (он может ожидать в области уведомлений).
 #. text in the Scheduler window
 #. the Scheduler, under "Wake the computer to run this queue": when it will happen; {date} = e.g. 06/11/2026, {time} = e.g. 22:59:00
 #. {time} = a time of day (keep the braces as they are)
@@ -8869,7 +8869,7 @@
 #, machine
 	The proxy's user name and password can't hold line breaks or tabs	Имя пользователя и пароль прокси не могут содержать разрывы строк или табуляцию
 #. text in android.rs
-#. the phone's notice at a queue's start time when Android doesn't let Mister Download Manager start it while it is closed; {queue} = the queue's name
+#. the phone's notice at a queue's start time when Android doesn't let Files Download Manager start it while it is closed; {queue} = the queue's name
 #. {queue} = a queue name such as "Main queue" (keep the braces as they are)
 #, machine
 	The queue "{queue}" is due to start	Очередь «{queue}» должна запуститься
@@ -8945,7 +8945,7 @@
 #. text in a dialog box
 #. \\n starts a new line: break lines where they fit the translation
 #, machine
-	The selected download is not complete. Are you sure you want to delete\nit from Mister Download Manager list of downloads?	Выбранная загрузка не завершена. Вы уверены, что хотите удалить\nее из списка загрузок Mister Download Manager?
+	The selected download is not complete. Are you sure you want to delete\nit from Files Download Manager list of downloads?	Выбранная загрузка не завершена. Вы уверены, что хотите удалить\nее из списка загрузок Files Download Manager?
 #. text in the Download video window
 #, machine
 	The selected quality is no longer available. Choose another quality.	Выбранное качество больше недоступно. Выберите другое качество.
@@ -9276,7 +9276,7 @@
 #. text in the Options window; text in phonesettings.rs
 #. Import settings: the settings were exported by a newer version of MDM
 #, machine
-	They come from a newer Mister Download Manager: what this version doesn't know is kept for when it is updated.	Они экспортированы из более новой версии Mister Download Manager: неизвестные этой версии параметры сохранены на случай её обновления.
+	They come from a newer Files Download Manager: what this version doesn't know is kept for when it is updated.	Они экспортированы из более новой версии Files Download Manager: неизвестные этой версии параметры сохранены на случай её обновления.
 #. text in partpack.rs
 #. Export unfinished download, under "Include request headers and cookies": why they are left out unless ticked
 #, machine
@@ -9332,7 +9332,7 @@
 #. text in the Help menu's windows (About, updates, shortcuts, Tell a friend)
 #. Check for updates, offered once by the copy of MDM made for Windows 7 when it runs on Windows 10 or 11: what it is
 #, machine
-	This copy of Mister Download Manager is made for Windows 7, and this PC runs a newer Windows.	Эта копия Mister Download Manager создана для Windows 7, а на этом компьютере установлена более новая версия Windows.
+	This copy of Files Download Manager is made for Windows 7, and this PC runs a newer Windows.	Эта копия Files Download Manager создана для Windows 7, а на этом компьютере установлена более новая версия Windows.
 #. text in extension.rs
 #. a check of Test browser integration: MDM was started from inside a zip (or from the temporary folder), which is deleted after it quits, so it can't be connected to the browsers
 #, machine
@@ -9356,12 +9356,12 @@
 #. text in phonebrowser.rs
 #. the phone's browser: a page's download MDM can't take (made by the page itself, a blob: or data: address)
 #, machine
-	This download is made by the page itself, and can't be handed to Mister Download Manager.	Эта загрузка выполняется самой страницей и не может быть передана в Mister Download Manager.
+	This download is made by the page itself, and can't be handed to Files Download Manager.	Эта загрузка выполняется самой страницей и не может быть передана в Files Download Manager.
 #. text in listbackup.rs
 #. Import download list: the file was saved by a newer version of MDM whose list this one can't read; {version} = that version, like 0.9.0
 #. {version} = a version number (keep the braces as they are)
 #, machine
-	This download list was saved by a newer Mister Download Manager ({version}), and this version can't read its downloads. Update MDM, then import it again.	Этот список загрузок сохранён в более новой версии Mister Download Manager ({version}), и текущая версия не может его прочитать. Обновите MDM и повторите импорт.
+	This download list was saved by a newer Files Download Manager ({version}), and this version can't read its downloads. Update MDM, then import it again.	Этот список загрузок сохранён в более новой версии Files Download Manager ({version}), и текущая версия не может его прочитать. Обновите MDM и повторите импорт.
 #. text in rssdlg.rs
 #. RSS feeds window: in the empty list of articles of a feed that has none
 #, machine
@@ -9397,11 +9397,11 @@
 #. text in listbackup.rs
 #. Import download list: the file picked is something else than a download list saved with Tasks → Export → Download list backup...
 #, machine
-	This file isn't a Mister Download Manager download list. Save one with Tasks → Export → Download list backup... in the other MDM.	Этот файл не является списком загрузок Mister Download Manager. Сохраните список с помощью меню «Задачи» → «Экспорт» → «Резервная копия списка загрузок...» в другой копии MDM.
+	This file isn't a Files Download Manager download list. Save one with Tasks → Export → Download list backup... in the other MDM.	Этот файл не является списком загрузок Files Download Manager. Сохраните список с помощью меню «Задачи» → «Экспорт» → «Резервная копия списка загрузок...» в другой копии MDM.
 #. text in partpack.rs
 #. Import unfinished download: the file picked isn't one (not made by Export unfinished download, or cut short while it was copied)
 #, machine
-	This file isn't an unfinished download exported by Mister Download Manager, or it is cut short.	Этот файл не является незавершённой загрузкой, экспортированной Mister Download Manager, или он обрезан.
+	This file isn't an unfinished download exported by Files Download Manager, or it is cut short.	Этот файл не является незавершённой загрузкой, экспортированной Files Download Manager, или он обрезан.
 #. text in torrent downloads
 #. Rename inside a torrent: the file or folder isn't in it (any more)
 #, machine
@@ -9410,7 +9410,7 @@
 #. Import unfinished download: the file was made by a newer MDM; {version} is its version number (like 0.7.0)
 #. {version} = a version number (keep the braces as they are)
 #, machine
-	This file was exported by a newer Mister Download Manager ({version}): update this one to import it.	Этот файл экспортирован в более новой версии Mister Download Manager ({version}): обновите программу для его импорта.
+	This file was exported by a newer Files Download Manager ({version}): update this one to import it.	Этот файл экспортирован в более новой версии Files Download Manager ({version}): обновите программу для его импорта.
 #. message or event log entry in the main window
 #. a download's log: its folder can't be written, so it goes on in another folder; {folder} = that folder
 #, machine
@@ -9433,7 +9433,7 @@
 #. text in the Link grabber window
 #. Link grabber, the hover tip of a Google Drive folder's status: the folder isn't shared with everyone; how to send it with the browser's sign-in (the browser's right-click command, keep its name as the browser extension shows it)
 #, machine
-	This Google Drive folder needs you to sign in: sign in to Google in your browser, then right-click the folder's link there and choose Download with Mister Download Manager.	Для этой папки Google Диска требуется вход: войдите в Google в браузере, затем щелкните правой кнопкой мыши ссылку на папку и выберите «Скачать с помощью Mister Download Manager».
+	This Google Drive folder needs you to sign in: sign in to Google in your browser, then right-click the folder's link there and choose Download with Files Download Manager.	Для этой папки Google Диска требуется вход: войдите в Google в браузере, затем щелкните правой кнопкой мыши ссылку на папку и выберите «Скачать с помощью Files Download Manager».
 #. text in errors.rs
 #. a download's error: the address is a Google Drive folder, which isn't one file
 #, machine
@@ -9451,15 +9451,15 @@
 	This is the installed copy, not a portable one	Это установленная копия, а не портативная
 #. text in settingsio.rs
 #, machine
-	This is too large to be Mister Download Manager settings.	Файл слишком велик для параметров Mister Download Manager.
+	This is too large to be Files Download Manager settings.	Файл слишком велик для параметров Files Download Manager.
 #. text in errors.rs
 #. Zip preview (#1775): the address isn't a ZIP archive whose list of files MDM can read on the server
 #, machine
 	this isn't a ZIP archive MDM can look inside on the server: download the whole file	это не ZIP-архив, содержимое которого MDM может просмотреть на сервере: скачайте весь файл
 #. text in settingsio.rs
-#. Options → Export / Import settings: what was pasted or picked is something else than settings copied or exported from Mister Download Manager
+#. Options → Export / Import settings: what was pasted or picked is something else than settings copied or exported from Files Download Manager
 #, machine
-	This isn't Mister Download Manager settings. Copy them with Copy as text, or save them with Export to a file, in the other MDM.	Это не параметры Mister Download Manager. Скопируйте их с помощью «Копировать как текст» или сохраните через «Экспорт в файл» в другой копии MDM.
+	This isn't Files Download Manager settings. Copy them with Copy as text, or save them with Export to a file, in the other MDM.	Это не параметры Files Download Manager. Скопируйте их с помощью «Копировать как текст» или сохраните через «Экспорт в файл» в другой копии MDM.
 #. text in playlistdlg.rs
 #. in Download video, a playlist or channel that lists no video
 #, machine
@@ -9576,7 +9576,7 @@
 #. why the Google Play version of MDM doesn't download an address; {site} = the site ("youtube.com")
 #. {site} = a web site's name such as "example.com" (keep the braces as they are)
 #, machine
-	This version of Mister Download Manager, from Google Play, doesn't download from {site}.	Эта версия Mister Download Manager из Google Play не загружает файлы с {site}.
+	This version of Files Download Manager, from Google Play, doesn't download from {site}.	Эта версия Files Download Manager из Google Play не загружает файлы с {site}.
 #. text in errors.rs
 #, machine
 	this version's helpers come with the app and are updated with it	помощники этой версии поставляются с приложением и обновляются вместе с ним
@@ -9702,7 +9702,7 @@
 #. text in phonesystem.rs
 #. the phone's dialog after a queue's start time is set, when Android's "Alarms & reminders" doesn't allow MDM's alarms; "Alarms & reminders" is the name of Android's setting
 #, machine
-	To start the queue at its start time while Mister Download Manager is closed, Android needs it allowed in Alarms & reminders. Without it, the queue starts by itself only while the app is open; otherwise a notice around the start time lets you start it.	Чтобы запускать очередь по расписанию при закрытом приложении Mister Download Manager, требуется включить разрешение в системном разделе «Будильники и напоминания». Без него очередь запустится автоматически только при открытом приложении; в противном случае около времени начала появится уведомление для ручного запуска.
+	To start the queue at its start time while Files Download Manager is closed, Android needs it allowed in Alarms & reminders. Without it, the queue starts by itself only while the app is open; otherwise a notice around the start time lets you start it.	Чтобы запускать очередь по расписанию при закрытом приложении Files Download Manager, требуется включить разрешение в системном разделе «Будильники и напоминания». Без него очередь запустится автоматически только при открытом приложении; в противном случае около времени начала появится уведомление для ручного запуска.
 #. text in the Batch download window; text in batchphone.rs
 #, machine
 	To:	Кому:
@@ -9917,7 +9917,7 @@
 #. text in extension.rs
 #. step 8 of turning on the Safari extension
 #, machine
-	Turn on "Mister Download Manager" and allow it on all websites.	Включите «Mister Download Manager» и разрешите его на всех веб-сайтах.
+	Turn on "Files Download Manager" and allow it on all websites.	Включите «Files Download Manager» и разрешите его на всех веб-сайтах.
 #. text in extension.rs
 #. step 4 of turning on the Safari extension; the quoted switch name is what Safari's settings show in this language: use Apple's own words for it, or keep the English name when unsure
 #, machine
@@ -10094,7 +10094,7 @@
 #. text in phone.rs
 #. the phone's Browser page, under "The browser is coming soon"
 #, machine
-	Until then, share a link from any browser to Mister Download Manager, or copy it and tap Add link.	А пока поделитесь ссылкой из любого браузера в Mister Download Manager или скопируйте её и нажмите «Добавить ссылку».
+	Until then, share a link from any browser to Files Download Manager, or copy it and tap Add link.	А пока поделитесь ссылкой из любого браузера в Files Download Manager или скопируйте её и нажмите «Добавить ссылку».
 #. button in the Options window; text in phoneoptions.rs
 #. button (short): move the account up the list (accounts are asked in the list's order)
 #, machine
@@ -10601,7 +10601,7 @@
 #. text in phonesystem.rs; text in setup.rs
 #. title of the first start's setup window (the language, the video helpers, the browser extension)
 #, machine
-	Welcome to Mister Download Manager	Добро пожаловать в Mister Download Manager
+	Welcome to Files Download Manager	Добро пожаловать в Files Download Manager
 #. text in countries.rs
 #. a country's name (where a download's server is)
 #, machine
@@ -10766,9 +10766,9 @@
 #, machine
 	Windows says {kb} isn't for this computer, so it wasn't installed.	Windows сообщает, что обновление {kb} не подходит для этого компьютера, поэтому оно не было установлено.
 #. message or event log entry in the main window
-#. after ticking "Open magnet links and .torrent files with Mister Download Manager", when Windows' Default apps keeps another app; {apps}: their names. "MAGNET" as Windows' Default apps lists it
+#. after ticking "Open magnet links and .torrent files with Files Download Manager", when Windows' Default apps keeps another app; {apps}: their names. "MAGNET" as Windows' Default apps lists it
 #, machine
-	Windows still opens magnet links or .torrent files with {apps}, chosen in Windows' Default apps, where only you can change it. Settings opens there now: pick Mister Download Manager for MAGNET and .torrent.	Windows по-прежнему открывает magnet-ссылки или .torrent-файлы с помощью {apps}, выбранных в «Приложениях по умолчанию» Windows, где только вы можете это изменить. Сейчас откроются «Параметры»: выберите Mister Download Manager для MAGNET и .torrent.
+	Windows still opens magnet links or .torrent files with {apps}, chosen in Windows' Default apps, where only you can change it. Settings opens there now: pick Files Download Manager for MAGNET and .torrent.	Windows по-прежнему открывает magnet-ссылки или .torrent-файлы с помощью {apps}, выбранных в «Приложениях по умолчанию» Windows, где только вы можете это изменить. Сейчас откроются «Параметры»: выберите Files Download Manager для MAGNET и .torrent.
 #. text in the Scheduler window
 #. the Scheduler, under "Wake the computer to run this queue" (Windows): its power option "Allow wake timers" is off
 #, machine
@@ -10859,7 +10859,7 @@
 #. text in the Help menu's windows (About, updates, shortcuts, Tell a friend); text in phonesystem.rs
 #. {version} = a version number (keep the braces as they are)
 #, machine
-	You have the latest version of Mister Download Manager ({version}).	У вас установлена последняя версия Mister Download Manager ({version}).
+	You have the latest version of Files Download Manager ({version}).	У вас установлена последняя версия Files Download Manager ({version}).
 #. text in the Help menu's windows (About, updates, shortcuts, Tell a friend)
 #. Check for updates, under the new version's line, when MDM was installed by the Linux system's package manager (pacman, ...), which MDM can't update itself
 #. {version} = a version number (keep the braces as they are)
@@ -11190,7 +11190,7 @@
 #. Import unfinished download: what the file holds; {file} = the download's name; {so_far} = like "1.20 GB of 2.00 GB (60%)"; {site} = the site it comes from (like example.com); {version} = the MDM that exported it (like 0.6.0)
 #. {site} = a web site's name such as "example.com"; {version} = a version number (keep the braces as they are)
 #, machine
-	{file}: {so_far} downloaded from {site}, exported by Mister Download Manager {version}.	{file}: загружено {so_far} с {site}, экспортировано в Mister Download Manager {version}.
+	{file}: {so_far} downloaded from {site}, exported by Files Download Manager {version}.	{file}: загружено {so_far} с {site}, экспортировано в Files Download Manager {version}.
 #. text in partpack.rs
 #. Export unfinished download: the download and how much of it is on the disk; {file} = its name; {so_far} = like "1.20 GB of 2.00 GB (60%)"
 #, machine
@@ -11531,7 +11531,7 @@
 #. text in helpers.rs
 #. Video helpers: MDM's own Node.js is the JavaScript runtime; {runtime} = "Node.js" and its version
 #, machine
-	{runtime}, Mister Download Manager's own copy	{runtime}, собственная копия Mister Download Manager
+	{runtime}, Files Download Manager's own copy	{runtime}, собственная копия Files Download Manager
 #. text in helpers.rs
 #. Video helpers: the JavaScript runtime the person chose; {runtime} = its name and version ("Node.js 24.11.0"), {path} = where it is
 #, machine
@@ -11766,9 +11766,9 @@ column	Transfer rate	Скорость загрузки
 #, machine
 column	Upload speed	Скорость отдачи
 #. text in the browser extension
-#. in the menu under the download button over a video: the page is a list of videos (a playlist), whose videos are chosen in the app's window; keep the name Mister Download Manager as it is
+#. in the menu under the download button over a video: the page is a list of videos (a playlist), whose videos are chosen in the app's window; keep the name Files Download Manager as it is
 #, machine
-extension	A list of videos: choose them in Mister Download Manager	Список видео: выберите их в Mister Download Manager
+extension	A list of videos: choose them in Files Download Manager	Список видео: выберите их в Files Download Manager
 #. text in the browser extension
 #. link after popup_by_hand_firefox in the toolbar button's popup: opens the add-on's page on addons.mozilla.org (Firefox's add-ons store), whose copy Firefox keeps and updates; keep addons.mozilla.org as it is
 #, machine
@@ -11786,7 +11786,7 @@ extension	Added to MDM	Добавлено в MDM
 #, machine
 extension	Added to the queue	Добавлено в очередь
 #. text in the browser extension
-#. filter in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads): every download; short
+#. filter in the Downloads tab of the toolbar button's popup (the list of Files Download Manager's newest downloads): every download; short
 #. chip in the menu of the download button over a video, filtering the list of qualities: show every quality (or any file type, any codec); short, one word
 #, machine
 extension	All	Все
@@ -11800,9 +11800,9 @@ extension	All qualities and subtitles...	Все качества и субтит
 #, machine
 extension	Allow on all sites	Разрешить на всех сайтах
 #. text in the browser extension
-#. choice under Send downloads to: an MDM running on another computer of the network, such as a home server; keep the name Mister Download Manager as it is
+#. choice under Send downloads to: an MDM running on another computer of the network, such as a home server; keep the name Files Download Manager as it is
 #, machine
-extension	Another Mister Download Manager (a server)	Другой Mister Download Manager (сервер)
+extension	Another Files Download Manager (a server)	Другой Files Download Manager (сервер)
 #. text in the browser extension
 #. tab above the list of qualities in the menu under the download button over a video: the choices that are sound only (MP3, Opus and the like); short, one word
 #, machine
@@ -11824,7 +11824,7 @@ extension	best	лучшее
 #, machine
 extension	Browser extension	Расширение браузера
 #. text in the browser extension
-#. menu command of the download button over a video: opens its settings in Mister Download Manager
+#. menu command of the download button over a video: opens its settings in Files Download Manager
 #. the trailing ... means it is still going on: keep it
 #, machine
 extension	Button settings...	Настройки кнопки...
@@ -11833,13 +11833,13 @@ extension	Button settings...	Настройки кнопки...
 #, machine
 extension	can't be saved	невозможно сохранить
 #. text in the browser extension
-#. in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads) when the browser can't reach the app (why is said below it); keep the name Mister Download Manager as it is
+#. in the Downloads tab of the toolbar button's popup (the list of Files Download Manager's newest downloads) when the browser can't reach the app (why is said below it); keep the name Files Download Manager as it is
 #, machine
-extension	Can't reach Mister Download Manager	Не удаётся подключиться к Mister Download Manager
+extension	Can't reach Files Download Manager	Не удаётся подключиться к Files Download Manager
 #. text in the browser extension
-#. in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads) when the other Mister Download Manager (a server) doesn't answer; keep the name Mister Download Manager as it is
+#. in the Downloads tab of the toolbar button's popup (the list of Files Download Manager's newest downloads) when the other Files Download Manager (a server) doesn't answer; keep the name Files Download Manager as it is
 #, machine
-extension	Can't reach the Mister Download Manager at {server}	Не удаётся подключиться к Mister Download Manager на сервере {server}
+extension	Can't reach the Files Download Manager at {server}	Не удаётся подключиться к Files Download Manager на сервере {server}
 #. text in the browser extension
 #. shown briefly on the download button when nothing on the page says which video the player is playing, so nothing was sent
 #, machine
@@ -11849,19 +11849,19 @@ extension	Can't tell which video this is: open its own page and try there	Не �
 #, machine
 extension	Cancel	Отмена
 #. text in the browser extension
-#. in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads) when the other Mister Download Manager (a server) doesn't answer; Settings, Send downloads to and Open it are the names of a tab, a section and a button of the popup
+#. in the Downloads tab of the toolbar button's popup (the list of Files Download Manager's newest downloads) when the other Files Download Manager (a server) doesn't answer; Settings, Send downloads to and Open it are the names of a tab, a section and a button of the popup
 #, machine
 extension	Check that it's running, and that this browser accepts its certificate (Settings → Send downloads to → Open it).	Убедитесь, что он запущен и что этот браузер принимает его сертификат («Параметры» → «Отправлять загрузки в» → «Открыть его»).
 #. text in the browser extension
-#. button of the question in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads): takes the finished downloads off the list; verb
+#. button of the question in the Downloads tab of the toolbar button's popup (the list of Files Download Manager's newest downloads): takes the finished downloads off the list; verb
 #, machine
 extension	Clear	Очистить
 #. text in the browser extension
-#. button in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads): takes the finished downloads off the list (their files stay); short
+#. button in the Downloads tab of the toolbar button's popup (the list of Files Download Manager's newest downloads): takes the finished downloads off the list (their files stay); short
 #, machine
 extension	Clear finished	Очистить завершенные
 #. text in the browser extension
-#. title of the question in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads) before the finished downloads are taken off the list
+#. title of the question in the Downloads tab of the toolbar button's popup (the list of Files Download Manager's newest downloads) before the finished downloads are taken off the list
 #, machine
 extension	Clear finished downloads?	Очистить завершенные загрузки?
 #. text in the browser extension
@@ -11873,29 +11873,29 @@ extension	Codec	Кодек
 #, machine
 extension	Connected	Подключено
 #. text in the browser extension
-#. the toolbar button's status when the browser reaches the app; keep the name Mister Download Manager as it is
+#. the toolbar button's status when the browser reaches the app; keep the name Files Download Manager as it is
 #, machine
-extension	Connected to Mister Download Manager	Подключено к Mister Download Manager
+extension	Connected to Files Download Manager	Подключено к Files Download Manager
 #. text in the browser extension
-#. the toolbar button's status when the browser reaches the app, with the app's version number; keep the name Mister Download Manager as it is
+#. the toolbar button's status when the browser reaches the app, with the app's version number; keep the name Files Download Manager as it is
 #. {version} = a version number (keep the braces as they are)
 #, machine
-extension	Connected to Mister Download Manager {version}	Подключено к Mister Download Manager {version}
+extension	Connected to Files Download Manager {version}	Подключено к Files Download Manager {version}
 #. text in the browser extension
 #. under the extension's name in the toolbar button's popup: the browser reaches the app; its version follows; short
 #. {version} = a version number (keep the braces as they are)
 #, machine
 extension	Connected · {version}	Подключено · {version}
 #. text in the browser extension
-#. said briefly in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads) after Copy file
+#. said briefly in the Downloads tab of the toolbar button's popup (the list of Files Download Manager's newest downloads) after Copy file
 #, machine
 extension	Copied {file}. Paste it into a folder, a chat or a message.	Скопировано {file}. Вставьте его в папку, чат или сообщение.
 #. text in the browser extension
-#. command in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads): puts the file itself on the clipboard, to paste it into a folder, a chat or a message
+#. command in the Downloads tab of the toolbar button's popup (the list of Files Download Manager's newest downloads): puts the file itself on the clipboard, to paste it into a folder, a chat or a message
 #, machine
 extension	Copy file	Копировать файл
 #. text in the browser extension
-#. command in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads): copies the download's address
+#. command in the Downloads tab of the toolbar button's popup (the list of Files Download Manager's newest downloads): copies the download's address
 #, machine
 extension	Copy link	Копировать ссылку
 #. text in the browser extension
@@ -11903,21 +11903,21 @@ extension	Copy link	Копировать ссылку
 #, machine
 extension	Could not look it up	Не удалось выполнить поиск
 #. text in the browser extension
-#. button of the question in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads): deletes the file; verb
+#. button of the question in the Downloads tab of the toolbar button's popup (the list of Files Download Manager's newest downloads): deletes the file; verb
 #, machine
 extension	Delete	Удалить
 #. text in the browser extension
-#. command in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads): takes the download off the list and deletes its file from the disk (it asks first)
+#. command in the Downloads tab of the toolbar button's popup (the list of Files Download Manager's newest downloads): takes the download off the list and deletes its file from the disk (it asks first)
 #. the trailing ... means it is still going on: keep it
 #, machine
 extension	Delete file...	Удалить файл...
 #. text in the browser extension
-#. title of the question in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads) before a download's file is deleted
+#. title of the question in the Downloads tab of the toolbar button's popup (the list of Files Download Manager's newest downloads) before a download's file is deleted
 #, machine
 extension	Delete the file?	Удалить файл?
 #. text in the browser extension
-#. filter in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads): the finished downloads; short
-#. a download's line in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads): it has just finished; short
+#. filter in the Downloads tab of the toolbar button's popup (the list of Files Download Manager's newest downloads): the finished downloads; short
+#. a download's line in the Downloads tab of the toolbar button's popup (the list of Files Download Manager's newest downloads): it has just finished; short
 #, machine
 extension	Done	Готово
 #. text in the browser extension
@@ -11930,13 +11930,13 @@ extension	Download	Скачать
 #, machine
 extension	Download a part from here...	Загрузить часть отсюда...
 #. text in the browser extension
-#. command in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads): downloads the file again from the start
+#. command in the Downloads tab of the toolbar button's popup (the list of Files Download Manager's newest downloads): downloads the file again from the start
 #, machine
 extension	Download again	Скачать снова
 #. text in the browser extension
-#. command in the browser's right-click menu on a page: download the links of the whole page; keep the name Mister Download Manager as it is
+#. command in the browser's right-click menu on a page: download the links of the whole page; keep the name Files Download Manager as it is
 #, machine
-extension	Download all links with Mister Download Manager	Загрузить все ссылки с Mister Download Manager
+extension	Download all links with Files Download Manager	Загрузить все ссылки с Files Download Manager
 #. text in the browser extension
 #. first line of the list under the download button over a video: downloads the best quality at once; the quality, its file type and size follow on the same line; short
 #, machine
@@ -11946,9 +11946,9 @@ extension	Download best	Скачать лучшее
 #, machine
 extension	Download button over videos	Кнопка загрузки над видео
 #. text in the browser extension
-#. command in the browser's right-click menu on selected text: download the links in the selection; keep the name Mister Download Manager as it is
+#. command in the browser's right-click menu on selected text: download the links in the selection; keep the name Files Download Manager as it is
 #, machine
-extension	Download selected links with Mister Download Manager	Загрузить выбранные ссылки с Mister Download Manager
+extension	Download selected links with Files Download Manager	Загрузить выбранные ссылки с Files Download Manager
 #. text in the browser extension
 #. first line of the tooltip of the download button over a video while the app is still finding its qualities
 #, machine
@@ -11958,15 +11958,15 @@ extension	Download the best quality	Скачать в лучшем качест�
 #, machine
 extension	Download video	Скачать видео
 #. text in the browser extension
-#. command in the browser's right-click menu on a link, picture, video or sound; keep the name Mister Download Manager as it is
+#. command in the browser's right-click menu on a link, picture, video or sound; keep the name Files Download Manager as it is
 #, machine
-extension	Download with Mister Download Manager	Загрузить с помощью Mister Download Manager
+extension	Download with Files Download Manager	Загрузить с помощью Files Download Manager
 #. text in the browser extension
 #. first line of the tooltip of the download button over a video: what one click downloads; $what$ is a quality, a file type and a size, e.g. '1080p MP4 · 412 MB'
 #, machine
 extension	Download {what}	Скачать {what}
 #. text in the browser extension
-#. said briefly in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads) after Download again
+#. said briefly in the Downloads tab of the toolbar button's popup (the list of Files Download Manager's newest downloads) after Download again
 #, machine
 extension	Downloading {file} again	Повторная загрузка {file}
 #. text in the browser extension
@@ -11975,7 +11975,7 @@ extension	Downloading {file} again	Повторная загрузка {file}
 #, machine
 extension	Downloading: {count}	Загружается: {count}
 #. text in the browser extension
-#. tab in the toolbar button's popup: the list of Mister Download Manager's newest downloads; noun, short
+#. tab in the toolbar button's popup: the list of Files Download Manager's newest downloads; noun, short
 #, machine
 extension	Downloads	Загрузки
 #. text in the browser extension
@@ -11996,16 +11996,16 @@ extension	Drag the dots to move it to another corner, or outside the video	Пе�
 #, machine
 extension	Enter its https:// address.	Введите его адрес https://.
 #. text in the browser extension
-#. filter in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads): the downloads that failed; short
-#. a download's line in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads): it failed; short
+#. filter in the Downloads tab of the toolbar button's popup (the list of Files Download Manager's newest downloads): the downloads that failed; short
+#. a download's line in the Downloads tab of the toolbar button's popup (the list of Files Download Manager's newest downloads): it failed; short
 #, machine
 extension	Failed	Сбой
 #. text in the browser extension
-#. a download's line in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads): it failed, and why (the app's words)
+#. a download's line in the Downloads tab of the toolbar button's popup (the list of Files Download Manager's newest downloads): it failed, and why (the app's words)
 #, machine
 extension	Failed: {why}	Сбой: {why}
 #. text in the browser extension
-#. a finished download's line in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads) when its file is no longer where it was saved
+#. a finished download's line in the Downloads tab of the toolbar button's popup (the list of Files Download Manager's newest downloads) when its file is no longer where it was saved
 #, machine
 extension	File deleted or moved	Файл удален или перемещен
 #. text in the browser extension
@@ -12021,7 +12021,7 @@ extension	Find images	Найти изображения
 #, machine
 extension	Find this page's pictures at the largest size it lists, then send the ones you want to Link grabber.	Найти на странице изображения в максимальном размере и отправить нужные в Перехват ссылок.
 #. text in the browser extension
-#. said briefly in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads) after Clear finished
+#. said briefly in the Downloads tab of the toolbar button's popup (the list of Files Download Manager's newest downloads) after Clear finished
 #, machine
 extension	Finished downloads cleared	Завершенные загрузки очищены
 #. text in the browser extension
@@ -12033,9 +12033,9 @@ extension	Forget	Забыть
 #, machine
 extension	Get MDM	Получить MDM
 #. text in the browser extension
-#. the extension's description in the browser's list of extensions; keep the name Mister Download Manager as it is
+#. the extension's description in the browser's list of extensions; keep the name Files Download Manager as it is
 #, machine
-extension	Hands downloads from the browser to Mister Download Manager.	Передает загрузки из браузера в Mister Download Manager.
+extension	Hands downloads from the browser to Files Download Manager.	Передает загрузки из браузера в Files Download Manager.
 #. text in the browser extension
 #. link in the toolbar button's popup to the help page
 #, machine
@@ -12073,9 +12073,9 @@ extension	It didn't work. Try again.	Не удалось. Повторите п�
 #, machine
 extension	It shows no code now: click Pair a device there first.	Сейчас код не отображается: сначала нажмите «Сопрячь устройство» там.
 #. text in the browser extension
-#. why a download stayed with the browser: it is a .torrent file and the app's Torrent settings don't open torrents with Mister Download Manager, so the browser keeps it for the user's own torrent program; keep the setting's name as the app shows it
+#. why a download stayed with the browser: it is a .torrent file and the app's Torrent settings don't open torrents with Files Download Manager, so the browser keeps it for the user's own torrent program; keep the setting's name as the app shows it
 #, machine
-extension	It's a torrent, and Open magnet links and .torrent files with Mister Download Manager is off in Torrent settings.	Это торрент, а параметр «Открывать magnet-ссылки и файлы .torrent с помощью Mister Download Manager» в настройках торрентов отключён.
+extension	It's a torrent, and Open magnet links and .torrent files with Files Download Manager is off in Torrent settings.	Это торрент, а параметр «Открывать magnet-ссылки и файлы .torrent с помощью Files Download Manager» в настройках торрентов отключён.
 #. text in the browser extension
 #. why a download stayed with the browser: the file is smaller than the app's minimum size setting
 #, machine
@@ -12089,7 +12089,7 @@ extension	Its address is in Options → File types, addresses left to the browse
 #, machine
 extension	Its downloads go to the browser until you turn this off or close the browser	Его загрузки уходят в браузер, пока вы не отключите это или не закроете браузер
 #. text in the browser extension
-#. said briefly in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads) when a download's file can't be opened, copied or shared
+#. said briefly in the Downloads tab of the toolbar button's popup (the list of Files Download Manager's newest downloads) when a download's file can't be opened, copied or shared
 #, machine
 extension	Its file is no longer where it was saved (moved or deleted).	Его файл больше не находится там, где он был сохранен (перемещен или удален).
 #. text in the browser extension
@@ -12101,11 +12101,11 @@ extension	Its site is in Options → File types, sites left to the browser.	Са
 #, machine
 extension	Its type isn't in Options → File types.	Тип файла отсутствует в меню «Параметры» → «Типы файлов».
 #. text in the browser extension
-#. a finished download's line in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads): it finished less than a minute ago; lower case where the language allows
+#. a finished download's line in the Downloads tab of the toolbar button's popup (the list of Files Download Manager's newest downloads): it finished less than a minute ago; lower case where the language allows
 #, machine
 extension	just now	только что
 #. text in the browser extension
-#. in the This page tab in the toolbar button's popup, under the switch Never take downloads from this site, when a pattern in Mister Download Manager's Options excludes the site (the switch can't be turned off here)
+#. in the This page tab in the toolbar button's popup, under the switch Never take downloads from this site, when a pattern in Files Download Manager's Options excludes the site (the switch can't be turned off here)
 #, machine
 extension	Left to the browser by a rule in Options	Оставлено браузеру по правилу в параметрах
 #. text in the browser extension
@@ -12114,7 +12114,7 @@ extension	Left to the browser by a rule in Options	Оставлено брауз
 #, machine
 extension	Left to the browser: {name}	Оставлено браузеру: {name}
 #. text in the browser extension
-#. said briefly in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads) after Copy link
+#. said briefly in the Downloads tab of the toolbar button's popup (the list of Files Download Manager's newest downloads) after Copy link
 #, machine
 extension	Link copied	Ссылка скопирована
 #. text in the browser extension
@@ -12144,7 +12144,7 @@ extension	Links sent: {sent}, {left} left out	Ссылки отправлены:
 #, machine
 extension	Live	Прямой эфир
 #. text in the browser extension
-#. in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads), while it asks the app for them
+#. in the Downloads tab of the toolbar button's popup (the list of Files Download Manager's newest downloads), while it asks the app for them
 #. the trailing ... means it is still going on: keep it
 #, machine
 extension	Looking for downloads...	Поиск загрузок...
@@ -12165,64 +12165,64 @@ extension	MDM didn't answer	MDM не отвечает
 #, machine
 extension	Media on this page	Медиа на этой странице
 #. text in the browser extension
-#. the extension's name in the browser's list of extensions and on its toolbar button; keep the name Mister Download Manager as it is
+#. the extension's name in the browser's list of extensions and on its toolbar button; keep the name Files Download Manager as it is
 #, machine
-extension	Mister Download Manager	Mister Download Manager
+extension	Files Download Manager	Files Download Manager
 #. text in the browser extension
-#. said briefly in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads) when the app didn't answer in time; keep the name Mister Download Manager as it is
+#. said briefly in the Downloads tab of the toolbar button's popup (the list of Files Download Manager's newest downloads) when the app didn't answer in time; keep the name Files Download Manager as it is
 #, machine
-extension	Mister Download Manager didn't answer in time. Try again.	Mister Download Manager не ответил вовремя. Повторите попытку.
+extension	Files Download Manager didn't answer in time. Try again.	Files Download Manager не ответил вовремя. Повторите попытку.
 #. text in the browser extension
-#. status when the app was started for a download but didn't answer in time; keep the name Mister Download Manager as it is
+#. status when the app was started for a download but didn't answer in time; keep the name Files Download Manager as it is
 #, machine
-extension	Mister Download Manager didn't start in time	Mister Download Manager не запустился вовремя
+extension	Files Download Manager didn't start in time	Files Download Manager не запустился вовремя
 #. text in the browser extension
-#. status when the app refuses this copy of the extension (another copy is installed, or it came from another store); keep the name Mister Download Manager as it is
+#. status when the app refuses this copy of the extension (another copy is installed, or it came from another store); keep the name Files Download Manager as it is
 #, machine
-extension	Mister Download Manager doesn't accept this copy of the extension	Mister Download Manager не принимает эту копию расширения
+extension	Files Download Manager doesn't accept this copy of the extension	Files Download Manager не принимает эту копию расширения
 #. text in the browser extension
-#. in the menu under the download button over a video: the app is already looking up other videos and can't look this one up now; keep the name Mister Download Manager as it is
+#. in the menu under the download button over a video: the app is already looking up other videos and can't look this one up now; keep the name Files Download Manager as it is
 #, machine
-extension	Mister Download Manager is busy with other videos	Mister Download Manager занят другими видео
+extension	Files Download Manager is busy with other videos	Files Download Manager занят другими видео
 #. text in the browser extension
-#. in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads) when the app didn't answer in time; keep the name Mister Download Manager as it is
+#. in the Downloads tab of the toolbar button's popup (the list of Files Download Manager's newest downloads) when the app didn't answer in time; keep the name Files Download Manager as it is
 #. the trailing ... means it is still going on: keep it
 #, machine
-extension	Mister Download Manager is busy. Trying again...	Mister Download Manager занят. Повторная попытка...
+extension	Files Download Manager is busy. Trying again...	Files Download Manager занят. Повторная попытка...
 #. text in the browser extension
-#. shown briefly on the download button when the app could not be reached; keep the name Mister Download Manager as it is
+#. shown briefly on the download button when the app could not be reached; keep the name Files Download Manager as it is
 #, machine
-extension	Mister Download Manager isn't installed or didn't start	Mister Download Manager не установлен или не запустился
+extension	Files Download Manager isn't installed or didn't start	Files Download Manager не установлен или не запустился
 #. text in the browser extension
-#. status when the browser can't find the app's connection; keep the name Mister Download Manager as it is
+#. status when the browser can't find the app's connection; keep the name Files Download Manager as it is
 #, machine
-extension	Mister Download Manager isn't installed, or its browser integration isn't set up	Mister Download Manager не установлен или его интеграция с браузером не настроена
+extension	Files Download Manager isn't installed, or its browser integration isn't set up	Files Download Manager не установлен или его интеграция с браузером не настроена
 #. text in the browser extension
-#. in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads) when the app isn't running; keep the name Mister Download Manager as it is
+#. in the Downloads tab of the toolbar button's popup (the list of Files Download Manager's newest downloads) when the app isn't running; keep the name Files Download Manager as it is
 #, machine
-extension	Mister Download Manager isn't running	Mister Download Manager не запущен
+extension	Files Download Manager isn't running	Files Download Manager не запущен
 #. text in the browser extension
-#. said briefly in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads) when the app isn't running; keep the name Mister Download Manager as it is
+#. said briefly in the Downloads tab of the toolbar button's popup (the list of Files Download Manager's newest downloads) when the app isn't running; keep the name Files Download Manager as it is
 #, machine
-extension	Mister Download Manager isn't running.	Mister Download Manager не запущен.
+extension	Files Download Manager isn't running.	Files Download Manager не запущен.
 #. text in the browser extension
-#. in the menu under the download button over a video: the app needs the yt-dlp tool (a program's name, keep it as it is) to find this video's qualities, and it isn't installed; keep the name Mister Download Manager as it is
+#. in the menu under the download button over a video: the app needs the yt-dlp tool (a program's name, keep it as it is) to find this video's qualities, and it isn't installed; keep the name Files Download Manager as it is
 #, machine
-extension	Mister Download Manager needs yt-dlp for this video	Для этого видео Mister Download Manager нужен yt-dlp
+extension	Files Download Manager needs yt-dlp for this video	Для этого видео Files Download Manager нужен yt-dlp
 #. text in the browser extension
-#. tooltip of the switch Send downloads through this browser's proxy or VPN extension; keep the name Mister Download Manager as it is
+#. tooltip of the switch Send downloads through this browser's proxy or VPN extension; keep the name Files Download Manager as it is
 #, machine
-extension	Mister Download Manager then downloads through the same proxy as this browser. The browser asks you once to allow it; turning this off takes that back.	Mister Download Manager загружает файлы через тот же прокси-сервер, что и этот браузер. Браузер один раз запросит у вас разрешение; отключение этой функции отменяет это разрешение.
+extension	Files Download Manager then downloads through the same proxy as this browser. The browser asks you once to allow it; turning this off takes that back.	Files Download Manager загружает файлы через тот же прокси-сервер, что и этот браузер. Браузер один раз запросит у вас разрешение; отключение этой функции отменяет это разрешение.
 #. text in the browser extension
-#. tooltip of the switch Send downloads through this browser's proxy or VPN extension in Chrome, Edge and the other Chromium browsers (they ask for no permission at the switch); keep the name Mister Download Manager as it is
+#. tooltip of the switch Send downloads through this browser's proxy or VPN extension in Chrome, Edge and the other Chromium browsers (they ask for no permission at the switch); keep the name Files Download Manager as it is
 #, machine
-extension	Mister Download Manager then downloads through the same proxy as this browser. While this is off, the extension doesn't read the browser's proxy.	Mister Download Manager будет загружать файлы через тот же прокси-сервер, что и этот браузер. Если этот параметр отключен, расширение не будет считывать прокси-сервер браузера.
+extension	Files Download Manager then downloads through the same proxy as this browser. While this is off, the extension doesn't read the browser's proxy.	Files Download Manager будет загружать файлы через тот же прокси-сервер, что и этот браузер. Если этот параметр отключен, расширение не будет считывать прокси-сервер браузера.
 #. text in the browser extension
-#. tooltip of the ⋯ button of a download in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads): opens its menu
+#. tooltip of the ⋯ button of a download in the Downloads tab of the toolbar button's popup (the list of Files Download Manager's newest downloads): opens its menu
 #, machine
 extension	More actions	Дополнительные действия
 #. text in the browser extension
-#. screen readers' name of the ⋯ button of a download in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads)
+#. screen readers' name of the ⋯ button of a download in the Downloads tab of the toolbar button's popup (the list of Files Download Manager's newest downloads)
 #, machine
 extension	More actions for {file}	Дополнительные действия для {file}
 #. text in the browser extension
@@ -12248,11 +12248,11 @@ extension	Never take downloads from {site}	Никогда не загружат�
 #, machine
 extension	No capturable links ({left} left out)	Нет ссылок для захвата ({left} пропущено)
 #. text in the browser extension
-#. in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads) when no download matches the search; the words searched for follow
+#. in the Downloads tab of the toolbar button's popup (the list of Files Download Manager's newest downloads) when no download matches the search; the words searched for follow
 #, machine
 extension	No download's name or address has “{words}”.	Имя или адрес загрузки не содержит «{words}».
 #. text in the browser extension
-#. in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads) when the app has no downloads
+#. in the Downloads tab of the toolbar button's popup (the list of Files Download Manager's newest downloads) when the app has no downloads
 #, machine
 extension	No downloads yet	Загрузок пока нет
 #. text in the browser extension
@@ -12280,7 +12280,7 @@ extension	Not connected	Нет подключения
 #, machine
 extension	Not reached. Open its address once in this browser and accept its certificate, then try again.	Недоступно. Откройте его адрес один раз в этом браузере и примите его сертификат, затем повторите попытку.
 #. text in the browser extension
-#. in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads) when no download matches the search or the filter
+#. in the Downloads tab of the toolbar button's popup (the list of Files Download Manager's newest downloads) when no download matches the search or the filter
 #, machine
 extension	Nothing matches	Ничего не найдено
 #. text in the browser extension
@@ -12288,7 +12288,7 @@ extension	Nothing matches	Ничего не найдено
 #, machine
 extension	Off on this site	Отключено на этом сайте
 #. text in the browser extension
-#. command in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads): opens the downloaded file; verb
+#. command in the Downloads tab of the toolbar button's popup (the list of Files Download Manager's newest downloads): opens the downloaded file; verb
 #, machine
 extension	Open	Открыть
 #. text in the browser extension
@@ -12300,13 +12300,13 @@ extension	Open it	Открыть
 #, machine
 extension	Open its address once and accept its certificate, then enter a code from its Options, Remote, Pair a device (or misterdownloadmanager-cli pair).	Откройте его адрес один раз и примите его сертификат, затем введите код из его «Параметров», «Удаленного доступа», «Сопрячь устройство» (или misterdownloadmanager-cli pair).
 #. text in the browser extension
-#. button at the foot of the Downloads tab in the toolbar button's popup when downloads go to another Mister Download Manager (a server): opens that server's own web page
+#. button at the foot of the Downloads tab in the toolbar button's popup when downloads go to another Files Download Manager (a server): opens that server's own web page
 #, machine
 extension	Open its page	Открыть его страницу
 #. text in the browser extension
-#. button in the toolbar button's popup; keep the name Mister Download Manager as it is
+#. button in the toolbar button's popup; keep the name Files Download Manager as it is
 #, machine
-extension	Open Mister Download Manager	Открыть Mister Download Manager
+extension	Open Files Download Manager	Открыть Files Download Manager
 #. text in the browser extension
 #. button on the download button over a video in a feed: opens the post the video belongs to in a new tab; verb; very short
 #, machine
@@ -12316,13 +12316,13 @@ extension	Open post	Открыть запись
 #, machine
 extension	Open the post to download it	Откройте запись, чтобы скачать
 #. text in the browser extension
-#. screen readers' name of a finished download's name in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads): clicking it opens the file
+#. screen readers' name of a finished download's name in the Downloads tab of the toolbar button's popup (the list of Files Download Manager's newest downloads): clicking it opens the file
 #, machine
 extension	Open {file}	Открыть {file}
 #. text in the browser extension
-#. the gear button at the top of in the toolbar button's popup: opens Mister Download Manager's Options window; keep the name Mister Download Manager as it is
+#. the gear button at the top of in the toolbar button's popup: opens Files Download Manager's Options window; keep the name Files Download Manager as it is
 #, machine
-extension	Options in Mister Download Manager	Параметры в Mister Download Manager
+extension	Options in Files Download Manager	Параметры в Files Download Manager
 #. text in the browser extension
 #. button in the toolbar button's popup: open the app's Options
 #. the trailing ... means it is still going on: keep it
@@ -12345,11 +12345,11 @@ extension	Pair	Сопрячь
 #, machine
 extension	Pairing code	Код сопряжения
 #. text in the browser extension
-#. command in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads): stops a running download, to resume it later; verb
+#. command in the Downloads tab of the toolbar button's popup (the list of Files Download Manager's newest downloads): stops a running download, to resume it later; verb
 #, machine
 extension	Pause	Приостановить
 #. text in the browser extension
-#. said briefly in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads) when a running download can't be removed or downloaded again
+#. said briefly in the Downloads tab of the toolbar button's popup (the list of Files Download Manager's newest downloads) when a running download can't be removed or downloaded again
 #, machine
 extension	Pause it first.	Сначала приостановите.
 #. text in the browser extension
@@ -12358,12 +12358,12 @@ extension	Pause it first.	Сначала приостановите.
 #, machine
 extension	Pause on {site}	Приостановить на {site}
 #. text in the browser extension
-#. screen readers' name of a running download's Pause button in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads)
+#. screen readers' name of a running download's Pause button in the Downloads tab of the toolbar button's popup (the list of Files Download Manager's newest downloads)
 #, machine
 extension	Pause {file}	Приостановить {file}
 #. text in the browser extension
 #. under the extension's name in the toolbar button's popup: taking downloads from this browser is paused; short
-#. a download's line in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads): stopped by the user, can be resumed; short
+#. a download's line in the Downloads tab of the toolbar button's popup (the list of Files Download Manager's newest downloads): stopped by the user, can be resumed; short
 #, machine
 extension	Paused	Приостановлено
 #. text in the browser extension
@@ -12395,7 +12395,7 @@ extension	Protected video	Защищенное видео
 #, machine
 extension	Put the button back in its corner	Вернуть кнопку на место
 #. text in the browser extension
-#. command in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads): takes the download off the list, its file stays
+#. command in the Downloads tab of the toolbar button's popup (the list of Files Download Manager's newest downloads): takes the download off the list, its file stays
 #, machine
 extension	Remove from list	Удалить из списка
 #. text in the browser extension
@@ -12403,11 +12403,11 @@ extension	Remove from list	Удалить из списка
 #, machine
 extension	Reset	Сбросить
 #. text in the browser extension
-#. command in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads): goes on with a paused, waiting or failed download; verb
+#. command in the Downloads tab of the toolbar button's popup (the list of Files Download Manager's newest downloads): goes on with a paused, waiting or failed download; verb
 #, machine
 extension	Resume	Возобновить
 #. text in the browser extension
-#. screen readers' name of a download's Resume button in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads)
+#. screen readers' name of a download's Resume button in the Downloads tab of the toolbar button's popup (the list of Files Download Manager's newest downloads)
 #, machine
 extension	Resume {file}	Возобновить {file}
 #. text in the browser extension
@@ -12415,11 +12415,11 @@ extension	Resume {file}	Возобновить {file}
 #, machine
 extension	Retry	Повторить
 #. text in the browser extension
-#. filter in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads): the downloads downloading now; short
+#. filter in the Downloads tab of the toolbar button's popup (the list of Files Download Manager's newest downloads): the downloads downloading now; short
 #, machine
 extension	Running	Выполняется
 #. text in the browser extension
-#. placeholder of the search box in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads); it finds downloads by their name or address
+#. placeholder of the search box in the Downloads tab of the toolbar button's popup (the list of Files Download Manager's newest downloads); it finds downloads by their name or address
 #, machine
 extension	Search downloads	Поиск загрузок
 #. text in the browser extension
@@ -12435,12 +12435,12 @@ extension	Send downloads to	Отправлять загрузки в
 #, machine
 extension	Send to Link grabber	Отправить в Перехват ссылок
 #. text in the browser extension
-#. on the download button over a video right after it was clicked, while the download goes to the app; MDM is Mister Download Manager's short name, keep it as it is; short
+#. on the download button over a video right after it was clicked, while the download goes to the app; MDM is Files Download Manager's short name, keep it as it is; short
 #. the trailing ... means it is still going on: keep it
 #, machine
 extension	Sending to MDM...	Отправка в MDM...
 #. text in the browser extension
-#. under the extension's name in the toolbar button's popup: downloads go to another Mister Download Manager, a server, at this address; short
+#. under the extension's name in the toolbar button's popup: downloads go to another Files Download Manager, a server, at this address; short
 #, machine
 extension	Sending to {server}	Отправка на {server}
 #. text in the browser extension
@@ -12448,9 +12448,9 @@ extension	Sending to {server}	Отправка на {server}
 #, machine
 extension	Sent to Link grabber: tick the ones to download there.	Отправлено в Перехват ссылок: отметьте нужные для загрузки.
 #. text in the browser extension
-#. shown briefly on the download button after it was clicked; keep the name Mister Download Manager as it is
+#. shown briefly on the download button after it was clicked; keep the name Files Download Manager as it is
 #, machine
-extension	Sent to Mister Download Manager	Отправлено в Mister Download Manager
+extension	Sent to Files Download Manager	Отправлено в Files Download Manager
 #. text in the browser extension
 #. the toolbar button's status when the paired server does not answer
 #, machine
@@ -12460,22 +12460,22 @@ extension	Server not reached	Сервер недоступен
 #, machine
 extension	Settings	Параметры
 #. text in the browser extension
-#. command in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads): opens the system's share sheet for the file
+#. command in the Downloads tab of the toolbar button's popup (the list of Files Download Manager's newest downloads): opens the system's share sheet for the file
 #. the trailing ... means it is still going on: keep it
 #, machine
 extension	Share...	Поделиться...
 #. text in the browser extension
 #. button on the download button over a video after a download was added: shows that download in the app's window; verb; very short
-#. name of the row of filters in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads) (All, Running, Done, Failed), read by screen readers; verb
+#. name of the row of filters in the Downloads tab of the toolbar button's popup (the list of Files Download Manager's newest downloads) (All, Running, Done, Failed), read by screen readers; verb
 #. label read by screen readers for the row of chips (All, Video, Audio only) that filters the list of qualities in the menu of the download button over a video; a verb, short
 #, machine
 extension	Show	Показать
 #. text in the browser extension
-#. button in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads): clears the search and the filter
+#. button in the Downloads tab of the toolbar button's popup (the list of Files Download Manager's newest downloads): clears the search and the filter
 #, machine
 extension	Show all downloads	Показать все загрузки
 #. text in the browser extension
-#. command in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads): opens the file's folder with the file selected
+#. command in the Downloads tab of the toolbar button's popup (the list of Files Download Manager's newest downloads): opens the file's folder with the file selected
 #, machine
 extension	Show in folder	Показать в папке
 #. text in the browser extension
@@ -12483,7 +12483,7 @@ extension	Show in folder	Показать в папке
 #, machine
 extension	Show the download button over YouTube's miniplayer	Показывать кнопку загрузки над мини-проигрывателем YouTube
 #. text in the browser extension
-#. screen readers' name of a download's Show in folder button in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads)
+#. screen readers' name of a download's Show in folder button in the Downloads tab of the toolbar button's popup (the list of Files Download Manager's newest downloads)
 #, machine
 extension	Show {file} in folder	Показать {file} в папке
 #. text in the browser extension
@@ -12504,15 +12504,15 @@ extension	Smallest size, in pixels	Минимальный размер в пик
 #, machine
 extension	Smallest width, in pixels	Минимальная ширина в пикселях
 #. text in the browser extension
-#. in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads) when the app isn't running
+#. in the Downloads tab of the toolbar button's popup (the list of Files Download Manager's newest downloads) when the app isn't running
 #, machine
 extension	Start it to see your downloads here.	Запустите, чтобы увидеть здесь свои загрузки.
 #. text in the browser extension
-#. button in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads) when the app isn't running; keep the name Mister Download Manager as it is
+#. button in the Downloads tab of the toolbar button's popup (the list of Files Download Manager's newest downloads) when the app isn't running; keep the name Files Download Manager as it is
 #, machine
-extension	Start Mister Download Manager	Запустить Mister Download Manager
+extension	Start Files Download Manager	Запустить Files Download Manager
 #. text in the browser extension
-#. a download's line in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads) when it has just started and nothing has come yet
+#. a download's line in the Downloads tab of the toolbar button's popup (the list of Files Download Manager's newest downloads) when it has just started and nothing has come yet
 #. the trailing ... means it is still going on: keep it
 #, machine
 extension	Starting...	Запуск...
@@ -12529,15 +12529,15 @@ extension	Support MDM	Поддержать MDM
 #, machine
 extension	Take downloads from this browser	Перехватывать загрузки из этого браузера
 #. text in the browser extension
-#. said briefly in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads) when a button can't act on the download
+#. said briefly in the Downloads tab of the toolbar button's popup (the list of Files Download Manager's newest downloads) when a button can't act on the download
 #, machine
 extension	That can't be done to this download now.	Это действие сейчас невозможно выполнить для этой загрузки.
 #. text in the browser extension
-#. said briefly in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads) when a button's action failed
+#. said briefly in the Downloads tab of the toolbar button's popup (the list of Files Download Manager's newest downloads) when a button's action failed
 #, machine
 extension	That didn't work. Try again.	Не удалось. Повторите попытку.
 #. text in the browser extension
-#. said briefly in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads) when a button's download was removed meanwhile
+#. said briefly in the Downloads tab of the toolbar button's popup (the list of Files Download Manager's newest downloads) when a button's download was removed meanwhile
 #, machine
 extension	That download is no longer in the list.	Эта загрузка больше не в списке.
 #. text in the browser extension
@@ -12549,9 +12549,9 @@ extension	The browser doesn't let add-ons read this page.	Браузер не п
 #, machine
 extension	The Chrome Web Store's rules keep this copy of the add-on away from this site's videos. Help says what you can do.	Правила Интернет-магазина Chrome не позволяют этой копии дополнения работать с видео на этом сайте. Что можно сделать, описано в разделе «Справка».
 #. text in the browser extension
-#. status when the connection to the app broke off (often security software blocking it); keep the name Mister Download Manager as it is
+#. status when the connection to the app broke off (often security software blocking it); keep the name Files Download Manager as it is
 #, machine
-extension	The connection to Mister Download Manager failed	Не удалось подключиться к Mister Download Manager
+extension	The connection to Files Download Manager failed	Не удалось подключиться к Files Download Manager
 #. text in the browser extension
 #. why a download stayed with the browser: the user limited the extension's access to web sites in the browser, so it can't pass the sign-in on
 #, machine
@@ -12561,22 +12561,22 @@ extension	The extension isn't allowed to read this site (the browser's site acce
 #, machine
 extension	The last download was left to the browser.	Последняя загрузка была оставлена браузеру.
 #. text in the browser extension
-#. under the list in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads) when there are more downloads than it shows; keep the name Mister Download Manager as it is
+#. under the list in the Downloads tab of the toolbar button's popup (the list of Files Download Manager's newest downloads) when there are more downloads than it shows; keep the name Files Download Manager as it is
 #, machine
-extension	The newest {shown} of {total}. Mister Download Manager lists them all.	Показаны {shown} из {total} новейших. Mister Download Manager перечисляет их все.
+extension	The newest {shown} of {total}. Files Download Manager lists them all.	Показаны {shown} из {total} новейших. Files Download Manager перечисляет их все.
 #. text in the browser extension
-#. question in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads) before the finished downloads are taken off the list
+#. question in the Downloads tab of the toolbar button's popup (the list of Files Download Manager's newest downloads) before the finished downloads are taken off the list
 #. {count} = a number (keep the braces as they are)
 #, machine
 extension	The {count} finished downloads go off the list. Their files stay where they are.	{count} завершенных загрузок будут удалены из списка. Их файлы останутся на месте.
 #. text in the browser extension
-#. note at the top of the list in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads) when downloads go to another Mister Download Manager (a server): the buttons that need the file on this computer are not offered; keep the name Mister Download Manager as it is
+#. note at the top of the list in the Downloads tab of the toolbar button's popup (the list of Files Download Manager's newest downloads) when downloads go to another Files Download Manager (a server): the buttons that need the file on this computer are not offered; keep the name Files Download Manager as it is
 #, machine
-extension	These are the downloads of the Mister Download Manager at {server}. Open their files there.	Это загрузки Mister Download Manager на {server}. Откройте их файлы там.
+extension	These are the downloads of the Files Download Manager at {server}. Open their files there.	Это загрузки Files Download Manager на {server}. Откройте их файлы там.
 #. text in the browser extension
-#. one line at the top of the toolbar button's popup when the extension isn't allowed to read all web sites (older Firefox asks for it after the install; or the user limited the extension's site access); followed by the button popup_access_allow; keep the name Mister Download Manager as it is
+#. one line at the top of the toolbar button's popup when the extension isn't allowed to read all web sites (older Firefox asks for it after the install; or the user limited the extension's site access); followed by the button popup_access_allow; keep the name Files Download Manager as it is
 #, machine
-extension	This browser doesn't let Mister Download Manager read web sites yet, so their downloads stay with the browser.	Этот браузер пока не разрешает Mister Download Manager читать веб-сайты, поэтому их загрузки остаются в браузере.
+extension	This browser doesn't let Files Download Manager read web sites yet, so their downloads stay with the browser.	Этот браузер пока не разрешает Files Download Manager читать веб-сайты, поэтому их загрузки остаются в браузере.
 #. text in the browser extension
 #. why a download stayed with the browser: the app's Options don't capture downloads from this browser (its box is unticked in the list of browsers)
 #, machine
@@ -12586,7 +12586,7 @@ extension	This browser isn't ticked in Options → General.	Этот брауз�
 #, machine
 extension	This choice expired. Choose a quality again.	Этот выбор устарел. Выберите качество снова.
 #. text in the browser extension
-#. choice under Send downloads to: the Mister Download Manager on this computer
+#. choice under Send downloads to: the Files Download Manager on this computer
 #, machine
 extension	This computer	Этот компьютер
 #. text in the browser extension
@@ -12614,11 +12614,11 @@ extension	This page	Эта страница
 #, machine
 extension	This page's player streams its video in pieces, so there's no file to list. Point at the video and use its Download video button.	Плеер этой страницы передаёт видео частями, поэтому показать в списке нечего. Наведите указатель на видео и нажмите его кнопку «Скачать видео».
 #. text in the browser extension
-#. said briefly in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads) when the system has no way to do it
+#. said briefly in the Downloads tab of the toolbar button's popup (the list of Files Download Manager's newest downloads) when the system has no way to do it
 #, machine
 extension	This system can't do that.	Эта система не может этого сделать.
 #. text in the browser extension
-#. in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads) when the app is too old to list its downloads here
+#. in the Downloads tab of the toolbar button's popup (the list of Files Download Manager's newest downloads) when the app is too old to list its downloads here
 #, machine
 extension	This version can't list its downloads here yet.	Эта версия пока не может отображать здесь свои загрузки.
 #. text in the browser extension
@@ -12626,14 +12626,14 @@ extension	This version can't list its downloads here yet.	Эта версия п
 #, machine
 extension	Turn on	Включить
 #. text in the browser extension
-#. under the extension's name in the toolbar button's popup: the app is older than the extension; keep the name Mister Download Manager as it is; short
-#. in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads) when the app is too old to list its downloads here; keep the name Mister Download Manager as it is
+#. under the extension's name in the toolbar button's popup: the app is older than the extension; keep the name Files Download Manager as it is; short
+#. in the Downloads tab of the toolbar button's popup (the list of Files Download Manager's newest downloads) when the app is too old to list its downloads here; keep the name Files Download Manager as it is
 #, machine
-extension	Update Mister Download Manager	Обновить Mister Download Manager
+extension	Update Files Download Manager	Обновить Files Download Manager
 #. text in the browser extension
-#. status when the app is older than the extension; keep the name Mister Download Manager as it is
+#. status when the app is older than the extension; keep the name Files Download Manager as it is
 #, machine
-extension	Update Mister Download Manager to use everything this extension offers	Обновите Mister Download Manager, чтобы использовать все возможности этого расширения
+extension	Update Files Download Manager to use everything this extension offers	Обновите Files Download Manager, чтобы использовать все возможности этого расширения
 #. text in the browser extension
 #. why a download stayed with the browser: the app's setting 'Use advanced browser integration' is off; keep the setting's name as the app shows it
 #, machine
@@ -12655,13 +12655,13 @@ extension	Video only, no sound	Только видео, без звука
 #, machine
 extension	Wait a moment, then try again.	Подождите немного, затем повторите попытку.
 #. text in the browser extension
-#. a download's line in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads): waiting in a queue, never started; short
+#. a download's line in the Downloads tab of the toolbar button's popup (the list of Files Download Manager's newest downloads): waiting in a queue, never started; short
 #, machine
 extension	Waiting	Ожидание
 #. text in the browser extension
-#. in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads) when the app has no downloads; keep the name Mister Download Manager as it is
+#. in the Downloads tab of the toolbar button's popup (the list of Files Download Manager's newest downloads) when the app has no downloads; keep the name Files Download Manager as it is
 #, machine
-extension	What you download with Mister Download Manager shows up here.	То, что вы загружаете с помощью Mister Download Manager, отображается здесь.
+extension	What you download with Files Download Manager shows up here.	То, что вы загружаете с помощью Files Download Manager, отображается здесь.
 #. text in the browser extension
 #. toolbar button's popup, Settings: second line under 'Download button over videos', saying what Reset puts back: the places the user dragged the button to, and the filters chosen in its menu, remembered per web site
 #, machine
@@ -12680,20 +12680,20 @@ extension	Wrong code.	Неверный код.
 #, machine
 extension	{count} downloading now	Загружается: {count}
 #. text in the browser extension
-#. a running download's line in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads): how much has come of its size
+#. a running download's line in the Downloads tab of the toolbar button's popup (the list of Files Download Manager's newest downloads): how much has come of its size
 #. {size} = a file size such as "4.2 MB" (keep the braces as they are)
 #, machine
 extension	{done} of {size}	{done} из {size}
 #. text in the browser extension
-#. said briefly in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads) after Delete file
+#. said briefly in the Downloads tab of the toolbar button's popup (the list of Files Download Manager's newest downloads) after Delete file
 #, machine
 extension	{file} deleted	{file} удален
 #. text in the browser extension
-#. said briefly in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads) after Remove from list
+#. said briefly in the Downloads tab of the toolbar button's popup (the list of Files Download Manager's newest downloads) after Remove from list
 #, machine
 extension	{file} removed from the list	{file} удален из списка
 #. text in the browser extension
-#. question in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads) before a download's file is deleted
+#. question in the Downloads tab of the toolbar button's popup (the list of Files Download Manager's newest downloads) before a download's file is deleted
 #, machine
 extension	{file} will be deleted from your computer, and the download taken off the list. This can't be undone.	{file} будет удален с вашего компьютера, а загрузка — из списка. Это действие невозможно отменить.
 #. text in the browser extension
@@ -12701,7 +12701,7 @@ extension	{file} will be deleted from your computer, and the download taken off 
 #, machine
 extension	{shown} of {total} selected	Выбрано {shown} из {total}
 #. text in the browser extension
-#. a running download's line in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads): the time left, as a clock (minutes:seconds)
+#. a running download's line in the Downloads tab of the toolbar button's popup (the list of Files Download Manager's newest downloads): the time left, as a clock (minutes:seconds)
 #. {time} = a time of day (keep the braces as they are)
 #, machine
 extension	{time} left	Осталось {time}
@@ -12828,7 +12828,7 @@ key	Up / Down	Вверх / Вниз
 #. menu command in the main window
 #. & marks the keyboard shortcut letter: keep one & before a letter of the translation
 #, machine
-menu	&About Mister Download Manager	О &Mister Download Manager
+menu	&About Files Download Manager	О &Files Download Manager
 #. menu command in the main window
 #. & marks the keyboard shortcut letter: keep one & before a letter of the translation
 #, machine
@@ -13325,7 +13325,7 @@ menu	Mi&nimize	С&вернуть
 #. menu command in the main window
 #. & marks the keyboard shortcut letter: keep one & before a letter of the translation
 #, machine
-menu	Mister Download Manager &Home Page	&Домашняя страница Mister Download Manager
+menu	Files Download Manager &Home Page	&Домашняя страница Files Download Manager
 #. menu command in the main window
 #, machine
 menu	Move/Rename (Ctrl-M)	Переместить/переименовать (Ctrl+M)
@@ -13492,7 +13492,7 @@ menu	Share...	Поделиться...
 menu	Show &drop target	Показать плавающий &значок
 #. menu command in the main window
 #, machine
-menu	Show Mister Download Manager	Показать Mister Download Manager
+menu	Show Files Download Manager	Показать Files Download Manager
 #. menu command in the main window
 #. View → Draw with: a choice; the processor draws MDM's windows (a software renderer) instead of the graphics card, for a graphics driver that draws them wrongly
 #, machine

@@ -1,4 +1,4 @@
-//! `libmdm.so`: Mister Download Manager on Android. The Android project (android/) runs it in a
+//! `libmdm.so`: Files Download Manager on Android. The Android project (android/) runs it in a
 //! GameActivity (`MainActivity`), whose native thread starts here, in [`android_main`]: the app's
 //! folders are set, HTTPS is given Android's certificate checks, the helper programs the APK
 //! carries are unpacked, and then the app runs as on the desktop (`mdm_app::android::run`).

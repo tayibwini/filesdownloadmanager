@@ -1,4 +1,4 @@
-//! Mister Download Manager's app as a library: `main.rs` is the desktop program that runs it.
+//! Files Download Manager's app as a library: `main.rs` is the desktop program that runs it.
 
 mod app;
 mod archtest;
@@ -182,7 +182,7 @@ pub fn window_builder() -> egui::ViewportBuilder {
 }
 
 /// The main window's title (dialogs find their owner by it).
-pub const MAIN_TITLE: &str = concat!("Mister Download Manager ", env!("CARGO_PKG_VERSION"));
+pub const MAIN_TITLE: &str = concat!("Files Download Manager ", env!("CARGO_PKG_VERSION"));
 
 /// The app icon (art/, made with ChatGPT; sizes by tools/icon/build_icon.py), for windows that
 /// show one as IDM's do: the 256 px size, which the system scales down for the title bar, the
@@ -776,7 +776,7 @@ fn app() -> eframe::Result {
     if let Some(data) = mdm_ipc::data_dir() {
         mdm_crash::logs::init(&data, mdm_crash::logs::APP);
         tracing::info!(
-            "Mister Download Manager {} ({}) starting",
+            "Files Download Manager {} ({}) starting",
             help::VERSION,
             help::COMMIT
         );
@@ -1012,13 +1012,13 @@ fn app() -> eframe::Result {
     {
         #[cfg(target_vendor = "win7")]
         let template = i18n::t(
-            // i18n: Windows 7: a message box when Mister Download Manager can't draw its windows at all: Windows 7 has only OpenGL for it, and this computer's graphics driver has no OpenGL 2.1 or later (a PC without its graphics card's driver, a virtual machine, Remote Desktop); {details} = the system's error, in English
-            "Mister Download Manager can't open its windows: on Windows 7 it needs a graphics driver with OpenGL 2.1 or later, and this computer's has none. Install your graphics card's driver (from its maker or Windows Update), then start Mister Download Manager again.\n\n{details}",
+            // i18n: Windows 7: a message box when Files Download Manager can't draw its windows at all: Windows 7 has only OpenGL for it, and this computer's graphics driver has no OpenGL 2.1 or later (a PC without its graphics card's driver, a virtual machine, Remote Desktop); {details} = the system's error, in English
+            "Files Download Manager can't open its windows: on Windows 7 it needs a graphics driver with OpenGL 2.1 or later, and this computer's has none. Install your graphics card's driver (from its maker or Windows Update), then start Files Download Manager again.\n\n{details}",
         );
         #[cfg(not(target_vendor = "win7"))]
         let template = i18n::t(
-            // i18n: Windows 10 and 11: a message box when Mister Download Manager can't draw its windows at all: none of the ways it draws them (Direct3D 12, Windows' software renderer for it, OpenGL) started on this computer; {details} = the system's error, in English
-            "Mister Download Manager can't open its windows: none of the ways it draws them worked on this computer. Install or update your graphics card's driver (from its maker or Windows Update), then start Mister Download Manager again.\n\n{details}",
+            // i18n: Windows 10 and 11: a message box when Files Download Manager can't draw its windows at all: none of the ways it draws them (Direct3D 12, Windows' software renderer for it, OpenGL) started on this computer; {details} = the system's error, in English
+            "Files Download Manager can't open its windows: none of the ways it draws them worked on this computer. Install or update your graphics card's driver (from its maker or Windows Update), then start Files Download Manager again.\n\n{details}",
         );
         let details = short(&e.to_string(), 300);
         // Windows 7's build (#2651) and 32-bit Windows 10 and 11 (where WARP can't draw either):
@@ -1043,7 +1043,7 @@ fn app() -> eframe::Result {
             }
         }
         let text = i18n::fmt(template, &[("details", &details)]);
-        win32::message_box("Mister Download Manager", &text);
+        win32::message_box("Files Download Manager", &text);
     }
     crash::clean_exit();
     result

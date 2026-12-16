@@ -608,7 +608,7 @@ pub struct Settings {
     /// Torrent settings → "Pause sharing on metered connections" (#2577): mobile data, a phone's
     /// hotspot, a Wi-Fi marked as metered (on a phone: anything but Wi-Fi). On by default.
     pub torrent_metered_pause: bool,
-    /// Torrent settings' "Open magnet links and .torrent files with Mister Download Manager":
+    /// Torrent settings' "Open magnet links and .torrent files with Files Download Manager":
     /// the system opens them with MDM (D-018: opt-in, current user), and the browser hands a
     /// .torrent download over (#1058: off, it stays with the browser for the user's own torrent
     /// client). None: never decided, settled once at the first start (`settle_torrent_handler`)
@@ -1173,7 +1173,7 @@ impl Settings {
             "proxy".into(),
             &|| {
                 format!(
-                    "Mister Download Manager: {} {}:{}",
+                    "Files Download Manager: {} {}:{}",
                     // i18n: the proxy's password in the system's keychain (Credential Manager, the keyring): its name there, followed by the proxy's address
                     crate::i18n::t("proxy server"),
                     self.proxy_host,
@@ -1186,7 +1186,7 @@ impl Settings {
             "aria2/token".into(),
             &|| {
                 format!(
-                    "Mister Download Manager: {}",
+                    "Files Download Manager: {}",
                     // i18n: the aria2 RPC's secret (Options → Remote → aria2 RPC) in the system's keychain (Credential Manager, the keyring): its name there
                     crate::i18n::t("aria2 RPC secret")
                 )
@@ -1197,7 +1197,7 @@ impl Settings {
             "archives/passwords".into(),
             &|| {
                 format!(
-                    "Mister Download Manager: {}",
+                    "Files Download Manager: {}",
                     // i18n: the list of archive passwords in the system's keychain (Credential Manager, the keyring): its name there
                     crate::i18n::t("archive passwords")
                 )
@@ -1207,7 +1207,7 @@ impl Settings {
         for (a, d) in self.debrid_accounts.iter().zip(&mut disk.debrid_accounts) {
             d.secret = kept(
                 format!("debrid/{}", a.id),
-                &|| format!("Mister Download Manager: {} ({})", a.service.name(), a.user),
+                &|| format!("Files Download Manager: {} ({})", a.service.name(), a.user),
                 &a.secret,
             );
         }
@@ -1223,7 +1223,7 @@ impl Settings {
                 ),
                 &|| {
                     format!(
-                        "Mister Download Manager: {} {} ({})",
+                        "Files Download Manager: {} {} ({})",
                         crate::i18n::t("proxy server"),
                         rule.proxy.as_deref().unwrap_or_default(),
                         rule.site.trim()
@@ -1241,7 +1241,7 @@ impl Settings {
 {user}"
                     ))
                 ),
-                &|| format!("Mister Download Manager: {site} ({user})"),
+                &|| format!("Files Download Manager: {site} ({user})"),
                 pw,
             );
         }

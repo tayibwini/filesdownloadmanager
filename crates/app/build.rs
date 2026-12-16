@@ -30,7 +30,7 @@ fn main() {
     // The icon and version info (a Windows program's only; the resource compiler runs on Windows
     // only), shared with the helper programs' build scripts.
     #[cfg(windows)]
-    mdm_version::winres::embed("assets/icons/app/mdm.ico", "Mister Download Manager");
+    mdm_version::winres::embed("assets/icons/app/mdm.ico", "Files Download Manager");
 }
 
 /// Embed every translation catalog, `i18n/<locale>.tsv` at the repository root (craft-i18n's

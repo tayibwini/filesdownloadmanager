@@ -91,7 +91,7 @@ pub fn host_name() -> Option<String> {
 }
 
 /// The computer's name as people know it (`OFFICE-PC`, `nas`), for the other MDMs (#2141): the
-/// name it pairs under and announces. "Mister Download Manager" when the system names none.
+/// name it pairs under and announces. "Files Download Manager" when the system names none.
 pub fn display_name() -> String {
     let name = std::env::var("COMPUTERNAME")
         .ok()
@@ -100,7 +100,7 @@ pub fn display_name() -> String {
         .map(|n| crate::devices::clean_name(&n))
         .unwrap_or_default();
     if name.is_empty() {
-        "Mister Download Manager".to_owned()
+        "Files Download Manager".to_owned()
     } else {
         name
     }

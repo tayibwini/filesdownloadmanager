@@ -1,4 +1,4 @@
-//! Mister Download Manager's remote control (#141): a phone or another computer on the local
+//! Files Download Manager's remote control (#141): a phone or another computer on the local
 //! network adds downloads and torrents, sees the list and controls it, from a small web page
 //! MDM serves over HTTPS. Off by default (Options → Remote).
 //!

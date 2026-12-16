@@ -1,4 +1,4 @@
-# Mister Download Manager in Georgian (ქართული): tools/i18n/translate.py
+# Files Download Manager in Georgian (ქართული): tools/i18n/translate.py
 # writes the rows marked '#, machine'; a native speaker deletes that line after checking.
 # context	source	translation (craft-i18n format, rows as in en.tsv)
 @id	language.name	ქართული
@@ -31,7 +31,7 @@
 #. never shown for a single download
 #. {n} = a number (keep the braces as they are)
 #, machine
-@plural	Are you sure you want to delete {n} download from Mister Download Manager list of downloads?|Are you sure you want to delete these {n} downloads from Mister Download Manager list of downloads?	გსურთ Mister Download Manager-ის ჩამოტვირთვების სიიდან {n} ჩამოტვირთვის წაშლა?|გსურთ Mister Download Manager-ის ჩამოტვირთვების სიიდან ამ {n} ჩამოტვირთვის წაშლა?
+@plural	Are you sure you want to delete {n} download from Files Download Manager list of downloads?|Are you sure you want to delete these {n} downloads from Files Download Manager list of downloads?	გსურთ Files Download Manager-ის ჩამოტვირთვების სიიდან {n} ჩამოტვირთვის წაშლა?|გსურთ Files Download Manager-ის ჩამოტვირთვების სიიდან ამ {n} ჩამოტვირთვის წაშლა?
 #. count in a download's progress window
 #. a connection closed because the user lowered the download's number of connections while it ran (what it received is kept)
 #. {n} = a number (keep the braces as they are)
@@ -153,7 +153,7 @@
 #. Import download list: what the file holds; {file} = its name; {version} = the MDM that saved it (like 0.6.0); {n} = how many downloads
 #. {version} = a version number; {n} = a number (keep the braces as they are)
 #, machine
-@plural	{file} was saved by Mister Download Manager {version} and holds {n} download.|{file} was saved by Mister Download Manager {version} and holds {n} downloads.	{file} შენახულია Mister Download Manager {version}-ის მიერ და შეიცავს {n} ჩამოტვირთვას.|{file} შენახულია Mister Download Manager {version}-ის მიერ და შეიცავს {n} ჩამოტვირთვას.
+@plural	{file} was saved by Files Download Manager {version} and holds {n} download.|{file} was saved by Files Download Manager {version} and holds {n} downloads.	{file} შენახულია Files Download Manager {version}-ის მიერ და შეიცავს {n} ჩამოტვირთვას.|{file} შენახულია Files Download Manager {version}-ის მიერ და შეიცავს {n} ჩამოტვირთვას.
 #. count in a download's progress window
 #. a connection closed because the server allows only that many
 #. {host} = a server name such as "example.com"; {n} = a number (keep the braces as they are)
@@ -780,7 +780,7 @@
 	About	შესახებ
 #. window title in the Help menu's windows (About, updates, shortcuts, Tell a friend)
 #, machine
-	About Mister Download Manager	Mister Download Manager-ის შესახებ
+	About Files Download Manager	Files Download Manager-ის შესახებ
 #. text in whereis.rs
 #. a download's server's round trip: {ms} a number of milliseconds, {reach} near, medium or far
 #, machine
@@ -929,7 +929,7 @@
 #. window title in extension.rs
 #. title of the window that offers the browser extension
 #, machine
-	Add Mister Download Manager to your browser	Mister Download Manager-ის დამატება თქვენს ბრაუზერში
+	Add Files Download Manager to your browser	Files Download Manager-ის დამატება თქვენს ბრაუზერში
 #. message or event log entry in the main window; text in the tray icon's menu
 #. link in the empty download list: opens Add URL
 #, machine
@@ -1128,7 +1128,7 @@
 #. text in a dialog box
 #. the Exit when done window, under "Waiting for 2 downloads to finish.": after they finish, MDM closes
 #, machine
-	After that, Mister Download Manager will exit.	ამის შემდეგ Mister Download Manager დაიხურება.
+	After that, Files Download Manager will exit.	ამის შემდეგ Files Download Manager დაიხურება.
 #. text in a dialog box
 #. the Turn off computer window, under "Waiting for 2 downloads to finish.": after they finish, a countdown of {n} seconds, then sleep
 #. {n} = a number (keep the braces as they are)
@@ -1310,7 +1310,7 @@
 	Always into a folder named after it	ყოველთვის მის სახელობის საქაღალდეში
 #. checkbox in a dialog box; text in settingsnames.rs
 #, machine
-	Always turn on Speed Limiter on Mister Download Manager startup	ყოველთვის ჩართეთ სიჩქარის შემზღუდველი Mister Download Manager-ის გაშვებისას
+	Always turn on Speed Limiter on Files Download Manager startup	ყოველთვის ჩართეთ სიჩქარის შემზღუდველი Files Download Manager-ის გაშვებისას
 #. text in regional.rs; text in the Scheduler window
 #. before noon, after a time of day (12-hour clock). Its pair is "PM": write both the same way (this language's own short marks, or both kept as AM and PM)
 #, machine
@@ -1452,7 +1452,7 @@
 #. text in a dialog box; text in phonekit.rs
 #. {name} = a file name (keep the braces as they are)
 #, machine
-	Are you sure you want to delete "{name}" from Mister Download Manager list of downloads?	დარწმუნებული ხართ, რომ გსურთ „{name}“-ის წაშლა Mister Download Manager-ის ჩამოტვირთვების სიიდან?
+	Are you sure you want to delete "{name}" from Files Download Manager list of downloads?	დარწმუნებული ხართ, რომ გსურთ „{name}“-ის წაშლა Files Download Manager-ის ჩამოტვირთვების სიიდან?
 #. text in countries.rs
 #. a country's name (where a download's server is)
 #, machine
@@ -1735,7 +1735,7 @@
 #. text in the Options window
 #. Options → Export / Import settings: above Import from a file... and Paste text
 #, machine
-	Bring settings from another Mister Download Manager: choose its file, or copy its text there and paste it here. You see every change before it is made.	პარამეტრების გადმოტანა სხვა Mister Download Manager-დან: აირჩიეთ მისი ფაილი ან დააკოპირეთ ტექსტი იქ და ჩასვით აქ. ცვლილებებს ნახავთ მათ შეტანამდე.
+	Bring settings from another Files Download Manager: choose its file, or copy its text there and paste it here. You see every change before it is made.	პარამეტრების გადმოტანა სხვა Files Download Manager-დან: აირჩიეთ მისი ფაილი ან დააკოპირეთ ტექსტი იქ და ჩასვით აქ. ცვლილებებს ნახავთ მათ შეტანამდე.
 #. text in countries.rs
 #. a country's name (where a download's server is)
 #, machine
@@ -1763,7 +1763,7 @@
 	Browser extension	ბრაუზერის გაფართოება
 #. text in extension.rs
 #, machine
-	Browser integration isn't set up on this computer, so no browser can reach Mister Download Manager yet.	ბრაუზერის ინტეგრაცია ამ კომპიუტერზე არ არის დაყენებული, ამიტომ არცერთ ბრაუზერს არ შეუძლია Mister Download Manager-თან დაკავშირება.
+	Browser integration isn't set up on this computer, so no browser can reach Files Download Manager yet.	ბრაუზერის ინტეგრაცია ამ კომპიუტერზე არ არის დაყენებული, ამიტომ არცერთ ბრაუზერს არ შეუძლია Files Download Manager-თან დაკავშირება.
 #. text in settingsnames.rs
 #. Import settings: Options → Downloads → Cookies for video sites: the browser's profile
 #, machine
@@ -2163,7 +2163,7 @@
 	Choose the cookie file: until then, no cookies are used.	აირჩიეთ ქუქი-ფაილი: მანამდე ქუქი-ჩანაწერები არ გამოიყენება.
 #. text in langpick.rs
 #, machine
-	Choose the language Mister Download Manager shows its windows in:	აირჩიეთ ენა, რომელზეც Mister Download Manager აჩვენებს ფანჯრებს:
+	Choose the language Files Download Manager shows its windows in:	აირჩიეთ ენა, რომელზეც Files Download Manager აჩვენებს ფანჯრებს:
 #. text in the Options window
 #. Options → Sites Logins → Cookies for video sites: the title of the window, and the tooltip of the button, that pick a browser profile's folder
 #, machine
@@ -2213,7 +2213,7 @@
 #. text in netcheck.rs
 #. the network notice's steps (#2545) for LuLu (macOS); Rules, Show..., Edit Rule, Allow are LuLu's own names
 #, machine
-	Click LuLu's icon in the menu bar → Rules → Show..., find Mister Download Manager, and edit its rule (Edit Rule) to Allow.	დააწკაპუნეთ LuLu-ს ხატულაზე მენიუს ზოლში → Rules → Show..., იპოვეთ Mister Download Manager და შეცვალეთ მისი წესი (Edit Rule) და მიუთითეთ Allow.
+	Click LuLu's icon in the menu bar → Rules → Show..., find Files Download Manager, and edit its rule (Edit Rule) to Allow.	დააწკაპუნეთ LuLu-ს ხატულაზე მენიუს ზოლში → Rules → Show..., იპოვეთ Files Download Manager და შეცვალეთ მისი წესი (Edit Rule) და მიუთითეთ Allow.
 #. message or event log entry in the main window; window title in cnl.rs
 #. title of the notice when Click'n'Load couldn't start
 #. window title: a web page used Click'n'Load (a link site's button that sends its links to this program)
@@ -3182,7 +3182,7 @@
 #, machine
 	Downloads complete	ჩამოტვირთვები დასრულდა
 #. text in win32.rs
-#. Windows' Settings → Default apps: what Mister Download Manager is
+#. Windows' Settings → Default apps: what Files Download Manager is
 #, machine
 	Downloads files, videos and torrents	ჩამოტვირთავს ფაილებს, ვიდეოებს და ტორენტებს
 #. message or event log entry in the main window
@@ -3458,7 +3458,7 @@
 	Exit MDM when all downloads finish	MDM-იდან გასვლა ყველა ჩამოტვირთვის დასრულებისას
 #. checkbox in a download's progress window; checkbox in the Scheduler window
 #, machine
-	Exit Mister Download Manager when done	Mister Download Manager-დან გასვლა დასრულების შემდეგ
+	Exit Files Download Manager when done	Files Download Manager-დან გასვლა დასრულების შემდეგ
 #. text in a dialog box
 #. button, the Exit when done window's countdown (#2487): MDM exits at once
 #, machine
@@ -3993,7 +3993,7 @@
 #. text in phonesystem.rs
 #. the phone's first start: under "Share a link to it"
 #, machine
-	From any app, Share a link and choose Mister Download Manager.	ნებისმიერი აპიდან, გააზიარეთ ბმული და აირჩიეთ Mister Download Manager.
+	From any app, Share a link and choose Files Download Manager.	ნებისმიერი აპიდან, გააზიარეთ ბმული და აირჩიეთ Files Download Manager.
 #. option (radio button) in the Options window
 #. Options → Sites Logins → Cookies for video sites: read the cookies of the browser chosen in the list after it
 #, machine
@@ -4278,7 +4278,7 @@
 	History	ისტორია
 #. text in the Options window
 #, machine
-	Hold Alt while clicking a link to let the browser download it instead of Mister Download Manager.	დააჭირეთ Alt-ს ბმულზე დაწკაპუნებისას, რათა ბრაუზერმა ჩამოტვირთოს ის Mister Download Manager-ის ნაცვლად.
+	Hold Alt while clicking a link to let the browser download it instead of Files Download Manager.	დააჭირეთ Alt-ს ბმულზე დაწკაპუნებისას, რათა ბრაუზერმა ჩამოტვირთოს ის Files Download Manager-ის ნაცვლად.
 #. text in phone.rs; text in phonebrowser.rs
 #. the phone's bottom bar: the dashboard page (the speed, the counts, the storage)
 #. the phone's browser: a button, the home page
@@ -4347,7 +4347,7 @@
 	Hungary	უნგრეთი
 #. text in the Help menu's windows (About, updates, shortcuts, Tell a friend)
 #, machine
-	I download with Mister Download Manager: fast, free, and it looks like the download manager you already know. {link}	მე ვიწერ Mister Download Manager-ით: სწრაფი, უფასო და ის ჰგავს ჩამოტვირთვის მენეჯერს, რომელიც უკვე იცით. {link}
+	I download with Files Download Manager: fast, free, and it looks like the download manager you already know. {link}	მე ვიწერ Files Download Manager-ით: სწრაფი, უფასო და ის ჰგავს ჩამოტვირთვის მენეჯერს, რომელიც უკვე იცით. {link}
 #. text in countries.rs
 #. a country's name (where a download's server is)
 #, machine
@@ -4363,9 +4363,9 @@
 #, machine
 	If it can't be reached, use the system's DNS	თუ მიუწვდომელია, გამოიყენეთ სისტემის DNS
 #. text in extension.rs
-#. under "macOS keeps Mister Download Manager out of …'s folder" (Test browser integration, the browser extension's window): how to allow it. The quoted words and System Settings → Privacy & Security → Full Disk Access are macOS's own: use Apple's words in this language, or keep the English ones when unsure
+#. under "macOS keeps Files Download Manager out of …'s folder" (Test browser integration, the browser extension's window): how to allow it. The quoted words and System Settings → Privacy & Security → Full Disk Access are macOS's own: use Apple's words in this language, or keep the English ones when unsure
 #, machine
-	If macOS asks whether it may access data from other apps, allow it. Or turn on Mister Download Manager in System Settings → Privacy & Security → Full Disk Access. Then press Set it up.	თუ macOS გკითხავთ, აქვს თუ არა მას სხვა აპებიდან მონაცემებზე წვდომის უფლება, დაუშვით. ან ჩართეთ Mister Download Manager System Settings → Privacy & Security → Full Disk Access-ში. შემდეგ დააჭირეთ „დაყენებას“.
+	If macOS asks whether it may access data from other apps, allow it. Or turn on Files Download Manager in System Settings → Privacy & Security → Full Disk Access. Then press Set it up.	თუ macOS გკითხავთ, აქვს თუ არა მას სხვა აპებიდან მონაცემებზე წვდომის უფლება, დაუშვით. ან ჩართეთ Files Download Manager System Settings → Privacy & Security → Full Disk Access-ში. შემდეგ დააჭირეთ „დაყენებას“.
 #. text in errors.rs
 #. what to do when a helper's server couldn't be reached; {proxy} = the Options tab Proxy / Socks; {name} = yt-dlp, ffmpeg or gallery-dl; {helpers} and {other} = the buttons Helpers and Use another program
 #. {name} = a file name (keep the braces as they are)
@@ -4404,7 +4404,7 @@
 #, machine
 	In a queue	რიგში
 #. text in phonesystem.rs
-#. the phone's first start: under "Open links with Mister Download Manager"
+#. the phone's first start: under "Open links with Files Download Manager"
 #, machine
 	In Android's settings: Open by default	Android-ის პარამეტრებში: ნაგულისხმევად გახსნა
 #. text in phoneoptions.rs
@@ -4413,7 +4413,7 @@
 #. text in netcheck.rs
 #. the network notice's steps (#2545) for Little Snitch (macOS); Network Monitor and Allow are its own names
 #, machine
-	In Little Snitch, allow Mister Download Manager: choose Allow for its connections in Network Monitor, or add a rule (+) for it with Allow.	Little Snitch-ში დაუშვით Mister Download Manager: აირჩიეთ Allow მისი კავშირებისთვის Network Monitor-ში, ან დაამატეთ წესი (+) მისთვის Allow-ით.
+	In Little Snitch, allow Files Download Manager: choose Allow for its connections in Network Monitor, or add a rule (+) for it with Allow.	Little Snitch-ში დაუშვით Files Download Manager: აირჩიეთ Allow მისი კავშირებისთვის Network Monitor-ში, ან დაამატეთ წესი (+) მისთვის Allow-ით.
 #. text in netcheck.rs
 #. the network notice's steps (#2545) for OpenSnitch (Linux); {program} = MDM's program file
 #, machine
@@ -4958,7 +4958,7 @@
 	Latvia	ლატვია
 #. text in the Options window; text in settingsnames.rs
 #, machine
-	Launch Mister Download Manager on startup	Mister Download Manager-ის გაშვება Windows-ის გაშვებისას
+	Launch Files Download Manager on startup	Files Download Manager-ის გაშვება Windows-ის გაშვებისას
 #. text in settingsnames.rs; checkbox in the Add torrent window
 #. Torrent settings: MDM doesn't take magnet links (from the browser or the system); another torrent program gets them
 #, machine
@@ -4979,7 +4979,7 @@
 #. message or event log entry in the main window
 #. the Windows Firewall question's headline: may other torrent users' computers (peers) connect to MDM?
 #, machine
-	Let other peers connect to Mister Download Manager?	გსურთ სხვა თანატოლებს Mister Download Manager-თან დაკავშირების უფლება მისცეთ?
+	Let other peers connect to Files Download Manager?	გსურთ სხვა თანატოლებს Files Download Manager-თან დაკავშირების უფლება მისცეთ?
 #. checkbox in the Options window; text in settingsnames.rs
 #. Options → Remote check box (off by default)
 #, machine
@@ -5055,7 +5055,7 @@
 #. Site rule / a download's Connection settings: a header MDM sets itself for each request (Range, Host…) can't be typed; {line} is the line's number, {name} the header's name
 #. {name} = a file name (keep the braces as they are)
 #, machine
-	Line {line}: Mister Download Manager sets {name} itself	ხაზი {line}: Mister Download Manager თავად ადგენს {name}-ს
+	Line {line}: Files Download Manager sets {name} itself	ხაზი {line}: Files Download Manager თავად ადგენს {name}-ს
 #. text in requestedit.rs
 #. Site rule / a download's Connection settings: a header's value (or the User-Agent) holds a control character; {line} is the line's number
 #, machine
@@ -5218,11 +5218,11 @@
 #. text in extension.rs
 #. a check of Test browser integration, and the browser extension's window (macOS): macOS refused to let MDM read or write a browser's folder (where the browser finds MDM's helper)
 #, machine
-	macOS keeps Mister Download Manager out of a browser's folder.	macOS Mister Download Manager-ს ბრაუზერის საქაღალდეში შესვლის უფლებას არ აძლევს.
+	macOS keeps Files Download Manager out of a browser's folder.	macOS Files Download Manager-ს ბრაუზერის საქაღალდეში შესვლის უფლებას არ აძლევს.
 #. text in extension.rs
 #. a check of Test browser integration, and the browser extension's window (macOS): macOS refused to let MDM read or write {browser}'s folder (where the browser finds MDM's helper); {browser} is a browser's name
 #, machine
-	macOS keeps Mister Download Manager out of {browser}'s folder.	macOS Mister Download Manager-ს {browser}-ის საქაღალდეში შესვლის უფლებას არ აძლევს.
+	macOS keeps Files Download Manager out of {browser}'s folder.	macOS Files Download Manager-ს {browser}-ის საქაღალდეში შესვლის უფლებას არ აძლევს.
 #. text in countries.rs
 #. a country's name (where a download's server is)
 #, machine
@@ -5603,94 +5603,94 @@
 	Missing	ჩამოუტვირთავი
 #. message or event log entry in the main window; window title in a dialog box; text in the Help menu's windows (About, updates, shortcuts, Tell a friend); text in phoneoptions.rs
 #, machine
-	Mister Download Manager	Mister Download Manager
+	Files Download Manager	Files Download Manager
 #. text in unix.rs
 #. Linux, at start, on the terminal and in a message box: a library the window needs isn't installed; {libraries} = its file names (libxkbcommon-x11.so.0…), left as they are
 #, machine
-	Mister Download Manager can't open its window: this system lacks {libraries}.	Mister Download Manager-ს არ შეუძლია ფანჯრის გახსნა: ამ სისტემას აკლია {libraries}.
+	Files Download Manager can't open its window: this system lacks {libraries}.	Files Download Manager-ს არ შეუძლია ფანჯრის გახსნა: ამ სისტემას აკლია {libraries}.
 #. text in lib.rs
-#. Windows 10 and 11: a message box when Mister Download Manager can't draw its windows at all: none of the ways it draws them (Direct3D 12, Windows' software renderer for it, OpenGL) started on this computer; {details} = the system's error, in English
+#. Windows 10 and 11: a message box when Files Download Manager can't draw its windows at all: none of the ways it draws them (Direct3D 12, Windows' software renderer for it, OpenGL) started on this computer; {details} = the system's error, in English
 #. \\n starts a new line: break lines where they fit the translation
 #, machine
-	Mister Download Manager can't open its windows: none of the ways it draws them worked on this computer. Install or update your graphics card's driver (from its maker or Windows Update), then start Mister Download Manager again.\n\n{details}	Mister Download Manager ვერ ხსნის ფანჯრებს: მათი გამოსახვის არცერთმა მეთოდმა არ იმუშავა ამ კომპიუტერზე. დააინსტალირეთ ან განაახლეთ ვიდეობარათის დრაივერი (მწარმოებლისგან ან Windows Update-ით), შემდეგ კი ხელახლა გაუშვით Mister Download Manager.\n\n{details}
+	Files Download Manager can't open its windows: none of the ways it draws them worked on this computer. Install or update your graphics card's driver (from its maker or Windows Update), then start Files Download Manager again.\n\n{details}	Files Download Manager ვერ ხსნის ფანჯრებს: მათი გამოსახვის არცერთმა მეთოდმა არ იმუშავა ამ კომპიუტერზე. დააინსტალირეთ ან განაახლეთ ვიდეობარათის დრაივერი (მწარმოებლისგან ან Windows Update-ით), შემდეგ კი ხელახლა გაუშვით Files Download Manager.\n\n{details}
 #. text in softgl.rs
-#. Windows 7: a system message box (Yes / No) when Mister Download Manager can't draw its windows because this computer's graphics driver has no OpenGL 2.1 (a PC without its graphics card's driver, a virtual machine, Remote Desktop); Mesa's software renderer (llvmpipe, keep the name) can draw them instead; {size} = its download's size (e.g. 66.3 MB); {details} = the system's error, in English
+#. Windows 7: a system message box (Yes / No) when Files Download Manager can't draw its windows because this computer's graphics driver has no OpenGL 2.1 (a PC without its graphics card's driver, a virtual machine, Remote Desktop); Mesa's software renderer (llvmpipe, keep the name) can draw them instead; {size} = its download's size (e.g. 66.3 MB); {details} = the system's error, in English
 #. {size} = a file size such as "4.2 MB" (keep the braces as they are)
 #. \\n starts a new line: break lines where they fit the translation
 #, machine
-	Mister Download Manager can't open its windows: on Windows 7 it needs a graphics driver with OpenGL 2.1 or later, and this computer's has none.\n\nMesa's software renderer (llvmpipe) can draw them without one. Download it now ({size}, from Mesa's builds on GitHub)? Mister Download Manager then starts again and draws with it.\n\nOr choose No, install your graphics card's driver (from its maker or Windows Update), and start Mister Download Manager again.\n\n{details}	Mister Download Manager ვერ ხსნის ფანჯრებს: Windows 7-ზე საჭიროა გრაფიკული დრაივერი OpenGL 2.1-ის ან უფრო ახლის მხარდაჭერით, ამ კომპიუტერს კი ის არ გააჩნია.\n\nMesa-ს პროგრამულ რენდერერს (llvmpipe) შეუძლია მათი გამოსახვა მის გარეშე. ჩამოიტვირთოს ახლავე ({size}, Mesa-ს GitHub-ის ვერსიებიდან)? Mister Download Manager შემდეგ ხელახლა გაეშვება და მისი მეშვეობით იმუშავებს.\n\nან აირჩიეთ „არა“, დააინსტალირეთ ვიდეობარათის დრაივერი (მწარმოებლისგან ან Windows Update-ით) და ხელახლა გაუშვით Mister Download Manager.\n\n{details}
+	Files Download Manager can't open its windows: on Windows 7 it needs a graphics driver with OpenGL 2.1 or later, and this computer's has none.\n\nMesa's software renderer (llvmpipe) can draw them without one. Download it now ({size}, from Mesa's builds on GitHub)? Files Download Manager then starts again and draws with it.\n\nOr choose No, install your graphics card's driver (from its maker or Windows Update), and start Files Download Manager again.\n\n{details}	Files Download Manager ვერ ხსნის ფანჯრებს: Windows 7-ზე საჭიროა გრაფიკული დრაივერი OpenGL 2.1-ის ან უფრო ახლის მხარდაჭერით, ამ კომპიუტერს კი ის არ გააჩნია.\n\nMesa-ს პროგრამულ რენდერერს (llvmpipe) შეუძლია მათი გამოსახვა მის გარეშე. ჩამოიტვირთოს ახლავე ({size}, Mesa-ს GitHub-ის ვერსიებიდან)? Files Download Manager შემდეგ ხელახლა გაეშვება და მისი მეშვეობით იმუშავებს.\n\nან აირჩიეთ „არა“, დააინსტალირეთ ვიდეობარათის დრაივერი (მწარმოებლისგან ან Windows Update-ით) და ხელახლა გაუშვით Files Download Manager.\n\n{details}
 #. text in lib.rs
-#. Windows 7: a message box when Mister Download Manager can't draw its windows at all: Windows 7 has only OpenGL for it, and this computer's graphics driver has no OpenGL 2.1 or later (a PC without its graphics card's driver, a virtual machine, Remote Desktop); {details} = the system's error, in English
+#. Windows 7: a message box when Files Download Manager can't draw its windows at all: Windows 7 has only OpenGL for it, and this computer's graphics driver has no OpenGL 2.1 or later (a PC without its graphics card's driver, a virtual machine, Remote Desktop); {details} = the system's error, in English
 #. \\n starts a new line: break lines where they fit the translation
 #, machine
-	Mister Download Manager can't open its windows: on Windows 7 it needs a graphics driver with OpenGL 2.1 or later, and this computer's has none. Install your graphics card's driver (from its maker or Windows Update), then start Mister Download Manager again.\n\n{details}	Mister Download Manager ვერ ხსნის ფანჯრებს: Windows 7-ზე საჭიროა გრაფიკული დრაივერი OpenGL 2.1-ის ან უფრო ახლის მხარდაჭერით, ამ კომპიუტერს კი ის არ გააჩნია. დააინსტალირეთ ვიდეობარათის დრაივერი (მწარმოებლისგან ან Windows Update-ით), შემდეგ კი ხელახლა გაუშვით Mister Download Manager.\n\n{details}
+	Files Download Manager can't open its windows: on Windows 7 it needs a graphics driver with OpenGL 2.1 or later, and this computer's has none. Install your graphics card's driver (from its maker or Windows Update), then start Files Download Manager again.\n\n{details}	Files Download Manager ვერ ხსნის ფანჯრებს: Windows 7-ზე საჭიროა გრაფიკული დრაივერი OpenGL 2.1-ის ან უფრო ახლის მხარდაჭერით, ამ კომპიუტერს კი ის არ გააჩნია. დააინსტალირეთ ვიდეობარათის დრაივერი (მწარმოებლისგან ან Windows Update-ით), შემდეგ კი ხელახლა გაუშვით Files Download Manager.\n\n{details}
 #. text in softgl.rs
-#. 32-bit Windows 10 and 11: a system message box (Yes / No) when Mister Download Manager can't draw its windows: no graphics driver it can draw with (a PC without its graphics card's driver, a virtual machine, Remote Desktop), and on 32-bit Windows, Windows' own software renderer can't draw them either; Mesa's software renderer (llvmpipe, keep the name) can draw them instead; {size} = its download's size (e.g. 66.3 MB); {details} = the system's error, in English
+#. 32-bit Windows 10 and 11: a system message box (Yes / No) when Files Download Manager can't draw its windows: no graphics driver it can draw with (a PC without its graphics card's driver, a virtual machine, Remote Desktop), and on 32-bit Windows, Windows' own software renderer can't draw them either; Mesa's software renderer (llvmpipe, keep the name) can draw them instead; {size} = its download's size (e.g. 66.3 MB); {details} = the system's error, in English
 #. {size} = a file size such as "4.2 MB" (keep the braces as they are)
 #. \\n starts a new line: break lines where they fit the translation
 #, machine
-	Mister Download Manager can't open its windows: this computer has no graphics driver it can draw them with, and on 32-bit Windows, Windows' own software renderer can't draw them either.\n\nMesa's software renderer (llvmpipe) can draw them without one. Download it now ({size}, from Mesa's builds on GitHub)? Mister Download Manager then starts again and draws with it.\n\nOr choose No, install your graphics card's driver (from its maker or Windows Update), and start Mister Download Manager again.\n\n{details}	Mister Download Manager ვერ ხსნის ფანჯრებს: კომპიუტერს არ გააჩნია გრაფიკული დრაივერი, რომლითაც მათ ასახავდა, ხოლო 32-ბიტიან Windows-ზე თავად Windows-ის პროგრამულ რენდერერსაც არ შეუძლია მათი ასახვა.\n\nMesa-ს პროგრამულ რენდერერს (llvmpipe) მათი ასახვა დრაივერის გარეშეც შეუძლია. გსურთ მისი ჩამოტვირთვა ახლავე ({size}, Mesa-ს ბილდებიდან GitHub-ზე)? ამის შემდეგ Mister Download Manager ხელახლა გაეშვება და მის მეშვეობით იმუშავებს.\n\nან აირჩიეთ „არა“, დააინსტალირეთ ვიდეობარათის დრაივერი (მწარმოებლისგან ან Windows Update-იდან) და კვლავ გაუშვით Mister Download Manager.\n\n{details}
+	Files Download Manager can't open its windows: this computer has no graphics driver it can draw them with, and on 32-bit Windows, Windows' own software renderer can't draw them either.\n\nMesa's software renderer (llvmpipe) can draw them without one. Download it now ({size}, from Mesa's builds on GitHub)? Files Download Manager then starts again and draws with it.\n\nOr choose No, install your graphics card's driver (from its maker or Windows Update), and start Files Download Manager again.\n\n{details}	Files Download Manager ვერ ხსნის ფანჯრებს: კომპიუტერს არ გააჩნია გრაფიკული დრაივერი, რომლითაც მათ ასახავდა, ხოლო 32-ბიტიან Windows-ზე თავად Windows-ის პროგრამულ რენდერერსაც არ შეუძლია მათი ასახვა.\n\nMesa-ს პროგრამულ რენდერერს (llvmpipe) მათი ასახვა დრაივერის გარეშეც შეუძლია. გსურთ მისი ჩამოტვირთვა ახლავე ({size}, Mesa-ს ბილდებიდან GitHub-ზე)? ამის შემდეგ Files Download Manager ხელახლა გაეშვება და მის მეშვეობით იმუშავებს.\n\nან აირჩიეთ „არა“, დააინსტალირეთ ვიდეობარათის დრაივერი (მწარმოებლისგან ან Windows Update-იდან) და კვლავ გაუშვით Files Download Manager.\n\n{details}
 #. text in crashui.rs
 #. crash report window heading: MDM crashed and is gone
 #, machine
-	Mister Download Manager closed unexpectedly	Mister Download Manager მოულოდნელად დაიხურა
+	Files Download Manager closed unexpectedly	Files Download Manager მოულოდნელად დაიხურა
 #. text in phonesystem.rs
 #. the phone's crash report: what happened last time
 #, machine
-	Mister Download Manager closed unexpectedly last time. Sending the report helps fix it: it opens GitHub's form, filled in, and you send it there.	Mister Download Manager ბოლოს მოულოდნელად დაიხურა. ანგარიშის გაგზავნა მის გამოსწორებაში დაგვეხმარება: გაიხსნება GitHub-ის შევსებული ფორმა, რომელიც იქ უნდა გაგზავნოთ.
+	Files Download Manager closed unexpectedly last time. Sending the report helps fix it: it opens GitHub's form, filled in, and you send it there.	Files Download Manager ბოლოს მოულოდნელად დაიხურა. ანგარიშის გაგზავნა მის გამოსწორებაში დაგვეხმარება: გაიხსნება GitHub-ის შევსებული ფორმა, რომელიც იქ უნდა გაგზავნოთ.
 #. text in the Options window
 #. window title: the Options window
 #, machine
-	Mister Download Manager Configuration	Mister Download Manager-ის კონფიგურაცია
+	Files Download Manager Configuration	Files Download Manager-ის კონფიგურაცია
 #. text in crashui.rs
 #, machine
-	Mister Download Manager crash report	Mister Download Manager ავარიის ანგარიში
+	Files Download Manager crash report	Files Download Manager ავარიის ანგარიში
 #. text in crashui.rs; text in the Help menu's windows (About, updates, shortcuts, Tell a friend)
 #. crash report window heading: an internal error, MDM still running
 #, machine
-	Mister Download Manager hit an internal error	Mister Download Manager-ში შიდა შეცდომა მოხდა
+	Files Download Manager hit an internal error	Files Download Manager-ში შიდა შეცდომა მოხდა
 #. text in wake.rs
 #. why the computer isn't going to sleep, in the system's list of programs that keep it awake (Windows' power requests, Linux's inhibitors)
 #, machine
-	Mister Download Manager is downloading	Mister Download Manager ჩამოტვირთვას ახორციელებს
+	Files Download Manager is downloading	Files Download Manager ჩამოტვირთვას ახორციელებს
 #. text in wake.rs
 #. why the computer isn't going to sleep, in the system's list of programs that keep it awake; {queue} = the queue's name
 #. {queue} = a queue name such as "Main queue" (keep the braces as they are)
 #, machine
-	Mister Download Manager is running the queue "{queue}"	Mister Download Manager ამუშავებს რიგს „{queue}“
+	Files Download Manager is running the queue "{queue}"	Files Download Manager ამუშავებს რიგს „{queue}“
 #. text in setup.rs
 #. the first start's setup window, under "Choose a language"
 #, machine
-	Mister Download Manager shows every window in it. View → Language changes it later.	Mister Download Manager ყველა ფანჯარას ამ ენაზე აჩვენებს. მოგვიანებით შეგიძლიათ შეცვალოთ „ნახვა → ენა“-ში.
+	Files Download Manager shows every window in it. View → Language changes it later.	Files Download Manager ყველა ფანჯარას ამ ენაზე აჩვენებს. მოგვიანებით შეგიძლიათ შეცვალოთ „ნახვა → ენა“-ში.
 #. text in crashui.rs
 #. crash report window heading: MDM's window doesn't answer (frozen)
 #, machine
-	Mister Download Manager stopped responding	Mister Download Manager აღარ პასუხობს
+	Files Download Manager stopped responding	Files Download Manager აღარ პასუხობს
 #. text in crashui.rs
 #, machine
-	Mister Download Manager stopped responding for a while	Mister Download Manager ცოტა ხნით აღარ პასუხობდა
+	Files Download Manager stopped responding for a while	Files Download Manager ცოტა ხნით აღარ პასუხობდა
 #. text in a dialog box
 #. the Exit when done window (#2487), once every download has finished: a countdown, Cancel keeps MDM open
 #. {n} = a number (keep the braces as they are)
 #, machine
-	Mister Download Manager will exit in {n} seconds.	Mister Download Manager დაიხურება {n} წამში.
+	Files Download Manager will exit in {n} seconds.	Files Download Manager დაიხურება {n} წამში.
 #. text in the Options window
 #. \\n starts a new line: break lines where they fit the translation
 #, machine
-	Mister Download Manager writes every connection straight into the final\nfile (a sparse part file next to it), so no temporary directory and no\nassembling step are needed.	Mister Download Manager ყოველ კავშირს პირდაპირ საბოლოო\nფაილში წერს (მის გვერდით არსებულ მეჩხერ ნაწილობრივ ფაილში), ამიტომ არ არის საჭირო დროებითი დირექტორია და აწყობის ეტაპი.
+	Files Download Manager writes every connection straight into the final\nfile (a sparse part file next to it), so no temporary directory and no\nassembling step are needed.	Files Download Manager ყოველ კავშირს პირდაპირ საბოლოო\nფაილში წერს (მის გვერდით არსებულ მეჩხერ ნაწილობრივ ფაილში), ამიტომ არ არის საჭირო დროებითი დირექტორია და აწყობის ეტაპი.
 #. text in the Help menu's windows (About, updates, shortcuts, Tell a friend); text in phonesystem.rs
 #. {version} = a version number (keep the braces as they are)
 #, machine
-	Mister Download Manager {version} is available (released {date}).	Mister Download Manager {version} ხელმისაწვდომია (გამოვიდა {date}).
+	Files Download Manager {version} is available (released {date}).	Files Download Manager {version} ხელმისაწვდომია (გამოვიდა {date}).
 #. text in helpers.rs
 #. Video helpers: {version} = the version of MDM's own copy
 #. {version} = a version number (keep the braces as they are)
 #, machine
-	Mister Download Manager's own copy, version {version}	Mister Download Manager-ის საკუთარი ასლი, ვერსია {version}
+	Files Download Manager's own copy, version {version}	Files Download Manager-ის საკუთარი ასლი, ვერსია {version}
 #. text in unix.rs
 #. Linux, at start, on the terminal: the libraries an X11 window needs aren't installed, so the window opens through Wayland instead, where menus can't be placed under what was clicked; {libraries} = their file names, left as they are
 #, machine
-	Mister Download Manager's X11 window needs {libraries}, which this system lacks: it opens on Wayland instead, where its menus may open away from their titles.	Mister Download Manager-ის X11 ფანჯარას სჭირდება {libraries}, რომელიც ამ სისტემას აკლია: ის იხსნება Wayland-ზე, სადაც მისი მენიუები შეიძლება გაიხსნას მათი სათაურებისგან მოშორებით.
+	Files Download Manager's X11 window needs {libraries}, which this system lacks: it opens on Wayland instead, where its menus may open away from their titles.	Files Download Manager-ის X11 ფანჯარას სჭირდება {libraries}, რომელიც ამ სისტემას აკლია: ის იხსნება Wayland-ზე, სადაც მისი მენიუები შეიძლება გაიხსნას მათი სათაურებისგან მოშორებით.
 #. text in phonefiletree.rs
 #. a torrent folder's download priority when its files have different ones
 #, machine
@@ -6812,7 +6812,7 @@
 #. text in netcheck.rs
 #. the network notice's steps (#2545) for Avast; Protection, Firewall, Settings, View Firewall rules, Application rules, Apps, Blocked, Unblock are Avast's own names
 #, machine
-	Open Avast → Protection → Firewall → Settings → View Firewall rules → Application rules, and let Mister Download Manager connect. If it is listed under Firewall → Apps → Blocked, choose Unblock.	გახსენით Avast → Protection → Firewall → Settings → View Firewall rules → Application rules და დართეთ ნება Mister Download Manager-ს დაკავშირებაზე. თუ ის მითითებულია განყოფილებაში Firewall → Apps → Blocked, აირჩიეთ Unblock.
+	Open Avast → Protection → Firewall → Settings → View Firewall rules → Application rules, and let Files Download Manager connect. If it is listed under Firewall → Apps → Blocked, choose Unblock.	გახსენით Avast → Protection → Firewall → Settings → View Firewall rules → Application rules და დართეთ ნება Files Download Manager-ს დაკავშირებაზე. თუ ის მითითებულია განყოფილებაში Firewall → Apps → Blocked, აირჩიეთ Unblock.
 #. text in netcheck.rs
 #. the network notice's steps (#2545) for AVG; Menu, Settings, Basic Protection, Enhanced Firewall, View Firewall Rules, Application Rules, More, Allow new app are AVG's own names; {program} = MDM's program file
 #, machine
@@ -6856,26 +6856,26 @@
 #. text in netcheck.rs
 #. the network notice's steps (#2545) for Kaspersky; Settings, Security settings, Firewall, Application rules, Details and rules, Allow are Kaspersky's own names
 #, machine
-	Open Kaspersky → Settings → Security settings → Firewall → Application rules, find Mister Download Manager, open Details and rules, and set its network rules to Allow.	გახსენით Kaspersky → Settings → Security settings → Firewall → Application rules, მოძებნეთ Mister Download Manager, გახსენით Details and rules და ქსელის წესებში მიუთითეთ Allow.
+	Open Kaspersky → Settings → Security settings → Firewall → Application rules, find Files Download Manager, open Details and rules, and set its network rules to Allow.	გახსენით Kaspersky → Settings → Security settings → Firewall → Application rules, მოძებნეთ Files Download Manager, გახსენით Details and rules და ქსელის წესებში მიუთითეთ Allow.
 #. text in phonesystem.rs
 #. the phone's first start: a row that opens Android's "Open by default" settings of MDM
 #, machine
-	Open links with Mister Download Manager	გახსენით ბმულები Mister Download Manager-ით
+	Open links with Files Download Manager	გახსენით ბმულები Files Download Manager-ით
 #. checkbox in the Add torrent window
 #, machine
-	Open magnet links and .torrent files with Mister Download Manager	გახსენით მაგნიტური ბმულები და .torrent ფაილები Mister Download Manager-ით
+	Open magnet links and .torrent files with Files Download Manager	გახსენით მაგნიტური ბმულები და .torrent ფაილები Files Download Manager-ით
 #. text in netcheck.rs
 #. the network notice's steps (#2545) for McAfee; Firewall, Settings, Internet Connections for Programs, Add are McAfee's own names; {program} = MDM's program file
 #, machine
-	Open McAfee → Firewall → Settings → Internet Connections for Programs, and give Mister Download Manager full access (or Add {program}).	გახსენით McAfee → Firewall → Settings → Internet Connections for Programs და მიანიჭეთ Mister Download Manager-ს სრული წვდომა (ან Add {program}).
+	Open McAfee → Firewall → Settings → Internet Connections for Programs, and give Files Download Manager full access (or Add {program}).	გახსენით McAfee → Firewall → Settings → Internet Connections for Programs და მიანიჭეთ Files Download Manager-ს სრული წვდომა (ან Add {program}).
 #. text in minimode.rs; text in the tray icon's menu; text in traypanel.rs
 #. the notification-area icon's panel (#1365): its button that opens the main window (also the tray menu's first item)
 #, machine
-	Open Mister Download Manager	გახსენით Mister Download Manager
+	Open Files Download Manager	გახსენით Files Download Manager
 #. text in netcheck.rs
 #. the network notice's steps (#2545) for Norton; Security, Advanced Security, Network, Smart Firewall, Program Control, Allow are Norton's own names
 #, machine
-	Open Norton → Security → Advanced Security → Network → Smart Firewall → Program Control, choose Mister Download Manager and set its access to Allow.	გახსენით Norton → Security → Advanced Security → Network → Smart Firewall → Program Control, აირჩიეთ Mister Download Manager და წვდომა დააყენეთ მნიშვნელობაზე Allow.
+	Open Norton → Security → Advanced Security → Network → Smart Firewall → Program Control, choose Files Download Manager and set its access to Allow.	გახსენით Norton → Security → Advanced Security → Network → Smart Firewall → Program Control, აირჩიეთ Files Download Manager და წვდომა დააყენეთ მნიშვნელობაზე Allow.
 #. button in the Refresh download address window
 #. verb: open the download's web page in the browser
 #, machine
@@ -7039,7 +7039,7 @@
 #. text in remote.rs
 #. remote control page (on a phone): title of the pairing screen
 #, machine
-	Pair with Mister Download Manager	Mister Download Manager-თან დაწყვილება
+	Pair with Files Download Manager	Files Download Manager-თან დაწყვილება
 #. text in the Options window
 #. column title: when the device was paired
 #, machine
@@ -8105,7 +8105,7 @@
 	Select or unselect the download with the dotted outline	წერტილოვანი მონახაზის მქონე ჩამოტვირთვის არჩევა ან მოხსნა
 #. group box title in the Options window
 #, machine
-	Select sounds for Mister Download Manager events	აირჩიეთ ხმები Mister Download Manager-ის მოვლენებისთვის
+	Select sounds for Files Download Manager events	აირჩიეთ ხმები Files Download Manager-ის მოვლენებისთვის
 #. what a keyboard shortcut does in the Help menu's windows (About, updates, shortcuts, Tell a friend)
 #, machine
 	Select the downloads in the box	ჩამოტვირთვების არჩევა ველში
@@ -8280,7 +8280,7 @@
 #. text in phone.rs
 #. the phone's empty list, under "No downloads yet"
 #, machine
-	Share a link to Mister Download Manager from any app, or copy it and tap Add link.	გააზიარეთ ბმული Mister Download Manager-ში ნებისმიერი აპიდან, ან დააკოპირეთ და შეეხეთ „ბმულის დამატება“-ს.
+	Share a link to Files Download Manager from any app, or copy it and tap Add link.	გააზიარეთ ბმული Files Download Manager-ში ნებისმიერი აპიდან, ან დააკოპირეთ და შეეხეთ „ბმულის დამატება“-ს.
 #. text in phonedl.rs; window title in sharelimits.rs; text in sharelimits.rs
 #. the phone's selection menu: the torrent's own share limits
 #. Share limits window title (a torrent's own limits for sharing it once finished)
@@ -8310,7 +8310,7 @@
 #. text in phonesystem.rs
 #. the phone's Help page: the answer to "How do I download from another app?"
 #, machine
-	Share the link (or the page) and choose Mister Download Manager. Or copy it, open the app and tap Add link.	გააზიარეთ ბმული (ან გვერდი) და აირჩიეთ Mister Download Manager. ან დააკოპირეთ, გახსენით აპი და შეეხეთ „ბმულის დამატება“-ს.
+	Share the link (or the page) and choose Files Download Manager. Or copy it, open the app and tap Add link.	გააზიარეთ ბმული (ან გვერდი) და აირჩიეთ Files Download Manager. ან დააკოპირეთ, გახსენით აპი და შეეხეთ „ბმულის დამატება“-ს.
 #. text in phonetorrent.rs; text in a download's progress window
 #. a torrent's General tab: how long it has been shared once finished, in all
 #, machine
@@ -8841,7 +8841,7 @@
 	Start download at	ჩამოტვირთვის დაწყება
 #. checkbox in the Scheduler window
 #, machine
-	Start download on Mister Download Manager startup	ჩამოტვირთვის დაწყება Mister Download Manager-ის გაშვებისას
+	Start download on Files Download Manager startup	ჩამოტვირთვის დაწყება Files Download Manager-ის გაშვებისას
 #. checkbox in the Options window; text in settingsnames.rs
 #, machine
 	Start downloading immediately while displaying "Download File Info" dialog	დაუყოვნებლივ დაიწყეთ ჩამოტვირთვა „ფაილის ინფორმაციის ჩამოტვირთვა“ დიალოგის ჩვენებისას
@@ -8910,7 +8910,7 @@
 #, machine
 	Started with the computer, it starts minimized: no notification area shows its icon here	კომპიუტერის გაშვებისას, ის მინიმალურ რეჟიმში ირთვება: აქ მისი ხატულა შეტყობინებების ზონაში არ ჩანს
 #. text in the Options window
-#. tooltip of "Launch Mister Download Manager on startup": started with the computer, MDM's window stays hidden, its icon in the notification area (system tray)
+#. tooltip of "Launch Files Download Manager on startup": started with the computer, MDM's window stays hidden, its icon in the notification area (system tray)
 #, machine
 	Started with the computer, it waits in the notification area	კომპიუტერის გაშვებისას, ის შეტყობინებების ზონაში ელოდება
 #. message or event log entry in the main window
@@ -8918,7 +8918,7 @@
 #, machine
 	Started with yt-dlp {version} ({format})	დაწყებულია yt-dlp {version} ({format})-ით
 #. text in android.rs
-#. the phone's notification while Mister Download Manager, closed, waits a moment for a queue's start time to start it; {queue} = the queue's name
+#. the phone's notification while Files Download Manager, closed, waits a moment for a queue's start time to start it; {queue} = the queue's name
 #. {queue} = a queue name such as "Main queue" (keep the braces as they are)
 #, machine
 	Starting the queue "{queue}" at its start time	რიგის „{queue}“ გაშვება დათქმულ დროს
@@ -9229,7 +9229,7 @@
 #, machine
 	Tap to open it and try again	შეეხეთ, რომ გახსნათ და ხელახლა სცადოთ
 #. text in android.rs
-#. the phone's notice at a queue's start time, under "The queue … is due to start": a tap opens Mister Download Manager and starts the queue
+#. the phone's notice at a queue's start time, under "The queue … is due to start": a tap opens Files Download Manager and starts the queue
 #, machine
 	Tap to start it now	შეეხეთ ახლავე გასაშვებად
 #. text in phoneoptions.rs
@@ -9394,11 +9394,11 @@
 #. text in extension.rs
 #. a check of Test browser integration: the browsers find MDM's helper program
 #, machine
-	The browsers can find Mister Download Manager	ბრაუზერები Mister Download Manager-ს პოულობენ
+	The browsers can find Files Download Manager	ბრაუზერები Files Download Manager-ს პოულობენ
 #. text in extension.rs
 #. under "An older registry entry is in the way" (Test browser integration, Windows): the entry is in the part of the registry 32-bit programs use, which the browsers read before the right entry; it leads to another copy of MDM or to one that was deleted; then what the Set it up button does about it
 #, machine
-	The browsers read it before the right one, and it leads to another copy of Mister Download Manager or to one that is gone. Set it up gives your account an entry of its own, which the browsers read first.	ბრაუზერები მას სწორ ჩანაწერზე ადრე კითხულობენ და ის Mister Download Manager-ის სხვა ასლზე ან წაშლილ ასლზე მიუთითებს. „დაყენება“ თქვენს ანგარიშს საკუთარ ჩანაწერს უქმნის, რომელსაც ბრაუზერები პირველ რიგში კითხულობენ.
+	The browsers read it before the right one, and it leads to another copy of Files Download Manager or to one that is gone. Set it up gives your account an entry of its own, which the browsers read first.	ბრაუზერები მას სწორ ჩანაწერზე ადრე კითხულობენ და ის Files Download Manager-ის სხვა ასლზე ან წაშლილ ასლზე მიუთითებს. „დაყენება“ თქვენს ანგარიშს საკუთარ ჩანაწერს უქმნის, რომელსაც ბრაუზერები პირველ რიგში კითხულობენ.
 #. text in phonebrowser.rs
 #. the phone's browser, the lock's sheet: why a site's certificate isn't valid
 #, machine
@@ -9469,7 +9469,7 @@
 #. text in the Scheduler window
 #. tooltip on the Scheduler's "Wake the computer to run this queue"
 #, machine
-	The computer is woken a minute before the start time and kept awake while the queue runs. Mister Download Manager has to be running (it can wait in the notification area).	კომპიუტერი გაღვიძდება დაწყების დრომდე ერთი წუთით ადრე და გაღვიძებული დარჩება, სანამ რიგი მუშაობს. Mister Download Manager უნდა მუშაობდეს (შესაძლებელია, ის შეტყობინებების არეში იყოს მინიმიზებული).
+	The computer is woken a minute before the start time and kept awake while the queue runs. Files Download Manager has to be running (it can wait in the notification area).	კომპიუტერი გაღვიძდება დაწყების დრომდე ერთი წუთით ადრე და გაღვიძებული დარჩება, სანამ რიგი მუშაობს. Files Download Manager უნდა მუშაობდეს (შესაძლებელია, ის შეტყობინებების არეში იყოს მინიმიზებული).
 #. text in the Scheduler window
 #. the Scheduler, under "Wake the computer to run this queue": when it will happen; {date} = e.g. 06/11/2026, {time} = e.g. 22:59:00
 #. {time} = a time of day (keep the braces as they are)
@@ -9800,7 +9800,7 @@
 #, machine
 	The proxy's user name and password can't hold line breaks or tabs	პროქსის მომხმარებლის სახელი და პაროლი არ შეიძლება შეიცავდეს ხაზის წყვეტებს ან ტაბულაციებს
 #. text in android.rs
-#. the phone's notice at a queue's start time when Android doesn't let Mister Download Manager start it while it is closed; {queue} = the queue's name
+#. the phone's notice at a queue's start time when Android doesn't let Files Download Manager start it while it is closed; {queue} = the queue's name
 #. {queue} = a queue name such as "Main queue" (keep the braces as they are)
 #, machine
 	The queue "{queue}" is due to start	რიგი „{queue}“ უნდა დაიწყოს
@@ -9876,7 +9876,7 @@
 #. text in a dialog box
 #. \\n starts a new line: break lines where they fit the translation
 #, machine
-	The selected download is not complete. Are you sure you want to delete\nit from Mister Download Manager list of downloads?	არჩეული ჩამოტვირთვა არ არის დასრულებული. დარწმუნებული ხართ, რომ გსურთ მისი წაშლა\nMister Download Manager-ის ჩამოტვირთვების სიიდან?
+	The selected download is not complete. Are you sure you want to delete\nit from Files Download Manager list of downloads?	არჩეული ჩამოტვირთვა არ არის დასრულებული. დარწმუნებული ხართ, რომ გსურთ მისი წაშლა\nFiles Download Manager-ის ჩამოტვირთვების სიიდან?
 #. text in the Download video window
 #, machine
 	The selected quality is no longer available. Choose another quality.	არჩეული ხარისხი აღარ არის ხელმისაწვდომი. აირჩიეთ სხვა ხარისხი.
@@ -10207,7 +10207,7 @@
 #. text in the Options window; text in phonesettings.rs
 #. Import settings: the settings were exported by a newer version of MDM
 #, machine
-	They come from a newer Mister Download Manager: what this version doesn't know is kept for when it is updated.	ისინი უფრო ახალი Mister Download Manager-დანაა: რაც ამ ვერსიამ არ იცის, შენახულია განახლებისთვის.
+	They come from a newer Files Download Manager: what this version doesn't know is kept for when it is updated.	ისინი უფრო ახალი Files Download Manager-დანაა: რაც ამ ვერსიამ არ იცის, შენახულია განახლებისთვის.
 #. text in partpack.rs
 #. Export unfinished download, under "Include request headers and cookies": why they are left out unless ticked
 #, machine
@@ -10263,7 +10263,7 @@
 #. text in the Help menu's windows (About, updates, shortcuts, Tell a friend)
 #. Check for updates, offered once by the copy of MDM made for Windows 7 when it runs on Windows 10 or 11: what it is
 #, machine
-	This copy of Mister Download Manager is made for Windows 7, and this PC runs a newer Windows.	Mister Download Manager-ის ეს ვერსია შექმნილია Windows 7-ისთვის, ხოლო ამ კომპიუტერზე უფრო ახალი Windows მუშაობს.
+	This copy of Files Download Manager is made for Windows 7, and this PC runs a newer Windows.	Files Download Manager-ის ეს ვერსია შექმნილია Windows 7-ისთვის, ხოლო ამ კომპიუტერზე უფრო ახალი Windows მუშაობს.
 #. text in extension.rs
 #. a check of Test browser integration: MDM was started from inside a zip (or from the temporary folder), which is deleted after it quits, so it can't be connected to the browsers
 #, machine
@@ -10287,12 +10287,12 @@
 #. text in phonebrowser.rs
 #. the phone's browser: a page's download MDM can't take (made by the page itself, a blob: or data: address)
 #, machine
-	This download is made by the page itself, and can't be handed to Mister Download Manager.	ეს ჩამოტვირთვა თავად გვერდის მიერაა შექმნილი და Mister Download Manager-ს ვერ გადაეცემა.
+	This download is made by the page itself, and can't be handed to Files Download Manager.	ეს ჩამოტვირთვა თავად გვერდის მიერაა შექმნილი და Files Download Manager-ს ვერ გადაეცემა.
 #. text in listbackup.rs
 #. Import download list: the file was saved by a newer version of MDM whose list this one can't read; {version} = that version, like 0.9.0
 #. {version} = a version number (keep the braces as they are)
 #, machine
-	This download list was saved by a newer Mister Download Manager ({version}), and this version can't read its downloads. Update MDM, then import it again.	ჩამოტვირთვების ეს სია შენახულია უფრო ახალი Mister Download Manager-ის მიერ ({version}) და ამ ვერსიას მისი ჩამოტვირთვების წაკითხვა არ შეუძლია. განაახლეთ MDM და სცადეთ იმპორტი ხელახლა.
+	This download list was saved by a newer Files Download Manager ({version}), and this version can't read its downloads. Update MDM, then import it again.	ჩამოტვირთვების ეს სია შენახულია უფრო ახალი Files Download Manager-ის მიერ ({version}) და ამ ვერსიას მისი ჩამოტვირთვების წაკითხვა არ შეუძლია. განაახლეთ MDM და სცადეთ იმპორტი ხელახლა.
 #. text in rssdlg.rs
 #. RSS feeds window: in the empty list of articles of a feed that has none
 #, machine
@@ -10328,11 +10328,11 @@
 #. text in listbackup.rs
 #. Import download list: the file picked is something else than a download list saved with Tasks → Export → Download list backup...
 #, machine
-	This file isn't a Mister Download Manager download list. Save one with Tasks → Export → Download list backup... in the other MDM.	ეს ფაილი არ არის Mister Download Manager-ის ჩამოტვირთვების სია. შეინახეთ იგი მეორე MDM-ში ბრძანებით: დავალებები → ექსპორტი → ჩამოტვირთვების სიის სარეზერვო ასლი...
+	This file isn't a Files Download Manager download list. Save one with Tasks → Export → Download list backup... in the other MDM.	ეს ფაილი არ არის Files Download Manager-ის ჩამოტვირთვების სია. შეინახეთ იგი მეორე MDM-ში ბრძანებით: დავალებები → ექსპორტი → ჩამოტვირთვების სიის სარეზერვო ასლი...
 #. text in partpack.rs
 #. Import unfinished download: the file picked isn't one (not made by Export unfinished download, or cut short while it was copied)
 #, machine
-	This file isn't an unfinished download exported by Mister Download Manager, or it is cut short.	ეს ფაილი არ არის Mister Download Manager-ის მიერ ექსპორტირებული დაუსრულებელი ჩამოტვირთვა, ან იგი დაზიანებულია.
+	This file isn't an unfinished download exported by Files Download Manager, or it is cut short.	ეს ფაილი არ არის Files Download Manager-ის მიერ ექსპორტირებული დაუსრულებელი ჩამოტვირთვა, ან იგი დაზიანებულია.
 #. text in torrent downloads
 #. Rename inside a torrent: the file or folder isn't in it (any more)
 #, machine
@@ -10341,7 +10341,7 @@
 #. Import unfinished download: the file was made by a newer MDM; {version} is its version number (like 0.7.0)
 #. {version} = a version number (keep the braces as they are)
 #, machine
-	This file was exported by a newer Mister Download Manager ({version}): update this one to import it.	ეს ფაილი ექსპორტირებულია უფრო ახალი Mister Download Manager-ის მიერ ({version}): მის იმპორტისთვის განაახლეთ პროგრამა.
+	This file was exported by a newer Files Download Manager ({version}): update this one to import it.	ეს ფაილი ექსპორტირებულია უფრო ახალი Files Download Manager-ის მიერ ({version}): მის იმპორტისთვის განაახლეთ პროგრამა.
 #. message or event log entry in the main window
 #. a download's log: its folder can't be written, so it goes on in another folder; {folder} = that folder
 #, machine
@@ -10364,7 +10364,7 @@
 #. text in the Link grabber window
 #. Link grabber, the hover tip of a Google Drive folder's status: the folder isn't shared with everyone; how to send it with the browser's sign-in (the browser's right-click command, keep its name as the browser extension shows it)
 #, machine
-	This Google Drive folder needs you to sign in: sign in to Google in your browser, then right-click the folder's link there and choose Download with Mister Download Manager.	ამ Google Drive-ის საქაღალდეს სჭირდება თქვენი შესვლა: შედით Google-ში თქვენს ბრაუზერში, შემდეგ დააწკაპუნეთ საქაღალდის ბმულზე მარჯვენა ღილაკით და აირჩიეთ „ჩამოტვირთვა Mister Download Manager-ით“.
+	This Google Drive folder needs you to sign in: sign in to Google in your browser, then right-click the folder's link there and choose Download with Files Download Manager.	ამ Google Drive-ის საქაღალდეს სჭირდება თქვენი შესვლა: შედით Google-ში თქვენს ბრაუზერში, შემდეგ დააწკაპუნეთ საქაღალდის ბმულზე მარჯვენა ღილაკით და აირჩიეთ „ჩამოტვირთვა Files Download Manager-ით“.
 #. text in errors.rs
 #. a download's error: the address is a Google Drive folder, which isn't one file
 #, machine
@@ -10382,15 +10382,15 @@
 	This is the installed copy, not a portable one	ეს არის დაინსტალირებული ასლი და არა პორტატული
 #. text in settingsio.rs
 #, machine
-	This is too large to be Mister Download Manager settings.	ეს ფაილი ზედმეტად დიდია, რომ იყოს Mister Download Manager-ის პარამეტრები.
+	This is too large to be Files Download Manager settings.	ეს ფაილი ზედმეტად დიდია, რომ იყოს Files Download Manager-ის პარამეტრები.
 #. text in errors.rs
 #. Zip preview (#1775): the address isn't a ZIP archive whose list of files MDM can read on the server
 #, machine
 	this isn't a ZIP archive MDM can look inside on the server: download the whole file	ეს არ არის ZIP არქივი, რომლის შიგნითაც MDM-ს შეუძლია სერვერზე ნახვა: ჩამოტვირთეთ მთელი ფაილი
 #. text in settingsio.rs
-#. Options → Export / Import settings: what was pasted or picked is something else than settings copied or exported from Mister Download Manager
+#. Options → Export / Import settings: what was pasted or picked is something else than settings copied or exported from Files Download Manager
 #, machine
-	This isn't Mister Download Manager settings. Copy them with Copy as text, or save them with Export to a file, in the other MDM.	ეს არ არის Mister Download Manager-ის პარამეტრები. დააკოპირეთ ისინი მეორე MDM-ში „ტექსტად კოპირება“ ბრძანებით ან შეინახეთ „ფაილში ექსპორტი“ ბრძანებით.
+	This isn't Files Download Manager settings. Copy them with Copy as text, or save them with Export to a file, in the other MDM.	ეს არ არის Files Download Manager-ის პარამეტრები. დააკოპირეთ ისინი მეორე MDM-ში „ტექსტად კოპირება“ ბრძანებით ან შეინახეთ „ფაილში ექსპორტი“ ბრძანებით.
 #. text in playlistdlg.rs
 #. in Download video, a playlist or channel that lists no video
 #, machine
@@ -10507,7 +10507,7 @@
 #. why the Google Play version of MDM doesn't download an address; {site} = the site ("youtube.com")
 #. {site} = a web site's name such as "example.com" (keep the braces as they are)
 #, machine
-	This version of Mister Download Manager, from Google Play, doesn't download from {site}.	Mister Download Manager-ის ეს ვერსია Google Play-დან არ ჩამოტვირთავს ფაილებს {site}-დან.
+	This version of Files Download Manager, from Google Play, doesn't download from {site}.	Files Download Manager-ის ეს ვერსია Google Play-დან არ ჩამოტვირთავს ფაილებს {site}-დან.
 #. text in errors.rs
 #, machine
 	this version's helpers come with the app and are updated with it	ამ ვერსიის დამხმარე კომპონენტები აპს მოჰყვება და მასთან ერთად განახლდება
@@ -10635,7 +10635,7 @@
 #. text in phonesystem.rs
 #. the phone's dialog after a queue's start time is set, when Android's "Alarms & reminders" doesn't allow MDM's alarms; "Alarms & reminders" is the name of Android's setting
 #, machine
-	To start the queue at its start time while Mister Download Manager is closed, Android needs it allowed in Alarms & reminders. Without it, the queue starts by itself only while the app is open; otherwise a notice around the start time lets you start it.	დაგეგმილ დროს რიგის დასაწყებად, როდესაც Mister Download Manager დახურულია, Android-ში საჭიროა ნებართვა განყოფილებაში „სიგნალიზაციები და შეხსენებები“. მის გარეშე რიგი თავისით დაიწყება მხოლოდ აპის გახსნისას; სხვა შემთხვევაში დაწყების დროისთვის გამოჩნდება შეტყობინება, საიდანაც შეძლებთ მის დაწყებას.
+	To start the queue at its start time while Files Download Manager is closed, Android needs it allowed in Alarms & reminders. Without it, the queue starts by itself only while the app is open; otherwise a notice around the start time lets you start it.	დაგეგმილ დროს რიგის დასაწყებად, როდესაც Files Download Manager დახურულია, Android-ში საჭიროა ნებართვა განყოფილებაში „სიგნალიზაციები და შეხსენებები“. მის გარეშე რიგი თავისით დაიწყება მხოლოდ აპის გახსნისას; სხვა შემთხვევაში დაწყების დროისთვის გამოჩნდება შეტყობინება, საიდანაც შეძლებთ მის დაწყებას.
 #. text in the Batch download window; text in batchphone.rs
 #, machine
 	To:	მდე:
@@ -10851,7 +10851,7 @@
 #. text in extension.rs
 #. step 8 of turning on the Safari extension
 #, machine
-	Turn on "Mister Download Manager" and allow it on all websites.	ჩართეთ „Mister Download Manager“ და დაუშვით ყველა ვებსაიტზე.
+	Turn on "Files Download Manager" and allow it on all websites.	ჩართეთ „Files Download Manager“ და დაუშვით ყველა ვებსაიტზე.
 #. text in extension.rs
 #. step 4 of turning on the Safari extension; the quoted switch name is what Safari's settings show in this language: use Apple's own words for it, or keep the English name when unsure
 #, machine
@@ -11030,7 +11030,7 @@
 #. text in phone.rs
 #. the phone's Browser page, under "The browser is coming soon"
 #, machine
-	Until then, share a link from any browser to Mister Download Manager, or copy it and tap Add link.	მანამდე, გააზიარეთ ბმული ნებისმიერი ბრაუზერიდან Mister Download Manager-ში, ან დააკოპირეთ და შეეხეთ „ბმულის დამატება“-ს.
+	Until then, share a link from any browser to Files Download Manager, or copy it and tap Add link.	მანამდე, გააზიარეთ ბმული ნებისმიერი ბრაუზერიდან Files Download Manager-ში, ან დააკოპირეთ და შეეხეთ „ბმულის დამატება“-ს.
 #. button in the Options window; text in phoneoptions.rs
 #. button (short): move the account up the list (accounts are asked in the list's order)
 #, machine
@@ -11538,7 +11538,7 @@
 #. text in phonesystem.rs; text in setup.rs
 #. title of the first start's setup window (the language, the video helpers, the browser extension)
 #, machine
-	Welcome to Mister Download Manager	კეთილი იყოს თქვენი მობრძანება Mister Download Manager-ში
+	Welcome to Files Download Manager	კეთილი იყოს თქვენი მობრძანება Files Download Manager-ში
 #. text in countries.rs
 #. a country's name (where a download's server is)
 #, machine
@@ -11704,9 +11704,9 @@
 #, machine
 	Windows says {kb} isn't for this computer, so it wasn't installed.	Windows-ის შეტყობინებით {kb} ამ კომპიუტერისთვის განკუთვნილი არაა, ამიტომ არ დაყენდა.
 #. message or event log entry in the main window
-#. after ticking "Open magnet links and .torrent files with Mister Download Manager", when Windows' Default apps keeps another app; {apps}: their names. "MAGNET" as Windows' Default apps lists it
+#. after ticking "Open magnet links and .torrent files with Files Download Manager", when Windows' Default apps keeps another app; {apps}: their names. "MAGNET" as Windows' Default apps lists it
 #, machine
-	Windows still opens magnet links or .torrent files with {apps}, chosen in Windows' Default apps, where only you can change it. Settings opens there now: pick Mister Download Manager for MAGNET and .torrent.	Windows კვლავ {apps}-ით ხსნის მაგნიტურ ბმულებს ან .torrent ფაილებს; ეს აპები Windows-ის ნაგულისხმევ აპებშია არჩეული და მათი შეცვლა მხოლოდ თქვენ შეგიძლიათ. პარამეტრები ახლა იქ იხსნება: აირჩიეთ Mister Download Manager MAGNET-ისა და .torrent-ისთვის.
+	Windows still opens magnet links or .torrent files with {apps}, chosen in Windows' Default apps, where only you can change it. Settings opens there now: pick Files Download Manager for MAGNET and .torrent.	Windows კვლავ {apps}-ით ხსნის მაგნიტურ ბმულებს ან .torrent ფაილებს; ეს აპები Windows-ის ნაგულისხმევ აპებშია არჩეული და მათი შეცვლა მხოლოდ თქვენ შეგიძლიათ. პარამეტრები ახლა იქ იხსნება: აირჩიეთ Files Download Manager MAGNET-ისა და .torrent-ისთვის.
 #. text in the Scheduler window
 #. the Scheduler, under "Wake the computer to run this queue" (Windows): its power option "Allow wake timers" is off
 #, machine
@@ -11797,7 +11797,7 @@
 #. text in the Help menu's windows (About, updates, shortcuts, Tell a friend); text in phonesystem.rs
 #. {version} = a version number (keep the braces as they are)
 #, machine
-	You have the latest version of Mister Download Manager ({version}).	თქვენ გაქვთ Mister Download Manager-ის უახლესი ვერსია ({version}).
+	You have the latest version of Files Download Manager ({version}).	თქვენ გაქვთ Files Download Manager-ის უახლესი ვერსია ({version}).
 #. text in the Help menu's windows (About, updates, shortcuts, Tell a friend)
 #. Check for updates, under the new version's line, when MDM was installed by the Linux system's package manager (pacman, ...), which MDM can't update itself
 #. {version} = a version number (keep the braces as they are)
@@ -12129,7 +12129,7 @@
 #. Import unfinished download: what the file holds; {file} = the download's name; {so_far} = like "1.20 GB of 2.00 GB (60%)"; {site} = the site it comes from (like example.com); {version} = the MDM that exported it (like 0.6.0)
 #. {site} = a web site's name such as "example.com"; {version} = a version number (keep the braces as they are)
 #, machine
-	{file}: {so_far} downloaded from {site}, exported by Mister Download Manager {version}.	{file}: ჩამოტვირთულია {so_far} საიტიდან {site}, ექსპორტირებულია Mister Download Manager {version}-ით.
+	{file}: {so_far} downloaded from {site}, exported by Files Download Manager {version}.	{file}: ჩამოტვირთულია {so_far} საიტიდან {site}, ექსპორტირებულია Files Download Manager {version}-ით.
 #. text in partpack.rs
 #. Export unfinished download: the download and how much of it is on the disk; {file} = its name; {so_far} = like "1.20 GB of 2.00 GB (60%)"
 #, machine
@@ -12471,7 +12471,7 @@
 #. text in helpers.rs
 #. Video helpers: MDM's own Node.js is the JavaScript runtime; {runtime} = "Node.js" and its version
 #, machine
-	{runtime}, Mister Download Manager's own copy	{runtime}, Mister Download Manager-ის საკუთარი ასლი
+	{runtime}, Files Download Manager's own copy	{runtime}, Files Download Manager-ის საკუთარი ასლი
 #. text in helpers.rs
 #. Video helpers: the JavaScript runtime the person chose; {runtime} = its name and version ("Node.js 24.11.0"), {path} = where it is
 #, machine
@@ -12713,9 +12713,9 @@ column	Transfer rate	გადაცემის სიჩქარე
 #, machine
 column	Upload speed	ატვირთვის სიჩქარე
 #. text in the browser extension
-#. in the menu under the download button over a video: the page is a list of videos (a playlist), whose videos are chosen in the app's window; keep the name Mister Download Manager as it is
+#. in the menu under the download button over a video: the page is a list of videos (a playlist), whose videos are chosen in the app's window; keep the name Files Download Manager as it is
 #, machine
-extension	A list of videos: choose them in Mister Download Manager	ვიდეოების სია: აირჩიეთ ისინი Mister Download Manager-ში
+extension	A list of videos: choose them in Files Download Manager	ვიდეოების სია: აირჩიეთ ისინი Files Download Manager-ში
 #. text in the browser extension
 #. link after popup_by_hand_firefox in the toolbar button's popup: opens the add-on's page on addons.mozilla.org (Firefox's add-ons store), whose copy Firefox keeps and updates; keep addons.mozilla.org as it is
 #, machine
@@ -12733,7 +12733,7 @@ extension	Added to MDM	MDM-ში დამატებულია
 #, machine
 extension	Added to the queue	რიგში დაემატა
 #. text in the browser extension
-#. filter in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads): every download; short
+#. filter in the Downloads tab of the toolbar button's popup (the list of Files Download Manager's newest downloads): every download; short
 #. chip in the menu of the download button over a video, filtering the list of qualities: show every quality (or any file type, any codec); short, one word
 #, machine
 extension	All	ყველა
@@ -12747,9 +12747,9 @@ extension	All qualities and subtitles...	ყველა ხარისხი �
 #, machine
 extension	Allow on all sites	დაშვება ყველა საიტზე
 #. text in the browser extension
-#. choice under Send downloads to: an MDM running on another computer of the network, such as a home server; keep the name Mister Download Manager as it is
+#. choice under Send downloads to: an MDM running on another computer of the network, such as a home server; keep the name Files Download Manager as it is
 #, machine
-extension	Another Mister Download Manager (a server)	სხვა Mister Download Manager (სერვერი)
+extension	Another Files Download Manager (a server)	სხვა Files Download Manager (სერვერი)
 #. text in the browser extension
 #. tab above the list of qualities in the menu under the download button over a video: the choices that are sound only (MP3, Opus and the like); short, one word
 #, machine
@@ -12771,7 +12771,7 @@ extension	best	საუკეთესო
 #, machine
 extension	Browser extension	ბრაუზერის გაფართოება
 #. text in the browser extension
-#. menu command of the download button over a video: opens its settings in Mister Download Manager
+#. menu command of the download button over a video: opens its settings in Files Download Manager
 #. the trailing ... means it is still going on: keep it
 #, machine
 extension	Button settings...	ღილაკის პარამეტრები...
@@ -12780,13 +12780,13 @@ extension	Button settings...	ღილაკის პარამეტრე�
 #, machine
 extension	can't be saved	ვერ შეინახება
 #. text in the browser extension
-#. in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads) when the browser can't reach the app (why is said below it); keep the name Mister Download Manager as it is
+#. in the Downloads tab of the toolbar button's popup (the list of Files Download Manager's newest downloads) when the browser can't reach the app (why is said below it); keep the name Files Download Manager as it is
 #, machine
-extension	Can't reach Mister Download Manager	ვერ მიწვდა Mister Download Manager
+extension	Can't reach Files Download Manager	ვერ მიწვდა Files Download Manager
 #. text in the browser extension
-#. in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads) when the other Mister Download Manager (a server) doesn't answer; keep the name Mister Download Manager as it is
+#. in the Downloads tab of the toolbar button's popup (the list of Files Download Manager's newest downloads) when the other Files Download Manager (a server) doesn't answer; keep the name Files Download Manager as it is
 #, machine
-extension	Can't reach the Mister Download Manager at {server}	ვერ მიწვდა Mister Download Manager {server}-ზე
+extension	Can't reach the Files Download Manager at {server}	ვერ მიწვდა Files Download Manager {server}-ზე
 #. text in the browser extension
 #. shown briefly on the download button when nothing on the page says which video the player is playing, so nothing was sent
 #, machine
@@ -12796,19 +12796,19 @@ extension	Can't tell which video this is: open its own page and try there	ვე
 #, machine
 extension	Cancel	გაუქმება
 #. text in the browser extension
-#. in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads) when the other Mister Download Manager (a server) doesn't answer; Settings, Send downloads to and Open it are the names of a tab, a section and a button of the popup
+#. in the Downloads tab of the toolbar button's popup (the list of Files Download Manager's newest downloads) when the other Files Download Manager (a server) doesn't answer; Settings, Send downloads to and Open it are the names of a tab, a section and a button of the popup
 #, machine
 extension	Check that it's running, and that this browser accepts its certificate (Settings → Send downloads to → Open it).	შეამოწმეთ, რომ ის მუშაობს და რომ ეს ბრაუზერი ენდობა მის სერტიფიკატს (პარამეტრები → ჩამოტვირთვების გაგზავნა → გახსნა).
 #. text in the browser extension
-#. button of the question in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads): takes the finished downloads off the list; verb
+#. button of the question in the Downloads tab of the toolbar button's popup (the list of Files Download Manager's newest downloads): takes the finished downloads off the list; verb
 #, machine
 extension	Clear	გასუფთავება
 #. text in the browser extension
-#. button in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads): takes the finished downloads off the list (their files stay); short
+#. button in the Downloads tab of the toolbar button's popup (the list of Files Download Manager's newest downloads): takes the finished downloads off the list (their files stay); short
 #, machine
 extension	Clear finished	დასრულებულების გასუფთავება
 #. text in the browser extension
-#. title of the question in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads) before the finished downloads are taken off the list
+#. title of the question in the Downloads tab of the toolbar button's popup (the list of Files Download Manager's newest downloads) before the finished downloads are taken off the list
 #, machine
 extension	Clear finished downloads?	გსურთ დასრულებული ჩამოტვირთვების გასუფთავება?
 #. text in the browser extension
@@ -12820,29 +12820,29 @@ extension	Codec	კოდეკი
 #, machine
 extension	Connected	დაკავშირებულია
 #. text in the browser extension
-#. the toolbar button's status when the browser reaches the app; keep the name Mister Download Manager as it is
+#. the toolbar button's status when the browser reaches the app; keep the name Files Download Manager as it is
 #, machine
-extension	Connected to Mister Download Manager	დაკავშირებულია Mister Download Manager-თან
+extension	Connected to Files Download Manager	დაკავშირებულია Files Download Manager-თან
 #. text in the browser extension
-#. the toolbar button's status when the browser reaches the app, with the app's version number; keep the name Mister Download Manager as it is
+#. the toolbar button's status when the browser reaches the app, with the app's version number; keep the name Files Download Manager as it is
 #. {version} = a version number (keep the braces as they are)
 #, machine
-extension	Connected to Mister Download Manager {version}	დაკავშირებულია Mister Download Manager {version}-თან
+extension	Connected to Files Download Manager {version}	დაკავშირებულია Files Download Manager {version}-თან
 #. text in the browser extension
 #. under the extension's name in the toolbar button's popup: the browser reaches the app; its version follows; short
 #. {version} = a version number (keep the braces as they are)
 #, machine
 extension	Connected · {version}	დაკავშირებულია · {version}
 #. text in the browser extension
-#. said briefly in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads) after Copy file
+#. said briefly in the Downloads tab of the toolbar button's popup (the list of Files Download Manager's newest downloads) after Copy file
 #, machine
 extension	Copied {file}. Paste it into a folder, a chat or a message.	დაკოპირებულია {file}. ჩასვით საქაღალდეში, ჩატში ან შეტყობინებაში.
 #. text in the browser extension
-#. command in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads): puts the file itself on the clipboard, to paste it into a folder, a chat or a message
+#. command in the Downloads tab of the toolbar button's popup (the list of Files Download Manager's newest downloads): puts the file itself on the clipboard, to paste it into a folder, a chat or a message
 #, machine
 extension	Copy file	ფაილის კოპირება
 #. text in the browser extension
-#. command in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads): copies the download's address
+#. command in the Downloads tab of the toolbar button's popup (the list of Files Download Manager's newest downloads): copies the download's address
 #, machine
 extension	Copy link	ბმულის კოპირება
 #. text in the browser extension
@@ -12850,21 +12850,21 @@ extension	Copy link	ბმულის კოპირება
 #, machine
 extension	Could not look it up	ვერ მოიძებნა
 #. text in the browser extension
-#. button of the question in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads): deletes the file; verb
+#. button of the question in the Downloads tab of the toolbar button's popup (the list of Files Download Manager's newest downloads): deletes the file; verb
 #, machine
 extension	Delete	წაშლა
 #. text in the browser extension
-#. command in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads): takes the download off the list and deletes its file from the disk (it asks first)
+#. command in the Downloads tab of the toolbar button's popup (the list of Files Download Manager's newest downloads): takes the download off the list and deletes its file from the disk (it asks first)
 #. the trailing ... means it is still going on: keep it
 #, machine
 extension	Delete file...	ფაილის წაშლა...
 #. text in the browser extension
-#. title of the question in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads) before a download's file is deleted
+#. title of the question in the Downloads tab of the toolbar button's popup (the list of Files Download Manager's newest downloads) before a download's file is deleted
 #, machine
 extension	Delete the file?	გსურთ ფაილის წაშლა?
 #. text in the browser extension
-#. filter in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads): the finished downloads; short
-#. a download's line in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads): it has just finished; short
+#. filter in the Downloads tab of the toolbar button's popup (the list of Files Download Manager's newest downloads): the finished downloads; short
+#. a download's line in the Downloads tab of the toolbar button's popup (the list of Files Download Manager's newest downloads): it has just finished; short
 #, machine
 extension	Done	დასრულებულია
 #. text in the browser extension
@@ -12877,13 +12877,13 @@ extension	Download	ჩამოტვირთვა
 #, machine
 extension	Download a part from here...	ნაწილის ჩამოტვირთვა აქედან...
 #. text in the browser extension
-#. command in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads): downloads the file again from the start
+#. command in the Downloads tab of the toolbar button's popup (the list of Files Download Manager's newest downloads): downloads the file again from the start
 #, machine
 extension	Download again	ხელახლა ჩამოტვირთვა
 #. text in the browser extension
-#. command in the browser's right-click menu on a page: download the links of the whole page; keep the name Mister Download Manager as it is
+#. command in the browser's right-click menu on a page: download the links of the whole page; keep the name Files Download Manager as it is
 #, machine
-extension	Download all links with Mister Download Manager	ყველა ბმულის ჩამოტვირთვა Mister Download Manager-ით
+extension	Download all links with Files Download Manager	ყველა ბმულის ჩამოტვირთვა Files Download Manager-ით
 #. text in the browser extension
 #. first line of the list under the download button over a video: downloads the best quality at once; the quality, its file type and size follow on the same line; short
 #, machine
@@ -12893,9 +12893,9 @@ extension	Download best	საუკეთესო ხარისხის ჩ
 #, machine
 extension	Download button over videos	ვიდეოებზე ჩამოტვირთვის ღილაკი
 #. text in the browser extension
-#. command in the browser's right-click menu on selected text: download the links in the selection; keep the name Mister Download Manager as it is
+#. command in the browser's right-click menu on selected text: download the links in the selection; keep the name Files Download Manager as it is
 #, machine
-extension	Download selected links with Mister Download Manager	არჩეული ბმულების ჩამოტვირთვა Mister Download Manager-ით
+extension	Download selected links with Files Download Manager	არჩეული ბმულების ჩამოტვირთვა Files Download Manager-ით
 #. text in the browser extension
 #. first line of the tooltip of the download button over a video while the app is still finding its qualities
 #, machine
@@ -12905,15 +12905,15 @@ extension	Download the best quality	ჩამოტვირთეთ საუ�
 #, machine
 extension	Download video	ვიდეოს ჩამოტვირთვა
 #. text in the browser extension
-#. command in the browser's right-click menu on a link, picture, video or sound; keep the name Mister Download Manager as it is
+#. command in the browser's right-click menu on a link, picture, video or sound; keep the name Files Download Manager as it is
 #, machine
-extension	Download with Mister Download Manager	ჩამოტვირთვა Mister Download Manager-ით
+extension	Download with Files Download Manager	ჩამოტვირთვა Files Download Manager-ით
 #. text in the browser extension
 #. first line of the tooltip of the download button over a video: what one click downloads; $what$ is a quality, a file type and a size, e.g. '1080p MP4 · 412 MB'
 #, machine
 extension	Download {what}	ჩამოტვირთეთ {what}
 #. text in the browser extension
-#. said briefly in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads) after Download again
+#. said briefly in the Downloads tab of the toolbar button's popup (the list of Files Download Manager's newest downloads) after Download again
 #, machine
 extension	Downloading {file} again	{file} ხელახლა იტვირთება
 #. text in the browser extension
@@ -12922,7 +12922,7 @@ extension	Downloading {file} again	{file} ხელახლა იტვირ�
 #, machine
 extension	Downloading: {count}	იტვირთება: {count}
 #. text in the browser extension
-#. tab in the toolbar button's popup: the list of Mister Download Manager's newest downloads; noun, short
+#. tab in the toolbar button's popup: the list of Files Download Manager's newest downloads; noun, short
 #, machine
 extension	Downloads	ჩამოტვირთვები
 #. text in the browser extension
@@ -12943,16 +12943,16 @@ extension	Drag the dots to move it to another corner, or outside the video	გ�
 #, machine
 extension	Enter its https:// address.	შეიყვანეთ მისი https:// მისამართი.
 #. text in the browser extension
-#. filter in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads): the downloads that failed; short
-#. a download's line in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads): it failed; short
+#. filter in the Downloads tab of the toolbar button's popup (the list of Files Download Manager's newest downloads): the downloads that failed; short
+#. a download's line in the Downloads tab of the toolbar button's popup (the list of Files Download Manager's newest downloads): it failed; short
 #, machine
 extension	Failed	ჩავარდნილი
 #. text in the browser extension
-#. a download's line in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads): it failed, and why (the app's words)
+#. a download's line in the Downloads tab of the toolbar button's popup (the list of Files Download Manager's newest downloads): it failed, and why (the app's words)
 #, machine
 extension	Failed: {why}	ჩავარდნილია: {why}
 #. text in the browser extension
-#. a finished download's line in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads) when its file is no longer where it was saved
+#. a finished download's line in the Downloads tab of the toolbar button's popup (the list of Files Download Manager's newest downloads) when its file is no longer where it was saved
 #, machine
 extension	File deleted or moved	ფაილი წაშლილია ან გადატანილია
 #. text in the browser extension
@@ -12968,7 +12968,7 @@ extension	Find images	სურათების პოვნა
 #, machine
 extension	Find this page's pictures at the largest size it lists, then send the ones you want to Link grabber.	იპოვეთ ამ გვერდის სურათები უდიდესი ზომით, შემდეგ გაგზავნეთ სასურველი სურათები ბმულების ამომღებში.
 #. text in the browser extension
-#. said briefly in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads) after Clear finished
+#. said briefly in the Downloads tab of the toolbar button's popup (the list of Files Download Manager's newest downloads) after Clear finished
 #, machine
 extension	Finished downloads cleared	დასრულებული ჩამოტვირთვები გასუფთავებულია
 #. text in the browser extension
@@ -12980,9 +12980,9 @@ extension	Forget	დავიწყება
 #, machine
 extension	Get MDM	მიიღეთ MDM
 #. text in the browser extension
-#. the extension's description in the browser's list of extensions; keep the name Mister Download Manager as it is
+#. the extension's description in the browser's list of extensions; keep the name Files Download Manager as it is
 #, machine
-extension	Hands downloads from the browser to Mister Download Manager.	გადასცემს ჩამოტვირთვებს ბრაუზერიდან Mister Download Manager-ს.
+extension	Hands downloads from the browser to Files Download Manager.	გადასცემს ჩამოტვირთვებს ბრაუზერიდან Files Download Manager-ს.
 #. text in the browser extension
 #. link in the toolbar button's popup to the help page
 #, machine
@@ -13020,9 +13020,9 @@ extension	It didn't work. Try again.	არ იმუშავა. სცად�
 #, machine
 extension	It shows no code now: click Pair a device there first.	ახლა კოდს არ აჩვენებს: ჯერ დააწკაპუნეთ იქ „მოწყობილობის დაწყვილება“-ზე.
 #. text in the browser extension
-#. why a download stayed with the browser: it is a .torrent file and the app's Torrent settings don't open torrents with Mister Download Manager, so the browser keeps it for the user's own torrent program; keep the setting's name as the app shows it
+#. why a download stayed with the browser: it is a .torrent file and the app's Torrent settings don't open torrents with Files Download Manager, so the browser keeps it for the user's own torrent program; keep the setting's name as the app shows it
 #, machine
-extension	It's a torrent, and Open magnet links and .torrent files with Mister Download Manager is off in Torrent settings.	ეს არის ტორენტი, და „მაგნიტური ბმულების და .torrent ფაილების გახსნა Mister Download Manager-ით“ გამორთულია ტორენტის პარამეტრებში.
+extension	It's a torrent, and Open magnet links and .torrent files with Files Download Manager is off in Torrent settings.	ეს არის ტორენტი, და „მაგნიტური ბმულების და .torrent ფაილების გახსნა Files Download Manager-ით“ გამორთულია ტორენტის პარამეტრებში.
 #. text in the browser extension
 #. why a download stayed with the browser: the file is smaller than the app's minimum size setting
 #, machine
@@ -13036,7 +13036,7 @@ extension	Its address is in Options → File types, addresses left to the browse
 #, machine
 extension	Its downloads go to the browser until you turn this off or close the browser	მისი ჩამოტვირთვები გადაეცემა ბრაუზერს, სანამ ამას არ გამორთავთ ან ბრაუზერს არ დახურავთ
 #. text in the browser extension
-#. said briefly in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads) when a download's file can't be opened, copied or shared
+#. said briefly in the Downloads tab of the toolbar button's popup (the list of Files Download Manager's newest downloads) when a download's file can't be opened, copied or shared
 #, machine
 extension	Its file is no longer where it was saved (moved or deleted).	მისი ფაილი აღარ არის იქ, სადაც ის იყო შენახული (გადატანილია ან წაშლილია).
 #. text in the browser extension
@@ -13048,11 +13048,11 @@ extension	Its site is in Options → File types, sites left to the browser.	მ�
 #, machine
 extension	Its type isn't in Options → File types.	მისი ტიპი არ არის პარამეტრებში → ფაილის ტიპები.
 #. text in the browser extension
-#. a finished download's line in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads): it finished less than a minute ago; lower case where the language allows
+#. a finished download's line in the Downloads tab of the toolbar button's popup (the list of Files Download Manager's newest downloads): it finished less than a minute ago; lower case where the language allows
 #, machine
 extension	just now	ახლახან
 #. text in the browser extension
-#. in the This page tab in the toolbar button's popup, under the switch Never take downloads from this site, when a pattern in Mister Download Manager's Options excludes the site (the switch can't be turned off here)
+#. in the This page tab in the toolbar button's popup, under the switch Never take downloads from this site, when a pattern in Files Download Manager's Options excludes the site (the switch can't be turned off here)
 #, machine
 extension	Left to the browser by a rule in Options	ბრაუზერს გადაეცა პარამეტრებში არსებული წესით
 #. text in the browser extension
@@ -13061,7 +13061,7 @@ extension	Left to the browser by a rule in Options	ბრაუზერს გ�
 #, machine
 extension	Left to the browser: {name}	ბრაუზერისთვის დარჩა: {name}
 #. text in the browser extension
-#. said briefly in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads) after Copy link
+#. said briefly in the Downloads tab of the toolbar button's popup (the list of Files Download Manager's newest downloads) after Copy link
 #, machine
 extension	Link copied	ბმული დაკოპირებულია
 #. text in the browser extension
@@ -13091,7 +13091,7 @@ extension	Links sent: {sent}, {left} left out	ბმულები გაგზ
 #, machine
 extension	Live	პირდაპირი
 #. text in the browser extension
-#. in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads), while it asks the app for them
+#. in the Downloads tab of the toolbar button's popup (the list of Files Download Manager's newest downloads), while it asks the app for them
 #. the trailing ... means it is still going on: keep it
 #, machine
 extension	Looking for downloads...	ჩამოტვირთვების ძიება...
@@ -13112,64 +13112,64 @@ extension	MDM didn't answer	MDM-მა პასუხი არ გასცა
 #, machine
 extension	Media on this page	მედია ამ გვერდზე
 #. text in the browser extension
-#. the extension's name in the browser's list of extensions and on its toolbar button; keep the name Mister Download Manager as it is
+#. the extension's name in the browser's list of extensions and on its toolbar button; keep the name Files Download Manager as it is
 #, machine
-extension	Mister Download Manager	Mister Download Manager
+extension	Files Download Manager	Files Download Manager
 #. text in the browser extension
-#. said briefly in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads) when the app didn't answer in time; keep the name Mister Download Manager as it is
+#. said briefly in the Downloads tab of the toolbar button's popup (the list of Files Download Manager's newest downloads) when the app didn't answer in time; keep the name Files Download Manager as it is
 #, machine
-extension	Mister Download Manager didn't answer in time. Try again.	Mister Download Manager-მა დროულად არ უპასუხა. სცადეთ ხელახლა.
+extension	Files Download Manager didn't answer in time. Try again.	Files Download Manager-მა დროულად არ უპასუხა. სცადეთ ხელახლა.
 #. text in the browser extension
-#. status when the app was started for a download but didn't answer in time; keep the name Mister Download Manager as it is
+#. status when the app was started for a download but didn't answer in time; keep the name Files Download Manager as it is
 #, machine
-extension	Mister Download Manager didn't start in time	Mister Download Manager დროულად არ დაიწყო
+extension	Files Download Manager didn't start in time	Files Download Manager დროულად არ დაიწყო
 #. text in the browser extension
-#. status when the app refuses this copy of the extension (another copy is installed, or it came from another store); keep the name Mister Download Manager as it is
+#. status when the app refuses this copy of the extension (another copy is installed, or it came from another store); keep the name Files Download Manager as it is
 #, machine
-extension	Mister Download Manager doesn't accept this copy of the extension	Mister Download Manager არ იღებს გაფართოების ამ ასლს
+extension	Files Download Manager doesn't accept this copy of the extension	Files Download Manager არ იღებს გაფართოების ამ ასლს
 #. text in the browser extension
-#. in the menu under the download button over a video: the app is already looking up other videos and can't look this one up now; keep the name Mister Download Manager as it is
+#. in the menu under the download button over a video: the app is already looking up other videos and can't look this one up now; keep the name Files Download Manager as it is
 #, machine
-extension	Mister Download Manager is busy with other videos	Mister Download Manager სხვა ვიდეოებითაა დაკავებული
+extension	Files Download Manager is busy with other videos	Files Download Manager სხვა ვიდეოებითაა დაკავებული
 #. text in the browser extension
-#. in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads) when the app didn't answer in time; keep the name Mister Download Manager as it is
+#. in the Downloads tab of the toolbar button's popup (the list of Files Download Manager's newest downloads) when the app didn't answer in time; keep the name Files Download Manager as it is
 #. the trailing ... means it is still going on: keep it
 #, machine
-extension	Mister Download Manager is busy. Trying again...	Mister Download Manager დაკავებულია. ხელახლა ცდა...
+extension	Files Download Manager is busy. Trying again...	Files Download Manager დაკავებულია. ხელახლა ცდა...
 #. text in the browser extension
-#. shown briefly on the download button when the app could not be reached; keep the name Mister Download Manager as it is
+#. shown briefly on the download button when the app could not be reached; keep the name Files Download Manager as it is
 #, machine
-extension	Mister Download Manager isn't installed or didn't start	Mister Download Manager არ არის დაინსტალირებული ან არ დაიწყო
+extension	Files Download Manager isn't installed or didn't start	Files Download Manager არ არის დაინსტალირებული ან არ დაიწყო
 #. text in the browser extension
-#. status when the browser can't find the app's connection; keep the name Mister Download Manager as it is
+#. status when the browser can't find the app's connection; keep the name Files Download Manager as it is
 #, machine
-extension	Mister Download Manager isn't installed, or its browser integration isn't set up	Mister Download Manager არ არის დაინსტალირებული, ან მისი ბრაუზერის ინტეგრაცია არ არის დაყენებული
+extension	Files Download Manager isn't installed, or its browser integration isn't set up	Files Download Manager არ არის დაინსტალირებული, ან მისი ბრაუზერის ინტეგრაცია არ არის დაყენებული
 #. text in the browser extension
-#. in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads) when the app isn't running; keep the name Mister Download Manager as it is
+#. in the Downloads tab of the toolbar button's popup (the list of Files Download Manager's newest downloads) when the app isn't running; keep the name Files Download Manager as it is
 #, machine
-extension	Mister Download Manager isn't running	Mister Download Manager არ მუშაობს
+extension	Files Download Manager isn't running	Files Download Manager არ მუშაობს
 #. text in the browser extension
-#. said briefly in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads) when the app isn't running; keep the name Mister Download Manager as it is
+#. said briefly in the Downloads tab of the toolbar button's popup (the list of Files Download Manager's newest downloads) when the app isn't running; keep the name Files Download Manager as it is
 #, machine
-extension	Mister Download Manager isn't running.	Mister Download Manager არ მუშაობს.
+extension	Files Download Manager isn't running.	Files Download Manager არ მუშაობს.
 #. text in the browser extension
-#. in the menu under the download button over a video: the app needs the yt-dlp tool (a program's name, keep it as it is) to find this video's qualities, and it isn't installed; keep the name Mister Download Manager as it is
+#. in the menu under the download button over a video: the app needs the yt-dlp tool (a program's name, keep it as it is) to find this video's qualities, and it isn't installed; keep the name Files Download Manager as it is
 #, machine
-extension	Mister Download Manager needs yt-dlp for this video	Mister Download Manager-ს სჭირდება yt-dlp ამ ვიდეოსთვის
+extension	Files Download Manager needs yt-dlp for this video	Files Download Manager-ს სჭირდება yt-dlp ამ ვიდეოსთვის
 #. text in the browser extension
-#. tooltip of the switch Send downloads through this browser's proxy or VPN extension; keep the name Mister Download Manager as it is
+#. tooltip of the switch Send downloads through this browser's proxy or VPN extension; keep the name Files Download Manager as it is
 #, machine
-extension	Mister Download Manager then downloads through the same proxy as this browser. The browser asks you once to allow it; turning this off takes that back.	Mister Download Manager შემდეგ ჩამოტვირთავს ამ ბრაუზერის მსგავსი პროქსის მეშვეობით. ბრაუზერი ერთხელ გთხოვთ ამის დაშვებას; ამის გამორთვა გააუქმებს ამ ნებართვას.
+extension	Files Download Manager then downloads through the same proxy as this browser. The browser asks you once to allow it; turning this off takes that back.	Files Download Manager შემდეგ ჩამოტვირთავს ამ ბრაუზერის მსგავსი პროქსის მეშვეობით. ბრაუზერი ერთხელ გთხოვთ ამის დაშვებას; ამის გამორთვა გააუქმებს ამ ნებართვას.
 #. text in the browser extension
-#. tooltip of the switch Send downloads through this browser's proxy or VPN extension in Chrome, Edge and the other Chromium browsers (they ask for no permission at the switch); keep the name Mister Download Manager as it is
+#. tooltip of the switch Send downloads through this browser's proxy or VPN extension in Chrome, Edge and the other Chromium browsers (they ask for no permission at the switch); keep the name Files Download Manager as it is
 #, machine
-extension	Mister Download Manager then downloads through the same proxy as this browser. While this is off, the extension doesn't read the browser's proxy.	Mister Download Manager შემდეგ ჩამოტვირთავს იმავე პროქსის მეშვეობით, როგორც ეს ბრაუზერი. სანამ ეს გამორთულია, გაფართოება არ კითხულობს ბრაუზერის პროქსის.
+extension	Files Download Manager then downloads through the same proxy as this browser. While this is off, the extension doesn't read the browser's proxy.	Files Download Manager შემდეგ ჩამოტვირთავს იმავე პროქსის მეშვეობით, როგორც ეს ბრაუზერი. სანამ ეს გამორთულია, გაფართოება არ კითხულობს ბრაუზერის პროქსის.
 #. text in the browser extension
-#. tooltip of the ⋯ button of a download in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads): opens its menu
+#. tooltip of the ⋯ button of a download in the Downloads tab of the toolbar button's popup (the list of Files Download Manager's newest downloads): opens its menu
 #, machine
 extension	More actions	მეტი მოქმედება
 #. text in the browser extension
-#. screen readers' name of the ⋯ button of a download in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads)
+#. screen readers' name of the ⋯ button of a download in the Downloads tab of the toolbar button's popup (the list of Files Download Manager's newest downloads)
 #, machine
 extension	More actions for {file}	მეტი მოქმედება {file}-ისთვის
 #. text in the browser extension
@@ -13195,11 +13195,11 @@ extension	Never take downloads from {site}	არასოდეს მიიღ
 #, machine
 extension	No capturable links ({left} left out)	არ არის ჩასაჭერი ბმულები ({left} გამოტოვებულია)
 #. text in the browser extension
-#. in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads) when no download matches the search; the words searched for follow
+#. in the Downloads tab of the toolbar button's popup (the list of Files Download Manager's newest downloads) when no download matches the search; the words searched for follow
 #, machine
 extension	No download's name or address has “{words}”.	არცერთი ჩამოტვირთვის სახელი ან მისამართი არ შეიცავს „{words}“-ს.
 #. text in the browser extension
-#. in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads) when the app has no downloads
+#. in the Downloads tab of the toolbar button's popup (the list of Files Download Manager's newest downloads) when the app has no downloads
 #, machine
 extension	No downloads yet	ჯერ არ არის ჩამოტვირთვები
 #. text in the browser extension
@@ -13227,7 +13227,7 @@ extension	Not connected	არ არის დაკავშირებულ
 #, machine
 extension	Not reached. Open its address once in this browser and accept its certificate, then try again.	მიუწვდომელია. გახსენით მისი მისამართი ერთხელ ამ ბრაუზერში და მიიღეთ მისი სერტიფიკატი, შემდეგ სცადეთ ხელახლა.
 #. text in the browser extension
-#. in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads) when no download matches the search or the filter
+#. in the Downloads tab of the toolbar button's popup (the list of Files Download Manager's newest downloads) when no download matches the search or the filter
 #, machine
 extension	Nothing matches	არაფერი ემთხვევა
 #. text in the browser extension
@@ -13235,7 +13235,7 @@ extension	Nothing matches	არაფერი ემთხვევა
 #, machine
 extension	Off on this site	ამ საიტზე გამორთულია
 #. text in the browser extension
-#. command in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads): opens the downloaded file; verb
+#. command in the Downloads tab of the toolbar button's popup (the list of Files Download Manager's newest downloads): opens the downloaded file; verb
 #, machine
 extension	Open	გახსნა
 #. text in the browser extension
@@ -13247,13 +13247,13 @@ extension	Open it	გახსნა
 #, machine
 extension	Open its address once and accept its certificate, then enter a code from its Options, Remote, Pair a device (or misterdownloadmanager-cli pair).	გახსენით მისი მისამართი ერთხელ და მიიღეთ მისი სერტიფიკატი, შემდეგ შეიყვანეთ კოდი მისი „პარამეტრები“, „დისტანციური“, „მოწყობილობის დაწყვილება“-დან (ან misterdownloadmanager-cli pair).
 #. text in the browser extension
-#. button at the foot of the Downloads tab in the toolbar button's popup when downloads go to another Mister Download Manager (a server): opens that server's own web page
+#. button at the foot of the Downloads tab in the toolbar button's popup when downloads go to another Files Download Manager (a server): opens that server's own web page
 #, machine
 extension	Open its page	მისი გვერდის გახსნა
 #. text in the browser extension
-#. button in the toolbar button's popup; keep the name Mister Download Manager as it is
+#. button in the toolbar button's popup; keep the name Files Download Manager as it is
 #, machine
-extension	Open Mister Download Manager	Mister Download Manager-ის გახსნა
+extension	Open Files Download Manager	Files Download Manager-ის გახსნა
 #. text in the browser extension
 #. button on the download button over a video in a feed: opens the post the video belongs to in a new tab; verb; very short
 #, machine
@@ -13263,13 +13263,13 @@ extension	Open post	პოსტის გახსნა
 #, machine
 extension	Open the post to download it	გახსენით პოსტი მის ჩამოსატვირთად
 #. text in the browser extension
-#. screen readers' name of a finished download's name in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads): clicking it opens the file
+#. screen readers' name of a finished download's name in the Downloads tab of the toolbar button's popup (the list of Files Download Manager's newest downloads): clicking it opens the file
 #, machine
 extension	Open {file}	{file}-ის გახსნა
 #. text in the browser extension
-#. the gear button at the top of in the toolbar button's popup: opens Mister Download Manager's Options window; keep the name Mister Download Manager as it is
+#. the gear button at the top of in the toolbar button's popup: opens Files Download Manager's Options window; keep the name Files Download Manager as it is
 #, machine
-extension	Options in Mister Download Manager	პარამეტრები Mister Download Manager-ში
+extension	Options in Files Download Manager	პარამეტრები Files Download Manager-ში
 #. text in the browser extension
 #. button in the toolbar button's popup: open the app's Options
 #. the trailing ... means it is still going on: keep it
@@ -13292,11 +13292,11 @@ extension	Pair	დაწყვილება
 #, machine
 extension	Pairing code	დაწყვილების კოდი
 #. text in the browser extension
-#. command in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads): stops a running download, to resume it later; verb
+#. command in the Downloads tab of the toolbar button's popup (the list of Files Download Manager's newest downloads): stops a running download, to resume it later; verb
 #, machine
 extension	Pause	შეჩერება
 #. text in the browser extension
-#. said briefly in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads) when a running download can't be removed or downloaded again
+#. said briefly in the Downloads tab of the toolbar button's popup (the list of Files Download Manager's newest downloads) when a running download can't be removed or downloaded again
 #, machine
 extension	Pause it first.	ჯერ შეაჩერეთ.
 #. text in the browser extension
@@ -13305,12 +13305,12 @@ extension	Pause it first.	ჯერ შეაჩერეთ.
 #, machine
 extension	Pause on {site}	შეჩერება საიტზე: {site}
 #. text in the browser extension
-#. screen readers' name of a running download's Pause button in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads)
+#. screen readers' name of a running download's Pause button in the Downloads tab of the toolbar button's popup (the list of Files Download Manager's newest downloads)
 #, machine
 extension	Pause {file}	{file}-ის შეჩერება
 #. text in the browser extension
 #. under the extension's name in the toolbar button's popup: taking downloads from this browser is paused; short
-#. a download's line in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads): stopped by the user, can be resumed; short
+#. a download's line in the Downloads tab of the toolbar button's popup (the list of Files Download Manager's newest downloads): stopped by the user, can be resumed; short
 #, machine
 extension	Paused	შეჩერებულია
 #. text in the browser extension
@@ -13342,7 +13342,7 @@ extension	Protected video	დაცული ვიდეო
 #, machine
 extension	Put the button back in its corner	ღილაკის თავის კუთხეში დაბრუნება
 #. text in the browser extension
-#. command in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads): takes the download off the list, its file stays
+#. command in the Downloads tab of the toolbar button's popup (the list of Files Download Manager's newest downloads): takes the download off the list, its file stays
 #, machine
 extension	Remove from list	სიიდან ამოღება
 #. text in the browser extension
@@ -13350,11 +13350,11 @@ extension	Remove from list	სიიდან ამოღება
 #, machine
 extension	Reset	გადატვირთვა
 #. text in the browser extension
-#. command in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads): goes on with a paused, waiting or failed download; verb
+#. command in the Downloads tab of the toolbar button's popup (the list of Files Download Manager's newest downloads): goes on with a paused, waiting or failed download; verb
 #, machine
 extension	Resume	გაგრძელება
 #. text in the browser extension
-#. screen readers' name of a download's Resume button in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads)
+#. screen readers' name of a download's Resume button in the Downloads tab of the toolbar button's popup (the list of Files Download Manager's newest downloads)
 #, machine
 extension	Resume {file}	{file}-ის გაგრძელება
 #. text in the browser extension
@@ -13362,11 +13362,11 @@ extension	Resume {file}	{file}-ის გაგრძელება
 #, machine
 extension	Retry	ხელახლა ცდა
 #. text in the browser extension
-#. filter in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads): the downloads downloading now; short
+#. filter in the Downloads tab of the toolbar button's popup (the list of Files Download Manager's newest downloads): the downloads downloading now; short
 #, machine
 extension	Running	მიმდინარე
 #. text in the browser extension
-#. placeholder of the search box in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads); it finds downloads by their name or address
+#. placeholder of the search box in the Downloads tab of the toolbar button's popup (the list of Files Download Manager's newest downloads); it finds downloads by their name or address
 #, machine
 extension	Search downloads	ჩამოტვირთვების ძიება
 #. text in the browser extension
@@ -13382,12 +13382,12 @@ extension	Send downloads to	ჩამოტვირთვების გაგ
 #, machine
 extension	Send to Link grabber	გაგზავნა ბმულების ამომღებში
 #. text in the browser extension
-#. on the download button over a video right after it was clicked, while the download goes to the app; MDM is Mister Download Manager's short name, keep it as it is; short
+#. on the download button over a video right after it was clicked, while the download goes to the app; MDM is Files Download Manager's short name, keep it as it is; short
 #. the trailing ... means it is still going on: keep it
 #, machine
 extension	Sending to MDM...	MDM-ში გაგზავნა...
 #. text in the browser extension
-#. under the extension's name in the toolbar button's popup: downloads go to another Mister Download Manager, a server, at this address; short
+#. under the extension's name in the toolbar button's popup: downloads go to another Files Download Manager, a server, at this address; short
 #, machine
 extension	Sending to {server}	{server}-ზე გაგზავნა
 #. text in the browser extension
@@ -13395,9 +13395,9 @@ extension	Sending to {server}	{server}-ზე გაგზავნა
 #, machine
 extension	Sent to Link grabber: tick the ones to download there.	გაგზავნილია ბმულების ამომღებში: მონიშნეთ იქ ჩამოსატვირთი ფაილები.
 #. text in the browser extension
-#. shown briefly on the download button after it was clicked; keep the name Mister Download Manager as it is
+#. shown briefly on the download button after it was clicked; keep the name Files Download Manager as it is
 #, machine
-extension	Sent to Mister Download Manager	გაგზავნილია Mister Download Manager-ში
+extension	Sent to Files Download Manager	გაგზავნილია Files Download Manager-ში
 #. text in the browser extension
 #. the toolbar button's status when the paired server does not answer
 #, machine
@@ -13407,22 +13407,22 @@ extension	Server not reached	სერვერთან დაკავში�
 #, machine
 extension	Settings	პარამეტრები
 #. text in the browser extension
-#. command in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads): opens the system's share sheet for the file
+#. command in the Downloads tab of the toolbar button's popup (the list of Files Download Manager's newest downloads): opens the system's share sheet for the file
 #. the trailing ... means it is still going on: keep it
 #, machine
 extension	Share...	გაზიარება...
 #. text in the browser extension
 #. button on the download button over a video after a download was added: shows that download in the app's window; verb; very short
-#. name of the row of filters in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads) (All, Running, Done, Failed), read by screen readers; verb
+#. name of the row of filters in the Downloads tab of the toolbar button's popup (the list of Files Download Manager's newest downloads) (All, Running, Done, Failed), read by screen readers; verb
 #. label read by screen readers for the row of chips (All, Video, Audio only) that filters the list of qualities in the menu of the download button over a video; a verb, short
 #, machine
 extension	Show	ჩვენება
 #. text in the browser extension
-#. button in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads): clears the search and the filter
+#. button in the Downloads tab of the toolbar button's popup (the list of Files Download Manager's newest downloads): clears the search and the filter
 #, machine
 extension	Show all downloads	ყველა ჩამოტვირთვის ჩვენება
 #. text in the browser extension
-#. command in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads): opens the file's folder with the file selected
+#. command in the Downloads tab of the toolbar button's popup (the list of Files Download Manager's newest downloads): opens the file's folder with the file selected
 #, machine
 extension	Show in folder	საქაღალდეში ჩვენება
 #. text in the browser extension
@@ -13430,7 +13430,7 @@ extension	Show in folder	საქაღალდეში ჩვენება
 #, machine
 extension	Show the download button over YouTube's miniplayer	ჩამოტვირთვის ღილაკის ჩვენება YouTube-ის მინიფლეიერზე
 #. text in the browser extension
-#. screen readers' name of a download's Show in folder button in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads)
+#. screen readers' name of a download's Show in folder button in the Downloads tab of the toolbar button's popup (the list of Files Download Manager's newest downloads)
 #, machine
 extension	Show {file} in folder	{file}-ის საქაღალდეში ჩვენება
 #. text in the browser extension
@@ -13451,15 +13451,15 @@ extension	Smallest size, in pixels	უმცირესი ზომა, პი
 #, machine
 extension	Smallest width, in pixels	მინიმალური სიგანე, პიქსელებში
 #. text in the browser extension
-#. in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads) when the app isn't running
+#. in the Downloads tab of the toolbar button's popup (the list of Files Download Manager's newest downloads) when the app isn't running
 #, machine
 extension	Start it to see your downloads here.	ჩართეთ, რომ ნახოთ თქვენი ჩამოტვირთვები აქ.
 #. text in the browser extension
-#. button in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads) when the app isn't running; keep the name Mister Download Manager as it is
+#. button in the Downloads tab of the toolbar button's popup (the list of Files Download Manager's newest downloads) when the app isn't running; keep the name Files Download Manager as it is
 #, machine
-extension	Start Mister Download Manager	Mister Download Manager-ის გაშვება
+extension	Start Files Download Manager	Files Download Manager-ის გაშვება
 #. text in the browser extension
-#. a download's line in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads) when it has just started and nothing has come yet
+#. a download's line in the Downloads tab of the toolbar button's popup (the list of Files Download Manager's newest downloads) when it has just started and nothing has come yet
 #. the trailing ... means it is still going on: keep it
 #, machine
 extension	Starting...	იწყება...
@@ -13476,15 +13476,15 @@ extension	Support MDM	MDM-ის მხარდაჭერა
 #, machine
 extension	Take downloads from this browser	ჩამოტვირთვების მიღება ამ ბრაუზერიდან
 #. text in the browser extension
-#. said briefly in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads) when a button can't act on the download
+#. said briefly in the Downloads tab of the toolbar button's popup (the list of Files Download Manager's newest downloads) when a button can't act on the download
 #, machine
 extension	That can't be done to this download now.	ამ ჩამოტვირთვაზე ამის გაკეთება ახლა შეუძლებელია.
 #. text in the browser extension
-#. said briefly in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads) when a button's action failed
+#. said briefly in the Downloads tab of the toolbar button's popup (the list of Files Download Manager's newest downloads) when a button's action failed
 #, machine
 extension	That didn't work. Try again.	არ იმუშავა. სცადეთ ხელახლა.
 #. text in the browser extension
-#. said briefly in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads) when a button's download was removed meanwhile
+#. said briefly in the Downloads tab of the toolbar button's popup (the list of Files Download Manager's newest downloads) when a button's download was removed meanwhile
 #, machine
 extension	That download is no longer in the list.	ეს ჩამოტვირთვა აღარ არის სიაში.
 #. text in the browser extension
@@ -13496,9 +13496,9 @@ extension	The browser doesn't let add-ons read this page.	ბრაუზერ�
 #, machine
 extension	The Chrome Web Store's rules keep this copy of the add-on away from this site's videos. Help says what you can do.	Chrome Web Store-ის წესების გამო გაფართოების ეს ვერსია ამ საიტის ვიდეოებთან ვერ მუშაობს. რა შეგიძლიათ გააკეთოთ, იხილეთ დახმარებაში.
 #. text in the browser extension
-#. status when the connection to the app broke off (often security software blocking it); keep the name Mister Download Manager as it is
+#. status when the connection to the app broke off (often security software blocking it); keep the name Files Download Manager as it is
 #, machine
-extension	The connection to Mister Download Manager failed	კავშირი Mister Download Manager-თან ვერ მოხერხდა
+extension	The connection to Files Download Manager failed	კავშირი Files Download Manager-თან ვერ მოხერხდა
 #. text in the browser extension
 #. why a download stayed with the browser: the user limited the extension's access to web sites in the browser, so it can't pass the sign-in on
 #, machine
@@ -13508,22 +13508,22 @@ extension	The extension isn't allowed to read this site (the browser's site acce
 #, machine
 extension	The last download was left to the browser.	ბოლო ჩამოტვირთვა დარჩა ბრაუზერისთვის.
 #. text in the browser extension
-#. under the list in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads) when there are more downloads than it shows; keep the name Mister Download Manager as it is
+#. under the list in the Downloads tab of the toolbar button's popup (the list of Files Download Manager's newest downloads) when there are more downloads than it shows; keep the name Files Download Manager as it is
 #, machine
-extension	The newest {shown} of {total}. Mister Download Manager lists them all.	{total}-დან უახლესი {shown}. Mister Download Manager ყველას ჩამოთვლის.
+extension	The newest {shown} of {total}. Files Download Manager lists them all.	{total}-დან უახლესი {shown}. Files Download Manager ყველას ჩამოთვლის.
 #. text in the browser extension
-#. question in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads) before the finished downloads are taken off the list
+#. question in the Downloads tab of the toolbar button's popup (the list of Files Download Manager's newest downloads) before the finished downloads are taken off the list
 #. {count} = a number (keep the braces as they are)
 #, machine
 extension	The {count} finished downloads go off the list. Their files stay where they are.	{count} დასრულებული ჩამოტვირთვა ამოღებულია სიიდან. მათი ფაილები რჩება იქ, სადაც არის.
 #. text in the browser extension
-#. note at the top of the list in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads) when downloads go to another Mister Download Manager (a server): the buttons that need the file on this computer are not offered; keep the name Mister Download Manager as it is
+#. note at the top of the list in the Downloads tab of the toolbar button's popup (the list of Files Download Manager's newest downloads) when downloads go to another Files Download Manager (a server): the buttons that need the file on this computer are not offered; keep the name Files Download Manager as it is
 #, machine
-extension	These are the downloads of the Mister Download Manager at {server}. Open their files there.	ეს არის Mister Download Manager-ის ჩამოტვირთვები {server}-ზე. გახსენით მათი ფაილები იქ.
+extension	These are the downloads of the Files Download Manager at {server}. Open their files there.	ეს არის Files Download Manager-ის ჩამოტვირთვები {server}-ზე. გახსენით მათი ფაილები იქ.
 #. text in the browser extension
-#. one line at the top of the toolbar button's popup when the extension isn't allowed to read all web sites (older Firefox asks for it after the install; or the user limited the extension's site access); followed by the button popup_access_allow; keep the name Mister Download Manager as it is
+#. one line at the top of the toolbar button's popup when the extension isn't allowed to read all web sites (older Firefox asks for it after the install; or the user limited the extension's site access); followed by the button popup_access_allow; keep the name Files Download Manager as it is
 #, machine
-extension	This browser doesn't let Mister Download Manager read web sites yet, so their downloads stay with the browser.	ეს ბრაუზერი ჯერ არ აძლევს Mister Download Manager-ს ვებსაიტების წაკითხვის ნებართვას, ამიტომ მათი ჩამოტვირთვები დარჩება ბრაუზერში.
+extension	This browser doesn't let Files Download Manager read web sites yet, so their downloads stay with the browser.	ეს ბრაუზერი ჯერ არ აძლევს Files Download Manager-ს ვებსაიტების წაკითხვის ნებართვას, ამიტომ მათი ჩამოტვირთვები დარჩება ბრაუზერში.
 #. text in the browser extension
 #. why a download stayed with the browser: the app's Options don't capture downloads from this browser (its box is unticked in the list of browsers)
 #, machine
@@ -13533,7 +13533,7 @@ extension	This browser isn't ticked in Options → General.	ეს ბრაუ�
 #, machine
 extension	This choice expired. Choose a quality again.	ეს არჩევანი ვადაგასულია. ხელახლა აირჩიეთ ხარისხი.
 #. text in the browser extension
-#. choice under Send downloads to: the Mister Download Manager on this computer
+#. choice under Send downloads to: the Files Download Manager on this computer
 #, machine
 extension	This computer	ეს კომპიუტერი
 #. text in the browser extension
@@ -13561,11 +13561,11 @@ extension	This page	ეს გვერდი
 #, machine
 extension	This page's player streams its video in pieces, so there's no file to list. Point at the video and use its Download video button.	ამ გვერდის ფლეერი ვიდეოს ნაწილ-ნაწილ იღებს, ამიტომ საჩვენებელი ფაილი არ არის. მიუთითეთ ვიდეოზე და გამოიყენეთ მისი ღილაკი „ვიდეოს ჩამოტვირთვა“.
 #. text in the browser extension
-#. said briefly in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads) when the system has no way to do it
+#. said briefly in the Downloads tab of the toolbar button's popup (the list of Files Download Manager's newest downloads) when the system has no way to do it
 #, machine
 extension	This system can't do that.	ამ სისტემას არ შეუძლია ამის გაკეთება.
 #. text in the browser extension
-#. in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads) when the app is too old to list its downloads here
+#. in the Downloads tab of the toolbar button's popup (the list of Files Download Manager's newest downloads) when the app is too old to list its downloads here
 #, machine
 extension	This version can't list its downloads here yet.	ამ ვერსიას ჯერ არ შეუძლია აქ ჩამოტვირთვების ჩამოთვლა.
 #. text in the browser extension
@@ -13573,14 +13573,14 @@ extension	This version can't list its downloads here yet.	ამ ვერსი
 #, machine
 extension	Turn on	ჩართვა
 #. text in the browser extension
-#. under the extension's name in the toolbar button's popup: the app is older than the extension; keep the name Mister Download Manager as it is; short
-#. in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads) when the app is too old to list its downloads here; keep the name Mister Download Manager as it is
+#. under the extension's name in the toolbar button's popup: the app is older than the extension; keep the name Files Download Manager as it is; short
+#. in the Downloads tab of the toolbar button's popup (the list of Files Download Manager's newest downloads) when the app is too old to list its downloads here; keep the name Files Download Manager as it is
 #, machine
-extension	Update Mister Download Manager	Mister Download Manager-ის განახლება
+extension	Update Files Download Manager	Files Download Manager-ის განახლება
 #. text in the browser extension
-#. status when the app is older than the extension; keep the name Mister Download Manager as it is
+#. status when the app is older than the extension; keep the name Files Download Manager as it is
 #, machine
-extension	Update Mister Download Manager to use everything this extension offers	განაახლეთ Mister Download Manager, რათა გამოიყენოთ ყველაფერი, რასაც ეს გაფართოება გთავაზობთ
+extension	Update Files Download Manager to use everything this extension offers	განაახლეთ Files Download Manager, რათა გამოიყენოთ ყველაფერი, რასაც ეს გაფართოება გთავაზობთ
 #. text in the browser extension
 #. why a download stayed with the browser: the app's setting 'Use advanced browser integration' is off; keep the setting's name as the app shows it
 #, machine
@@ -13602,13 +13602,13 @@ extension	Video only, no sound	მხოლოდ ვიდეო, უხმო�
 #, machine
 extension	Wait a moment, then try again.	დაელოდეთ ცოტა ხანს, შემდეგ სცადეთ ხელახლა.
 #. text in the browser extension
-#. a download's line in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads): waiting in a queue, never started; short
+#. a download's line in the Downloads tab of the toolbar button's popup (the list of Files Download Manager's newest downloads): waiting in a queue, never started; short
 #, machine
 extension	Waiting	ელოდება
 #. text in the browser extension
-#. in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads) when the app has no downloads; keep the name Mister Download Manager as it is
+#. in the Downloads tab of the toolbar button's popup (the list of Files Download Manager's newest downloads) when the app has no downloads; keep the name Files Download Manager as it is
 #, machine
-extension	What you download with Mister Download Manager shows up here.	რასაც Mister Download Manager-ით ჩამოტვირთავთ, აქ გამოჩნდება.
+extension	What you download with Files Download Manager shows up here.	რასაც Files Download Manager-ით ჩამოტვირთავთ, აქ გამოჩნდება.
 #. text in the browser extension
 #. toolbar button's popup, Settings: second line under 'Download button over videos', saying what Reset puts back: the places the user dragged the button to, and the filters chosen in its menu, remembered per web site
 #, machine
@@ -13627,20 +13627,20 @@ extension	Wrong code.	არასწორი კოდი.
 #, machine
 extension	{count} downloading now	{count} ჩამოტვირთვა მიმდინარეობს
 #. text in the browser extension
-#. a running download's line in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads): how much has come of its size
+#. a running download's line in the Downloads tab of the toolbar button's popup (the list of Files Download Manager's newest downloads): how much has come of its size
 #. {size} = a file size such as "4.2 MB" (keep the braces as they are)
 #, machine
 extension	{done} of {size}	{done} / {size}
 #. text in the browser extension
-#. said briefly in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads) after Delete file
+#. said briefly in the Downloads tab of the toolbar button's popup (the list of Files Download Manager's newest downloads) after Delete file
 #, machine
 extension	{file} deleted	{file} წაშლილია
 #. text in the browser extension
-#. said briefly in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads) after Remove from list
+#. said briefly in the Downloads tab of the toolbar button's popup (the list of Files Download Manager's newest downloads) after Remove from list
 #, machine
 extension	{file} removed from the list	{file} ამოღებულია სიიდან
 #. text in the browser extension
-#. question in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads) before a download's file is deleted
+#. question in the Downloads tab of the toolbar button's popup (the list of Files Download Manager's newest downloads) before a download's file is deleted
 #, machine
 extension	{file} will be deleted from your computer, and the download taken off the list. This can't be undone.	{file} წაიშლება თქვენი კომპიუტერიდან და ჩამოტვირთვა ამოღებული იქნება სიიდან. ამის გაუქმება შეუძლებელია.
 #. text in the browser extension
@@ -13648,7 +13648,7 @@ extension	{file} will be deleted from your computer, and the download taken off 
 #, machine
 extension	{shown} of {total} selected	არჩეულია {total}-დან {shown}
 #. text in the browser extension
-#. a running download's line in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads): the time left, as a clock (minutes:seconds)
+#. a running download's line in the Downloads tab of the toolbar button's popup (the list of Files Download Manager's newest downloads): the time left, as a clock (minutes:seconds)
 #. {time} = a time of day (keep the braces as they are)
 #, machine
 extension	{time} left	{time} დარჩა
@@ -13775,7 +13775,7 @@ key	Up / Down	ზემოთ / ქვემოთ
 #. menu command in the main window
 #. & marks the keyboard shortcut letter: keep one & before a letter of the translation
 #, machine
-menu	&About Mister Download Manager	Mister Download Manager-ის &შესახებ
+menu	&About Files Download Manager	Files Download Manager-ის &შესახებ
 #. menu command in the main window
 #. & marks the keyboard shortcut letter: keep one & before a letter of the translation
 #, machine
@@ -14280,7 +14280,7 @@ menu	Mi&nimize	&ჩაკეცვა
 #. menu command in the main window
 #. & marks the keyboard shortcut letter: keep one & before a letter of the translation
 #, machine
-menu	Mister Download Manager &Home Page	Mister Download Manager-ის &მთავარი გვერდი
+menu	Files Download Manager &Home Page	Files Download Manager-ის &მთავარი გვერდი
 #. menu command in the main window
 #, machine
 menu	Move/Rename (Ctrl-M)	გადატანა/გადარქმევა (Ctrl-M)
@@ -14449,7 +14449,7 @@ menu	Share...	გაზიარება...
 menu	Show &drop target	&ჩამოგდების სამიზნის ჩვენება
 #. menu command in the main window
 #, machine
-menu	Show Mister Download Manager	Mister Download Manager-ის ჩვენება
+menu	Show Files Download Manager	Files Download Manager-ის ჩვენება
 #. menu command in the main window
 #. View → Draw with: a choice; the processor draws MDM's windows (a software renderer) instead of the graphics card, for a graphics driver that draws them wrongly
 #, machine

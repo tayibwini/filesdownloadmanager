@@ -4,7 +4,7 @@ const ICON: &str = "../app/assets/icons/app/mdm.ico";
 
 fn main() {
     #[cfg(windows)]
-    mdm_version::winres::embed(ICON, "Mister Download Manager command line");
+    mdm_version::winres::embed(ICON, "Files Download Manager command line");
     #[cfg(not(windows))]
     let _ = ICON;
 }

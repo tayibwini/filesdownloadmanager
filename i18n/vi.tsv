@@ -1,4 +1,4 @@
-# Mister Download Manager in Vietnamese (Tiếng Việt): tools/i18n/translate.py
+# Files Download Manager in Vietnamese (Tiếng Việt): tools/i18n/translate.py
 # writes the rows marked '#, machine'; a native speaker deletes that line after checking.
 # context	source	translation (craft-i18n format, rows as in en.tsv)
 @id	language.name	Tiếng Việt
@@ -31,7 +31,7 @@
 #. never shown for a single download
 #. {n} = a number (keep the braces as they are)
 #, machine
-@plural	Are you sure you want to delete {n} download from Mister Download Manager list of downloads?|Are you sure you want to delete these {n} downloads from Mister Download Manager list of downloads?	Bạn có chắc muốn xóa {n} mục tải xuống này khỏi danh sách tải xuống của Mister Download Manager không?
+@plural	Are you sure you want to delete {n} download from Files Download Manager list of downloads?|Are you sure you want to delete these {n} downloads from Files Download Manager list of downloads?	Bạn có chắc muốn xóa {n} mục tải xuống này khỏi danh sách tải xuống của Files Download Manager không?
 #. count in a download's progress window
 #. a connection closed because the user lowered the download's number of connections while it ran (what it received is kept)
 #. {n} = a number (keep the braces as they are)
@@ -153,7 +153,7 @@
 #. Import download list: what the file holds; {file} = its name; {version} = the MDM that saved it (like 0.6.0); {n} = how many downloads
 #. {version} = a version number; {n} = a number (keep the braces as they are)
 #, machine
-@plural	{file} was saved by Mister Download Manager {version} and holds {n} download.|{file} was saved by Mister Download Manager {version} and holds {n} downloads.	{file} được lưu bởi Mister Download Manager {version} và chứa {n} tải xuống.
+@plural	{file} was saved by Files Download Manager {version} and holds {n} download.|{file} was saved by Files Download Manager {version} and holds {n} downloads.	{file} được lưu bởi Files Download Manager {version} và chứa {n} tải xuống.
 #. count in a download's progress window
 #. a connection closed because the server allows only that many
 #. {host} = a server name such as "example.com"; {n} = a number (keep the braces as they are)
@@ -779,7 +779,7 @@
 	About	Giới thiệu
 #. window title in the Help menu's windows (About, updates, shortcuts, Tell a friend)
 #, machine
-	About Mister Download Manager	Giới thiệu về Mister Download Manager
+	About Files Download Manager	Giới thiệu về Files Download Manager
 #. text in whereis.rs
 #. a download's server's round trip: {ms} a number of milliseconds, {reach} near, medium or far
 #, machine
@@ -928,7 +928,7 @@
 #. window title in extension.rs
 #. title of the window that offers the browser extension
 #, machine
-	Add Mister Download Manager to your browser	Thêm Mister Download Manager vào trình duyệt của bạn
+	Add Files Download Manager to your browser	Thêm Files Download Manager vào trình duyệt của bạn
 #. message or event log entry in the main window; text in the tray icon's menu
 #. link in the empty download list: opens Add URL
 #, machine
@@ -1127,7 +1127,7 @@
 #. text in a dialog box
 #. the Exit when done window, under "Waiting for 2 downloads to finish.": after they finish, MDM closes
 #, machine
-	After that, Mister Download Manager will exit.	Sau đó, Mister Download Manager sẽ thoát.
+	After that, Files Download Manager will exit.	Sau đó, Files Download Manager sẽ thoát.
 #. text in a dialog box
 #. the Turn off computer window, under "Waiting for 2 downloads to finish.": after they finish, a countdown of {n} seconds, then sleep
 #. {n} = a number (keep the braces as they are)
@@ -1309,7 +1309,7 @@
 	Always into a folder named after it	Luôn vào một thư mục được đặt tên theo nó
 #. checkbox in a dialog box; text in settingsnames.rs
 #, machine
-	Always turn on Speed Limiter on Mister Download Manager startup	Luôn bật Bộ giới hạn tốc độ khi khởi động Mister Download Manager
+	Always turn on Speed Limiter on Files Download Manager startup	Luôn bật Bộ giới hạn tốc độ khi khởi động Files Download Manager
 #. text in regional.rs; text in the Scheduler window
 #. before noon, after a time of day (12-hour clock). Its pair is "PM": write both the same way (this language's own short marks, or both kept as AM and PM)
 #, machine
@@ -1451,7 +1451,7 @@
 #. text in a dialog box; text in phonekit.rs
 #. {name} = a file name (keep the braces as they are)
 #, machine
-	Are you sure you want to delete "{name}" from Mister Download Manager list of downloads?	Bạn có chắc chắn muốn xóa "{name}" khỏi danh sách tải xuống của Mister Download Manager không?
+	Are you sure you want to delete "{name}" from Files Download Manager list of downloads?	Bạn có chắc chắn muốn xóa "{name}" khỏi danh sách tải xuống của Files Download Manager không?
 #. text in countries.rs
 #. a country's name (where a download's server is)
 #, machine
@@ -1734,7 +1734,7 @@
 #. text in the Options window
 #. Options → Export / Import settings: above Import from a file... and Paste text
 #, machine
-	Bring settings from another Mister Download Manager: choose its file, or copy its text there and paste it here. You see every change before it is made.	Nhập cài đặt từ bản Mister Download Manager khác: chọn tệp của bản đó hoặc sao chép văn bản rồi dán vào đây. Bạn sẽ thấy mọi thay đổi trước khi thực hiện.
+	Bring settings from another Files Download Manager: choose its file, or copy its text there and paste it here. You see every change before it is made.	Nhập cài đặt từ bản Files Download Manager khác: chọn tệp của bản đó hoặc sao chép văn bản rồi dán vào đây. Bạn sẽ thấy mọi thay đổi trước khi thực hiện.
 #. text in countries.rs
 #. a country's name (where a download's server is)
 #, machine
@@ -1762,7 +1762,7 @@
 	Browser extension	Tiện ích mở rộng trình duyệt
 #. text in extension.rs
 #, machine
-	Browser integration isn't set up on this computer, so no browser can reach Mister Download Manager yet.	Tích hợp trình duyệt chưa được thiết lập trên máy tính này, vì vậy chưa có trình duyệt nào có thể truy cập Mister Download Manager.
+	Browser integration isn't set up on this computer, so no browser can reach Files Download Manager yet.	Tích hợp trình duyệt chưa được thiết lập trên máy tính này, vì vậy chưa có trình duyệt nào có thể truy cập Files Download Manager.
 #. text in settingsnames.rs
 #. Import settings: Options → Downloads → Cookies for video sites: the browser's profile
 #, machine
@@ -2160,7 +2160,7 @@
 	Choose the cookie file: until then, no cookies are used.	Chọn tệp cookie: cho đến lúc đó, sẽ không có cookie nào được sử dụng.
 #. text in langpick.rs
 #, machine
-	Choose the language Mister Download Manager shows its windows in:	Chọn ngôn ngữ Mister Download Manager hiển thị cửa sổ:
+	Choose the language Files Download Manager shows its windows in:	Chọn ngôn ngữ Files Download Manager hiển thị cửa sổ:
 #. text in the Options window
 #. Options → Sites Logins → Cookies for video sites: the title of the window, and the tooltip of the button, that pick a browser profile's folder
 #, machine
@@ -2210,7 +2210,7 @@
 #. text in netcheck.rs
 #. the network notice's steps (#2545) for LuLu (macOS); Rules, Show..., Edit Rule, Allow are LuLu's own names
 #, machine
-	Click LuLu's icon in the menu bar → Rules → Show..., find Mister Download Manager, and edit its rule (Edit Rule) to Allow.	Bấm vào biểu tượng của LuLu trên thanh menu → Rules → Show..., tìm Mister Download Manager và chỉnh sửa quy tắc (Edit Rule) thành Allow.
+	Click LuLu's icon in the menu bar → Rules → Show..., find Files Download Manager, and edit its rule (Edit Rule) to Allow.	Bấm vào biểu tượng của LuLu trên thanh menu → Rules → Show..., tìm Files Download Manager và chỉnh sửa quy tắc (Edit Rule) thành Allow.
 #. message or event log entry in the main window; window title in cnl.rs
 #. title of the notice when Click'n'Load couldn't start
 #. window title: a web page used Click'n'Load (a link site's button that sends its links to this program)
@@ -3179,7 +3179,7 @@
 #, machine
 	Downloads complete	Tải xuống hoàn tất
 #. text in win32.rs
-#. Windows' Settings → Default apps: what Mister Download Manager is
+#. Windows' Settings → Default apps: what Files Download Manager is
 #, machine
 	Downloads files, videos and torrents	Tải xuống tệp, video và torrent
 #. message or event log entry in the main window
@@ -3455,7 +3455,7 @@
 	Exit MDM when all downloads finish	Thoát MDM khi tất cả tải xuống hoàn tất
 #. checkbox in a download's progress window; checkbox in the Scheduler window
 #, machine
-	Exit Mister Download Manager when done	Thoát Mister Download Manager khi hoàn tất
+	Exit Files Download Manager when done	Thoát Files Download Manager khi hoàn tất
 #. text in a dialog box
 #. button, the Exit when done window's countdown (#2487): MDM exits at once
 #, machine
@@ -3990,7 +3990,7 @@
 #. text in phonesystem.rs
 #. the phone's first start: under "Share a link to it"
 #, machine
-	From any app, Share a link and choose Mister Download Manager.	Từ bất kỳ ứng dụng nào, Chia sẻ liên kết và chọn Mister Download Manager.
+	From any app, Share a link and choose Files Download Manager.	Từ bất kỳ ứng dụng nào, Chia sẻ liên kết và chọn Files Download Manager.
 #. option (radio button) in the Options window
 #. Options → Sites Logins → Cookies for video sites: read the cookies of the browser chosen in the list after it
 #, machine
@@ -4275,7 +4275,7 @@
 	History	Lịch sử
 #. text in the Options window
 #, machine
-	Hold Alt while clicking a link to let the browser download it instead of Mister Download Manager.	Giữ phím Alt trong khi nhấp vào liên kết để trình duyệt tải xuống thay vì Mister Download Manager.
+	Hold Alt while clicking a link to let the browser download it instead of Files Download Manager.	Giữ phím Alt trong khi nhấp vào liên kết để trình duyệt tải xuống thay vì Files Download Manager.
 #. text in phone.rs; text in phonebrowser.rs
 #. the phone's bottom bar: the dashboard page (the speed, the counts, the storage)
 #. the phone's browser: a button, the home page
@@ -4344,7 +4344,7 @@
 	Hungary	Hungary
 #. text in the Help menu's windows (About, updates, shortcuts, Tell a friend)
 #, machine
-	I download with Mister Download Manager: fast, free, and it looks like the download manager you already know. {link}	Tôi tải xuống bằng Mister Download Manager: nhanh, miễn phí và trông giống như trình quản lý tải xuống mà bạn đã biết. {link}
+	I download with Files Download Manager: fast, free, and it looks like the download manager you already know. {link}	Tôi tải xuống bằng Files Download Manager: nhanh, miễn phí và trông giống như trình quản lý tải xuống mà bạn đã biết. {link}
 #. text in countries.rs
 #. a country's name (where a download's server is)
 #, machine
@@ -4360,9 +4360,9 @@
 #, machine
 	If it can't be reached, use the system's DNS	Nếu không thể truy cập, hãy dùng DNS của hệ thống
 #. text in extension.rs
-#. under "macOS keeps Mister Download Manager out of …'s folder" (Test browser integration, the browser extension's window): how to allow it. The quoted words and System Settings → Privacy & Security → Full Disk Access are macOS's own: use Apple's words in this language, or keep the English ones when unsure
+#. under "macOS keeps Files Download Manager out of …'s folder" (Test browser integration, the browser extension's window): how to allow it. The quoted words and System Settings → Privacy & Security → Full Disk Access are macOS's own: use Apple's words in this language, or keep the English ones when unsure
 #, machine
-	If macOS asks whether it may access data from other apps, allow it. Or turn on Mister Download Manager in System Settings → Privacy & Security → Full Disk Access. Then press Set it up.	Nếu macOS hỏi liệu có thể truy cập dữ liệu từ các ứng dụng khác không, hãy cho phép. Hoặc bật Mister Download Manager trong Cài đặt hệ thống → Quyền riêng tư & Bảo mật → Toàn quyền truy cập đĩa. Sau đó nhấn Thiết lập.
+	If macOS asks whether it may access data from other apps, allow it. Or turn on Files Download Manager in System Settings → Privacy & Security → Full Disk Access. Then press Set it up.	Nếu macOS hỏi liệu có thể truy cập dữ liệu từ các ứng dụng khác không, hãy cho phép. Hoặc bật Files Download Manager trong Cài đặt hệ thống → Quyền riêng tư & Bảo mật → Toàn quyền truy cập đĩa. Sau đó nhấn Thiết lập.
 #. text in errors.rs
 #. what to do when a helper's server couldn't be reached; {proxy} = the Options tab Proxy / Socks; {name} = yt-dlp, ffmpeg or gallery-dl; {helpers} and {other} = the buttons Helpers and Use another program
 #. {name} = a file name (keep the braces as they are)
@@ -4401,7 +4401,7 @@
 #, machine
 	In a queue	Trong hàng đợi
 #. text in phonesystem.rs
-#. the phone's first start: under "Open links with Mister Download Manager"
+#. the phone's first start: under "Open links with Files Download Manager"
 #, machine
 	In Android's settings: Open by default	Trong cài đặt Android: Mở theo mặc định
 #. text in phoneoptions.rs
@@ -4410,7 +4410,7 @@
 #. text in netcheck.rs
 #. the network notice's steps (#2545) for Little Snitch (macOS); Network Monitor and Allow are its own names
 #, machine
-	In Little Snitch, allow Mister Download Manager: choose Allow for its connections in Network Monitor, or add a rule (+) for it with Allow.	Trong Little Snitch, cho phép Mister Download Manager: chọn Allow cho các kết nối của ứng dụng trong Network Monitor hoặc thêm quy tắc (+) với tùy chọn Allow.
+	In Little Snitch, allow Files Download Manager: choose Allow for its connections in Network Monitor, or add a rule (+) for it with Allow.	Trong Little Snitch, cho phép Files Download Manager: chọn Allow cho các kết nối của ứng dụng trong Network Monitor hoặc thêm quy tắc (+) với tùy chọn Allow.
 #. text in netcheck.rs
 #. the network notice's steps (#2545) for OpenSnitch (Linux); {program} = MDM's program file
 #, machine
@@ -4954,7 +4954,7 @@
 	Latvia	Latvia
 #. text in the Options window; text in settingsnames.rs
 #, machine
-	Launch Mister Download Manager on startup	Khởi chạy Mister Download Manager khi khởi động
+	Launch Files Download Manager on startup	Khởi chạy Files Download Manager khi khởi động
 #. text in settingsnames.rs; checkbox in the Add torrent window
 #. Torrent settings: MDM doesn't take magnet links (from the browser or the system); another torrent program gets them
 #, machine
@@ -4975,7 +4975,7 @@
 #. message or event log entry in the main window
 #. the Windows Firewall question's headline: may other torrent users' computers (peers) connect to MDM?
 #, machine
-	Let other peers connect to Mister Download Manager?	Cho phép các peer khác kết nối với Mister Download Manager?
+	Let other peers connect to Files Download Manager?	Cho phép các peer khác kết nối với Files Download Manager?
 #. checkbox in the Options window; text in settingsnames.rs
 #. Options → Remote check box (off by default)
 #, machine
@@ -5051,7 +5051,7 @@
 #. Site rule / a download's Connection settings: a header MDM sets itself for each request (Range, Host…) can't be typed; {line} is the line's number, {name} the header's name
 #. {name} = a file name (keep the braces as they are)
 #, machine
-	Line {line}: Mister Download Manager sets {name} itself	Dòng {line}: Mister Download Manager tự đặt {name}
+	Line {line}: Files Download Manager sets {name} itself	Dòng {line}: Files Download Manager tự đặt {name}
 #. text in requestedit.rs
 #. Site rule / a download's Connection settings: a header's value (or the User-Agent) holds a control character; {line} is the line's number
 #, machine
@@ -5214,11 +5214,11 @@
 #. text in extension.rs
 #. a check of Test browser integration, and the browser extension's window (macOS): macOS refused to let MDM read or write a browser's folder (where the browser finds MDM's helper)
 #, machine
-	macOS keeps Mister Download Manager out of a browser's folder.	macOS không cho phép Mister Download Manager truy cập thư mục của trình duyệt.
+	macOS keeps Files Download Manager out of a browser's folder.	macOS không cho phép Files Download Manager truy cập thư mục của trình duyệt.
 #. text in extension.rs
 #. a check of Test browser integration, and the browser extension's window (macOS): macOS refused to let MDM read or write {browser}'s folder (where the browser finds MDM's helper); {browser} is a browser's name
 #, machine
-	macOS keeps Mister Download Manager out of {browser}'s folder.	macOS không cho phép Mister Download Manager truy cập thư mục của {browser}.
+	macOS keeps Files Download Manager out of {browser}'s folder.	macOS không cho phép Files Download Manager truy cập thư mục của {browser}.
 #. text in countries.rs
 #. a country's name (where a download's server is)
 #, machine
@@ -5599,94 +5599,94 @@
 	Missing	Thiếu
 #. message or event log entry in the main window; window title in a dialog box; text in the Help menu's windows (About, updates, shortcuts, Tell a friend); text in phoneoptions.rs
 #, machine
-	Mister Download Manager	Mister Download Manager
+	Files Download Manager	Files Download Manager
 #. text in unix.rs
 #. Linux, at start, on the terminal and in a message box: a library the window needs isn't installed; {libraries} = its file names (libxkbcommon-x11.so.0…), left as they are
 #, machine
-	Mister Download Manager can't open its window: this system lacks {libraries}.	Mister Download Manager không thể mở cửa sổ: hệ thống này thiếu {libraries}.
+	Files Download Manager can't open its window: this system lacks {libraries}.	Files Download Manager không thể mở cửa sổ: hệ thống này thiếu {libraries}.
 #. text in lib.rs
-#. Windows 10 and 11: a message box when Mister Download Manager can't draw its windows at all: none of the ways it draws them (Direct3D 12, Windows' software renderer for it, OpenGL) started on this computer; {details} = the system's error, in English
+#. Windows 10 and 11: a message box when Files Download Manager can't draw its windows at all: none of the ways it draws them (Direct3D 12, Windows' software renderer for it, OpenGL) started on this computer; {details} = the system's error, in English
 #. \\n starts a new line: break lines where they fit the translation
 #, machine
-	Mister Download Manager can't open its windows: none of the ways it draws them worked on this computer. Install or update your graphics card's driver (from its maker or Windows Update), then start Mister Download Manager again.\n\n{details}	Mister Download Manager không thể mở cửa sổ: không có phương pháp vẽ cửa sổ nào hoạt động trên máy tính này. Hãy cài đặt hoặc cập nhật trình điều khiển cạc đồ họa (từ nhà sản xuất hoặc Windows Update), rồi khởi động lại Mister Download Manager.\n\n{details}
+	Files Download Manager can't open its windows: none of the ways it draws them worked on this computer. Install or update your graphics card's driver (from its maker or Windows Update), then start Files Download Manager again.\n\n{details}	Files Download Manager không thể mở cửa sổ: không có phương pháp vẽ cửa sổ nào hoạt động trên máy tính này. Hãy cài đặt hoặc cập nhật trình điều khiển cạc đồ họa (từ nhà sản xuất hoặc Windows Update), rồi khởi động lại Files Download Manager.\n\n{details}
 #. text in softgl.rs
-#. Windows 7: a system message box (Yes / No) when Mister Download Manager can't draw its windows because this computer's graphics driver has no OpenGL 2.1 (a PC without its graphics card's driver, a virtual machine, Remote Desktop); Mesa's software renderer (llvmpipe, keep the name) can draw them instead; {size} = its download's size (e.g. 66.3 MB); {details} = the system's error, in English
+#. Windows 7: a system message box (Yes / No) when Files Download Manager can't draw its windows because this computer's graphics driver has no OpenGL 2.1 (a PC without its graphics card's driver, a virtual machine, Remote Desktop); Mesa's software renderer (llvmpipe, keep the name) can draw them instead; {size} = its download's size (e.g. 66.3 MB); {details} = the system's error, in English
 #. {size} = a file size such as "4.2 MB" (keep the braces as they are)
 #. \\n starts a new line: break lines where they fit the translation
 #, machine
-	Mister Download Manager can't open its windows: on Windows 7 it needs a graphics driver with OpenGL 2.1 or later, and this computer's has none.\n\nMesa's software renderer (llvmpipe) can draw them without one. Download it now ({size}, from Mesa's builds on GitHub)? Mister Download Manager then starts again and draws with it.\n\nOr choose No, install your graphics card's driver (from its maker or Windows Update), and start Mister Download Manager again.\n\n{details}	Mister Download Manager không thể mở cửa sổ: trên Windows 7, ứng dụng cần trình điều khiển đồ họa hỗ trợ OpenGL 2.1 trở lên nhưng máy tính này không có.\n\nTrình kết xuất phần mềm của Mesa (llvmpipe) có thể vẽ cửa sổ thay thế. Tải xuống ngay ({size}, từ bản dựng của Mesa trên GitHub)? Mister Download Manager sau đó sẽ khởi động lại và vẽ bằng trình kết xuất này.\n\nHoặc chọn Không, cài đặt trình điều khiển cạc đồ họa (từ nhà sản xuất hoặc Windows Update), rồi khởi động lại Mister Download Manager.\n\n{details}
+	Files Download Manager can't open its windows: on Windows 7 it needs a graphics driver with OpenGL 2.1 or later, and this computer's has none.\n\nMesa's software renderer (llvmpipe) can draw them without one. Download it now ({size}, from Mesa's builds on GitHub)? Files Download Manager then starts again and draws with it.\n\nOr choose No, install your graphics card's driver (from its maker or Windows Update), and start Files Download Manager again.\n\n{details}	Files Download Manager không thể mở cửa sổ: trên Windows 7, ứng dụng cần trình điều khiển đồ họa hỗ trợ OpenGL 2.1 trở lên nhưng máy tính này không có.\n\nTrình kết xuất phần mềm của Mesa (llvmpipe) có thể vẽ cửa sổ thay thế. Tải xuống ngay ({size}, từ bản dựng của Mesa trên GitHub)? Files Download Manager sau đó sẽ khởi động lại và vẽ bằng trình kết xuất này.\n\nHoặc chọn Không, cài đặt trình điều khiển cạc đồ họa (từ nhà sản xuất hoặc Windows Update), rồi khởi động lại Files Download Manager.\n\n{details}
 #. text in lib.rs
-#. Windows 7: a message box when Mister Download Manager can't draw its windows at all: Windows 7 has only OpenGL for it, and this computer's graphics driver has no OpenGL 2.1 or later (a PC without its graphics card's driver, a virtual machine, Remote Desktop); {details} = the system's error, in English
+#. Windows 7: a message box when Files Download Manager can't draw its windows at all: Windows 7 has only OpenGL for it, and this computer's graphics driver has no OpenGL 2.1 or later (a PC without its graphics card's driver, a virtual machine, Remote Desktop); {details} = the system's error, in English
 #. \\n starts a new line: break lines where they fit the translation
 #, machine
-	Mister Download Manager can't open its windows: on Windows 7 it needs a graphics driver with OpenGL 2.1 or later, and this computer's has none. Install your graphics card's driver (from its maker or Windows Update), then start Mister Download Manager again.\n\n{details}	Mister Download Manager không thể mở cửa sổ: trên Windows 7, ứng dụng chỉ dùng OpenGL để vẽ cửa sổ nhưng trình điều khiển đồ họa của máy tính này không hỗ trợ OpenGL 2.1 trở lên. Hãy cài đặt trình điều khiển cạc đồ họa (từ nhà sản xuất hoặc Windows Update), rồi khởi động lại Mister Download Manager.\n\n{details}
+	Files Download Manager can't open its windows: on Windows 7 it needs a graphics driver with OpenGL 2.1 or later, and this computer's has none. Install your graphics card's driver (from its maker or Windows Update), then start Files Download Manager again.\n\n{details}	Files Download Manager không thể mở cửa sổ: trên Windows 7, ứng dụng chỉ dùng OpenGL để vẽ cửa sổ nhưng trình điều khiển đồ họa của máy tính này không hỗ trợ OpenGL 2.1 trở lên. Hãy cài đặt trình điều khiển cạc đồ họa (từ nhà sản xuất hoặc Windows Update), rồi khởi động lại Files Download Manager.\n\n{details}
 #. text in softgl.rs
-#. 32-bit Windows 10 and 11: a system message box (Yes / No) when Mister Download Manager can't draw its windows: no graphics driver it can draw with (a PC without its graphics card's driver, a virtual machine, Remote Desktop), and on 32-bit Windows, Windows' own software renderer can't draw them either; Mesa's software renderer (llvmpipe, keep the name) can draw them instead; {size} = its download's size (e.g. 66.3 MB); {details} = the system's error, in English
+#. 32-bit Windows 10 and 11: a system message box (Yes / No) when Files Download Manager can't draw its windows: no graphics driver it can draw with (a PC without its graphics card's driver, a virtual machine, Remote Desktop), and on 32-bit Windows, Windows' own software renderer can't draw them either; Mesa's software renderer (llvmpipe, keep the name) can draw them instead; {size} = its download's size (e.g. 66.3 MB); {details} = the system's error, in English
 #. {size} = a file size such as "4.2 MB" (keep the braces as they are)
 #. \\n starts a new line: break lines where they fit the translation
 #, machine
-	Mister Download Manager can't open its windows: this computer has no graphics driver it can draw them with, and on 32-bit Windows, Windows' own software renderer can't draw them either.\n\nMesa's software renderer (llvmpipe) can draw them without one. Download it now ({size}, from Mesa's builds on GitHub)? Mister Download Manager then starts again and draws with it.\n\nOr choose No, install your graphics card's driver (from its maker or Windows Update), and start Mister Download Manager again.\n\n{details}	Mister Download Manager không thể mở các cửa sổ: máy tính này không có trình điều khiển đồ họa tương thích để hiển thị, và trên Windows 32 bit, trình kết xuất phần mềm của chính Windows cũng không thể hiển thị chúng.\n\nTrình kết xuất phần mềm của Mesa (llvmpipe) có thể hiển thị mà không cần trình điều khiển. Tải xuống bây giờ ({size}, từ các bản dựng của Mesa trên GitHub)? Mister Download Manager sau đó sẽ khởi động lại và hiển thị bằng trình này.\n\nHoặc chọn Không, cài đặt trình điều khiển cạc đồ họa (từ nhà sản xuất hoặc Windows Update), rồi khởi động lại Mister Download Manager.\n\n{details}
+	Files Download Manager can't open its windows: this computer has no graphics driver it can draw them with, and on 32-bit Windows, Windows' own software renderer can't draw them either.\n\nMesa's software renderer (llvmpipe) can draw them without one. Download it now ({size}, from Mesa's builds on GitHub)? Files Download Manager then starts again and draws with it.\n\nOr choose No, install your graphics card's driver (from its maker or Windows Update), and start Files Download Manager again.\n\n{details}	Files Download Manager không thể mở các cửa sổ: máy tính này không có trình điều khiển đồ họa tương thích để hiển thị, và trên Windows 32 bit, trình kết xuất phần mềm của chính Windows cũng không thể hiển thị chúng.\n\nTrình kết xuất phần mềm của Mesa (llvmpipe) có thể hiển thị mà không cần trình điều khiển. Tải xuống bây giờ ({size}, từ các bản dựng của Mesa trên GitHub)? Files Download Manager sau đó sẽ khởi động lại và hiển thị bằng trình này.\n\nHoặc chọn Không, cài đặt trình điều khiển cạc đồ họa (từ nhà sản xuất hoặc Windows Update), rồi khởi động lại Files Download Manager.\n\n{details}
 #. text in crashui.rs
 #. crash report window heading: MDM crashed and is gone
 #, machine
-	Mister Download Manager closed unexpectedly	Mister Download Manager đã đóng đột ngột
+	Files Download Manager closed unexpectedly	Files Download Manager đã đóng đột ngột
 #. text in phonesystem.rs
 #. the phone's crash report: what happened last time
 #, machine
-	Mister Download Manager closed unexpectedly last time. Sending the report helps fix it: it opens GitHub's form, filled in, and you send it there.	Mister Download Manager đã đóng bất ngờ lần trước. Gửi báo cáo giúp khắc phục lỗi: nó mở biểu mẫu của GitHub, đã điền sẵn, và bạn gửi nó ở đó.
+	Files Download Manager closed unexpectedly last time. Sending the report helps fix it: it opens GitHub's form, filled in, and you send it there.	Files Download Manager đã đóng bất ngờ lần trước. Gửi báo cáo giúp khắc phục lỗi: nó mở biểu mẫu của GitHub, đã điền sẵn, và bạn gửi nó ở đó.
 #. text in the Options window
 #. window title: the Options window
 #, machine
-	Mister Download Manager Configuration	Cấu hình Mister Download Manager
+	Files Download Manager Configuration	Cấu hình Files Download Manager
 #. text in crashui.rs
 #, machine
-	Mister Download Manager crash report	Báo cáo sự cố Mister Download Manager
+	Files Download Manager crash report	Báo cáo sự cố Files Download Manager
 #. text in crashui.rs; text in the Help menu's windows (About, updates, shortcuts, Tell a friend)
 #. crash report window heading: an internal error, MDM still running
 #, machine
-	Mister Download Manager hit an internal error	Mister Download Manager gặp lỗi nội bộ
+	Files Download Manager hit an internal error	Files Download Manager gặp lỗi nội bộ
 #. text in wake.rs
 #. why the computer isn't going to sleep, in the system's list of programs that keep it awake (Windows' power requests, Linux's inhibitors)
 #, machine
-	Mister Download Manager is downloading	Mister Download Manager đang tải xuống
+	Files Download Manager is downloading	Files Download Manager đang tải xuống
 #. text in wake.rs
 #. why the computer isn't going to sleep, in the system's list of programs that keep it awake; {queue} = the queue's name
 #. {queue} = a queue name such as "Main queue" (keep the braces as they are)
 #, machine
-	Mister Download Manager is running the queue "{queue}"	Mister Download Manager đang chạy hàng đợi "{queue}"
+	Files Download Manager is running the queue "{queue}"	Files Download Manager đang chạy hàng đợi "{queue}"
 #. text in setup.rs
 #. the first start's setup window, under "Choose a language"
 #, machine
-	Mister Download Manager shows every window in it. View → Language changes it later.	Mister Download Manager hiển thị mọi cửa sổ bằng ngôn ngữ này. Bạn có thể thay đổi sau trong Xem → Ngôn ngữ.
+	Files Download Manager shows every window in it. View → Language changes it later.	Files Download Manager hiển thị mọi cửa sổ bằng ngôn ngữ này. Bạn có thể thay đổi sau trong Xem → Ngôn ngữ.
 #. text in crashui.rs
 #. crash report window heading: MDM's window doesn't answer (frozen)
 #, machine
-	Mister Download Manager stopped responding	Mister Download Manager đã ngừng phản hồi
+	Files Download Manager stopped responding	Files Download Manager đã ngừng phản hồi
 #. text in crashui.rs
 #, machine
-	Mister Download Manager stopped responding for a while	Mister Download Manager đã ngừng phản hồi một lúc
+	Files Download Manager stopped responding for a while	Files Download Manager đã ngừng phản hồi một lúc
 #. text in a dialog box
 #. the Exit when done window (#2487), once every download has finished: a countdown, Cancel keeps MDM open
 #. {n} = a number (keep the braces as they are)
 #, machine
-	Mister Download Manager will exit in {n} seconds.	Mister Download Manager sẽ thoát sau {n} giây.
+	Files Download Manager will exit in {n} seconds.	Files Download Manager sẽ thoát sau {n} giây.
 #. text in the Options window
 #. \\n starts a new line: break lines where they fit the translation
 #, machine
-	Mister Download Manager writes every connection straight into the final\nfile (a sparse part file next to it), so no temporary directory and no\nassembling step are needed.	Mister Download Manager ghi mọi kết nối trực tiếp vào tệp cuối cùng\n(một tệp thưa bên cạnh), vì vậy không cần thư mục tạm thời và không\ncần bước ghép nối.
+	Files Download Manager writes every connection straight into the final\nfile (a sparse part file next to it), so no temporary directory and no\nassembling step are needed.	Files Download Manager ghi mọi kết nối trực tiếp vào tệp cuối cùng\n(một tệp thưa bên cạnh), vì vậy không cần thư mục tạm thời và không\ncần bước ghép nối.
 #. text in the Help menu's windows (About, updates, shortcuts, Tell a friend); text in phonesystem.rs
 #. {version} = a version number (keep the braces as they are)
 #, machine
-	Mister Download Manager {version} is available (released {date}).	Mister Download Manager {version} đã có sẵn (phát hành ngày {date}).
+	Files Download Manager {version} is available (released {date}).	Files Download Manager {version} đã có sẵn (phát hành ngày {date}).
 #. text in helpers.rs
 #. Video helpers: {version} = the version of MDM's own copy
 #. {version} = a version number (keep the braces as they are)
 #, machine
-	Mister Download Manager's own copy, version {version}	Bản sao riêng của Mister Download Manager, phiên bản {version}
+	Files Download Manager's own copy, version {version}	Bản sao riêng của Files Download Manager, phiên bản {version}
 #. text in unix.rs
 #. Linux, at start, on the terminal: the libraries an X11 window needs aren't installed, so the window opens through Wayland instead, where menus can't be placed under what was clicked; {libraries} = their file names, left as they are
 #, machine
-	Mister Download Manager's X11 window needs {libraries}, which this system lacks: it opens on Wayland instead, where its menus may open away from their titles.	Cửa sổ X11 của Mister Download Manager cần {libraries}, nhưng hệ thống này không có các thư viện đó nên cửa sổ sẽ mở trên Wayland, nơi các menu có thể mở lệch khỏi tiêu đề của chúng.
+	Files Download Manager's X11 window needs {libraries}, which this system lacks: it opens on Wayland instead, where its menus may open away from their titles.	Cửa sổ X11 của Files Download Manager cần {libraries}, nhưng hệ thống này không có các thư viện đó nên cửa sổ sẽ mở trên Wayland, nơi các menu có thể mở lệch khỏi tiêu đề của chúng.
 #. text in phonefiletree.rs
 #. a torrent folder's download priority when its files have different ones
 #, machine
@@ -6807,7 +6807,7 @@
 #. text in netcheck.rs
 #. the network notice's steps (#2545) for Avast; Protection, Firewall, Settings, View Firewall rules, Application rules, Apps, Blocked, Unblock are Avast's own names
 #, machine
-	Open Avast → Protection → Firewall → Settings → View Firewall rules → Application rules, and let Mister Download Manager connect. If it is listed under Firewall → Apps → Blocked, choose Unblock.	Mở Avast → Protection → Firewall → Settings → View Firewall rules → Application rules, rồi cho phép Mister Download Manager kết nối. Nếu ứng dụng có trong Firewall → Apps → Blocked, hãy chọn Unblock.
+	Open Avast → Protection → Firewall → Settings → View Firewall rules → Application rules, and let Files Download Manager connect. If it is listed under Firewall → Apps → Blocked, choose Unblock.	Mở Avast → Protection → Firewall → Settings → View Firewall rules → Application rules, rồi cho phép Files Download Manager kết nối. Nếu ứng dụng có trong Firewall → Apps → Blocked, hãy chọn Unblock.
 #. text in netcheck.rs
 #. the network notice's steps (#2545) for AVG; Menu, Settings, Basic Protection, Enhanced Firewall, View Firewall Rules, Application Rules, More, Allow new app are AVG's own names; {program} = MDM's program file
 #, machine
@@ -6851,26 +6851,26 @@
 #. text in netcheck.rs
 #. the network notice's steps (#2545) for Kaspersky; Settings, Security settings, Firewall, Application rules, Details and rules, Allow are Kaspersky's own names
 #, machine
-	Open Kaspersky → Settings → Security settings → Firewall → Application rules, find Mister Download Manager, open Details and rules, and set its network rules to Allow.	Mở Kaspersky → Settings → Security settings → Firewall → Application rules, tìm Mister Download Manager, mở Details and rules, rồi đặt quy tắc mạng thành Allow.
+	Open Kaspersky → Settings → Security settings → Firewall → Application rules, find Files Download Manager, open Details and rules, and set its network rules to Allow.	Mở Kaspersky → Settings → Security settings → Firewall → Application rules, tìm Files Download Manager, mở Details and rules, rồi đặt quy tắc mạng thành Allow.
 #. text in phonesystem.rs
 #. the phone's first start: a row that opens Android's "Open by default" settings of MDM
 #, machine
-	Open links with Mister Download Manager	Mở liên kết bằng Mister Download Manager
+	Open links with Files Download Manager	Mở liên kết bằng Files Download Manager
 #. checkbox in the Add torrent window
 #, machine
-	Open magnet links and .torrent files with Mister Download Manager	Mở liên kết magnet và tệp .torrent bằng Mister Download Manager
+	Open magnet links and .torrent files with Files Download Manager	Mở liên kết magnet và tệp .torrent bằng Files Download Manager
 #. text in netcheck.rs
 #. the network notice's steps (#2545) for McAfee; Firewall, Settings, Internet Connections for Programs, Add are McAfee's own names; {program} = MDM's program file
 #, machine
-	Open McAfee → Firewall → Settings → Internet Connections for Programs, and give Mister Download Manager full access (or Add {program}).	Mở McAfee → Firewall → Settings → Internet Connections for Programs, rồi cấp quyền truy cập đầy đủ cho Mister Download Manager (hoặc Add {program}).
+	Open McAfee → Firewall → Settings → Internet Connections for Programs, and give Files Download Manager full access (or Add {program}).	Mở McAfee → Firewall → Settings → Internet Connections for Programs, rồi cấp quyền truy cập đầy đủ cho Files Download Manager (hoặc Add {program}).
 #. text in minimode.rs; text in the tray icon's menu; text in traypanel.rs
 #. the notification-area icon's panel (#1365): its button that opens the main window (also the tray menu's first item)
 #, machine
-	Open Mister Download Manager	Mở Mister Download Manager
+	Open Files Download Manager	Mở Files Download Manager
 #. text in netcheck.rs
 #. the network notice's steps (#2545) for Norton; Security, Advanced Security, Network, Smart Firewall, Program Control, Allow are Norton's own names
 #, machine
-	Open Norton → Security → Advanced Security → Network → Smart Firewall → Program Control, choose Mister Download Manager and set its access to Allow.	Mở Norton → Security → Advanced Security → Network → Smart Firewall → Program Control, chọn Mister Download Manager rồi đặt quyền truy cập thành Allow.
+	Open Norton → Security → Advanced Security → Network → Smart Firewall → Program Control, choose Files Download Manager and set its access to Allow.	Mở Norton → Security → Advanced Security → Network → Smart Firewall → Program Control, chọn Files Download Manager rồi đặt quyền truy cập thành Allow.
 #. button in the Refresh download address window
 #. verb: open the download's web page in the browser
 #, machine
@@ -7034,7 +7034,7 @@
 #. text in remote.rs
 #. remote control page (on a phone): title of the pairing screen
 #, machine
-	Pair with Mister Download Manager	Ghép nối với Mister Download Manager
+	Pair with Files Download Manager	Ghép nối với Files Download Manager
 #. text in the Options window
 #. column title: when the device was paired
 #, machine
@@ -8099,7 +8099,7 @@
 	Select or unselect the download with the dotted outline	Chọn hoặc bỏ chọn mục tải xuống có viền nét đứt
 #. group box title in the Options window
 #, machine
-	Select sounds for Mister Download Manager events	Chọn âm thanh cho các sự kiện của Mister Download Manager
+	Select sounds for Files Download Manager events	Chọn âm thanh cho các sự kiện của Files Download Manager
 #. what a keyboard shortcut does in the Help menu's windows (About, updates, shortcuts, Tell a friend)
 #, machine
 	Select the downloads in the box	Chọn các bản tải xuống trong hộp
@@ -8274,7 +8274,7 @@
 #. text in phone.rs
 #. the phone's empty list, under "No downloads yet"
 #, machine
-	Share a link to Mister Download Manager from any app, or copy it and tap Add link.	Chia sẻ liên kết đến Mister Download Manager từ bất kỳ ứng dụng nào, hoặc sao chép rồi nhấn Thêm liên kết.
+	Share a link to Files Download Manager from any app, or copy it and tap Add link.	Chia sẻ liên kết đến Files Download Manager từ bất kỳ ứng dụng nào, hoặc sao chép rồi nhấn Thêm liên kết.
 #. text in phonedl.rs; window title in sharelimits.rs; text in sharelimits.rs
 #. the phone's selection menu: the torrent's own share limits
 #. Share limits window title (a torrent's own limits for sharing it once finished)
@@ -8304,7 +8304,7 @@
 #. text in phonesystem.rs
 #. the phone's Help page: the answer to "How do I download from another app?"
 #, machine
-	Share the link (or the page) and choose Mister Download Manager. Or copy it, open the app and tap Add link.	Chia sẻ liên kết (hoặc trang) và chọn Mister Download Manager. Hoặc sao chép, mở ứng dụng và nhấn Thêm liên kết.
+	Share the link (or the page) and choose Files Download Manager. Or copy it, open the app and tap Add link.	Chia sẻ liên kết (hoặc trang) và chọn Files Download Manager. Hoặc sao chép, mở ứng dụng và nhấn Thêm liên kết.
 #. text in phonetorrent.rs; text in a download's progress window
 #. a torrent's General tab: how long it has been shared once finished, in all
 #, machine
@@ -8835,7 +8835,7 @@
 	Start download at	Bắt đầu tải xuống lúc
 #. checkbox in the Scheduler window
 #, machine
-	Start download on Mister Download Manager startup	Bắt đầu tải xuống khi khởi động Mister Download Manager
+	Start download on Files Download Manager startup	Bắt đầu tải xuống khi khởi động Files Download Manager
 #. checkbox in the Options window; text in settingsnames.rs
 #, machine
 	Start downloading immediately while displaying "Download File Info" dialog	Bắt đầu tải xuống ngay lập tức trong khi hiển thị hộp thoại "Thông tin tệp tải xuống"
@@ -8904,7 +8904,7 @@
 #, machine
 	Started with the computer, it starts minimized: no notification area shows its icon here	Khởi động cùng máy tính, ứng dụng sẽ khởi động ở chế độ thu nhỏ: vùng thông báo không hiển thị biểu tượng ở đây
 #. text in the Options window
-#. tooltip of "Launch Mister Download Manager on startup": started with the computer, MDM's window stays hidden, its icon in the notification area (system tray)
+#. tooltip of "Launch Files Download Manager on startup": started with the computer, MDM's window stays hidden, its icon in the notification area (system tray)
 #, machine
 	Started with the computer, it waits in the notification area	Khởi động cùng máy tính, nó sẽ đợi trong vùng thông báo
 #. message or event log entry in the main window
@@ -8912,7 +8912,7 @@
 #, machine
 	Started with yt-dlp {version} ({format})	Đã bắt đầu với yt-dlp {version} ({format})
 #. text in android.rs
-#. the phone's notification while Mister Download Manager, closed, waits a moment for a queue's start time to start it; {queue} = the queue's name
+#. the phone's notification while Files Download Manager, closed, waits a moment for a queue's start time to start it; {queue} = the queue's name
 #. {queue} = a queue name such as "Main queue" (keep the braces as they are)
 #, machine
 	Starting the queue "{queue}" at its start time	Bắt đầu hàng đợi "{queue}" vào đúng giờ bắt đầu
@@ -9223,7 +9223,7 @@
 #, machine
 	Tap to open it and try again	Nhấn để mở và thử lại
 #. text in android.rs
-#. the phone's notice at a queue's start time, under "The queue … is due to start": a tap opens Mister Download Manager and starts the queue
+#. the phone's notice at a queue's start time, under "The queue … is due to start": a tap opens Files Download Manager and starts the queue
 #, machine
 	Tap to start it now	Nhấn để bắt đầu ngay
 #. text in phoneoptions.rs
@@ -9388,11 +9388,11 @@
 #. text in extension.rs
 #. a check of Test browser integration: the browsers find MDM's helper program
 #, machine
-	The browsers can find Mister Download Manager	Các trình duyệt có thể tìm thấy Mister Download Manager
+	The browsers can find Files Download Manager	Các trình duyệt có thể tìm thấy Files Download Manager
 #. text in extension.rs
 #. under "An older registry entry is in the way" (Test browser integration, Windows): the entry is in the part of the registry 32-bit programs use, which the browsers read before the right entry; it leads to another copy of MDM or to one that was deleted; then what the Set it up button does about it
 #, machine
-	The browsers read it before the right one, and it leads to another copy of Mister Download Manager or to one that is gone. Set it up gives your account an entry of its own, which the browsers read first.	Các trình duyệt đọc mục này trước mục đúng, và nó dẫn đến một bản sao khác của Mister Download Manager hoặc một bản đã bị xóa. Thiết lập sẽ cấp cho tài khoản của bạn một mục riêng, mà các trình duyệt sẽ đọc trước.
+	The browsers read it before the right one, and it leads to another copy of Files Download Manager or to one that is gone. Set it up gives your account an entry of its own, which the browsers read first.	Các trình duyệt đọc mục này trước mục đúng, và nó dẫn đến một bản sao khác của Files Download Manager hoặc một bản đã bị xóa. Thiết lập sẽ cấp cho tài khoản của bạn một mục riêng, mà các trình duyệt sẽ đọc trước.
 #. text in phonebrowser.rs
 #. the phone's browser, the lock's sheet: why a site's certificate isn't valid
 #, machine
@@ -9463,7 +9463,7 @@
 #. text in the Scheduler window
 #. tooltip on the Scheduler's "Wake the computer to run this queue"
 #, machine
-	The computer is woken a minute before the start time and kept awake while the queue runs. Mister Download Manager has to be running (it can wait in the notification area).	Máy tính được đánh thức một phút trước thời gian bắt đầu và được giữ ở trạng thái hoạt động trong khi hàng đợi chạy. Mister Download Manager phải đang chạy (nó có thể đợi trong vùng thông báo).
+	The computer is woken a minute before the start time and kept awake while the queue runs. Files Download Manager has to be running (it can wait in the notification area).	Máy tính được đánh thức một phút trước thời gian bắt đầu và được giữ ở trạng thái hoạt động trong khi hàng đợi chạy. Files Download Manager phải đang chạy (nó có thể đợi trong vùng thông báo).
 #. text in the Scheduler window
 #. the Scheduler, under "Wake the computer to run this queue": when it will happen; {date} = e.g. 06/11/2026, {time} = e.g. 22:59:00
 #. {time} = a time of day (keep the braces as they are)
@@ -9794,7 +9794,7 @@
 #, machine
 	The proxy's user name and password can't hold line breaks or tabs	Tên người dùng và mật khẩu proxy không được chứa ký tự xuống dòng hoặc tab
 #. text in android.rs
-#. the phone's notice at a queue's start time when Android doesn't let Mister Download Manager start it while it is closed; {queue} = the queue's name
+#. the phone's notice at a queue's start time when Android doesn't let Files Download Manager start it while it is closed; {queue} = the queue's name
 #. {queue} = a queue name such as "Main queue" (keep the braces as they are)
 #, machine
 	The queue "{queue}" is due to start	Hàng đợi "{queue}" sắp bắt đầu
@@ -9870,7 +9870,7 @@
 #. text in a dialog box
 #. \\n starts a new line: break lines where they fit the translation
 #, machine
-	The selected download is not complete. Are you sure you want to delete\nit from Mister Download Manager list of downloads?	Bản tải xuống đã chọn chưa hoàn tất. Bạn có chắc chắn muốn xóa\nbản tải xuống này khỏi danh sách tải xuống của Mister Download Manager không?
+	The selected download is not complete. Are you sure you want to delete\nit from Files Download Manager list of downloads?	Bản tải xuống đã chọn chưa hoàn tất. Bạn có chắc chắn muốn xóa\nbản tải xuống này khỏi danh sách tải xuống của Files Download Manager không?
 #. text in the Download video window
 #, machine
 	The selected quality is no longer available. Choose another quality.	Chất lượng đã chọn không còn khả dụng. Vui lòng chọn chất lượng khác.
@@ -10201,7 +10201,7 @@
 #. text in the Options window; text in phonesettings.rs
 #. Import settings: the settings were exported by a newer version of MDM
 #, machine
-	They come from a newer Mister Download Manager: what this version doesn't know is kept for when it is updated.	Cài đặt bắt nguồn từ phiên bản Mister Download Manager mới hơn: các mục phiên bản này chưa hỗ trợ được giữ lại để dùng khi cập nhật.
+	They come from a newer Files Download Manager: what this version doesn't know is kept for when it is updated.	Cài đặt bắt nguồn từ phiên bản Files Download Manager mới hơn: các mục phiên bản này chưa hỗ trợ được giữ lại để dùng khi cập nhật.
 #. text in partpack.rs
 #. Export unfinished download, under "Include request headers and cookies": why they are left out unless ticked
 #, machine
@@ -10257,7 +10257,7 @@
 #. text in the Help menu's windows (About, updates, shortcuts, Tell a friend)
 #. Check for updates, offered once by the copy of MDM made for Windows 7 when it runs on Windows 10 or 11: what it is
 #, machine
-	This copy of Mister Download Manager is made for Windows 7, and this PC runs a newer Windows.	Bản sao Mister Download Manager này dành cho Windows 7, còn PC này đang chạy phiên bản Windows mới hơn.
+	This copy of Files Download Manager is made for Windows 7, and this PC runs a newer Windows.	Bản sao Files Download Manager này dành cho Windows 7, còn PC này đang chạy phiên bản Windows mới hơn.
 #. text in extension.rs
 #. a check of Test browser integration: MDM was started from inside a zip (or from the temporary folder), which is deleted after it quits, so it can't be connected to the browsers
 #, machine
@@ -10281,12 +10281,12 @@
 #. text in phonebrowser.rs
 #. the phone's browser: a page's download MDM can't take (made by the page itself, a blob: or data: address)
 #, machine
-	This download is made by the page itself, and can't be handed to Mister Download Manager.	Tệp tải xuống này do chính trang tạo ra và không thể chuyển cho Mister Download Manager.
+	This download is made by the page itself, and can't be handed to Files Download Manager.	Tệp tải xuống này do chính trang tạo ra và không thể chuyển cho Files Download Manager.
 #. text in listbackup.rs
 #. Import download list: the file was saved by a newer version of MDM whose list this one can't read; {version} = that version, like 0.9.0
 #. {version} = a version number (keep the braces as they are)
 #, machine
-	This download list was saved by a newer Mister Download Manager ({version}), and this version can't read its downloads. Update MDM, then import it again.	Danh sách tải xuống này được lưu bởi phiên bản Mister Download Manager mới hơn ({version}) và phiên bản này không thể đọc các tải xuống đó. Hãy cập nhật MDM rồi nhập lại.
+	This download list was saved by a newer Files Download Manager ({version}), and this version can't read its downloads. Update MDM, then import it again.	Danh sách tải xuống này được lưu bởi phiên bản Files Download Manager mới hơn ({version}) và phiên bản này không thể đọc các tải xuống đó. Hãy cập nhật MDM rồi nhập lại.
 #. text in rssdlg.rs
 #. RSS feeds window: in the empty list of articles of a feed that has none
 #, machine
@@ -10322,11 +10322,11 @@
 #. text in listbackup.rs
 #. Import download list: the file picked is something else than a download list saved with Tasks → Export → Download list backup...
 #, machine
-	This file isn't a Mister Download Manager download list. Save one with Tasks → Export → Download list backup... in the other MDM.	Tệp này không phải là danh sách tải xuống của Mister Download Manager. Lưu danh sách bằng Tác vụ → Xuất → Sao lưu danh sách tải xuống... trong MDM kia.
+	This file isn't a Files Download Manager download list. Save one with Tasks → Export → Download list backup... in the other MDM.	Tệp này không phải là danh sách tải xuống của Files Download Manager. Lưu danh sách bằng Tác vụ → Xuất → Sao lưu danh sách tải xuống... trong MDM kia.
 #. text in partpack.rs
 #. Import unfinished download: the file picked isn't one (not made by Export unfinished download, or cut short while it was copied)
 #, machine
-	This file isn't an unfinished download exported by Mister Download Manager, or it is cut short.	Tệp này không phải là tệp tải xuống chưa hoàn tất được xuất bởi Mister Download Manager, hoặc tệp đã bị cắt ngắn.
+	This file isn't an unfinished download exported by Files Download Manager, or it is cut short.	Tệp này không phải là tệp tải xuống chưa hoàn tất được xuất bởi Files Download Manager, hoặc tệp đã bị cắt ngắn.
 #. text in torrent downloads
 #. Rename inside a torrent: the file or folder isn't in it (any more)
 #, machine
@@ -10335,7 +10335,7 @@
 #. Import unfinished download: the file was made by a newer MDM; {version} is its version number (like 0.7.0)
 #. {version} = a version number (keep the braces as they are)
 #, machine
-	This file was exported by a newer Mister Download Manager ({version}): update this one to import it.	Tệp này được xuất bởi phiên bản Mister Download Manager mới hơn ({version}): hãy cập nhật ứng dụng để nhập tệp.
+	This file was exported by a newer Files Download Manager ({version}): update this one to import it.	Tệp này được xuất bởi phiên bản Files Download Manager mới hơn ({version}): hãy cập nhật ứng dụng để nhập tệp.
 #. message or event log entry in the main window
 #. a download's log: its folder can't be written, so it goes on in another folder; {folder} = that folder
 #, machine
@@ -10358,7 +10358,7 @@
 #. text in the Link grabber window
 #. Link grabber, the hover tip of a Google Drive folder's status: the folder isn't shared with everyone; how to send it with the browser's sign-in (the browser's right-click command, keep its name as the browser extension shows it)
 #, machine
-	This Google Drive folder needs you to sign in: sign in to Google in your browser, then right-click the folder's link there and choose Download with Mister Download Manager.	Thư mục Google Drive này yêu cầu bạn đăng nhập: hãy đăng nhập vào Google trong trình duyệt của bạn, sau đó nhấp chuột phải vào liên kết thư mục ở đó và chọn Tải xuống bằng Mister Download Manager.
+	This Google Drive folder needs you to sign in: sign in to Google in your browser, then right-click the folder's link there and choose Download with Files Download Manager.	Thư mục Google Drive này yêu cầu bạn đăng nhập: hãy đăng nhập vào Google trong trình duyệt của bạn, sau đó nhấp chuột phải vào liên kết thư mục ở đó và chọn Tải xuống bằng Files Download Manager.
 #. text in errors.rs
 #. a download's error: the address is a Google Drive folder, which isn't one file
 #, machine
@@ -10376,15 +10376,15 @@
 	This is the installed copy, not a portable one	Đây là bản cài đặt, không phải bản di động
 #. text in settingsio.rs
 #, machine
-	This is too large to be Mister Download Manager settings.	Tệp này quá lớn để là cài đặt của Mister Download Manager.
+	This is too large to be Files Download Manager settings.	Tệp này quá lớn để là cài đặt của Files Download Manager.
 #. text in errors.rs
 #. Zip preview (#1775): the address isn't a ZIP archive whose list of files MDM can read on the server
 #, machine
 	this isn't a ZIP archive MDM can look inside on the server: download the whole file	đây không phải là kho lưu trữ ZIP mà MDM có thể xem bên trong trên máy chủ: tải xuống toàn bộ tệp
 #. text in settingsio.rs
-#. Options → Export / Import settings: what was pasted or picked is something else than settings copied or exported from Mister Download Manager
+#. Options → Export / Import settings: what was pasted or picked is something else than settings copied or exported from Files Download Manager
 #, machine
-	This isn't Mister Download Manager settings. Copy them with Copy as text, or save them with Export to a file, in the other MDM.	Đây không phải là cài đặt của Mister Download Manager. Hãy sao chép bằng Sao chép dưới dạng văn bản hoặc lưu bằng Xuất ra tệp trong MDM kia.
+	This isn't Files Download Manager settings. Copy them with Copy as text, or save them with Export to a file, in the other MDM.	Đây không phải là cài đặt của Files Download Manager. Hãy sao chép bằng Sao chép dưới dạng văn bản hoặc lưu bằng Xuất ra tệp trong MDM kia.
 #. text in playlistdlg.rs
 #. in Download video, a playlist or channel that lists no video
 #, machine
@@ -10501,7 +10501,7 @@
 #. why the Google Play version of MDM doesn't download an address; {site} = the site ("youtube.com")
 #. {site} = a web site's name such as "example.com" (keep the braces as they are)
 #, machine
-	This version of Mister Download Manager, from Google Play, doesn't download from {site}.	Phiên bản Mister Download Manager này, từ Google Play, không tải xuống từ {site}.
+	This version of Files Download Manager, from Google Play, doesn't download from {site}.	Phiên bản Files Download Manager này, từ Google Play, không tải xuống từ {site}.
 #. text in errors.rs
 #, machine
 	this version's helpers come with the app and are updated with it	các trình hỗ trợ của phiên bản này đi kèm ứng dụng và được cập nhật cùng ứng dụng
@@ -10629,7 +10629,7 @@
 #. text in phonesystem.rs
 #. the phone's dialog after a queue's start time is set, when Android's "Alarms & reminders" doesn't allow MDM's alarms; "Alarms & reminders" is the name of Android's setting
 #, machine
-	To start the queue at its start time while Mister Download Manager is closed, Android needs it allowed in Alarms & reminders. Without it, the queue starts by itself only while the app is open; otherwise a notice around the start time lets you start it.	Để bắt đầu hàng đợi vào thời gian đã định khi Mister Download Manager đóng, Android cần cho phép ứng dụng trong mục Báo thức và lời nhắc. Nếu không, hàng đợi chỉ tự bắt đầu khi ứng dụng đang mở; nếu ứng dụng đóng, một thông báo sẽ xuất hiện vào khoảng thời gian bắt đầu để bạn có thể bắt đầu hàng đợi.
+	To start the queue at its start time while Files Download Manager is closed, Android needs it allowed in Alarms & reminders. Without it, the queue starts by itself only while the app is open; otherwise a notice around the start time lets you start it.	Để bắt đầu hàng đợi vào thời gian đã định khi Files Download Manager đóng, Android cần cho phép ứng dụng trong mục Báo thức và lời nhắc. Nếu không, hàng đợi chỉ tự bắt đầu khi ứng dụng đang mở; nếu ứng dụng đóng, một thông báo sẽ xuất hiện vào khoảng thời gian bắt đầu để bạn có thể bắt đầu hàng đợi.
 #. text in the Batch download window; text in batchphone.rs
 #, machine
 	To:	Đến:
@@ -10845,7 +10845,7 @@
 #. text in extension.rs
 #. step 8 of turning on the Safari extension
 #, machine
-	Turn on "Mister Download Manager" and allow it on all websites.	Bật “Mister Download Manager” và cho phép trên tất cả trang web.
+	Turn on "Files Download Manager" and allow it on all websites.	Bật “Files Download Manager” và cho phép trên tất cả trang web.
 #. text in extension.rs
 #. step 4 of turning on the Safari extension; the quoted switch name is what Safari's settings show in this language: use Apple's own words for it, or keep the English name when unsure
 #, machine
@@ -11024,7 +11024,7 @@
 #. text in phone.rs
 #. the phone's Browser page, under "The browser is coming soon"
 #, machine
-	Until then, share a link from any browser to Mister Download Manager, or copy it and tap Add link.	Trong thời gian chờ đợi, hãy chia sẻ liên kết từ bất kỳ trình duyệt nào tới Mister Download Manager, hoặc sao chép và nhấn Thêm liên kết.
+	Until then, share a link from any browser to Files Download Manager, or copy it and tap Add link.	Trong thời gian chờ đợi, hãy chia sẻ liên kết từ bất kỳ trình duyệt nào tới Files Download Manager, hoặc sao chép và nhấn Thêm liên kết.
 #. button in the Options window; text in phoneoptions.rs
 #. button (short): move the account up the list (accounts are asked in the list's order)
 #, machine
@@ -11532,7 +11532,7 @@
 #. text in phonesystem.rs; text in setup.rs
 #. title of the first start's setup window (the language, the video helpers, the browser extension)
 #, machine
-	Welcome to Mister Download Manager	Chào mừng bạn đến với Mister Download Manager
+	Welcome to Files Download Manager	Chào mừng bạn đến với Files Download Manager
 #. text in countries.rs
 #. a country's name (where a download's server is)
 #, machine
@@ -11698,9 +11698,9 @@
 #, machine
 	Windows says {kb} isn't for this computer, so it wasn't installed.	Windows thông báo {kb} không dành cho máy tính này, vì vậy bản cập nhật chưa được cài đặt.
 #. message or event log entry in the main window
-#. after ticking "Open magnet links and .torrent files with Mister Download Manager", when Windows' Default apps keeps another app; {apps}: their names. "MAGNET" as Windows' Default apps lists it
+#. after ticking "Open magnet links and .torrent files with Files Download Manager", when Windows' Default apps keeps another app; {apps}: their names. "MAGNET" as Windows' Default apps lists it
 #, machine
-	Windows still opens magnet links or .torrent files with {apps}, chosen in Windows' Default apps, where only you can change it. Settings opens there now: pick Mister Download Manager for MAGNET and .torrent.	Windows vẫn mở liên kết magnet hoặc tệp .torrent bằng {apps}, được chọn trong Ứng dụng mặc định của Windows; chỉ bạn mới có thể thay đổi mục này. Cài đặt sẽ mở Ứng dụng mặc định ngay bây giờ: chọn Mister Download Manager cho MAGNET và .torrent.
+	Windows still opens magnet links or .torrent files with {apps}, chosen in Windows' Default apps, where only you can change it. Settings opens there now: pick Files Download Manager for MAGNET and .torrent.	Windows vẫn mở liên kết magnet hoặc tệp .torrent bằng {apps}, được chọn trong Ứng dụng mặc định của Windows; chỉ bạn mới có thể thay đổi mục này. Cài đặt sẽ mở Ứng dụng mặc định ngay bây giờ: chọn Files Download Manager cho MAGNET và .torrent.
 #. text in the Scheduler window
 #. the Scheduler, under "Wake the computer to run this queue" (Windows): its power option "Allow wake timers" is off
 #, machine
@@ -11791,7 +11791,7 @@
 #. text in the Help menu's windows (About, updates, shortcuts, Tell a friend); text in phonesystem.rs
 #. {version} = a version number (keep the braces as they are)
 #, machine
-	You have the latest version of Mister Download Manager ({version}).	Bạn đang dùng phiên bản mới nhất của Mister Download Manager ({version}).
+	You have the latest version of Files Download Manager ({version}).	Bạn đang dùng phiên bản mới nhất của Files Download Manager ({version}).
 #. text in the Help menu's windows (About, updates, shortcuts, Tell a friend)
 #. Check for updates, under the new version's line, when MDM was installed by the Linux system's package manager (pacman, ...), which MDM can't update itself
 #. {version} = a version number (keep the braces as they are)
@@ -12122,7 +12122,7 @@
 #. Import unfinished download: what the file holds; {file} = the download's name; {so_far} = like "1.20 GB of 2.00 GB (60%)"; {site} = the site it comes from (like example.com); {version} = the MDM that exported it (like 0.6.0)
 #. {site} = a web site's name such as "example.com"; {version} = a version number (keep the braces as they are)
 #, machine
-	{file}: {so_far} downloaded from {site}, exported by Mister Download Manager {version}.	{file}: đã tải xuống {so_far} từ {site}, được xuất bởi Mister Download Manager {version}.
+	{file}: {so_far} downloaded from {site}, exported by Files Download Manager {version}.	{file}: đã tải xuống {so_far} từ {site}, được xuất bởi Files Download Manager {version}.
 #. text in partpack.rs
 #. Export unfinished download: the download and how much of it is on the disk; {file} = its name; {so_far} = like "1.20 GB of 2.00 GB (60%)"
 #, machine
@@ -12463,7 +12463,7 @@
 #. text in helpers.rs
 #. Video helpers: MDM's own Node.js is the JavaScript runtime; {runtime} = "Node.js" and its version
 #, machine
-	{runtime}, Mister Download Manager's own copy	{runtime}, bản sao của Mister Download Manager
+	{runtime}, Files Download Manager's own copy	{runtime}, bản sao của Files Download Manager
 #. text in helpers.rs
 #. Video helpers: the JavaScript runtime the person chose; {runtime} = its name and version ("Node.js 24.11.0"), {path} = where it is
 #, machine
@@ -12704,9 +12704,9 @@ column	Transfer rate	Tốc độ truyền
 #, machine
 column	Upload speed	Tốc độ tải lên
 #. text in the browser extension
-#. in the menu under the download button over a video: the page is a list of videos (a playlist), whose videos are chosen in the app's window; keep the name Mister Download Manager as it is
+#. in the menu under the download button over a video: the page is a list of videos (a playlist), whose videos are chosen in the app's window; keep the name Files Download Manager as it is
 #, machine
-extension	A list of videos: choose them in Mister Download Manager	Danh sách video: hãy chọn chúng trong Mister Download Manager
+extension	A list of videos: choose them in Files Download Manager	Danh sách video: hãy chọn chúng trong Files Download Manager
 #. text in the browser extension
 #. link after popup_by_hand_firefox in the toolbar button's popup: opens the add-on's page on addons.mozilla.org (Firefox's add-ons store), whose copy Firefox keeps and updates; keep addons.mozilla.org as it is
 #, machine
@@ -12724,7 +12724,7 @@ extension	Added to MDM	Đã thêm vào MDM
 #, machine
 extension	Added to the queue	Đã thêm vào hàng đợi
 #. text in the browser extension
-#. filter in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads): every download; short
+#. filter in the Downloads tab of the toolbar button's popup (the list of Files Download Manager's newest downloads): every download; short
 #. chip in the menu of the download button over a video, filtering the list of qualities: show every quality (or any file type, any codec); short, one word
 #, machine
 extension	All	Tất cả
@@ -12738,9 +12738,9 @@ extension	All qualities and subtitles...	Tất cả chất lượng và phụ đ
 #, machine
 extension	Allow on all sites	Cho phép trên mọi trang
 #. text in the browser extension
-#. choice under Send downloads to: an MDM running on another computer of the network, such as a home server; keep the name Mister Download Manager as it is
+#. choice under Send downloads to: an MDM running on another computer of the network, such as a home server; keep the name Files Download Manager as it is
 #, machine
-extension	Another Mister Download Manager (a server)	Một Mister Download Manager khác (máy chủ)
+extension	Another Files Download Manager (a server)	Một Files Download Manager khác (máy chủ)
 #. text in the browser extension
 #. tab above the list of qualities in the menu under the download button over a video: the choices that are sound only (MP3, Opus and the like); short, one word
 #, machine
@@ -12762,7 +12762,7 @@ extension	best	tốt nhất
 #, machine
 extension	Browser extension	Tiện ích mở rộng trình duyệt
 #. text in the browser extension
-#. menu command of the download button over a video: opens its settings in Mister Download Manager
+#. menu command of the download button over a video: opens its settings in Files Download Manager
 #. the trailing ... means it is still going on: keep it
 #, machine
 extension	Button settings...	Cài đặt nút...
@@ -12771,13 +12771,13 @@ extension	Button settings...	Cài đặt nút...
 #, machine
 extension	can't be saved	không thể lưu
 #. text in the browser extension
-#. in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads) when the browser can't reach the app (why is said below it); keep the name Mister Download Manager as it is
+#. in the Downloads tab of the toolbar button's popup (the list of Files Download Manager's newest downloads) when the browser can't reach the app (why is said below it); keep the name Files Download Manager as it is
 #, machine
-extension	Can't reach Mister Download Manager	Không thể kết nối với Mister Download Manager
+extension	Can't reach Files Download Manager	Không thể kết nối với Files Download Manager
 #. text in the browser extension
-#. in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads) when the other Mister Download Manager (a server) doesn't answer; keep the name Mister Download Manager as it is
+#. in the Downloads tab of the toolbar button's popup (the list of Files Download Manager's newest downloads) when the other Files Download Manager (a server) doesn't answer; keep the name Files Download Manager as it is
 #, machine
-extension	Can't reach the Mister Download Manager at {server}	Không thể kết nối với Mister Download Manager tại {server}
+extension	Can't reach the Files Download Manager at {server}	Không thể kết nối với Files Download Manager tại {server}
 #. text in the browser extension
 #. shown briefly on the download button when nothing on the page says which video the player is playing, so nothing was sent
 #, machine
@@ -12787,19 +12787,19 @@ extension	Can't tell which video this is: open its own page and try there	Không
 #, machine
 extension	Cancel	Hủy
 #. text in the browser extension
-#. in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads) when the other Mister Download Manager (a server) doesn't answer; Settings, Send downloads to and Open it are the names of a tab, a section and a button of the popup
+#. in the Downloads tab of the toolbar button's popup (the list of Files Download Manager's newest downloads) when the other Files Download Manager (a server) doesn't answer; Settings, Send downloads to and Open it are the names of a tab, a section and a button of the popup
 #, machine
 extension	Check that it's running, and that this browser accepts its certificate (Settings → Send downloads to → Open it).	Kiểm tra xem ứng dụng có đang chạy không và trình duyệt này có chấp nhận chứng chỉ của ứng dụng không (Cài đặt → Gửi tải xuống đến → Mở).
 #. text in the browser extension
-#. button of the question in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads): takes the finished downloads off the list; verb
+#. button of the question in the Downloads tab of the toolbar button's popup (the list of Files Download Manager's newest downloads): takes the finished downloads off the list; verb
 #, machine
 extension	Clear	Xóa
 #. text in the browser extension
-#. button in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads): takes the finished downloads off the list (their files stay); short
+#. button in the Downloads tab of the toolbar button's popup (the list of Files Download Manager's newest downloads): takes the finished downloads off the list (their files stay); short
 #, machine
 extension	Clear finished	Xóa các mục đã hoàn tất
 #. text in the browser extension
-#. title of the question in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads) before the finished downloads are taken off the list
+#. title of the question in the Downloads tab of the toolbar button's popup (the list of Files Download Manager's newest downloads) before the finished downloads are taken off the list
 #, machine
 extension	Clear finished downloads?	Xóa các mục tải xuống đã hoàn tất?
 #. text in the browser extension
@@ -12811,29 +12811,29 @@ extension	Codec	Codec
 #, machine
 extension	Connected	Đã kết nối
 #. text in the browser extension
-#. the toolbar button's status when the browser reaches the app; keep the name Mister Download Manager as it is
+#. the toolbar button's status when the browser reaches the app; keep the name Files Download Manager as it is
 #, machine
-extension	Connected to Mister Download Manager	Đã kết nối với Mister Download Manager
+extension	Connected to Files Download Manager	Đã kết nối với Files Download Manager
 #. text in the browser extension
-#. the toolbar button's status when the browser reaches the app, with the app's version number; keep the name Mister Download Manager as it is
+#. the toolbar button's status when the browser reaches the app, with the app's version number; keep the name Files Download Manager as it is
 #. {version} = a version number (keep the braces as they are)
 #, machine
-extension	Connected to Mister Download Manager {version}	Đã kết nối với Mister Download Manager {version}
+extension	Connected to Files Download Manager {version}	Đã kết nối với Files Download Manager {version}
 #. text in the browser extension
 #. under the extension's name in the toolbar button's popup: the browser reaches the app; its version follows; short
 #. {version} = a version number (keep the braces as they are)
 #, machine
 extension	Connected · {version}	Đã kết nối · {version}
 #. text in the browser extension
-#. said briefly in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads) after Copy file
+#. said briefly in the Downloads tab of the toolbar button's popup (the list of Files Download Manager's newest downloads) after Copy file
 #, machine
 extension	Copied {file}. Paste it into a folder, a chat or a message.	Đã sao chép {file}. Dán vào thư mục, cuộc trò chuyện hoặc tin nhắn.
 #. text in the browser extension
-#. command in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads): puts the file itself on the clipboard, to paste it into a folder, a chat or a message
+#. command in the Downloads tab of the toolbar button's popup (the list of Files Download Manager's newest downloads): puts the file itself on the clipboard, to paste it into a folder, a chat or a message
 #, machine
 extension	Copy file	Sao chép tệp
 #. text in the browser extension
-#. command in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads): copies the download's address
+#. command in the Downloads tab of the toolbar button's popup (the list of Files Download Manager's newest downloads): copies the download's address
 #, machine
 extension	Copy link	Sao chép liên kết
 #. text in the browser extension
@@ -12841,21 +12841,21 @@ extension	Copy link	Sao chép liên kết
 #, machine
 extension	Could not look it up	Không thể tìm kiếm
 #. text in the browser extension
-#. button of the question in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads): deletes the file; verb
+#. button of the question in the Downloads tab of the toolbar button's popup (the list of Files Download Manager's newest downloads): deletes the file; verb
 #, machine
 extension	Delete	Xóa
 #. text in the browser extension
-#. command in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads): takes the download off the list and deletes its file from the disk (it asks first)
+#. command in the Downloads tab of the toolbar button's popup (the list of Files Download Manager's newest downloads): takes the download off the list and deletes its file from the disk (it asks first)
 #. the trailing ... means it is still going on: keep it
 #, machine
 extension	Delete file...	Xóa tệp...
 #. text in the browser extension
-#. title of the question in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads) before a download's file is deleted
+#. title of the question in the Downloads tab of the toolbar button's popup (the list of Files Download Manager's newest downloads) before a download's file is deleted
 #, machine
 extension	Delete the file?	Xóa tệp?
 #. text in the browser extension
-#. filter in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads): the finished downloads; short
-#. a download's line in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads): it has just finished; short
+#. filter in the Downloads tab of the toolbar button's popup (the list of Files Download Manager's newest downloads): the finished downloads; short
+#. a download's line in the Downloads tab of the toolbar button's popup (the list of Files Download Manager's newest downloads): it has just finished; short
 #, machine
 extension	Done	Hoàn tất
 #. text in the browser extension
@@ -12868,13 +12868,13 @@ extension	Download	Tải xuống
 #, machine
 extension	Download a part from here...	Tải xuống một phần từ đây...
 #. text in the browser extension
-#. command in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads): downloads the file again from the start
+#. command in the Downloads tab of the toolbar button's popup (the list of Files Download Manager's newest downloads): downloads the file again from the start
 #, machine
 extension	Download again	Tải xuống lại
 #. text in the browser extension
-#. command in the browser's right-click menu on a page: download the links of the whole page; keep the name Mister Download Manager as it is
+#. command in the browser's right-click menu on a page: download the links of the whole page; keep the name Files Download Manager as it is
 #, machine
-extension	Download all links with Mister Download Manager	Tải xuống tất cả liên kết bằng Mister Download Manager
+extension	Download all links with Files Download Manager	Tải xuống tất cả liên kết bằng Files Download Manager
 #. text in the browser extension
 #. first line of the list under the download button over a video: downloads the best quality at once; the quality, its file type and size follow on the same line; short
 #, machine
@@ -12884,9 +12884,9 @@ extension	Download best	Tải xuống chất lượng tốt nhất
 #, machine
 extension	Download button over videos	Nút tải xuống trên video
 #. text in the browser extension
-#. command in the browser's right-click menu on selected text: download the links in the selection; keep the name Mister Download Manager as it is
+#. command in the browser's right-click menu on selected text: download the links in the selection; keep the name Files Download Manager as it is
 #, machine
-extension	Download selected links with Mister Download Manager	Tải xuống các liên kết đã chọn bằng Mister Download Manager
+extension	Download selected links with Files Download Manager	Tải xuống các liên kết đã chọn bằng Files Download Manager
 #. text in the browser extension
 #. first line of the tooltip of the download button over a video while the app is still finding its qualities
 #, machine
@@ -12896,15 +12896,15 @@ extension	Download the best quality	Tải xuống chất lượng tốt nhất
 #, machine
 extension	Download video	Tải xuống video
 #. text in the browser extension
-#. command in the browser's right-click menu on a link, picture, video or sound; keep the name Mister Download Manager as it is
+#. command in the browser's right-click menu on a link, picture, video or sound; keep the name Files Download Manager as it is
 #, machine
-extension	Download with Mister Download Manager	Tải xuống bằng Mister Download Manager
+extension	Download with Files Download Manager	Tải xuống bằng Files Download Manager
 #. text in the browser extension
 #. first line of the tooltip of the download button over a video: what one click downloads; $what$ is a quality, a file type and a size, e.g. '1080p MP4 · 412 MB'
 #, machine
 extension	Download {what}	Tải xuống {what}
 #. text in the browser extension
-#. said briefly in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads) after Download again
+#. said briefly in the Downloads tab of the toolbar button's popup (the list of Files Download Manager's newest downloads) after Download again
 #, machine
 extension	Downloading {file} again	Đang tải lại {file}
 #. text in the browser extension
@@ -12913,7 +12913,7 @@ extension	Downloading {file} again	Đang tải lại {file}
 #, machine
 extension	Downloading: {count}	Đang tải xuống: {count}
 #. text in the browser extension
-#. tab in the toolbar button's popup: the list of Mister Download Manager's newest downloads; noun, short
+#. tab in the toolbar button's popup: the list of Files Download Manager's newest downloads; noun, short
 #, machine
 extension	Downloads	Tải xuống
 #. text in the browser extension
@@ -12934,16 +12934,16 @@ extension	Drag the dots to move it to another corner, or outside the video	Kéo 
 #, machine
 extension	Enter its https:// address.	Nhập địa chỉ https:// của nó.
 #. text in the browser extension
-#. filter in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads): the downloads that failed; short
-#. a download's line in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads): it failed; short
+#. filter in the Downloads tab of the toolbar button's popup (the list of Files Download Manager's newest downloads): the downloads that failed; short
+#. a download's line in the Downloads tab of the toolbar button's popup (the list of Files Download Manager's newest downloads): it failed; short
 #, machine
 extension	Failed	Thất bại
 #. text in the browser extension
-#. a download's line in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads): it failed, and why (the app's words)
+#. a download's line in the Downloads tab of the toolbar button's popup (the list of Files Download Manager's newest downloads): it failed, and why (the app's words)
 #, machine
 extension	Failed: {why}	Thất bại: {why}
 #. text in the browser extension
-#. a finished download's line in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads) when its file is no longer where it was saved
+#. a finished download's line in the Downloads tab of the toolbar button's popup (the list of Files Download Manager's newest downloads) when its file is no longer where it was saved
 #, machine
 extension	File deleted or moved	Tệp đã bị xóa hoặc di chuyển
 #. text in the browser extension
@@ -12959,7 +12959,7 @@ extension	Find images	Tìm hình ảnh
 #, machine
 extension	Find this page's pictures at the largest size it lists, then send the ones you want to Link grabber.	Tìm các hình ảnh trên trang này với kích thước lớn nhất được liệt kê, sau đó gửi những hình bạn muốn đến Trình lấy liên kết.
 #. text in the browser extension
-#. said briefly in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads) after Clear finished
+#. said briefly in the Downloads tab of the toolbar button's popup (the list of Files Download Manager's newest downloads) after Clear finished
 #, machine
 extension	Finished downloads cleared	Đã xóa các mục tải xuống đã hoàn tất
 #. text in the browser extension
@@ -12971,9 +12971,9 @@ extension	Forget	Quên
 #, machine
 extension	Get MDM	Tải MDM
 #. text in the browser extension
-#. the extension's description in the browser's list of extensions; keep the name Mister Download Manager as it is
+#. the extension's description in the browser's list of extensions; keep the name Files Download Manager as it is
 #, machine
-extension	Hands downloads from the browser to Mister Download Manager.	Chuyển các bản tải xuống từ trình duyệt sang Mister Download Manager.
+extension	Hands downloads from the browser to Files Download Manager.	Chuyển các bản tải xuống từ trình duyệt sang Files Download Manager.
 #. text in the browser extension
 #. link in the toolbar button's popup to the help page
 #, machine
@@ -13011,9 +13011,9 @@ extension	It didn't work. Try again.	Không thành công. Thử lại.
 #, machine
 extension	It shows no code now: click Pair a device there first.	Hiện không có mã: trước tiên hãy nhấp vào Ghép nối thiết bị ở đó.
 #. text in the browser extension
-#. why a download stayed with the browser: it is a .torrent file and the app's Torrent settings don't open torrents with Mister Download Manager, so the browser keeps it for the user's own torrent program; keep the setting's name as the app shows it
+#. why a download stayed with the browser: it is a .torrent file and the app's Torrent settings don't open torrents with Files Download Manager, so the browser keeps it for the user's own torrent program; keep the setting's name as the app shows it
 #, machine
-extension	It's a torrent, and Open magnet links and .torrent files with Mister Download Manager is off in Torrent settings.	Đây là torrent, và tùy chọn Mở liên kết magnet và tệp .torrent bằng Mister Download Manager đang tắt trong cài đặt Torrent.
+extension	It's a torrent, and Open magnet links and .torrent files with Files Download Manager is off in Torrent settings.	Đây là torrent, và tùy chọn Mở liên kết magnet và tệp .torrent bằng Files Download Manager đang tắt trong cài đặt Torrent.
 #. text in the browser extension
 #. why a download stayed with the browser: the file is smaller than the app's minimum size setting
 #, machine
@@ -13027,7 +13027,7 @@ extension	Its address is in Options → File types, addresses left to the browse
 #, machine
 extension	Its downloads go to the browser until you turn this off or close the browser	Các bản tải xuống của trang này sẽ do trình duyệt xử lý cho đến khi bạn tắt tùy chọn này hoặc đóng trình duyệt
 #. text in the browser extension
-#. said briefly in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads) when a download's file can't be opened, copied or shared
+#. said briefly in the Downloads tab of the toolbar button's popup (the list of Files Download Manager's newest downloads) when a download's file can't be opened, copied or shared
 #, machine
 extension	Its file is no longer where it was saved (moved or deleted).	Tệp không còn ở vị trí đã lưu (đã bị di chuyển hoặc xóa).
 #. text in the browser extension
@@ -13039,11 +13039,11 @@ extension	Its site is in Options → File types, sites left to the browser.	Tran
 #, machine
 extension	Its type isn't in Options → File types.	Loại tệp không có trong Tùy chọn → Loại tệp.
 #. text in the browser extension
-#. a finished download's line in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads): it finished less than a minute ago; lower case where the language allows
+#. a finished download's line in the Downloads tab of the toolbar button's popup (the list of Files Download Manager's newest downloads): it finished less than a minute ago; lower case where the language allows
 #, machine
 extension	just now	vừa xong
 #. text in the browser extension
-#. in the This page tab in the toolbar button's popup, under the switch Never take downloads from this site, when a pattern in Mister Download Manager's Options excludes the site (the switch can't be turned off here)
+#. in the This page tab in the toolbar button's popup, under the switch Never take downloads from this site, when a pattern in Files Download Manager's Options excludes the site (the switch can't be turned off here)
 #, machine
 extension	Left to the browser by a rule in Options	Đã để trình duyệt xử lý theo quy tắc trong Tùy chọn
 #. text in the browser extension
@@ -13052,7 +13052,7 @@ extension	Left to the browser by a rule in Options	Đã để trình duyệt x�
 #, machine
 extension	Left to the browser: {name}	Để lại cho trình duyệt: {name}
 #. text in the browser extension
-#. said briefly in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads) after Copy link
+#. said briefly in the Downloads tab of the toolbar button's popup (the list of Files Download Manager's newest downloads) after Copy link
 #, machine
 extension	Link copied	Đã sao chép liên kết
 #. text in the browser extension
@@ -13082,7 +13082,7 @@ extension	Links sent: {sent}, {left} left out	Liên kết đã gửi: {sent}, {l
 #, machine
 extension	Live	Trực tiếp
 #. text in the browser extension
-#. in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads), while it asks the app for them
+#. in the Downloads tab of the toolbar button's popup (the list of Files Download Manager's newest downloads), while it asks the app for them
 #. the trailing ... means it is still going on: keep it
 #, machine
 extension	Looking for downloads...	Đang tìm bản tải xuống...
@@ -13103,64 +13103,64 @@ extension	MDM didn't answer	MDM không phản hồi
 #, machine
 extension	Media on this page	Nội dung đa phương tiện trên trang này
 #. text in the browser extension
-#. the extension's name in the browser's list of extensions and on its toolbar button; keep the name Mister Download Manager as it is
+#. the extension's name in the browser's list of extensions and on its toolbar button; keep the name Files Download Manager as it is
 #, machine
-extension	Mister Download Manager	Mister Download Manager
+extension	Files Download Manager	Files Download Manager
 #. text in the browser extension
-#. said briefly in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads) when the app didn't answer in time; keep the name Mister Download Manager as it is
+#. said briefly in the Downloads tab of the toolbar button's popup (the list of Files Download Manager's newest downloads) when the app didn't answer in time; keep the name Files Download Manager as it is
 #, machine
-extension	Mister Download Manager didn't answer in time. Try again.	Mister Download Manager không phản hồi kịp thời. Thử lại.
+extension	Files Download Manager didn't answer in time. Try again.	Files Download Manager không phản hồi kịp thời. Thử lại.
 #. text in the browser extension
-#. status when the app was started for a download but didn't answer in time; keep the name Mister Download Manager as it is
+#. status when the app was started for a download but didn't answer in time; keep the name Files Download Manager as it is
 #, machine
-extension	Mister Download Manager didn't start in time	Mister Download Manager chưa khởi động kịp
+extension	Files Download Manager didn't start in time	Files Download Manager chưa khởi động kịp
 #. text in the browser extension
-#. status when the app refuses this copy of the extension (another copy is installed, or it came from another store); keep the name Mister Download Manager as it is
+#. status when the app refuses this copy of the extension (another copy is installed, or it came from another store); keep the name Files Download Manager as it is
 #, machine
-extension	Mister Download Manager doesn't accept this copy of the extension	Mister Download Manager không chấp nhận bản sao tiện ích mở rộng này
+extension	Files Download Manager doesn't accept this copy of the extension	Files Download Manager không chấp nhận bản sao tiện ích mở rộng này
 #. text in the browser extension
-#. in the menu under the download button over a video: the app is already looking up other videos and can't look this one up now; keep the name Mister Download Manager as it is
+#. in the menu under the download button over a video: the app is already looking up other videos and can't look this one up now; keep the name Files Download Manager as it is
 #, machine
-extension	Mister Download Manager is busy with other videos	Mister Download Manager đang bận với các video khác
+extension	Files Download Manager is busy with other videos	Files Download Manager đang bận với các video khác
 #. text in the browser extension
-#. in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads) when the app didn't answer in time; keep the name Mister Download Manager as it is
+#. in the Downloads tab of the toolbar button's popup (the list of Files Download Manager's newest downloads) when the app didn't answer in time; keep the name Files Download Manager as it is
 #. the trailing ... means it is still going on: keep it
 #, machine
-extension	Mister Download Manager is busy. Trying again...	Mister Download Manager đang bận. Đang thử lại...
+extension	Files Download Manager is busy. Trying again...	Files Download Manager đang bận. Đang thử lại...
 #. text in the browser extension
-#. shown briefly on the download button when the app could not be reached; keep the name Mister Download Manager as it is
+#. shown briefly on the download button when the app could not be reached; keep the name Files Download Manager as it is
 #, machine
-extension	Mister Download Manager isn't installed or didn't start	Mister Download Manager chưa được cài đặt hoặc chưa khởi động
+extension	Files Download Manager isn't installed or didn't start	Files Download Manager chưa được cài đặt hoặc chưa khởi động
 #. text in the browser extension
-#. status when the browser can't find the app's connection; keep the name Mister Download Manager as it is
+#. status when the browser can't find the app's connection; keep the name Files Download Manager as it is
 #, machine
-extension	Mister Download Manager isn't installed, or its browser integration isn't set up	Mister Download Manager chưa được cài đặt hoặc tích hợp trình duyệt chưa được thiết lập
+extension	Files Download Manager isn't installed, or its browser integration isn't set up	Files Download Manager chưa được cài đặt hoặc tích hợp trình duyệt chưa được thiết lập
 #. text in the browser extension
-#. in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads) when the app isn't running; keep the name Mister Download Manager as it is
+#. in the Downloads tab of the toolbar button's popup (the list of Files Download Manager's newest downloads) when the app isn't running; keep the name Files Download Manager as it is
 #, machine
-extension	Mister Download Manager isn't running	Mister Download Manager không chạy
+extension	Files Download Manager isn't running	Files Download Manager không chạy
 #. text in the browser extension
-#. said briefly in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads) when the app isn't running; keep the name Mister Download Manager as it is
+#. said briefly in the Downloads tab of the toolbar button's popup (the list of Files Download Manager's newest downloads) when the app isn't running; keep the name Files Download Manager as it is
 #, machine
-extension	Mister Download Manager isn't running.	Mister Download Manager không chạy.
+extension	Files Download Manager isn't running.	Files Download Manager không chạy.
 #. text in the browser extension
-#. in the menu under the download button over a video: the app needs the yt-dlp tool (a program's name, keep it as it is) to find this video's qualities, and it isn't installed; keep the name Mister Download Manager as it is
+#. in the menu under the download button over a video: the app needs the yt-dlp tool (a program's name, keep it as it is) to find this video's qualities, and it isn't installed; keep the name Files Download Manager as it is
 #, machine
-extension	Mister Download Manager needs yt-dlp for this video	Mister Download Manager cần yt-dlp cho video này
+extension	Files Download Manager needs yt-dlp for this video	Files Download Manager cần yt-dlp cho video này
 #. text in the browser extension
-#. tooltip of the switch Send downloads through this browser's proxy or VPN extension; keep the name Mister Download Manager as it is
+#. tooltip of the switch Send downloads through this browser's proxy or VPN extension; keep the name Files Download Manager as it is
 #, machine
-extension	Mister Download Manager then downloads through the same proxy as this browser. The browser asks you once to allow it; turning this off takes that back.	Mister Download Manager sau đó tải xuống thông qua cùng một proxy với trình duyệt này. Trình duyệt sẽ hỏi bạn một lần để cho phép; tắt tùy chọn này sẽ thu hồi quyền đó.
+extension	Files Download Manager then downloads through the same proxy as this browser. The browser asks you once to allow it; turning this off takes that back.	Files Download Manager sau đó tải xuống thông qua cùng một proxy với trình duyệt này. Trình duyệt sẽ hỏi bạn một lần để cho phép; tắt tùy chọn này sẽ thu hồi quyền đó.
 #. text in the browser extension
-#. tooltip of the switch Send downloads through this browser's proxy or VPN extension in Chrome, Edge and the other Chromium browsers (they ask for no permission at the switch); keep the name Mister Download Manager as it is
+#. tooltip of the switch Send downloads through this browser's proxy or VPN extension in Chrome, Edge and the other Chromium browsers (they ask for no permission at the switch); keep the name Files Download Manager as it is
 #, machine
-extension	Mister Download Manager then downloads through the same proxy as this browser. While this is off, the extension doesn't read the browser's proxy.	Mister Download Manager sau đó tải xuống qua cùng một proxy với trình duyệt này. Khi tắt tùy chọn này, tiện ích sẽ không đọc proxy của trình duyệt.
+extension	Files Download Manager then downloads through the same proxy as this browser. While this is off, the extension doesn't read the browser's proxy.	Files Download Manager sau đó tải xuống qua cùng một proxy với trình duyệt này. Khi tắt tùy chọn này, tiện ích sẽ không đọc proxy của trình duyệt.
 #. text in the browser extension
-#. tooltip of the ⋯ button of a download in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads): opens its menu
+#. tooltip of the ⋯ button of a download in the Downloads tab of the toolbar button's popup (the list of Files Download Manager's newest downloads): opens its menu
 #, machine
 extension	More actions	Thao tác khác
 #. text in the browser extension
-#. screen readers' name of the ⋯ button of a download in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads)
+#. screen readers' name of the ⋯ button of a download in the Downloads tab of the toolbar button's popup (the list of Files Download Manager's newest downloads)
 #, machine
 extension	More actions for {file}	Thao tác khác cho {file}
 #. text in the browser extension
@@ -13186,11 +13186,11 @@ extension	Never take downloads from {site}	Không nhận tải xuống từ {sit
 #, machine
 extension	No capturable links ({left} left out)	Không có liên kết có thể bắt được ({left} đã bỏ qua)
 #. text in the browser extension
-#. in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads) when no download matches the search; the words searched for follow
+#. in the Downloads tab of the toolbar button's popup (the list of Files Download Manager's newest downloads) when no download matches the search; the words searched for follow
 #, machine
 extension	No download's name or address has “{words}”.	Không có tên hoặc địa chỉ tải xuống nào chứa “{words}”.
 #. text in the browser extension
-#. in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads) when the app has no downloads
+#. in the Downloads tab of the toolbar button's popup (the list of Files Download Manager's newest downloads) when the app has no downloads
 #, machine
 extension	No downloads yet	Chưa có mục tải xuống nào
 #. text in the browser extension
@@ -13218,7 +13218,7 @@ extension	Not connected	Không kết nối
 #, machine
 extension	Not reached. Open its address once in this browser and accept its certificate, then try again.	Không thể truy cập. Mở địa chỉ của nó một lần trong trình duyệt này và chấp nhận chứng chỉ của nó, sau đó thử lại.
 #. text in the browser extension
-#. in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads) when no download matches the search or the filter
+#. in the Downloads tab of the toolbar button's popup (the list of Files Download Manager's newest downloads) when no download matches the search or the filter
 #, machine
 extension	Nothing matches	Không có kết quả phù hợp
 #. text in the browser extension
@@ -13226,7 +13226,7 @@ extension	Nothing matches	Không có kết quả phù hợp
 #, machine
 extension	Off on this site	Tắt trên trang này
 #. text in the browser extension
-#. command in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads): opens the downloaded file; verb
+#. command in the Downloads tab of the toolbar button's popup (the list of Files Download Manager's newest downloads): opens the downloaded file; verb
 #, machine
 extension	Open	Mở
 #. text in the browser extension
@@ -13238,13 +13238,13 @@ extension	Open it	Mở
 #, machine
 extension	Open its address once and accept its certificate, then enter a code from its Options, Remote, Pair a device (or misterdownloadmanager-cli pair).	Mở địa chỉ của nó một lần và chấp nhận chứng chỉ của nó, sau đó nhập mã từ Tùy chọn, Từ xa, Ghép nối thiết bị (hoặc misterdownloadmanager-cli pair).
 #. text in the browser extension
-#. button at the foot of the Downloads tab in the toolbar button's popup when downloads go to another Mister Download Manager (a server): opens that server's own web page
+#. button at the foot of the Downloads tab in the toolbar button's popup when downloads go to another Files Download Manager (a server): opens that server's own web page
 #, machine
 extension	Open its page	Mở trang của nó
 #. text in the browser extension
-#. button in the toolbar button's popup; keep the name Mister Download Manager as it is
+#. button in the toolbar button's popup; keep the name Files Download Manager as it is
 #, machine
-extension	Open Mister Download Manager	Mở Mister Download Manager
+extension	Open Files Download Manager	Mở Files Download Manager
 #. text in the browser extension
 #. button on the download button over a video in a feed: opens the post the video belongs to in a new tab; verb; very short
 #, machine
@@ -13254,13 +13254,13 @@ extension	Open post	Mở bài đăng
 #, machine
 extension	Open the post to download it	Mở bài đăng để tải xuống
 #. text in the browser extension
-#. screen readers' name of a finished download's name in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads): clicking it opens the file
+#. screen readers' name of a finished download's name in the Downloads tab of the toolbar button's popup (the list of Files Download Manager's newest downloads): clicking it opens the file
 #, machine
 extension	Open {file}	Mở {file}
 #. text in the browser extension
-#. the gear button at the top of in the toolbar button's popup: opens Mister Download Manager's Options window; keep the name Mister Download Manager as it is
+#. the gear button at the top of in the toolbar button's popup: opens Files Download Manager's Options window; keep the name Files Download Manager as it is
 #, machine
-extension	Options in Mister Download Manager	Tùy chọn trong Mister Download Manager
+extension	Options in Files Download Manager	Tùy chọn trong Files Download Manager
 #. text in the browser extension
 #. button in the toolbar button's popup: open the app's Options
 #. the trailing ... means it is still going on: keep it
@@ -13283,11 +13283,11 @@ extension	Pair	Ghép nối
 #, machine
 extension	Pairing code	Mã ghép nối
 #. text in the browser extension
-#. command in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads): stops a running download, to resume it later; verb
+#. command in the Downloads tab of the toolbar button's popup (the list of Files Download Manager's newest downloads): stops a running download, to resume it later; verb
 #, machine
 extension	Pause	Tạm dừng
 #. text in the browser extension
-#. said briefly in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads) when a running download can't be removed or downloaded again
+#. said briefly in the Downloads tab of the toolbar button's popup (the list of Files Download Manager's newest downloads) when a running download can't be removed or downloaded again
 #, machine
 extension	Pause it first.	Hãy tạm dừng trước.
 #. text in the browser extension
@@ -13296,12 +13296,12 @@ extension	Pause it first.	Hãy tạm dừng trước.
 #, machine
 extension	Pause on {site}	Tạm dừng trên {site}
 #. text in the browser extension
-#. screen readers' name of a running download's Pause button in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads)
+#. screen readers' name of a running download's Pause button in the Downloads tab of the toolbar button's popup (the list of Files Download Manager's newest downloads)
 #, machine
 extension	Pause {file}	Tạm dừng {file}
 #. text in the browser extension
 #. under the extension's name in the toolbar button's popup: taking downloads from this browser is paused; short
-#. a download's line in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads): stopped by the user, can be resumed; short
+#. a download's line in the Downloads tab of the toolbar button's popup (the list of Files Download Manager's newest downloads): stopped by the user, can be resumed; short
 #, machine
 extension	Paused	Đã tạm dừng
 #. text in the browser extension
@@ -13333,7 +13333,7 @@ extension	Protected video	Video được bảo vệ
 #, machine
 extension	Put the button back in its corner	Đặt lại nút về vị trí cũ
 #. text in the browser extension
-#. command in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads): takes the download off the list, its file stays
+#. command in the Downloads tab of the toolbar button's popup (the list of Files Download Manager's newest downloads): takes the download off the list, its file stays
 #, machine
 extension	Remove from list	Xóa khỏi danh sách
 #. text in the browser extension
@@ -13341,11 +13341,11 @@ extension	Remove from list	Xóa khỏi danh sách
 #, machine
 extension	Reset	Đặt lại
 #. text in the browser extension
-#. command in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads): goes on with a paused, waiting or failed download; verb
+#. command in the Downloads tab of the toolbar button's popup (the list of Files Download Manager's newest downloads): goes on with a paused, waiting or failed download; verb
 #, machine
 extension	Resume	Tiếp tục
 #. text in the browser extension
-#. screen readers' name of a download's Resume button in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads)
+#. screen readers' name of a download's Resume button in the Downloads tab of the toolbar button's popup (the list of Files Download Manager's newest downloads)
 #, machine
 extension	Resume {file}	Tiếp tục {file}
 #. text in the browser extension
@@ -13353,11 +13353,11 @@ extension	Resume {file}	Tiếp tục {file}
 #, machine
 extension	Retry	Thử lại
 #. text in the browser extension
-#. filter in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads): the downloads downloading now; short
+#. filter in the Downloads tab of the toolbar button's popup (the list of Files Download Manager's newest downloads): the downloads downloading now; short
 #, machine
 extension	Running	Đang tải xuống
 #. text in the browser extension
-#. placeholder of the search box in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads); it finds downloads by their name or address
+#. placeholder of the search box in the Downloads tab of the toolbar button's popup (the list of Files Download Manager's newest downloads); it finds downloads by their name or address
 #, machine
 extension	Search downloads	Tìm kiếm các bản tải xuống
 #. text in the browser extension
@@ -13373,12 +13373,12 @@ extension	Send downloads to	Gửi tải xuống đến
 #, machine
 extension	Send to Link grabber	Gửi đến Trình lấy liên kết
 #. text in the browser extension
-#. on the download button over a video right after it was clicked, while the download goes to the app; MDM is Mister Download Manager's short name, keep it as it is; short
+#. on the download button over a video right after it was clicked, while the download goes to the app; MDM is Files Download Manager's short name, keep it as it is; short
 #. the trailing ... means it is still going on: keep it
 #, machine
 extension	Sending to MDM...	Đang gửi đến MDM...
 #. text in the browser extension
-#. under the extension's name in the toolbar button's popup: downloads go to another Mister Download Manager, a server, at this address; short
+#. under the extension's name in the toolbar button's popup: downloads go to another Files Download Manager, a server, at this address; short
 #, machine
 extension	Sending to {server}	Đang gửi đến {server}
 #. text in the browser extension
@@ -13386,9 +13386,9 @@ extension	Sending to {server}	Đang gửi đến {server}
 #, machine
 extension	Sent to Link grabber: tick the ones to download there.	Đã gửi đến Trình lấy liên kết: đánh dấu những hình ảnh cần tải xuống ở đó.
 #. text in the browser extension
-#. shown briefly on the download button after it was clicked; keep the name Mister Download Manager as it is
+#. shown briefly on the download button after it was clicked; keep the name Files Download Manager as it is
 #, machine
-extension	Sent to Mister Download Manager	Đã gửi đến Mister Download Manager
+extension	Sent to Files Download Manager	Đã gửi đến Files Download Manager
 #. text in the browser extension
 #. the toolbar button's status when the paired server does not answer
 #, machine
@@ -13398,22 +13398,22 @@ extension	Server not reached	Không thể kết nối với máy chủ
 #, machine
 extension	Settings	Cài đặt
 #. text in the browser extension
-#. command in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads): opens the system's share sheet for the file
+#. command in the Downloads tab of the toolbar button's popup (the list of Files Download Manager's newest downloads): opens the system's share sheet for the file
 #. the trailing ... means it is still going on: keep it
 #, machine
 extension	Share...	Chia sẻ...
 #. text in the browser extension
 #. button on the download button over a video after a download was added: shows that download in the app's window; verb; very short
-#. name of the row of filters in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads) (All, Running, Done, Failed), read by screen readers; verb
+#. name of the row of filters in the Downloads tab of the toolbar button's popup (the list of Files Download Manager's newest downloads) (All, Running, Done, Failed), read by screen readers; verb
 #. label read by screen readers for the row of chips (All, Video, Audio only) that filters the list of qualities in the menu of the download button over a video; a verb, short
 #, machine
 extension	Show	Hiển thị
 #. text in the browser extension
-#. button in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads): clears the search and the filter
+#. button in the Downloads tab of the toolbar button's popup (the list of Files Download Manager's newest downloads): clears the search and the filter
 #, machine
 extension	Show all downloads	Hiển thị tất cả các bản tải xuống
 #. text in the browser extension
-#. command in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads): opens the file's folder with the file selected
+#. command in the Downloads tab of the toolbar button's popup (the list of Files Download Manager's newest downloads): opens the file's folder with the file selected
 #, machine
 extension	Show in folder	Hiển thị trong thư mục
 #. text in the browser extension
@@ -13421,7 +13421,7 @@ extension	Show in folder	Hiển thị trong thư mục
 #, machine
 extension	Show the download button over YouTube's miniplayer	Hiện nút tải xuống trên trình phát thu nhỏ của YouTube
 #. text in the browser extension
-#. screen readers' name of a download's Show in folder button in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads)
+#. screen readers' name of a download's Show in folder button in the Downloads tab of the toolbar button's popup (the list of Files Download Manager's newest downloads)
 #, machine
 extension	Show {file} in folder	Hiển thị {file} trong thư mục
 #. text in the browser extension
@@ -13442,15 +13442,15 @@ extension	Smallest size, in pixels	Kích thước nhỏ nhất, theo pixel
 #, machine
 extension	Smallest width, in pixels	Chiều rộng nhỏ nhất, tính bằng pixel
 #. text in the browser extension
-#. in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads) when the app isn't running
+#. in the Downloads tab of the toolbar button's popup (the list of Files Download Manager's newest downloads) when the app isn't running
 #, machine
 extension	Start it to see your downloads here.	Hãy khởi động để xem các bản tải xuống của bạn tại đây.
 #. text in the browser extension
-#. button in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads) when the app isn't running; keep the name Mister Download Manager as it is
+#. button in the Downloads tab of the toolbar button's popup (the list of Files Download Manager's newest downloads) when the app isn't running; keep the name Files Download Manager as it is
 #, machine
-extension	Start Mister Download Manager	Khởi động Mister Download Manager
+extension	Start Files Download Manager	Khởi động Files Download Manager
 #. text in the browser extension
-#. a download's line in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads) when it has just started and nothing has come yet
+#. a download's line in the Downloads tab of the toolbar button's popup (the list of Files Download Manager's newest downloads) when it has just started and nothing has come yet
 #. the trailing ... means it is still going on: keep it
 #, machine
 extension	Starting...	Đang bắt đầu...
@@ -13467,15 +13467,15 @@ extension	Support MDM	Hỗ trợ MDM
 #, machine
 extension	Take downloads from this browser	Nhận tải xuống từ trình duyệt này
 #. text in the browser extension
-#. said briefly in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads) when a button can't act on the download
+#. said briefly in the Downloads tab of the toolbar button's popup (the list of Files Download Manager's newest downloads) when a button can't act on the download
 #, machine
 extension	That can't be done to this download now.	Không thể thực hiện điều đó với bản tải xuống này ngay bây giờ.
 #. text in the browser extension
-#. said briefly in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads) when a button's action failed
+#. said briefly in the Downloads tab of the toolbar button's popup (the list of Files Download Manager's newest downloads) when a button's action failed
 #, machine
 extension	That didn't work. Try again.	Thao tác đó không thành công. Hãy thử lại.
 #. text in the browser extension
-#. said briefly in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads) when a button's download was removed meanwhile
+#. said briefly in the Downloads tab of the toolbar button's popup (the list of Files Download Manager's newest downloads) when a button's download was removed meanwhile
 #, machine
 extension	That download is no longer in the list.	Bản tải xuống đó không còn trong danh sách.
 #. text in the browser extension
@@ -13487,9 +13487,9 @@ extension	The browser doesn't let add-ons read this page.	Trình duyệt không 
 #, machine
 extension	The Chrome Web Store's rules keep this copy of the add-on away from this site's videos. Help says what you can do.	Quy tắc của Cửa hàng Chrome trực tuyến giữ bản sao tiện ích này tránh xa video của trang web này. Mục Trợ giúp cho biết bạn có thể làm gì.
 #. text in the browser extension
-#. status when the connection to the app broke off (often security software blocking it); keep the name Mister Download Manager as it is
+#. status when the connection to the app broke off (often security software blocking it); keep the name Files Download Manager as it is
 #, machine
-extension	The connection to Mister Download Manager failed	Kết nối với Mister Download Manager không thành công
+extension	The connection to Files Download Manager failed	Kết nối với Files Download Manager không thành công
 #. text in the browser extension
 #. why a download stayed with the browser: the user limited the extension's access to web sites in the browser, so it can't pass the sign-in on
 #, machine
@@ -13499,22 +13499,22 @@ extension	The extension isn't allowed to read this site (the browser's site acce
 #, machine
 extension	The last download was left to the browser.	Bản tải xuống cuối cùng đã được để lại cho trình duyệt.
 #. text in the browser extension
-#. under the list in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads) when there are more downloads than it shows; keep the name Mister Download Manager as it is
+#. under the list in the Downloads tab of the toolbar button's popup (the list of Files Download Manager's newest downloads) when there are more downloads than it shows; keep the name Files Download Manager as it is
 #, machine
-extension	The newest {shown} of {total}. Mister Download Manager lists them all.	{shown} bản mới nhất trong số {total}. Mister Download Manager liệt kê tất cả.
+extension	The newest {shown} of {total}. Files Download Manager lists them all.	{shown} bản mới nhất trong số {total}. Files Download Manager liệt kê tất cả.
 #. text in the browser extension
-#. question in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads) before the finished downloads are taken off the list
+#. question in the Downloads tab of the toolbar button's popup (the list of Files Download Manager's newest downloads) before the finished downloads are taken off the list
 #. {count} = a number (keep the braces as they are)
 #, machine
 extension	The {count} finished downloads go off the list. Their files stay where they are.	{count} bản tải xuống đã hoàn tất sẽ bị xóa khỏi danh sách. Các tệp của chúng vẫn ở nguyên vị trí.
 #. text in the browser extension
-#. note at the top of the list in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads) when downloads go to another Mister Download Manager (a server): the buttons that need the file on this computer are not offered; keep the name Mister Download Manager as it is
+#. note at the top of the list in the Downloads tab of the toolbar button's popup (the list of Files Download Manager's newest downloads) when downloads go to another Files Download Manager (a server): the buttons that need the file on this computer are not offered; keep the name Files Download Manager as it is
 #, machine
-extension	These are the downloads of the Mister Download Manager at {server}. Open their files there.	Đây là các bản tải xuống của Mister Download Manager tại {server}. Hãy mở các tệp của chúng ở đó.
+extension	These are the downloads of the Files Download Manager at {server}. Open their files there.	Đây là các bản tải xuống của Files Download Manager tại {server}. Hãy mở các tệp của chúng ở đó.
 #. text in the browser extension
-#. one line at the top of the toolbar button's popup when the extension isn't allowed to read all web sites (older Firefox asks for it after the install; or the user limited the extension's site access); followed by the button popup_access_allow; keep the name Mister Download Manager as it is
+#. one line at the top of the toolbar button's popup when the extension isn't allowed to read all web sites (older Firefox asks for it after the install; or the user limited the extension's site access); followed by the button popup_access_allow; keep the name Files Download Manager as it is
 #, machine
-extension	This browser doesn't let Mister Download Manager read web sites yet, so their downloads stay with the browser.	Trình duyệt này chưa cho phép Mister Download Manager đọc các trang web, nên các bản tải xuống của chúng vẫn ở lại trình duyệt.
+extension	This browser doesn't let Files Download Manager read web sites yet, so their downloads stay with the browser.	Trình duyệt này chưa cho phép Files Download Manager đọc các trang web, nên các bản tải xuống của chúng vẫn ở lại trình duyệt.
 #. text in the browser extension
 #. why a download stayed with the browser: the app's Options don't capture downloads from this browser (its box is unticked in the list of browsers)
 #, machine
@@ -13524,7 +13524,7 @@ extension	This browser isn't ticked in Options → General.	Trình duyệt này 
 #, machine
 extension	This choice expired. Choose a quality again.	Lựa chọn này đã hết hạn. Vui lòng chọn lại chất lượng.
 #. text in the browser extension
-#. choice under Send downloads to: the Mister Download Manager on this computer
+#. choice under Send downloads to: the Files Download Manager on this computer
 #, machine
 extension	This computer	Máy tính này
 #. text in the browser extension
@@ -13552,11 +13552,11 @@ extension	This page	Trang này
 #, machine
 extension	This page's player streams its video in pieces, so there's no file to list. Point at the video and use its Download video button.	Trình phát của trang này truyền video theo từng phần nên không có tệp nào để liệt kê. Trỏ vào video và dùng nút Tải xuống video của nó.
 #. text in the browser extension
-#. said briefly in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads) when the system has no way to do it
+#. said briefly in the Downloads tab of the toolbar button's popup (the list of Files Download Manager's newest downloads) when the system has no way to do it
 #, machine
 extension	This system can't do that.	Hệ thống này không thể làm điều đó.
 #. text in the browser extension
-#. in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads) when the app is too old to list its downloads here
+#. in the Downloads tab of the toolbar button's popup (the list of Files Download Manager's newest downloads) when the app is too old to list its downloads here
 #, machine
 extension	This version can't list its downloads here yet.	Phiên bản này chưa thể liệt kê các bản tải xuống của nó ở đây.
 #. text in the browser extension
@@ -13564,14 +13564,14 @@ extension	This version can't list its downloads here yet.	Phiên bản này chư
 #, machine
 extension	Turn on	Bật
 #. text in the browser extension
-#. under the extension's name in the toolbar button's popup: the app is older than the extension; keep the name Mister Download Manager as it is; short
-#. in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads) when the app is too old to list its downloads here; keep the name Mister Download Manager as it is
+#. under the extension's name in the toolbar button's popup: the app is older than the extension; keep the name Files Download Manager as it is; short
+#. in the Downloads tab of the toolbar button's popup (the list of Files Download Manager's newest downloads) when the app is too old to list its downloads here; keep the name Files Download Manager as it is
 #, machine
-extension	Update Mister Download Manager	Cập nhật Mister Download Manager
+extension	Update Files Download Manager	Cập nhật Files Download Manager
 #. text in the browser extension
-#. status when the app is older than the extension; keep the name Mister Download Manager as it is
+#. status when the app is older than the extension; keep the name Files Download Manager as it is
 #, machine
-extension	Update Mister Download Manager to use everything this extension offers	Cập nhật Mister Download Manager để sử dụng mọi tính năng mà tiện ích mở rộng này cung cấp
+extension	Update Files Download Manager to use everything this extension offers	Cập nhật Files Download Manager để sử dụng mọi tính năng mà tiện ích mở rộng này cung cấp
 #. text in the browser extension
 #. why a download stayed with the browser: the app's setting 'Use advanced browser integration' is off; keep the setting's name as the app shows it
 #, machine
@@ -13593,13 +13593,13 @@ extension	Video only, no sound	Chỉ video, không có âm thanh
 #, machine
 extension	Wait a moment, then try again.	Đợi một lát, sau đó thử lại.
 #. text in the browser extension
-#. a download's line in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads): waiting in a queue, never started; short
+#. a download's line in the Downloads tab of the toolbar button's popup (the list of Files Download Manager's newest downloads): waiting in a queue, never started; short
 #, machine
 extension	Waiting	Đang chờ
 #. text in the browser extension
-#. in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads) when the app has no downloads; keep the name Mister Download Manager as it is
+#. in the Downloads tab of the toolbar button's popup (the list of Files Download Manager's newest downloads) when the app has no downloads; keep the name Files Download Manager as it is
 #, machine
-extension	What you download with Mister Download Manager shows up here.	Những gì bạn tải xuống bằng Mister Download Manager sẽ hiển thị ở đây.
+extension	What you download with Files Download Manager shows up here.	Những gì bạn tải xuống bằng Files Download Manager sẽ hiển thị ở đây.
 #. text in the browser extension
 #. toolbar button's popup, Settings: second line under 'Download button over videos', saying what Reset puts back: the places the user dragged the button to, and the filters chosen in its menu, remembered per web site
 #, machine
@@ -13618,20 +13618,20 @@ extension	Wrong code.	Sai mã.
 #, machine
 extension	{count} downloading now	{count} lượt tải xuống đang diễn ra
 #. text in the browser extension
-#. a running download's line in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads): how much has come of its size
+#. a running download's line in the Downloads tab of the toolbar button's popup (the list of Files Download Manager's newest downloads): how much has come of its size
 #. {size} = a file size such as "4.2 MB" (keep the braces as they are)
 #, machine
 extension	{done} of {size}	{done} trong {size}
 #. text in the browser extension
-#. said briefly in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads) after Delete file
+#. said briefly in the Downloads tab of the toolbar button's popup (the list of Files Download Manager's newest downloads) after Delete file
 #, machine
 extension	{file} deleted	Đã xóa {file}
 #. text in the browser extension
-#. said briefly in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads) after Remove from list
+#. said briefly in the Downloads tab of the toolbar button's popup (the list of Files Download Manager's newest downloads) after Remove from list
 #, machine
 extension	{file} removed from the list	Đã xóa {file} khỏi danh sách
 #. text in the browser extension
-#. question in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads) before a download's file is deleted
+#. question in the Downloads tab of the toolbar button's popup (the list of Files Download Manager's newest downloads) before a download's file is deleted
 #, machine
 extension	{file} will be deleted from your computer, and the download taken off the list. This can't be undone.	{file} sẽ bị xóa khỏi máy tính của bạn và bản tải xuống sẽ bị xóa khỏi danh sách. Thao tác này không thể hoàn tác.
 #. text in the browser extension
@@ -13639,7 +13639,7 @@ extension	{file} will be deleted from your computer, and the download taken off 
 #, machine
 extension	{shown} of {total} selected	{shown} trong số {total} đã chọn
 #. text in the browser extension
-#. a running download's line in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads): the time left, as a clock (minutes:seconds)
+#. a running download's line in the Downloads tab of the toolbar button's popup (the list of Files Download Manager's newest downloads): the time left, as a clock (minutes:seconds)
 #. {time} = a time of day (keep the braces as they are)
 #, machine
 extension	{time} left	Còn {time}
@@ -13766,7 +13766,7 @@ key	Up / Down	Mũi tên lên / Mũi tên xuống
 #. menu command in the main window
 #. & marks the keyboard shortcut letter: keep one & before a letter of the translation
 #, machine
-menu	&About Mister Download Manager	&Giới thiệu Mister Download Manager
+menu	&About Files Download Manager	&Giới thiệu Files Download Manager
 #. menu command in the main window
 #. & marks the keyboard shortcut letter: keep one & before a letter of the translation
 #, machine
@@ -14271,7 +14271,7 @@ menu	Mi&nimize	Thu &nhỏ
 #. menu command in the main window
 #. & marks the keyboard shortcut letter: keep one & before a letter of the translation
 #, machine
-menu	Mister Download Manager &Home Page	Trang chủ Mister Download Manager (&H)
+menu	Files Download Manager &Home Page	Trang chủ Files Download Manager (&H)
 #. menu command in the main window
 #, machine
 menu	Move/Rename (Ctrl-M)	Di chuyển/Đổi tên (Ctrl-M)
@@ -14440,7 +14440,7 @@ menu	Share...	Chia sẻ...
 menu	Show &drop target	Hiển thị mục tiêu &kéo thả
 #. menu command in the main window
 #, machine
-menu	Show Mister Download Manager	Hiển thị Mister Download Manager
+menu	Show Files Download Manager	Hiển thị Files Download Manager
 #. menu command in the main window
 #. View → Draw with: a choice; the processor draws MDM's windows (a software renderer) instead of the graphics card, for a graphics driver that draws them wrongly
 #, machine

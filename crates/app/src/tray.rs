@@ -502,7 +502,7 @@ impl Native {
         };
         add(
             &menu,
-            crate::i18n::mark("Open Mister Download Manager"),
+            crate::i18n::mark("Open Files Download Manager"),
             TrayCmd::Show,
         );
         // Mini mode (#2689): the small window of the running downloads (minimode.rs).

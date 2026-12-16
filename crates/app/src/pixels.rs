@@ -1190,7 +1190,7 @@ mod tests {
     fn a_title_is_read_again_after_the_fonts_change() {
         let ctx = egui::Context::default();
         let font = egui::FontId::proportional(14.0);
-        let title = "Mister Download Manager";
+        let title = "Files Download Manager";
         let read = |ctx: &egui::Context| {
             let mut out = None;
             pass(ctx, |ctx| {
@@ -1239,7 +1239,7 @@ mod tests {
             ctx.set_pixels_per_point(ppp);
             pass(&ctx, |ctx| {
                 for i in 0..200 {
-                    let title = format!("{i}% file-{i}.zip - Mister Download Manager");
+                    let title = format!("{i}% file-{i}.zip - Files Download Manager");
                     let galley = ctx.fonts_mut(|f| {
                         f.layout_no_wrap(title, egui::FontId::proportional(12.0), Color32::WHITE)
                     });
@@ -1310,7 +1310,7 @@ mod tests {
             }
             atlas = ctx.fonts(|f| f.font_image_size());
             for i in 0..200 {
-                let title = format!("{i}% another-{i}.iso - Mister Download Manager");
+                let title = format!("{i}% another-{i}.iso - Files Download Manager");
                 let galley = ctx.fonts_mut(|f| {
                     f.layout_no_wrap(title, egui::FontId::proportional(12.0), Color32::WHITE)
                 });

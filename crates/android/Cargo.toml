@@ -1,6 +1,6 @@
 [package]
 name = "mdm-android"
-description = "Mister Download Manager for Android: libmdm.so, the app the Android project (android/) runs"
+description = "Files Download Manager for Android: libmdm.so, the app the Android project (android/) runs"
 version.workspace = true
 edition.workspace = true
 rust-version.workspace = true

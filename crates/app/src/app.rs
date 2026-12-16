@@ -5062,7 +5062,7 @@ impl App {
             title: crate::i18n::mark("Torrents and Windows Firewall"),
             heading: crate::i18n::t(
                 // i18n: the Windows Firewall question's headline: may other torrent users' computers (peers) connect to MDM?
-                "Let other peers connect to Mister Download Manager?",
+                "Let other peers connect to Files Download Manager?",
             )
             .to_owned(),
             body: crate::i18n::t(
@@ -6314,7 +6314,7 @@ impl App {
             .find_map(crate::edition::refused)
         {
             tracing::info!("an address this edition doesn't download from, not added");
-            crate::dialogs::tell("Mister Download Manager", why);
+            crate::dialogs::tell("Files Download Manager", why);
             return;
         }
         // Without a window (#157): an address, magnet or .torrent is added as a paired device's
@@ -10876,9 +10876,9 @@ impl App {
         self.notice = Some((
             crate::i18n::mark("Torrent settings"),
             crate::i18n::fmt(
-                // i18n: after ticking "Open magnet links and .torrent files with Mister Download Manager", when Windows' Default apps keeps another app; {apps}: their names. "MAGNET" as Windows' Default apps lists it
+                // i18n: after ticking "Open magnet links and .torrent files with Files Download Manager", when Windows' Default apps keeps another app; {apps}: their names. "MAGNET" as Windows' Default apps lists it
                 crate::i18n::t(
-                    "Windows still opens magnet links or .torrent files with {apps}, chosen in Windows' Default apps, where only you can change it. Settings opens there now: pick Mister Download Manager for MAGNET and .torrent.",
+                    "Windows still opens magnet links or .torrent files with {apps}, chosen in Windows' Default apps, where only you can change it. Settings opens there now: pick Files Download Manager for MAGNET and .torrent.",
                 ),
                 &[("apps", &crate::i18n::isolate(&others.join(", ")))],
             ),
@@ -15412,7 +15412,7 @@ impl App {
                 Err(e) => {
                     if self.save_failed.as_ref() != Some(&e) {
                         self.notice = Some((
-                            crate::i18n::mark("Mister Download Manager"),
+                            crate::i18n::mark("Files Download Manager"),
                             crate::i18n::fmt(
                                 crate::i18n::t(
                                     "The download list could not be saved: {error}. Changes are kept while MDM runs.",
@@ -15741,7 +15741,7 @@ impl App {
                 I("&Keyboard shortcuts", Cmd::Shortcuts, true, false),
                 Sep,
                 I(
-                    "Mister Download Manager &Home Page",
+                    "Files Download Manager &Home Page",
                     Cmd::HelpPage(""),
                     true,
                     false,
@@ -15751,7 +15751,7 @@ impl App {
                 I("Check for &updates...", Cmd::CheckUpdates, true, false),
                 Sep,
                 I("Stat&istics...", Cmd::Statistics, true, false),
-                I("&About Mister Download Manager", Cmd::About, true, false),
+                I("&About Files Download Manager", Cmd::About, true, false),
                 I("Tell a &friend", Cmd::TellFriend, true, false),
                 // MDM's, not IDM's: the creator's GitHub Sponsors page, asked for only.
                 I("Support &MDM", Cmd::Support, true, false),
@@ -16317,7 +16317,7 @@ impl App {
             Popup::Window => (self.window_menu_entries(), None),
             Popup::DropTarget => (
                 vec![
-                    MenuEntry::Item("Show Mister Download Manager", Cmd::ShowMain, true, false),
+                    MenuEntry::Item("Show Files Download Manager", Cmd::ShowMain, true, false),
                     MenuEntry::Item("&Add new download", Cmd::AddUrl, true, false),
                     MenuEntry::Sep,
                     MenuEntry::Item("Hide drop target", Cmd::ToggleDropTarget, true, false),
@@ -19151,7 +19151,7 @@ impl App {
         } = found;
         if !refused.is_empty() {
             tracing::info!("{} dropped shortcuts refused", refused.len());
-            let title = crate::i18n::mark("Mister Download Manager");
+            let title = crate::i18n::mark("Files Download Manager");
             // A blank line between reasons: a translation's lines are flowed again, its
             // paragraphs kept (winui::paragraph).
             let why = refused.join("\n\n");
@@ -19211,7 +19211,7 @@ impl App {
             } else {
                 // A file MDM can't download or import (a picture, a program).
                 self.notice = Some((
-                    crate::i18n::mark("Mister Download Manager"),
+                    crate::i18n::mark("Files Download Manager"),
                     crate::i18n::fmt(
                         crate::i18n::t(
                             "Nothing to download in {item}: drop links, a .torrent file, or a list of addresses (.txt, .ef2).",
@@ -20100,7 +20100,7 @@ impl App {
         }
         if !texts.is_empty() {
             self.notice = Some((
-                crate::i18n::mark("Mister Download Manager"),
+                crate::i18n::mark("Files Download Manager"),
                 texts.join("\n\n"),
             ));
         }
@@ -31681,7 +31681,7 @@ mod when_done_wait_tests {
         let waiting = t.step(1, t0);
         assert_eq!(
             t.lines(waiting)[1],
-            "After that, Mister Download Manager will exit."
+            "After that, Files Download Manager will exit."
         );
         // #2487: Exit counts down 10 s once nothing runs, and a Cancel in them keeps MDM open
         // (`answer`); then it acts.
@@ -31698,7 +31698,7 @@ mod when_done_wait_tests {
             t.lines(four_in),
             [
                 "No download is running any more.",
-                "Mister Download Manager will exit in 6 seconds."
+                "Files Download Manager will exit in 6 seconds."
             ]
         );
         assert!(matches!(

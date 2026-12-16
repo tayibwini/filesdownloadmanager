@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16">
-  <!-- Mister Download Manager's own logo in one colour, for the Linux tray (#2665): its top hat
+  <!-- Files Download Manager's own logo in one colour, for the Linux tray (#2665): its top hat
        over the globe, the moustache cut out of the globe. KDE Plasma recolours ColorScheme-Text
        with the panel's text colour; GNOME recolours any icon named "-symbolic". Installed as
        hicolor/scalable/apps/misterdownloadmanager-symbolic.svg (tools/installer/build-linux.sh). -->

@@ -1320,7 +1320,7 @@ impl App {
                         crate::i18n::t("No downloads yet"),
                         // i18n: the phone's empty list, under "No downloads yet"
                         crate::i18n::t(
-                            "Share a link to Mister Download Manager from any app, or copy it and tap Add link.",
+                            "Share a link to Files Download Manager from any app, or copy it and tap Add link.",
                         ),
                         // The FAB is Add link: the empty list offers the other way in (N1).
                         // i18n: the phone's empty list: a button that opens the app's browser
@@ -2468,7 +2468,7 @@ fn browser_page(ui: &mut Ui, page: egui::Rect) {
     let sub = galley(
         // i18n: the phone's Browser page, under "The browser is coming soon"
         crate::i18n::t(
-            "Until then, share a link from any browser to Mister Download Manager, or copy it and tap Add link.",
+            "Until then, share a link from any browser to Files Download Manager, or copy it and tap Add link.",
         ),
         font(14.0),
         crate::phonekit::tones().on_surface_variant,

@@ -161,7 +161,7 @@ fn alarms_dialog() -> Dialog {
         crate::i18n::t("Start the queue on time?"),
         // i18n: the phone's dialog after a queue's start time is set, when Android's "Alarms & reminders" doesn't allow MDM's alarms; "Alarms & reminders" is the name of Android's setting
         crate::i18n::t(
-            "To start the queue at its start time while Mister Download Manager is closed, Android needs it allowed in Alarms & reminders. Without it, the queue starts by itself only while the app is open; otherwise a notice around the start time lets you start it.",
+            "To start the queue at its start time while Files Download Manager is closed, Android needs it allowed in Alarms & reminders. Without it, the queue starts by itself only while the app is open; otherwise a notice around the start time lets you start it.",
         ),
         // i18n: the phone's dialog's button: opens Android's "Alarms & reminders" setting for MDM
         crate::i18n::t("Open settings"),
@@ -1407,7 +1407,7 @@ impl App {
                 ui.add_space(24.0);
                 let g = kit::layout(
                     ui,
-                    crate::i18n::t("Welcome to Mister Download Manager"),
+                    crate::i18n::t("Welcome to Files Download Manager"),
                     kit::Type::HeadlineSmall.font(),
                     t.on_surface,
                     w - 48.0,
@@ -1435,7 +1435,7 @@ impl App {
                         crate::i18n::t("Share a link to it"),
                         // i18n: the phone's first start: under "Share a link to it"
                         crate::i18n::t(
-                            "From any app, Share a link and choose Mister Download Manager.",
+                            "From any app, Share a link and choose Files Download Manager.",
                         ),
                     ),
                     (
@@ -1483,9 +1483,9 @@ impl App {
                 // Links other apps open go to MDM's browser when it opens them by default (M13).
                 let r = Row::new(
                     // i18n: the phone's first start: a row that opens Android's "Open by default" settings of MDM
-                    crate::i18n::t("Open links with Mister Download Manager"),
+                    crate::i18n::t("Open links with Files Download Manager"),
                 )
-                // i18n: the phone's first start: under "Open links with Mister Download Manager"
+                // i18n: the phone's first start: under "Open links with Files Download Manager"
                 .summary(crate::i18n::t("In Android's settings: Open by default"))
                 .icon(Ico::Link)
                 .trailing(Trailing::Chevron);
@@ -1533,7 +1533,7 @@ impl App {
                     // i18n: the phone's Help page: a question
                     crate::i18n::t("How do I download from another app?"),
                     // i18n: the phone's Help page: the answer to "How do I download from another app?"
-                    crate::i18n::t("Share the link (or the page) and choose Mister Download Manager. Or copy it, open the app and tap Add link."),
+                    crate::i18n::t("Share the link (or the page) and choose Files Download Manager. Or copy it, open the app and tap Add link."),
                 ),
                 (
                     // i18n: the phone's Help page: a question
@@ -1644,7 +1644,7 @@ impl App {
                     Some(Ok(crate::help::Found::Latest)) => (
                         crate::i18n::fmt(
                             crate::i18n::t(
-                                "You have the latest version of Mister Download Manager ({version}).",
+                                "You have the latest version of Files Download Manager ({version}).",
                             ),
                             &[("version", &version)],
                         ),
@@ -1655,7 +1655,7 @@ impl App {
                         (
                             crate::i18n::fmt(
                                 crate::i18n::t(
-                                    "Mister Download Manager {version} is available (released {date}).",
+                                    "Files Download Manager {version} is available (released {date}).",
                                 ),
                                 &[("version", &rel.version), ("date", &rel.date)],
                             ),
@@ -1768,7 +1768,7 @@ impl App {
                     ui,
                     // i18n: the phone's crash report: what happened last time
                     crate::i18n::t(
-                        "Mister Download Manager closed unexpectedly last time. Sending the report helps fix it: it opens GitHub's form, filled in, and you send it there.",
+                        "Files Download Manager closed unexpectedly last time. Sending the report helps fix it: it opens GitHub's form, filled in, and you send it there.",
                     ),
                     kit::Type::BodyLarge.font(),
                     t.on_surface,

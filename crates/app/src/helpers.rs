@@ -1437,7 +1437,7 @@ impl Programs {
                 ),
                 (None, Some(i)) => crate::i18n::fmt(
                     // i18n: Video helpers: {version} = the version of MDM's own copy
-                    crate::i18n::t("Mister Download Manager's own copy, version {version}"),
+                    crate::i18n::t("Files Download Manager's own copy, version {version}"),
                     &[("version", &i.version)],
                 ),
                 // Linux and macOS as before: there the system's package manager (or Homebrew)
@@ -1925,7 +1925,7 @@ impl Programs {
                 (Origin::Own, Kind::Node) => {
                     let own = crate::i18n::fmt(
                         // i18n: Video helpers: MDM's own Node.js is the JavaScript runtime; {runtime} = "Node.js" and its version
-                        crate::i18n::t("{runtime}, Mister Download Manager's own copy"),
+                        crate::i18n::t("{runtime}, Files Download Manager's own copy"),
                         &[("runtime", &named(r))],
                     );
                     match &updates {
@@ -1935,7 +1935,7 @@ impl Programs {
                 }
                 // Windows 7's build: the QuickJS that came with its yt-dlp, updated with it.
                 (Origin::Own, Kind::QuickJs) => crate::i18n::fmt(
-                    crate::i18n::t("{runtime}, Mister Download Manager's own copy"),
+                    crate::i18n::t("{runtime}, Files Download Manager's own copy"),
                     &[("runtime", &named(r))],
                 ),
                 (Origin::Own, _) => crate::i18n::fmt(

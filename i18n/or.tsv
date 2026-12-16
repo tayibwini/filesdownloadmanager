@@ -1,4 +1,4 @@
-# Mister Download Manager in Odia (ଓଡ଼ିଆ): tools/i18n/translate.py
+# Files Download Manager in Odia (ଓଡ଼ିଆ): tools/i18n/translate.py
 # writes the rows marked '#, machine'; a native speaker deletes that line after checking.
 # context	source	translation (craft-i18n format, rows as in en.tsv)
 @id	language.name	ଓଡ଼ିଆ
@@ -31,7 +31,7 @@
 #. never shown for a single download
 #. {n} = a number (keep the braces as they are)
 #, machine
-@plural	Are you sure you want to delete {n} download from Mister Download Manager list of downloads?|Are you sure you want to delete these {n} downloads from Mister Download Manager list of downloads?	Mister Download Managerର ଡାଉନଲୋଡ୍ ତାଲିକାରୁ {n}ଟି ଡାଉନଲୋଡ୍ ଡିଲିଟ୍ କରିବାକୁ ନିଶ୍ଚିତ କି?|Mister Download Managerର ଡାଉନଲୋଡ୍ ତାଲିକାରୁ ଏହି {n}ଟି ଡାଉନଲୋଡ୍ ଡିଲିଟ୍ କରିବାକୁ ନିଶ୍ଚିତ କି?
+@plural	Are you sure you want to delete {n} download from Files Download Manager list of downloads?|Are you sure you want to delete these {n} downloads from Files Download Manager list of downloads?	Files Download Managerର ଡାଉନଲୋଡ୍ ତାଲିକାରୁ {n}ଟି ଡାଉନଲୋଡ୍ ଡିଲିଟ୍ କରିବାକୁ ନିଶ୍ଚିତ କି?|Files Download Managerର ଡାଉନଲୋଡ୍ ତାଲିକାରୁ ଏହି {n}ଟି ଡାଉନଲୋଡ୍ ଡିଲିଟ୍ କରିବାକୁ ନିଶ୍ଚିତ କି?
 #. count in a download's progress window
 #. a connection closed because the user lowered the download's number of connections while it ran (what it received is kept)
 #. {n} = a number (keep the braces as they are)
@@ -153,7 +153,7 @@
 #. Import download list: what the file holds; {file} = its name; {version} = the MDM that saved it (like 0.6.0); {n} = how many downloads
 #. {version} = a version number; {n} = a number (keep the braces as they are)
 #, machine
-@plural	{file} was saved by Mister Download Manager {version} and holds {n} download.|{file} was saved by Mister Download Manager {version} and holds {n} downloads.	{file}କୁ Mister Download Manager {version} ଦ୍ୱାରା ସେଭ୍ କରାଯାଇଥିଲା ଏବଂ ଏଥିରେ {n}ଟି ଡାଉନଲୋଡ୍ ଅଛି।|{file}କୁ Mister Download Manager {version} ଦ୍ୱାରା ସେଭ୍ କରାଯାଇଥିଲା ଏବଂ ଏଥିରେ {n}ଟି ଡାଉନଲୋଡ୍ ଅଛି।
+@plural	{file} was saved by Files Download Manager {version} and holds {n} download.|{file} was saved by Files Download Manager {version} and holds {n} downloads.	{file}କୁ Files Download Manager {version} ଦ୍ୱାରା ସେଭ୍ କରାଯାଇଥିଲା ଏବଂ ଏଥିରେ {n}ଟି ଡାଉନଲୋଡ୍ ଅଛି।|{file}କୁ Files Download Manager {version} ଦ୍ୱାରା ସେଭ୍ କରାଯାଇଥିଲା ଏବଂ ଏଥିରେ {n}ଟି ଡାଉନଲୋଡ୍ ଅଛି।
 #. count in a download's progress window
 #. a connection closed because the server allows only that many
 #. {host} = a server name such as "example.com"; {n} = a number (keep the braces as they are)
@@ -780,7 +780,7 @@
 	About	ବିଷୟରେ
 #. window title in the Help menu's windows (About, updates, shortcuts, Tell a friend)
 #, machine
-	About Mister Download Manager	Mister Download Manager ବିଷୟରେ
+	About Files Download Manager	Files Download Manager ବିଷୟରେ
 #. text in whereis.rs
 #. a download's server's round trip: {ms} a number of milliseconds, {reach} near, medium or far
 #, machine
@@ -929,7 +929,7 @@
 #. window title in extension.rs
 #. title of the window that offers the browser extension
 #, machine
-	Add Mister Download Manager to your browser	ଆପଣଙ୍କ ବ୍ରାଉଜର୍‌ରେ Mister Download Manager ଯୋଡ଼ନ୍ତୁ
+	Add Files Download Manager to your browser	ଆପଣଙ୍କ ବ୍ରାଉଜର୍‌ରେ Files Download Manager ଯୋଡ଼ନ୍ତୁ
 #. message or event log entry in the main window; text in the tray icon's menu
 #. link in the empty download list: opens Add URL
 #, machine
@@ -1128,7 +1128,7 @@
 #. text in a dialog box
 #. the Exit when done window, under "Waiting for 2 downloads to finish.": after they finish, MDM closes
 #, machine
-	After that, Mister Download Manager will exit.	ତାହା ପରେ, Mister Download Manager ବନ୍ଦ ହୋଇଯିବ।
+	After that, Files Download Manager will exit.	ତାହା ପରେ, Files Download Manager ବନ୍ଦ ହୋଇଯିବ।
 #. text in a dialog box
 #. the Turn off computer window, under "Waiting for 2 downloads to finish.": after they finish, a countdown of {n} seconds, then sleep
 #. {n} = a number (keep the braces as they are)
@@ -1310,7 +1310,7 @@
 	Always into a folder named after it	ସର୍ବଦା ଏହାର ନାମରେ ଏକ ଫୋଲ୍ଡରରେ
 #. checkbox in a dialog box; text in settingsnames.rs
 #, machine
-	Always turn on Speed Limiter on Mister Download Manager startup	Mister Download Manager ଷ୍ଟାର୍ଟଅପ୍‌ରେ ସର୍ବଦା ସ୍ପିଡ୍ ଲିମିଟର ଅନ୍ କରନ୍ତୁ
+	Always turn on Speed Limiter on Files Download Manager startup	Files Download Manager ଷ୍ଟାର୍ଟଅପ୍‌ରେ ସର୍ବଦା ସ୍ପିଡ୍ ଲିମିଟର ଅନ୍ କରନ୍ତୁ
 #. text in regional.rs; text in the Scheduler window
 #. before noon, after a time of day (12-hour clock). Its pair is "PM": write both the same way (this language's own short marks, or both kept as AM and PM)
 #, machine
@@ -1452,7 +1452,7 @@
 #. text in a dialog box; text in phonekit.rs
 #. {name} = a file name (keep the braces as they are)
 #, machine
-	Are you sure you want to delete "{name}" from Mister Download Manager list of downloads?	ଆପଣ ନିଶ୍ଚିତ କି ଆପଣ Mister Download Manager ଡାଉନଲୋଡ୍ ତାଲିକାରୁ "{name}" ଡିଲିଟ୍ କରିବାକୁ ଚାହୁଁଛନ୍ତି?
+	Are you sure you want to delete "{name}" from Files Download Manager list of downloads?	ଆପଣ ନିଶ୍ଚିତ କି ଆପଣ Files Download Manager ଡାଉନଲୋଡ୍ ତାଲିକାରୁ "{name}" ଡିଲିଟ୍ କରିବାକୁ ଚାହୁଁଛନ୍ତି?
 #. text in countries.rs
 #. a country's name (where a download's server is)
 #, machine
@@ -1735,7 +1735,7 @@
 #. text in the Options window
 #. Options → Export / Import settings: above Import from a file... and Paste text
 #, machine
-	Bring settings from another Mister Download Manager: choose its file, or copy its text there and paste it here. You see every change before it is made.	ଅନ୍ୟ ଏକ Mister Download Managerରୁ ସେଟିଂସ୍ ଆଣନ୍ତୁ: ଏହାର ଫାଇଲ୍ ବାଛନ୍ତୁ, କିମ୍ବା ସେଠାରେ ଏହାର ଲେଖା କପି କରି ଏଠାରେ ପେଷ୍ଟ କରନ୍ତୁ। ପରିବର୍ତ୍ତନ କାର୍ଯ୍ୟକାରୀ ହେବା ପୂର୍ବରୁ ଆପଣ ପ୍ରତ୍ୟେକଟି ଦେଖିପାରିବେ।
+	Bring settings from another Files Download Manager: choose its file, or copy its text there and paste it here. You see every change before it is made.	ଅନ୍ୟ ଏକ Files Download Managerରୁ ସେଟିଂସ୍ ଆଣନ୍ତୁ: ଏହାର ଫାଇଲ୍ ବାଛନ୍ତୁ, କିମ୍ବା ସେଠାରେ ଏହାର ଲେଖା କପି କରି ଏଠାରେ ପେଷ୍ଟ କରନ୍ତୁ। ପରିବର୍ତ୍ତନ କାର୍ଯ୍ୟକାରୀ ହେବା ପୂର୍ବରୁ ଆପଣ ପ୍ରତ୍ୟେକଟି ଦେଖିପାରିବେ।
 #. text in countries.rs
 #. a country's name (where a download's server is)
 #, machine
@@ -1763,7 +1763,7 @@
 	Browser extension	ବ୍ରାଉଜର୍ ଏକ୍ସଟେନ୍ସନ୍
 #. text in extension.rs
 #, machine
-	Browser integration isn't set up on this computer, so no browser can reach Mister Download Manager yet.	ଏହି କମ୍ପ୍ୟୁଟରରେ ବ୍ରାଉଜର୍ ଇଣ୍ଟିଗ୍ରେସନ୍ ସେଟ୍ ଅପ୍ ହୋଇନାହିଁ, ତେଣୁ କୌଣସି ବ୍ରାଉଜର୍ ଏପର୍ଯ୍ୟନ୍ତ Mister Download Manager ପର୍ଯ୍ୟନ୍ତ ପହଞ୍ଚିପାରିବ ନାହିଁ।
+	Browser integration isn't set up on this computer, so no browser can reach Files Download Manager yet.	ଏହି କମ୍ପ୍ୟୁଟରରେ ବ୍ରାଉଜର୍ ଇଣ୍ଟିଗ୍ରେସନ୍ ସେଟ୍ ଅପ୍ ହୋଇନାହିଁ, ତେଣୁ କୌଣସି ବ୍ରାଉଜର୍ ଏପର୍ଯ୍ୟନ୍ତ Files Download Manager ପର୍ଯ୍ୟନ୍ତ ପହଞ୍ଚିପାରିବ ନାହିଁ।
 #. text in settingsnames.rs
 #. Import settings: Options → Downloads → Cookies for video sites: the browser's profile
 #, machine
@@ -2163,7 +2163,7 @@
 	Choose the cookie file: until then, no cookies are used.	କୁକି ଫାଇଲ୍ ବାଛନ୍ତୁ: ସେପର୍ଯ୍ୟନ୍ତ କୌଣସି କୁକି ବ୍ୟବହାର ହେବ ନାହିଁ।
 #. text in langpick.rs
 #, machine
-	Choose the language Mister Download Manager shows its windows in:	Mister Download Manager ଏହାର ୱିଣ୍ଡୋଗୁଡ଼ିକୁ ଯେଉଁ ଭାଷାରେ ଦେଖାଏ ତାହା ବାଛନ୍ତୁ:
+	Choose the language Files Download Manager shows its windows in:	Files Download Manager ଏହାର ୱିଣ୍ଡୋଗୁଡ଼ିକୁ ଯେଉଁ ଭାଷାରେ ଦେଖାଏ ତାହା ବାଛନ୍ତୁ:
 #. text in the Options window
 #. Options → Sites Logins → Cookies for video sites: the title of the window, and the tooltip of the button, that pick a browser profile's folder
 #, machine
@@ -2213,7 +2213,7 @@
 #. text in netcheck.rs
 #. the network notice's steps (#2545) for LuLu (macOS); Rules, Show..., Edit Rule, Allow are LuLu's own names
 #, machine
-	Click LuLu's icon in the menu bar → Rules → Show..., find Mister Download Manager, and edit its rule (Edit Rule) to Allow.	ମେନୁ ବାର୍‌ରେ LuLu ଆଇକନ୍ କ୍ଲିକ୍ କରନ୍ତୁ → Rules → Show..., Mister Download Manager ଖୋଜନ୍ତୁ ଏବଂ ଏହାର ନିୟମକୁ (Edit Rule) Allowରେ ସମ୍ପାଦନ କରନ୍ତୁ।
+	Click LuLu's icon in the menu bar → Rules → Show..., find Files Download Manager, and edit its rule (Edit Rule) to Allow.	ମେନୁ ବାର୍‌ରେ LuLu ଆଇକନ୍ କ୍ଲିକ୍ କରନ୍ତୁ → Rules → Show..., Files Download Manager ଖୋଜନ୍ତୁ ଏବଂ ଏହାର ନିୟମକୁ (Edit Rule) Allowରେ ସମ୍ପାଦନ କରନ୍ତୁ।
 #. message or event log entry in the main window; window title in cnl.rs
 #. title of the notice when Click'n'Load couldn't start
 #. window title: a web page used Click'n'Load (a link site's button that sends its links to this program)
@@ -3182,7 +3182,7 @@
 #, machine
 	Downloads complete	ଡାଉନଲୋଡ୍ ସମାପ୍ତ
 #. text in win32.rs
-#. Windows' Settings → Default apps: what Mister Download Manager is
+#. Windows' Settings → Default apps: what Files Download Manager is
 #, machine
 	Downloads files, videos and torrents	ଫାଇଲ୍, ଭିଡିଓ ଏବଂ ଟରେଣ୍ଟ୍ ଡାଉନଲୋଡ୍ କରେ
 #. message or event log entry in the main window
@@ -3458,7 +3458,7 @@
 	Exit MDM when all downloads finish	ସମସ୍ତ ଡାଉନଲୋଡ୍ ଶେଷ ହେଲେ MDM ରୁ ପ୍ରସ୍ଥାନ କରନ୍ତୁ
 #. checkbox in a download's progress window; checkbox in the Scheduler window
 #, machine
-	Exit Mister Download Manager when done	ସରିଗଲେ Mister Download Manager ରୁ ବାହାରନ୍ତୁ
+	Exit Files Download Manager when done	ସରିଗଲେ Files Download Manager ରୁ ବାହାରନ୍ତୁ
 #. text in a dialog box
 #. button, the Exit when done window's countdown (#2487): MDM exits at once
 #, machine
@@ -3993,7 +3993,7 @@
 #. text in phonesystem.rs
 #. the phone's first start: under "Share a link to it"
 #, machine
-	From any app, Share a link and choose Mister Download Manager.	ଯେକୌଣସି ଆପ୍‌ରୁ, ଏକ ଲିଙ୍କ୍ ସେୟାର୍ କରନ୍ତୁ ଏବଂ Mister Download Manager ବାଛନ୍ତୁ।
+	From any app, Share a link and choose Files Download Manager.	ଯେକୌଣସି ଆପ୍‌ରୁ, ଏକ ଲିଙ୍କ୍ ସେୟାର୍ କରନ୍ତୁ ଏବଂ Files Download Manager ବାଛନ୍ତୁ।
 #. option (radio button) in the Options window
 #. Options → Sites Logins → Cookies for video sites: read the cookies of the browser chosen in the list after it
 #, machine
@@ -4278,7 +4278,7 @@
 	History	ଇତିହାସ
 #. text in the Options window
 #, machine
-	Hold Alt while clicking a link to let the browser download it instead of Mister Download Manager.	Mister Download Manager ବଦଳରେ ବ୍ରାଉଜର୍‌କୁ ଡାଉନଲୋଡ୍ କରିବାକୁ ଦେବା ପାଇଁ ଏକ ଲିଙ୍କ୍ ଉପରେ କ୍ଲିକ୍ କରିବା ସମୟରେ Alt ଧରି ରଖନ୍ତୁ।
+	Hold Alt while clicking a link to let the browser download it instead of Files Download Manager.	Files Download Manager ବଦଳରେ ବ୍ରାଉଜର୍‌କୁ ଡାଉନଲୋଡ୍ କରିବାକୁ ଦେବା ପାଇଁ ଏକ ଲିଙ୍କ୍ ଉପରେ କ୍ଲିକ୍ କରିବା ସମୟରେ Alt ଧରି ରଖନ୍ତୁ।
 #. text in phone.rs; text in phonebrowser.rs
 #. the phone's bottom bar: the dashboard page (the speed, the counts, the storage)
 #. the phone's browser: a button, the home page
@@ -4347,7 +4347,7 @@
 	Hungary	ହଙ୍ଗେରୀ
 #. text in the Help menu's windows (About, updates, shortcuts, Tell a friend)
 #, machine
-	I download with Mister Download Manager: fast, free, and it looks like the download manager you already know. {link}	ମୁଁ Mister Download Manager ସହିତ ଡାଉନଲୋଡ୍ କରେ: ଦ୍ରୁତ, ମାଗଣା, ଏବଂ ଏହା ଆପଣ ପୂର୍ବରୁ ଜାଣିଥିବା ଡାଉନଲୋଡ୍ ମ୍ୟାନେଜର୍ ପରି ଦେଖାଯାଏ। {link}
+	I download with Files Download Manager: fast, free, and it looks like the download manager you already know. {link}	ମୁଁ Files Download Manager ସହିତ ଡାଉନଲୋଡ୍ କରେ: ଦ୍ରୁତ, ମାଗଣା, ଏବଂ ଏହା ଆପଣ ପୂର୍ବରୁ ଜାଣିଥିବା ଡାଉନଲୋଡ୍ ମ୍ୟାନେଜର୍ ପରି ଦେଖାଯାଏ। {link}
 #. text in countries.rs
 #. a country's name (where a download's server is)
 #, machine
@@ -4363,9 +4363,9 @@
 #, machine
 	If it can't be reached, use the system's DNS	ଯଦି ଏହା ପହଞ୍ଚିହେବ ନାହିଁ, ତେବେ ସିଷ୍ଟମ୍‌ର DNS ବ୍ୟବହାର କରନ୍ତୁ
 #. text in extension.rs
-#. under "macOS keeps Mister Download Manager out of …'s folder" (Test browser integration, the browser extension's window): how to allow it. The quoted words and System Settings → Privacy & Security → Full Disk Access are macOS's own: use Apple's words in this language, or keep the English ones when unsure
+#. under "macOS keeps Files Download Manager out of …'s folder" (Test browser integration, the browser extension's window): how to allow it. The quoted words and System Settings → Privacy & Security → Full Disk Access are macOS's own: use Apple's words in this language, or keep the English ones when unsure
 #, machine
-	If macOS asks whether it may access data from other apps, allow it. Or turn on Mister Download Manager in System Settings → Privacy & Security → Full Disk Access. Then press Set it up.	ଯଦି macOS ପଚାରେ ଯେ ଏହା ଅନ୍ୟ ଆପ୍‌ଗୁଡ଼ିକରୁ ଡାଟା ଆକ୍ସେସ୍ କରିପାରିବ କି, ତେବେ ଅନୁମତି ଦିଅନ୍ତୁ। କିମ୍ବା System Settings → Privacy & Security → Full Disk Access ରେ Mister Download Managerକୁ ଚାଲୁ କରନ୍ତୁ। ତା’ପରେ Set it up ଦବାନ୍ତୁ।
+	If macOS asks whether it may access data from other apps, allow it. Or turn on Files Download Manager in System Settings → Privacy & Security → Full Disk Access. Then press Set it up.	ଯଦି macOS ପଚାରେ ଯେ ଏହା ଅନ୍ୟ ଆପ୍‌ଗୁଡ଼ିକରୁ ଡାଟା ଆକ୍ସେସ୍ କରିପାରିବ କି, ତେବେ ଅନୁମତି ଦିଅନ୍ତୁ। କିମ୍ବା System Settings → Privacy & Security → Full Disk Access ରେ Files Download Managerକୁ ଚାଲୁ କରନ୍ତୁ। ତା’ପରେ Set it up ଦବାନ୍ତୁ।
 #. text in errors.rs
 #. what to do when a helper's server couldn't be reached; {proxy} = the Options tab Proxy / Socks; {name} = yt-dlp, ffmpeg or gallery-dl; {helpers} and {other} = the buttons Helpers and Use another program
 #. {name} = a file name (keep the braces as they are)
@@ -4404,7 +4404,7 @@
 #, machine
 	In a queue	କ୍ୟୁରେ
 #. text in phonesystem.rs
-#. the phone's first start: under "Open links with Mister Download Manager"
+#. the phone's first start: under "Open links with Files Download Manager"
 #, machine
 	In Android's settings: Open by default	Android ର ସେଟିଂସ୍‌ରେ: ଡିଫଲ୍ଟ ଭାବରେ ଖୋଲନ୍ତୁ
 #. text in phoneoptions.rs
@@ -4413,7 +4413,7 @@
 #. text in netcheck.rs
 #. the network notice's steps (#2545) for Little Snitch (macOS); Network Monitor and Allow are its own names
 #, machine
-	In Little Snitch, allow Mister Download Manager: choose Allow for its connections in Network Monitor, or add a rule (+) for it with Allow.	Little Snitch ରେ, Mister Download Manager କୁ ଅନୁମତି ଦିଅନ୍ତୁ: Network Monitor ରେ ଏହାର ସଂଯୋଗଗୁଡ଼ିକ ପାଇଁ Allow ବାଛନ୍ତୁ, କିମ୍ବା Allow ସହିତ ଏହା ପାଇଁ ଏକ ନିୟମ (+) ଯୋଡ଼ନ୍ତୁ।
+	In Little Snitch, allow Files Download Manager: choose Allow for its connections in Network Monitor, or add a rule (+) for it with Allow.	Little Snitch ରେ, Files Download Manager କୁ ଅନୁମତି ଦିଅନ୍ତୁ: Network Monitor ରେ ଏହାର ସଂଯୋଗଗୁଡ଼ିକ ପାଇଁ Allow ବାଛନ୍ତୁ, କିମ୍ବା Allow ସହିତ ଏହା ପାଇଁ ଏକ ନିୟମ (+) ଯୋଡ଼ନ୍ତୁ।
 #. text in netcheck.rs
 #. the network notice's steps (#2545) for OpenSnitch (Linux); {program} = MDM's program file
 #, machine
@@ -4958,7 +4958,7 @@
 	Latvia	ଲାଟଭିଆ
 #. text in the Options window; text in settingsnames.rs
 #, machine
-	Launch Mister Download Manager on startup	ଷ୍ଟାର୍ଟଅପ୍‌ରେ Mister Download Manager ଲଞ୍ଚ୍ କରନ୍ତୁ
+	Launch Files Download Manager on startup	ଷ୍ଟାର୍ଟଅପ୍‌ରେ Files Download Manager ଲଞ୍ଚ୍ କରନ୍ତୁ
 #. text in settingsnames.rs; checkbox in the Add torrent window
 #. Torrent settings: MDM doesn't take magnet links (from the browser or the system); another torrent program gets them
 #, machine
@@ -4979,7 +4979,7 @@
 #. message or event log entry in the main window
 #. the Windows Firewall question's headline: may other torrent users' computers (peers) connect to MDM?
 #, machine
-	Let other peers connect to Mister Download Manager?	ଅନ୍ୟ ପିଅର୍‌ମାନଙ୍କୁ Mister Download Manager ସହ ସଂଯୋଗ କରିବାକୁ ଦେବେ କି?
+	Let other peers connect to Files Download Manager?	ଅନ୍ୟ ପିଅର୍‌ମାନଙ୍କୁ Files Download Manager ସହ ସଂଯୋଗ କରିବାକୁ ଦେବେ କି?
 #. checkbox in the Options window; text in settingsnames.rs
 #. Options → Remote check box (off by default)
 #, machine
@@ -5055,7 +5055,7 @@
 #. Site rule / a download's Connection settings: a header MDM sets itself for each request (Range, Host…) can't be typed; {line} is the line's number, {name} the header's name
 #. {name} = a file name (keep the braces as they are)
 #, machine
-	Line {line}: Mister Download Manager sets {name} itself	ଧାଡ଼ି {line}: Mister Download Manager {name}କୁ ନିଜେ ସେଟ୍ କରେ
+	Line {line}: Files Download Manager sets {name} itself	ଧାଡ଼ି {line}: Files Download Manager {name}କୁ ନିଜେ ସେଟ୍ କରେ
 #. text in requestedit.rs
 #. Site rule / a download's Connection settings: a header's value (or the User-Agent) holds a control character; {line} is the line's number
 #, machine
@@ -5218,11 +5218,11 @@
 #. text in extension.rs
 #. a check of Test browser integration, and the browser extension's window (macOS): macOS refused to let MDM read or write a browser's folder (where the browser finds MDM's helper)
 #, machine
-	macOS keeps Mister Download Manager out of a browser's folder.	macOS Mister Download Manager କୁ ଏକ ବ୍ରାଉଜର୍‌ର ଫୋଲ୍ଡର୍‌ରୁ ଦୂରେଇ ରଖେ।
+	macOS keeps Files Download Manager out of a browser's folder.	macOS Files Download Manager କୁ ଏକ ବ୍ରାଉଜର୍‌ର ଫୋଲ୍ଡର୍‌ରୁ ଦୂରେଇ ରଖେ।
 #. text in extension.rs
 #. a check of Test browser integration, and the browser extension's window (macOS): macOS refused to let MDM read or write {browser}'s folder (where the browser finds MDM's helper); {browser} is a browser's name
 #, machine
-	macOS keeps Mister Download Manager out of {browser}'s folder.	macOS Mister Download Manager କୁ {browser} ର ଫୋଲ୍ଡର୍‌ରୁ ଦୂରେଇ ରଖେ।
+	macOS keeps Files Download Manager out of {browser}'s folder.	macOS Files Download Manager କୁ {browser} ର ଫୋଲ୍ଡର୍‌ରୁ ଦୂରେଇ ରଖେ।
 #. text in countries.rs
 #. a country's name (where a download's server is)
 #, machine
@@ -5603,94 +5603,94 @@
 	Missing	ହଜିଯାଇଛି
 #. message or event log entry in the main window; window title in a dialog box; text in the Help menu's windows (About, updates, shortcuts, Tell a friend); text in phoneoptions.rs
 #, machine
-	Mister Download Manager	Mister Download Manager
+	Files Download Manager	Files Download Manager
 #. text in unix.rs
 #. Linux, at start, on the terminal and in a message box: a library the window needs isn't installed; {libraries} = its file names (libxkbcommon-x11.so.0…), left as they are
 #, machine
-	Mister Download Manager can't open its window: this system lacks {libraries}.	Mister Download Manager ଏହାର ୱିଣ୍ଡୋ ଖୋଲିପାରୁ ନାହିଁ: ଏହି ସିଷ୍ଟମ୍‌ରେ {libraries} ନାହିଁ।
+	Files Download Manager can't open its window: this system lacks {libraries}.	Files Download Manager ଏହାର ୱିଣ୍ଡୋ ଖୋଲିପାରୁ ନାହିଁ: ଏହି ସିଷ୍ଟମ୍‌ରେ {libraries} ନାହିଁ।
 #. text in lib.rs
-#. Windows 10 and 11: a message box when Mister Download Manager can't draw its windows at all: none of the ways it draws them (Direct3D 12, Windows' software renderer for it, OpenGL) started on this computer; {details} = the system's error, in English
+#. Windows 10 and 11: a message box when Files Download Manager can't draw its windows at all: none of the ways it draws them (Direct3D 12, Windows' software renderer for it, OpenGL) started on this computer; {details} = the system's error, in English
 #. \\n starts a new line: break lines where they fit the translation
 #, machine
-	Mister Download Manager can't open its windows: none of the ways it draws them worked on this computer. Install or update your graphics card's driver (from its maker or Windows Update), then start Mister Download Manager again.\n\n{details}	Mister Download Manager ଏହାର ୱିଣ୍ଡୋଗୁଡ଼ିକ ଖୋଲିପାରୁ ନାହିଁ: ଏହି କମ୍ପ୍ୟୁଟର୍‌ରେ ଏଗୁଡ଼ିକୁ ରେଣ୍ଡର୍ କରିବାର କୌଣସି ଉପାୟ କାର୍ଯ୍ୟ କଲାନାହିଁ। ଆପଣଙ୍କ ଗ୍ରାଫିକ୍ସ କାର୍ଡ୍‌ର ଡ୍ରାଇଭର୍ ଇନଷ୍ଟଲ୍ କରନ୍ତୁ କିମ୍ବା ଅପଡେଟ୍ କରନ୍ତୁ (ଏହାର ନିର୍ମାତା କିମ୍ବା Windows Update ରୁ), ତା'ପରେ Mister Download Manager କୁ ପୁଣି ଆରମ୍ଭ କରନ୍ତୁ।\n\n{details}
+	Files Download Manager can't open its windows: none of the ways it draws them worked on this computer. Install or update your graphics card's driver (from its maker or Windows Update), then start Files Download Manager again.\n\n{details}	Files Download Manager ଏହାର ୱିଣ୍ଡୋଗୁଡ଼ିକ ଖୋଲିପାରୁ ନାହିଁ: ଏହି କମ୍ପ୍ୟୁଟର୍‌ରେ ଏଗୁଡ଼ିକୁ ରେଣ୍ଡର୍ କରିବାର କୌଣସି ଉପାୟ କାର୍ଯ୍ୟ କଲାନାହିଁ। ଆପଣଙ୍କ ଗ୍ରାଫିକ୍ସ କାର୍ଡ୍‌ର ଡ୍ରାଇଭର୍ ଇନଷ୍ଟଲ୍ କରନ୍ତୁ କିମ୍ବା ଅପଡେଟ୍ କରନ୍ତୁ (ଏହାର ନିର୍ମାତା କିମ୍ବା Windows Update ରୁ), ତା'ପରେ Files Download Manager କୁ ପୁଣି ଆରମ୍ଭ କରନ୍ତୁ।\n\n{details}
 #. text in softgl.rs
-#. Windows 7: a system message box (Yes / No) when Mister Download Manager can't draw its windows because this computer's graphics driver has no OpenGL 2.1 (a PC without its graphics card's driver, a virtual machine, Remote Desktop); Mesa's software renderer (llvmpipe, keep the name) can draw them instead; {size} = its download's size (e.g. 66.3 MB); {details} = the system's error, in English
+#. Windows 7: a system message box (Yes / No) when Files Download Manager can't draw its windows because this computer's graphics driver has no OpenGL 2.1 (a PC without its graphics card's driver, a virtual machine, Remote Desktop); Mesa's software renderer (llvmpipe, keep the name) can draw them instead; {size} = its download's size (e.g. 66.3 MB); {details} = the system's error, in English
 #. {size} = a file size such as "4.2 MB" (keep the braces as they are)
 #. \\n starts a new line: break lines where they fit the translation
 #, machine
-	Mister Download Manager can't open its windows: on Windows 7 it needs a graphics driver with OpenGL 2.1 or later, and this computer's has none.\n\nMesa's software renderer (llvmpipe) can draw them without one. Download it now ({size}, from Mesa's builds on GitHub)? Mister Download Manager then starts again and draws with it.\n\nOr choose No, install your graphics card's driver (from its maker or Windows Update), and start Mister Download Manager again.\n\n{details}	Mister Download Manager ଏହାର ୱିଣ୍ଡୋଗୁଡ଼ିକ ଖୋଲିପାରୁ ନାହିଁ: Windows 7 ରେ ଏଥିପାଇଁ OpenGL 2.1 ବା ପରବର୍ତ୍ତୀ ସଂସ୍କରଣ ବିଶିଷ୍ଟ ଏକ ଗ୍ରାଫିକ୍ସ ଡ୍ରାଇଭର୍ ଆବଶ୍ୟକ, ଏବଂ ଏହି କମ୍ପ୍ୟୁଟର୍‌ରେ ତାହା ନାହିଁ।\n\nMesa ର ସଫ୍ଟୱେର୍ ରେଣ୍ଡରର୍ (llvmpipe) ଏହା ବିନା ମଧ୍ୟ ଏଗୁଡ଼ିକୁ ପ୍ରଦର୍ଶିତ କରିପାରିବ। ଏହାକୁ ବର୍ତ୍ତମାନ ଡାଉନଲୋଡ୍ କରିବେ କି ({size}, GitHub ରେ ଥିବା Mesa ର ବିଲ୍ଡ୍‌ସରୁ)? ତା'ପରେ Mister Download Manager ପୁଣି ଆରମ୍ଭ ହୋଇ ଏହା ସହିତ କାର୍ଯ୍ୟ କରିବ।\n\nକିମ୍ବା No ବାଛନ୍ତୁ, ଆପଣଙ୍କ ଗ୍ରାଫିକ୍ସ କାର୍ଡ୍‌ର ଡ୍ରାଇଭର୍ ଇନଷ୍ଟଲ୍ କରନ୍ତୁ (ଏହାର ନିର୍ମାତା କିମ୍ବା Windows Update ରୁ), ଏବଂ Mister Download Manager କୁ ପୁଣି ଆରମ୍ଭ କରନ୍ତୁ।\n\n{details}
+	Files Download Manager can't open its windows: on Windows 7 it needs a graphics driver with OpenGL 2.1 or later, and this computer's has none.\n\nMesa's software renderer (llvmpipe) can draw them without one. Download it now ({size}, from Mesa's builds on GitHub)? Files Download Manager then starts again and draws with it.\n\nOr choose No, install your graphics card's driver (from its maker or Windows Update), and start Files Download Manager again.\n\n{details}	Files Download Manager ଏହାର ୱିଣ୍ଡୋଗୁଡ଼ିକ ଖୋଲିପାରୁ ନାହିଁ: Windows 7 ରେ ଏଥିପାଇଁ OpenGL 2.1 ବା ପରବର୍ତ୍ତୀ ସଂସ୍କରଣ ବିଶିଷ୍ଟ ଏକ ଗ୍ରାଫିକ୍ସ ଡ୍ରାଇଭର୍ ଆବଶ୍ୟକ, ଏବଂ ଏହି କମ୍ପ୍ୟୁଟର୍‌ରେ ତାହା ନାହିଁ।\n\nMesa ର ସଫ୍ଟୱେର୍ ରେଣ୍ଡରର୍ (llvmpipe) ଏହା ବିନା ମଧ୍ୟ ଏଗୁଡ଼ିକୁ ପ୍ରଦର୍ଶିତ କରିପାରିବ। ଏହାକୁ ବର୍ତ୍ତମାନ ଡାଉନଲୋଡ୍ କରିବେ କି ({size}, GitHub ରେ ଥିବା Mesa ର ବିଲ୍ଡ୍‌ସରୁ)? ତା'ପରେ Files Download Manager ପୁଣି ଆରମ୍ଭ ହୋଇ ଏହା ସହିତ କାର୍ଯ୍ୟ କରିବ।\n\nକିମ୍ବା No ବାଛନ୍ତୁ, ଆପଣଙ୍କ ଗ୍ରାଫିକ୍ସ କାର୍ଡ୍‌ର ଡ୍ରାଇଭର୍ ଇନଷ୍ଟଲ୍ କରନ୍ତୁ (ଏହାର ନିର୍ମାତା କିମ୍ବା Windows Update ରୁ), ଏବଂ Files Download Manager କୁ ପୁଣି ଆରମ୍ଭ କରନ୍ତୁ।\n\n{details}
 #. text in lib.rs
-#. Windows 7: a message box when Mister Download Manager can't draw its windows at all: Windows 7 has only OpenGL for it, and this computer's graphics driver has no OpenGL 2.1 or later (a PC without its graphics card's driver, a virtual machine, Remote Desktop); {details} = the system's error, in English
+#. Windows 7: a message box when Files Download Manager can't draw its windows at all: Windows 7 has only OpenGL for it, and this computer's graphics driver has no OpenGL 2.1 or later (a PC without its graphics card's driver, a virtual machine, Remote Desktop); {details} = the system's error, in English
 #. \\n starts a new line: break lines where they fit the translation
 #, machine
-	Mister Download Manager can't open its windows: on Windows 7 it needs a graphics driver with OpenGL 2.1 or later, and this computer's has none. Install your graphics card's driver (from its maker or Windows Update), then start Mister Download Manager again.\n\n{details}	Mister Download Manager ଏହାର ୱିଣ୍ଡୋଗୁଡ଼ିକ ଖୋଲିପାରୁ ନାହିଁ: Windows 7 ରେ ଏଥିପାଇଁ କେବଳ OpenGL ଉପଲବ୍ଧ, ଏବଂ ଏହି କମ୍ପ୍ୟୁଟର୍‌ର ଗ୍ରାଫିକ୍ସ ଡ୍ରାଇଭର୍‌ରେ OpenGL 2.1 ବା ପରବର୍ତ୍ତୀ ସଂସ୍କରଣ ନାହିଁ। ଆପଣଙ୍କ ଗ୍ରାଫିକ୍ସ କାର୍ଡ୍‌ର ଡ୍ରାଇଭର୍ ଇନଷ୍ଟଲ୍ କରନ୍ତୁ (ଏହାର ନିର୍ମାତା କିମ୍ବା Windows Update ରୁ), ତା'ପରେ Mister Download Manager କୁ ପୁଣି ଆରମ୍ଭ କରନ୍ତୁ।\n\n{details}
+	Files Download Manager can't open its windows: on Windows 7 it needs a graphics driver with OpenGL 2.1 or later, and this computer's has none. Install your graphics card's driver (from its maker or Windows Update), then start Files Download Manager again.\n\n{details}	Files Download Manager ଏହାର ୱିଣ୍ଡୋଗୁଡ଼ିକ ଖୋଲିପାରୁ ନାହିଁ: Windows 7 ରେ ଏଥିପାଇଁ କେବଳ OpenGL ଉପଲବ୍ଧ, ଏବଂ ଏହି କମ୍ପ୍ୟୁଟର୍‌ର ଗ୍ରାଫିକ୍ସ ଡ୍ରାଇଭର୍‌ରେ OpenGL 2.1 ବା ପରବର୍ତ୍ତୀ ସଂସ୍କରଣ ନାହିଁ। ଆପଣଙ୍କ ଗ୍ରାଫିକ୍ସ କାର୍ଡ୍‌ର ଡ୍ରାଇଭର୍ ଇନଷ୍ଟଲ୍ କରନ୍ତୁ (ଏହାର ନିର୍ମାତା କିମ୍ବା Windows Update ରୁ), ତା'ପରେ Files Download Manager କୁ ପୁଣି ଆରମ୍ଭ କରନ୍ତୁ।\n\n{details}
 #. text in softgl.rs
-#. 32-bit Windows 10 and 11: a system message box (Yes / No) when Mister Download Manager can't draw its windows: no graphics driver it can draw with (a PC without its graphics card's driver, a virtual machine, Remote Desktop), and on 32-bit Windows, Windows' own software renderer can't draw them either; Mesa's software renderer (llvmpipe, keep the name) can draw them instead; {size} = its download's size (e.g. 66.3 MB); {details} = the system's error, in English
+#. 32-bit Windows 10 and 11: a system message box (Yes / No) when Files Download Manager can't draw its windows: no graphics driver it can draw with (a PC without its graphics card's driver, a virtual machine, Remote Desktop), and on 32-bit Windows, Windows' own software renderer can't draw them either; Mesa's software renderer (llvmpipe, keep the name) can draw them instead; {size} = its download's size (e.g. 66.3 MB); {details} = the system's error, in English
 #. {size} = a file size such as "4.2 MB" (keep the braces as they are)
 #. \\n starts a new line: break lines where they fit the translation
 #, machine
-	Mister Download Manager can't open its windows: this computer has no graphics driver it can draw them with, and on 32-bit Windows, Windows' own software renderer can't draw them either.\n\nMesa's software renderer (llvmpipe) can draw them without one. Download it now ({size}, from Mesa's builds on GitHub)? Mister Download Manager then starts again and draws with it.\n\nOr choose No, install your graphics card's driver (from its maker or Windows Update), and start Mister Download Manager again.\n\n{details}	Mister Download Manager ଏହାର ୱିଣ୍ଡୋଗୁଡ଼ିକୁ ଖୋଲିପାରିବ ନାହିଁ: ଏହି କମ୍ପ୍ୟୁଟର୍‌ରେ ଏପରି ଗ୍ରାଫିକ୍ସ ଡ୍ରାଇଭର୍ ନାହିଁ ଯାହା ସାହାଯ୍ୟରେ ଏହା ୱିଣ୍ଡୋଗୁଡ଼ିକୁ ଆଙ୍କିପାରିବ, ଏବଂ 32-bit Windows ରେ, Windows ର ନିଜସ୍ୱ ସଫ୍ଟୱେର୍ ରେଣ୍ଡରର୍ ମଧ୍ୟ ଏହା କରିପାରିବ ନାହିଁ।\n\nMesa ର ସଫ୍ଟୱେର୍ ରେଣ୍ଡରର୍ (llvmpipe) ଏପରି ଡ୍ରାଇଭର୍ ବିନା ୱିଣ୍ଡୋଗୁଡ଼ିକୁ ଆଙ୍କିପାରେ। ଏହାକୁ ଏବେ ଡାଉନଲୋଡ୍ କରିବେ କି ({size}, GitHub ରେ Mesa ର ବିଲ୍ଡଗୁଡ଼ିକରୁ)? Mister Download Manager ତା’ପରେ ପୁଣି ଆରମ୍ଭ ହେବ ଏବଂ ଏହା ସାହାଯ୍ୟରେ ୱିଣ୍ଡୋଗୁଡ଼ିକୁ ଆଙ୍କିବ।\n\nକିମ୍ବା ‘ନାହିଁ’ ବାଛନ୍ତୁ, ଆପଣଙ୍କ ଗ୍ରାଫିକ୍ସ କାର୍ଡ୍‌ର ଡ୍ରାଇଭର୍ ଇନ୍‌ଷ୍ଟଲ୍ କରନ୍ତୁ (ଏହାର ନିର୍ମାତା କିମ୍ବା Windows Update ରୁ), ଏବଂ Mister Download Manager ପୁଣି ଆରମ୍ଭ କରନ୍ତୁ।\n\n{details}
+	Files Download Manager can't open its windows: this computer has no graphics driver it can draw them with, and on 32-bit Windows, Windows' own software renderer can't draw them either.\n\nMesa's software renderer (llvmpipe) can draw them without one. Download it now ({size}, from Mesa's builds on GitHub)? Files Download Manager then starts again and draws with it.\n\nOr choose No, install your graphics card's driver (from its maker or Windows Update), and start Files Download Manager again.\n\n{details}	Files Download Manager ଏହାର ୱିଣ୍ଡୋଗୁଡ଼ିକୁ ଖୋଲିପାରିବ ନାହିଁ: ଏହି କମ୍ପ୍ୟୁଟର୍‌ରେ ଏପରି ଗ୍ରାଫିକ୍ସ ଡ୍ରାଇଭର୍ ନାହିଁ ଯାହା ସାହାଯ୍ୟରେ ଏହା ୱିଣ୍ଡୋଗୁଡ଼ିକୁ ଆଙ୍କିପାରିବ, ଏବଂ 32-bit Windows ରେ, Windows ର ନିଜସ୍ୱ ସଫ୍ଟୱେର୍ ରେଣ୍ଡରର୍ ମଧ୍ୟ ଏହା କରିପାରିବ ନାହିଁ।\n\nMesa ର ସଫ୍ଟୱେର୍ ରେଣ୍ଡରର୍ (llvmpipe) ଏପରି ଡ୍ରାଇଭର୍ ବିନା ୱିଣ୍ଡୋଗୁଡ଼ିକୁ ଆଙ୍କିପାରେ। ଏହାକୁ ଏବେ ଡାଉନଲୋଡ୍ କରିବେ କି ({size}, GitHub ରେ Mesa ର ବିଲ୍ଡଗୁଡ଼ିକରୁ)? Files Download Manager ତା’ପରେ ପୁଣି ଆରମ୍ଭ ହେବ ଏବଂ ଏହା ସାହାଯ୍ୟରେ ୱିଣ୍ଡୋଗୁଡ଼ିକୁ ଆଙ୍କିବ।\n\nକିମ୍ବା ‘ନାହିଁ’ ବାଛନ୍ତୁ, ଆପଣଙ୍କ ଗ୍ରାଫିକ୍ସ କାର୍ଡ୍‌ର ଡ୍ରାଇଭର୍ ଇନ୍‌ଷ୍ଟଲ୍ କରନ୍ତୁ (ଏହାର ନିର୍ମାତା କିମ୍ବା Windows Update ରୁ), ଏବଂ Files Download Manager ପୁଣି ଆରମ୍ଭ କରନ୍ତୁ।\n\n{details}
 #. text in crashui.rs
 #. crash report window heading: MDM crashed and is gone
 #, machine
-	Mister Download Manager closed unexpectedly	Mister Download Manager ଅପ୍ରତ୍ୟାଶିତ ଭାବରେ ବନ୍ଦ ହୋଇଗଲା
+	Files Download Manager closed unexpectedly	Files Download Manager ଅପ୍ରତ୍ୟାଶିତ ଭାବରେ ବନ୍ଦ ହୋଇଗଲା
 #. text in phonesystem.rs
 #. the phone's crash report: what happened last time
 #, machine
-	Mister Download Manager closed unexpectedly last time. Sending the report helps fix it: it opens GitHub's form, filled in, and you send it there.	ଗତଥର Mister Download Manager ଅପ୍ରତ୍ୟାଶିତ ଭାବରେ ବନ୍ଦ ହୋଇଯାଇଥିଲା। ରିପୋର୍ଟ ପଠାଇଲେ ଏହାକୁ ଠିକ୍ କରିବାରେ ସାହାଯ୍ୟ ମିଳେ: ଏଥିରେ ପୂରଣ ହୋଇଥିବା GitHub ଫର୍ମ ଖୋଲିବ, ଯାହାକୁ ଆପଣ ସେଠାରେ ପଠାଇପାରିବେ।
+	Files Download Manager closed unexpectedly last time. Sending the report helps fix it: it opens GitHub's form, filled in, and you send it there.	ଗତଥର Files Download Manager ଅପ୍ରତ୍ୟାଶିତ ଭାବରେ ବନ୍ଦ ହୋଇଯାଇଥିଲା। ରିପୋର୍ଟ ପଠାଇଲେ ଏହାକୁ ଠିକ୍ କରିବାରେ ସାହାଯ୍ୟ ମିଳେ: ଏଥିରେ ପୂରଣ ହୋଇଥିବା GitHub ଫର୍ମ ଖୋଲିବ, ଯାହାକୁ ଆପଣ ସେଠାରେ ପଠାଇପାରିବେ।
 #. text in the Options window
 #. window title: the Options window
 #, machine
-	Mister Download Manager Configuration	Mister Download Manager ବିନ୍ୟାସ
+	Files Download Manager Configuration	Files Download Manager ବିନ୍ୟାସ
 #. text in crashui.rs
 #, machine
-	Mister Download Manager crash report	Mister Download Manager କ୍ରାସ୍ ରିପୋର୍ଟ
+	Files Download Manager crash report	Files Download Manager କ୍ରାସ୍ ରିପୋର୍ଟ
 #. text in crashui.rs; text in the Help menu's windows (About, updates, shortcuts, Tell a friend)
 #. crash report window heading: an internal error, MDM still running
 #, machine
-	Mister Download Manager hit an internal error	Mister Download Manager ଏକ ଆଭ୍ୟନ୍ତରୀଣ ତ୍ରୁଟିରେ ପଡ଼ିଲା
+	Files Download Manager hit an internal error	Files Download Manager ଏକ ଆଭ୍ୟନ୍ତରୀଣ ତ୍ରୁଟିରେ ପଡ଼ିଲା
 #. text in wake.rs
 #. why the computer isn't going to sleep, in the system's list of programs that keep it awake (Windows' power requests, Linux's inhibitors)
 #, machine
-	Mister Download Manager is downloading	Mister Download Manager ଡାଉନଲୋଡ୍ କରୁଛି
+	Files Download Manager is downloading	Files Download Manager ଡାଉନଲୋଡ୍ କରୁଛି
 #. text in wake.rs
 #. why the computer isn't going to sleep, in the system's list of programs that keep it awake; {queue} = the queue's name
 #. {queue} = a queue name such as "Main queue" (keep the braces as they are)
 #, machine
-	Mister Download Manager is running the queue "{queue}"	Mister Download Manager "{queue}" କ୍ୟୁ ଚଲାଉଛି
+	Files Download Manager is running the queue "{queue}"	Files Download Manager "{queue}" କ୍ୟୁ ଚଲାଉଛି
 #. text in setup.rs
 #. the first start's setup window, under "Choose a language"
 #, machine
-	Mister Download Manager shows every window in it. View → Language changes it later.	Mister Download Managerର ସମସ୍ତ ୱିଣ୍ଡୋ ଏହି ଭାଷାରେ ଦେଖାଯିବ। ପରେ View → Language ରୁ ଏହା ବଦଳାଇପାରିବେ।
+	Files Download Manager shows every window in it. View → Language changes it later.	Files Download Managerର ସମସ୍ତ ୱିଣ୍ଡୋ ଏହି ଭାଷାରେ ଦେଖାଯିବ। ପରେ View → Language ରୁ ଏହା ବଦଳାଇପାରିବେ।
 #. text in crashui.rs
 #. crash report window heading: MDM's window doesn't answer (frozen)
 #, machine
-	Mister Download Manager stopped responding	Mister Download Manager ପ୍ରତିକ୍ରିୟା ଦେବା ବନ୍ଦ କରିଦେଲା
+	Files Download Manager stopped responding	Files Download Manager ପ୍ରତିକ୍ରିୟା ଦେବା ବନ୍ଦ କରିଦେଲା
 #. text in crashui.rs
 #, machine
-	Mister Download Manager stopped responding for a while	Mister Download Manager କିଛି ସମୟ ପାଇଁ ପ୍ରତିକ୍ରିୟା ଦେବା ବନ୍ଦ କରିଦେଲା
+	Files Download Manager stopped responding for a while	Files Download Manager କିଛି ସମୟ ପାଇଁ ପ୍ରତିକ୍ରିୟା ଦେବା ବନ୍ଦ କରିଦେଲା
 #. text in a dialog box
 #. the Exit when done window (#2487), once every download has finished: a countdown, Cancel keeps MDM open
 #. {n} = a number (keep the braces as they are)
 #, machine
-	Mister Download Manager will exit in {n} seconds.	Mister Download Manager {n} ସେକେଣ୍ଡ୍‌ରେ ବନ୍ଦ ହୋଇଯିବ।
+	Files Download Manager will exit in {n} seconds.	Files Download Manager {n} ସେକେଣ୍ଡ୍‌ରେ ବନ୍ଦ ହୋଇଯିବ।
 #. text in the Options window
 #. \\n starts a new line: break lines where they fit the translation
 #, machine
-	Mister Download Manager writes every connection straight into the final\nfile (a sparse part file next to it), so no temporary directory and no\nassembling step are needed.	Mister Download Manager ପ୍ରତ୍ୟେକ ସଂଯୋଗକୁ ସିଧାସଳଖ ଅନ୍ତିମ ଫାଇଲ୍‌ରେ ଲେଖେ (ଏହା ପାଖରେ ଏକ ସ୍ପାର୍ସ ପାର୍ଟ ଫାଇଲ୍), ତେଣୁ କୌଣସି ଅସ୍ଥାୟୀ ଡିରେକ୍ଟୋରୀ ଏବଂ କୌଣସି ଏକତ୍ର କରିବା ପଦକ୍ଷେପ ଆବଶ୍ୟକ ନାହିଁ।
+	Files Download Manager writes every connection straight into the final\nfile (a sparse part file next to it), so no temporary directory and no\nassembling step are needed.	Files Download Manager ପ୍ରତ୍ୟେକ ସଂଯୋଗକୁ ସିଧାସଳଖ ଅନ୍ତିମ ଫାଇଲ୍‌ରେ ଲେଖେ (ଏହା ପାଖରେ ଏକ ସ୍ପାର୍ସ ପାର୍ଟ ଫାଇଲ୍), ତେଣୁ କୌଣସି ଅସ୍ଥାୟୀ ଡିରେକ୍ଟୋରୀ ଏବଂ କୌଣସି ଏକତ୍ର କରିବା ପଦକ୍ଷେପ ଆବଶ୍ୟକ ନାହିଁ।
 #. text in the Help menu's windows (About, updates, shortcuts, Tell a friend); text in phonesystem.rs
 #. {version} = a version number (keep the braces as they are)
 #, machine
-	Mister Download Manager {version} is available (released {date}).	Mister Download Manager {version} ଉପଲବ୍ଧ ଅଛି ({date} ରେ ରିଲିଜ୍ ହୋଇଛି)।
+	Files Download Manager {version} is available (released {date}).	Files Download Manager {version} ଉପଲବ୍ଧ ଅଛି ({date} ରେ ରିଲିଜ୍ ହୋଇଛି)।
 #. text in helpers.rs
 #. Video helpers: {version} = the version of MDM's own copy
 #. {version} = a version number (keep the braces as they are)
 #, machine
-	Mister Download Manager's own copy, version {version}	Mister Download Managerର ନିଜସ୍ୱ କପି, ସଂସ୍କରଣ {version}
+	Files Download Manager's own copy, version {version}	Files Download Managerର ନିଜସ୍ୱ କପି, ସଂସ୍କରଣ {version}
 #. text in unix.rs
 #. Linux, at start, on the terminal: the libraries an X11 window needs aren't installed, so the window opens through Wayland instead, where menus can't be placed under what was clicked; {libraries} = their file names, left as they are
 #, machine
-	Mister Download Manager's X11 window needs {libraries}, which this system lacks: it opens on Wayland instead, where its menus may open away from their titles.	Mister Download Managerର X11 ୱିଣ୍ଡୋ ପାଇଁ {libraries} ଆବଶ୍ୟକ, ଯାହା ଏହି ସିଷ୍ଟମ୍‌ରେ ନାହିଁ: ଏହା ବଦଳରେ Wayland ରେ ଖୋଲୁଛି, ଯେଉଁଠାରେ ଏହାର ମେନୁଗୁଡ଼ିକ ସେମାନଙ୍କ ଶୀର୍ଷକଠାରୁ ଦୂରରେ ଖୋଲିପାରେ।
+	Files Download Manager's X11 window needs {libraries}, which this system lacks: it opens on Wayland instead, where its menus may open away from their titles.	Files Download Managerର X11 ୱିଣ୍ଡୋ ପାଇଁ {libraries} ଆବଶ୍ୟକ, ଯାହା ଏହି ସିଷ୍ଟମ୍‌ରେ ନାହିଁ: ଏହା ବଦଳରେ Wayland ରେ ଖୋଲୁଛି, ଯେଉଁଠାରେ ଏହାର ମେନୁଗୁଡ଼ିକ ସେମାନଙ୍କ ଶୀର୍ଷକଠାରୁ ଦୂରରେ ଖୋଲିପାରେ।
 #. text in phonefiletree.rs
 #. a torrent folder's download priority when its files have different ones
 #, machine
@@ -6812,7 +6812,7 @@
 #. text in netcheck.rs
 #. the network notice's steps (#2545) for Avast; Protection, Firewall, Settings, View Firewall rules, Application rules, Apps, Blocked, Unblock are Avast's own names
 #, machine
-	Open Avast → Protection → Firewall → Settings → View Firewall rules → Application rules, and let Mister Download Manager connect. If it is listed under Firewall → Apps → Blocked, choose Unblock.	Avast ଖୋଲନ୍ତୁ → Protection → Firewall → Settings → View Firewall rules → Application rules, ଏବଂ Mister Download Manager କୁ ସଂଯୋଗ କରିବାକୁ ଦିଅନ୍ତୁ। ଯଦି ଏହା Firewall → Apps → Blocked ଅଧୀନରେ ତାଲିକାଭୁକ୍ତ ଅଛି, ତେବେ Unblock ବାଛନ୍ତୁ।
+	Open Avast → Protection → Firewall → Settings → View Firewall rules → Application rules, and let Files Download Manager connect. If it is listed under Firewall → Apps → Blocked, choose Unblock.	Avast ଖୋଲନ୍ତୁ → Protection → Firewall → Settings → View Firewall rules → Application rules, ଏବଂ Files Download Manager କୁ ସଂଯୋଗ କରିବାକୁ ଦିଅନ୍ତୁ। ଯଦି ଏହା Firewall → Apps → Blocked ଅଧୀନରେ ତାଲିକାଭୁକ୍ତ ଅଛି, ତେବେ Unblock ବାଛନ୍ତୁ।
 #. text in netcheck.rs
 #. the network notice's steps (#2545) for AVG; Menu, Settings, Basic Protection, Enhanced Firewall, View Firewall Rules, Application Rules, More, Allow new app are AVG's own names; {program} = MDM's program file
 #, machine
@@ -6856,26 +6856,26 @@
 #. text in netcheck.rs
 #. the network notice's steps (#2545) for Kaspersky; Settings, Security settings, Firewall, Application rules, Details and rules, Allow are Kaspersky's own names
 #, machine
-	Open Kaspersky → Settings → Security settings → Firewall → Application rules, find Mister Download Manager, open Details and rules, and set its network rules to Allow.	Kaspersky ଖୋଲନ୍ତୁ → Settings → Security settings → Firewall → Application rules, Mister Download Manager ଖୋଜନ୍ତୁ, Details and rules ଖୋଲନ୍ତୁ, ଏବଂ ଏହାର ନେଟୱାର୍କ ନିୟମଗୁଡ଼ିକୁ Allow ରେ ସେଟ୍ କରନ୍ତୁ।
+	Open Kaspersky → Settings → Security settings → Firewall → Application rules, find Files Download Manager, open Details and rules, and set its network rules to Allow.	Kaspersky ଖୋଲନ୍ତୁ → Settings → Security settings → Firewall → Application rules, Files Download Manager ଖୋଜନ୍ତୁ, Details and rules ଖୋଲନ୍ତୁ, ଏବଂ ଏହାର ନେଟୱାର୍କ ନିୟମଗୁଡ଼ିକୁ Allow ରେ ସେଟ୍ କରନ୍ତୁ।
 #. text in phonesystem.rs
 #. the phone's first start: a row that opens Android's "Open by default" settings of MDM
 #, machine
-	Open links with Mister Download Manager	Mister Download Manager ସହିତ ଲିଙ୍କ୍ ଖୋଲନ୍ତୁ
+	Open links with Files Download Manager	Files Download Manager ସହିତ ଲିଙ୍କ୍ ଖୋଲନ୍ତୁ
 #. checkbox in the Add torrent window
 #, machine
-	Open magnet links and .torrent files with Mister Download Manager	Mister Download Manager ସହିତ ମ୍ୟାଗ୍ନେଟ୍ ଲିଙ୍କ୍ ଏବଂ .torrent ଫାଇଲ୍ ଖୋଲନ୍ତୁ
+	Open magnet links and .torrent files with Files Download Manager	Files Download Manager ସହିତ ମ୍ୟାଗ୍ନେଟ୍ ଲିଙ୍କ୍ ଏବଂ .torrent ଫାଇଲ୍ ଖୋଲନ୍ତୁ
 #. text in netcheck.rs
 #. the network notice's steps (#2545) for McAfee; Firewall, Settings, Internet Connections for Programs, Add are McAfee's own names; {program} = MDM's program file
 #, machine
-	Open McAfee → Firewall → Settings → Internet Connections for Programs, and give Mister Download Manager full access (or Add {program}).	McAfee ଖୋଲନ୍ତୁ → Firewall → Settings → Internet Connections for Programs, ଏବଂ Mister Download Manager କୁ ସମ୍ପୂର୍ଣ୍ଣ ଆକ୍ସେସ୍ ଦିଅନ୍ତୁ (କିମ୍ବା {program} Add କରନ୍ତୁ)।
+	Open McAfee → Firewall → Settings → Internet Connections for Programs, and give Files Download Manager full access (or Add {program}).	McAfee ଖୋଲନ୍ତୁ → Firewall → Settings → Internet Connections for Programs, ଏବଂ Files Download Manager କୁ ସମ୍ପୂର୍ଣ୍ଣ ଆକ୍ସେସ୍ ଦିଅନ୍ତୁ (କିମ୍ବା {program} Add କରନ୍ତୁ)।
 #. text in minimode.rs; text in the tray icon's menu; text in traypanel.rs
 #. the notification-area icon's panel (#1365): its button that opens the main window (also the tray menu's first item)
 #, machine
-	Open Mister Download Manager	Mister Download Manager ଖୋଲନ୍ତୁ
+	Open Files Download Manager	Files Download Manager ଖୋଲନ୍ତୁ
 #. text in netcheck.rs
 #. the network notice's steps (#2545) for Norton; Security, Advanced Security, Network, Smart Firewall, Program Control, Allow are Norton's own names
 #, machine
-	Open Norton → Security → Advanced Security → Network → Smart Firewall → Program Control, choose Mister Download Manager and set its access to Allow.	Norton ଖୋଲନ୍ତୁ → Security → Advanced Security → Network → Smart Firewall → Program Control, Mister Download Manager ବାଛନ୍ତୁ ଏବଂ ଏହାର ଆକ୍ସେସ୍ Allow ରେ ସେଟ୍ କରନ୍ତୁ।
+	Open Norton → Security → Advanced Security → Network → Smart Firewall → Program Control, choose Files Download Manager and set its access to Allow.	Norton ଖୋଲନ୍ତୁ → Security → Advanced Security → Network → Smart Firewall → Program Control, Files Download Manager ବାଛନ୍ତୁ ଏବଂ ଏହାର ଆକ୍ସେସ୍ Allow ରେ ସେଟ୍ କରନ୍ତୁ।
 #. button in the Refresh download address window
 #. verb: open the download's web page in the browser
 #, machine
@@ -7039,7 +7039,7 @@
 #. text in remote.rs
 #. remote control page (on a phone): title of the pairing screen
 #, machine
-	Pair with Mister Download Manager	Mister Download Manager ସହିତ ଯୋଡ଼ନ୍ତୁ
+	Pair with Files Download Manager	Files Download Manager ସହିତ ଯୋଡ଼ନ୍ତୁ
 #. text in the Options window
 #. column title: when the device was paired
 #, machine
@@ -8105,7 +8105,7 @@
 	Select or unselect the download with the dotted outline	ଡଟ୍ ରେଖା ଥିବା ଡାଉନଲୋଡ୍ ଚୟନ କରନ୍ତୁ କିମ୍ବା ଅଚୟନ କରନ୍ତୁ
 #. group box title in the Options window
 #, machine
-	Select sounds for Mister Download Manager events	Mister Download Manager ଇଭେଣ୍ଟଗୁଡ଼ିକ ପାଇଁ ଶବ୍ଦ ଚୟନ କରନ୍ତୁ
+	Select sounds for Files Download Manager events	Files Download Manager ଇଭେଣ୍ଟଗୁଡ଼ିକ ପାଇଁ ଶବ୍ଦ ଚୟନ କରନ୍ତୁ
 #. what a keyboard shortcut does in the Help menu's windows (About, updates, shortcuts, Tell a friend)
 #, machine
 	Select the downloads in the box	ବକ୍ସରେ ଥିବା ଡାଉନଲୋଡ୍ ଗୁଡ଼ିକୁ ଚୟନ କରନ୍ତୁ
@@ -8280,7 +8280,7 @@
 #. text in phone.rs
 #. the phone's empty list, under "No downloads yet"
 #, machine
-	Share a link to Mister Download Manager from any app, or copy it and tap Add link.	ଯେକୌଣସି ଆପ୍‌ରୁ Mister Download Manager କୁ ଏକ ଲିଙ୍କ୍ ସେୟାର୍ କରନ୍ତୁ, କିମ୍ବା ଏହାକୁ କପି କରି ଲିଙ୍କ୍ ଯୋଡ଼ନ୍ତୁ ଉପରେ ଟ୍ୟାପ୍ କରନ୍ତୁ।
+	Share a link to Files Download Manager from any app, or copy it and tap Add link.	ଯେକୌଣସି ଆପ୍‌ରୁ Files Download Manager କୁ ଏକ ଲିଙ୍କ୍ ସେୟାର୍ କରନ୍ତୁ, କିମ୍ବା ଏହାକୁ କପି କରି ଲିଙ୍କ୍ ଯୋଡ଼ନ୍ତୁ ଉପରେ ଟ୍ୟାପ୍ କରନ୍ତୁ।
 #. text in phonedl.rs; window title in sharelimits.rs; text in sharelimits.rs
 #. the phone's selection menu: the torrent's own share limits
 #. Share limits window title (a torrent's own limits for sharing it once finished)
@@ -8310,7 +8310,7 @@
 #. text in phonesystem.rs
 #. the phone's Help page: the answer to "How do I download from another app?"
 #, machine
-	Share the link (or the page) and choose Mister Download Manager. Or copy it, open the app and tap Add link.	ଲିଙ୍କ୍ (ବା ପୃଷ୍ଠା) ସେୟାର୍ କରନ୍ତୁ ଏବଂ Mister Download Manager ବାଛନ୍ତୁ। କିମ୍ବା ଏହାକୁ କପି କରନ୍ତୁ, ଆପ୍ ଖୋଲନ୍ତୁ ଏବଂ ଲିଙ୍କ୍ ଯୋଡ଼ନ୍ତୁ ଉପରେ ଟ୍ୟାପ୍ କରନ୍ତୁ।
+	Share the link (or the page) and choose Files Download Manager. Or copy it, open the app and tap Add link.	ଲିଙ୍କ୍ (ବା ପୃଷ୍ଠା) ସେୟାର୍ କରନ୍ତୁ ଏବଂ Files Download Manager ବାଛନ୍ତୁ। କିମ୍ବା ଏହାକୁ କପି କରନ୍ତୁ, ଆପ୍ ଖୋଲନ୍ତୁ ଏବଂ ଲିଙ୍କ୍ ଯୋଡ଼ନ୍ତୁ ଉପରେ ଟ୍ୟାପ୍ କରନ୍ତୁ।
 #. text in phonetorrent.rs; text in a download's progress window
 #. a torrent's General tab: how long it has been shared once finished, in all
 #, machine
@@ -8841,7 +8841,7 @@
 	Start download at	ଏହି ସମୟରେ ଡାଉନଲୋଡ୍ ଆରମ୍ଭ କରନ୍ତୁ
 #. checkbox in the Scheduler window
 #, machine
-	Start download on Mister Download Manager startup	Mister Download Manager ଆରମ୍ଭ ହେଲେ ଡାଉନଲୋଡ୍ ଆରମ୍ଭ କରନ୍ତୁ
+	Start download on Files Download Manager startup	Files Download Manager ଆରମ୍ଭ ହେଲେ ଡାଉନଲୋଡ୍ ଆରମ୍ଭ କରନ୍ତୁ
 #. checkbox in the Options window; text in settingsnames.rs
 #, machine
 	Start downloading immediately while displaying "Download File Info" dialog	"ଡାଉନଲୋଡ୍ ଫାଇଲ୍ ସୂଚନା" ଡାଇଲଗ୍ ଦେଖାଇବା ସମୟରେ ତୁରନ୍ତ ଡାଉନଲୋଡ୍ ଆରମ୍ଭ କରନ୍ତୁ
@@ -8910,7 +8910,7 @@
 #, machine
 	Started with the computer, it starts minimized: no notification area shows its icon here	କମ୍ପ୍ୟୁଟର ସହିତ ଆରମ୍ଭ ହୋଇ, ଏହା ଛୋଟ ହୋଇ ଆରମ୍ଭ ହୁଏ: ଏଠାରେ କୌଣସି ବିଜ୍ଞପ୍ତି କ୍ଷେତ୍ର ଏହାର ଆଇକନ୍ ଦେଖାଏ ନାହିଁ
 #. text in the Options window
-#. tooltip of "Launch Mister Download Manager on startup": started with the computer, MDM's window stays hidden, its icon in the notification area (system tray)
+#. tooltip of "Launch Files Download Manager on startup": started with the computer, MDM's window stays hidden, its icon in the notification area (system tray)
 #, machine
 	Started with the computer, it waits in the notification area	କମ୍ପ୍ୟୁଟର ସହିତ ଆରମ୍ଭ ହୋଇ, ଏହା ବିଜ୍ଞପ୍ତି କ୍ଷେତ୍ରରେ ଅପେକ୍ଷା କରେ
 #. message or event log entry in the main window
@@ -8918,7 +8918,7 @@
 #, machine
 	Started with yt-dlp {version} ({format})	yt-dlp {version} ({format}) ସହିତ ଆରମ୍ଭ ହେଲା
 #. text in android.rs
-#. the phone's notification while Mister Download Manager, closed, waits a moment for a queue's start time to start it; {queue} = the queue's name
+#. the phone's notification while Files Download Manager, closed, waits a moment for a queue's start time to start it; {queue} = the queue's name
 #. {queue} = a queue name such as "Main queue" (keep the braces as they are)
 #, machine
 	Starting the queue "{queue}" at its start time	ନିର୍ଦ୍ଦିଷ୍ଟ ସମୟରେ "{queue}" ଧାଡ଼ି ଆରମ୍ଭ ହେଉଛି
@@ -9229,7 +9229,7 @@
 #, machine
 	Tap to open it and try again	ଏହାକୁ ଖୋଲିବା ଏବଂ ପୁଣି ଚେଷ୍ଟା କରିବା ପାଇଁ ଟ୍ୟାପ୍ କରନ୍ତୁ
 #. text in android.rs
-#. the phone's notice at a queue's start time, under "The queue … is due to start": a tap opens Mister Download Manager and starts the queue
+#. the phone's notice at a queue's start time, under "The queue … is due to start": a tap opens Files Download Manager and starts the queue
 #, machine
 	Tap to start it now	ଏହାକୁ ବର୍ତ୍ତମାନ ଆରମ୍ଭ କରିବା ପାଇଁ ଟ୍ୟାପ୍ କରନ୍ତୁ
 #. text in phoneoptions.rs
@@ -9394,11 +9394,11 @@
 #. text in extension.rs
 #. a check of Test browser integration: the browsers find MDM's helper program
 #, machine
-	The browsers can find Mister Download Manager	ବ୍ରାଉଜର୍‌ଗୁଡ଼ିକ Mister Download Manager ଖୋଜିପାରୁଛନ୍ତି
+	The browsers can find Files Download Manager	ବ୍ରାଉଜର୍‌ଗୁଡ଼ିକ Files Download Manager ଖୋଜିପାରୁଛନ୍ତି
 #. text in extension.rs
 #. under "An older registry entry is in the way" (Test browser integration, Windows): the entry is in the part of the registry 32-bit programs use, which the browsers read before the right entry; it leads to another copy of MDM or to one that was deleted; then what the Set it up button does about it
 #, machine
-	The browsers read it before the right one, and it leads to another copy of Mister Download Manager or to one that is gone. Set it up gives your account an entry of its own, which the browsers read first.	ବ୍ରାଉଜର୍‌ଗୁଡ଼ିକ ସଠିକ୍ ଏଣ୍ଟ୍ରି ପୂର୍ବରୁ ଏହାକୁ ପଢ଼ନ୍ତି, ଏବଂ ଏହା Mister Download Managerର ଅନ୍ୟ ଏକ କପିକୁ କିମ୍ବା ହଟାଇଦିଆଯାଇଥିବା କପିକୁ ନିର୍ଦ୍ଦେଶ କରେ। Set it up ଆପଣଙ୍କ ଆକାଉଣ୍ଟ ପାଇଁ ଏକ ଅଲଗା ଏଣ୍ଟ୍ରି ସୃଷ୍ଟି କରେ, ଯାହାକୁ ବ୍ରାଉଜର୍‌ଗୁଡ଼ିକ ପ୍ରଥମେ ପଢ଼ନ୍ତି।
+	The browsers read it before the right one, and it leads to another copy of Files Download Manager or to one that is gone. Set it up gives your account an entry of its own, which the browsers read first.	ବ୍ରାଉଜର୍‌ଗୁଡ଼ିକ ସଠିକ୍ ଏଣ୍ଟ୍ରି ପୂର୍ବରୁ ଏହାକୁ ପଢ଼ନ୍ତି, ଏବଂ ଏହା Files Download Managerର ଅନ୍ୟ ଏକ କପିକୁ କିମ୍ବା ହଟାଇଦିଆଯାଇଥିବା କପିକୁ ନିର୍ଦ୍ଦେଶ କରେ। Set it up ଆପଣଙ୍କ ଆକାଉଣ୍ଟ ପାଇଁ ଏକ ଅଲଗା ଏଣ୍ଟ୍ରି ସୃଷ୍ଟି କରେ, ଯାହାକୁ ବ୍ରାଉଜର୍‌ଗୁଡ଼ିକ ପ୍ରଥମେ ପଢ଼ନ୍ତି।
 #. text in phonebrowser.rs
 #. the phone's browser, the lock's sheet: why a site's certificate isn't valid
 #, machine
@@ -9469,7 +9469,7 @@
 #. text in the Scheduler window
 #. tooltip on the Scheduler's "Wake the computer to run this queue"
 #, machine
-	The computer is woken a minute before the start time and kept awake while the queue runs. Mister Download Manager has to be running (it can wait in the notification area).	ଆରମ୍ଭ ସମୟର ଏକ ମିନିଟ୍ ପୂର୍ବରୁ କମ୍ପ୍ୟୁଟର୍‌କୁ ଜାଗ୍ରତ କରାଯାଏ ଏବଂ କ୍ୟୁ ଚାଲୁଥିବାବେଳେ ଜାଗ୍ରତ ରଖାଯାଏ। Mister Download Manager ଚାଲୁ ରହିବା ଆବଶ୍ୟକ (ଏହା ନୋଟିଫିକେସନ୍ କ୍ଷେତ୍ରରେ ଅପେକ୍ଷା କରିପାରେ)।
+	The computer is woken a minute before the start time and kept awake while the queue runs. Files Download Manager has to be running (it can wait in the notification area).	ଆରମ୍ଭ ସମୟର ଏକ ମିନିଟ୍ ପୂର୍ବରୁ କମ୍ପ୍ୟୁଟର୍‌କୁ ଜାଗ୍ରତ କରାଯାଏ ଏବଂ କ୍ୟୁ ଚାଲୁଥିବାବେଳେ ଜାଗ୍ରତ ରଖାଯାଏ। Files Download Manager ଚାଲୁ ରହିବା ଆବଶ୍ୟକ (ଏହା ନୋଟିଫିକେସନ୍ କ୍ଷେତ୍ରରେ ଅପେକ୍ଷା କରିପାରେ)।
 #. text in the Scheduler window
 #. the Scheduler, under "Wake the computer to run this queue": when it will happen; {date} = e.g. 06/11/2026, {time} = e.g. 22:59:00
 #. {time} = a time of day (keep the braces as they are)
@@ -9800,7 +9800,7 @@
 #, machine
 	The proxy's user name and password can't hold line breaks or tabs	ପ୍ରକ୍ସିର ଉପଭୋକ୍ତା ନାମ ଏବଂ ପାସୱାର୍ଡରେ ଲାଇନ୍ ବ୍ରେକ୍ କିମ୍ବା ଟ୍ୟାବ୍ ରହିପାରିବ ନାହିଁ।
 #. text in android.rs
-#. the phone's notice at a queue's start time when Android doesn't let Mister Download Manager start it while it is closed; {queue} = the queue's name
+#. the phone's notice at a queue's start time when Android doesn't let Files Download Manager start it while it is closed; {queue} = the queue's name
 #. {queue} = a queue name such as "Main queue" (keep the braces as they are)
 #, machine
 	The queue "{queue}" is due to start	ଧାଡ଼ି "{queue}" ଆରମ୍ଭ ହେବାର ସମୟ ହୋଇଛି
@@ -9876,7 +9876,7 @@
 #. text in a dialog box
 #. \\n starts a new line: break lines where they fit the translation
 #, machine
-	The selected download is not complete. Are you sure you want to delete\nit from Mister Download Manager list of downloads?	ଚୟନିତ ଡାଉନଲୋଡ୍ ସମ୍ପୂର୍ଣ୍ଣ ହୋଇନାହିଁ। ଆପଣ ନିଶ୍ଚିତ କି ଆପଣ ଏହାକୁ Mister Download Manager ର ଡାଉନଲୋଡ୍ ତାଲିକାରୁ ଡିଲିଟ୍ କରିବାକୁ ଚାହୁଁଛନ୍ତି?
+	The selected download is not complete. Are you sure you want to delete\nit from Files Download Manager list of downloads?	ଚୟନିତ ଡାଉନଲୋଡ୍ ସମ୍ପୂର୍ଣ୍ଣ ହୋଇନାହିଁ। ଆପଣ ନିଶ୍ଚିତ କି ଆପଣ ଏହାକୁ Files Download Manager ର ଡାଉନଲୋଡ୍ ତାଲିକାରୁ ଡିଲିଟ୍ କରିବାକୁ ଚାହୁଁଛନ୍ତି?
 #. text in the Download video window
 #, machine
 	The selected quality is no longer available. Choose another quality.	ଚୟନିତ ଗୁଣବତ୍ତା ଆଉ ଉପଲବ୍ଧ ନାହିଁ। ଅନ୍ୟ ଏକ ଗୁଣବତ୍ତା ବାଛନ୍ତୁ।
@@ -10207,7 +10207,7 @@
 #. text in the Options window; text in phonesettings.rs
 #. Import settings: the settings were exported by a newer version of MDM
 #, machine
-	They come from a newer Mister Download Manager: what this version doesn't know is kept for when it is updated.	ସେଗୁଡ଼ିକ ଏକ ନୂତନ Mister Download Managerରୁ ଆସିଛି: ଏହି ସଂସ୍କରଣ ଯାହା ଜାଣିନାହିଁ ତାହା ଅପଡେଟ୍ ହେବା ସମୟ ପାଇଁ ସାଇତି ରଖାଯାଇଛି।
+	They come from a newer Files Download Manager: what this version doesn't know is kept for when it is updated.	ସେଗୁଡ଼ିକ ଏକ ନୂତନ Files Download Managerରୁ ଆସିଛି: ଏହି ସଂସ୍କରଣ ଯାହା ଜାଣିନାହିଁ ତାହା ଅପଡେଟ୍ ହେବା ସମୟ ପାଇଁ ସାଇତି ରଖାଯାଇଛି।
 #. text in partpack.rs
 #. Export unfinished download, under "Include request headers and cookies": why they are left out unless ticked
 #, machine
@@ -10263,7 +10263,7 @@
 #. text in the Help menu's windows (About, updates, shortcuts, Tell a friend)
 #. Check for updates, offered once by the copy of MDM made for Windows 7 when it runs on Windows 10 or 11: what it is
 #, machine
-	This copy of Mister Download Manager is made for Windows 7, and this PC runs a newer Windows.	Mister Download Manager ର ଏହି କପି Windows 7 ପାଇଁ ନିର୍ମିତ, ଏବଂ ଏହି PC ଏକ ନୂତନ Windows ଚଳାଉଛି।
+	This copy of Files Download Manager is made for Windows 7, and this PC runs a newer Windows.	Files Download Manager ର ଏହି କପି Windows 7 ପାଇଁ ନିର୍ମିତ, ଏବଂ ଏହି PC ଏକ ନୂତନ Windows ଚଳାଉଛି।
 #. text in extension.rs
 #. a check of Test browser integration: MDM was started from inside a zip (or from the temporary folder), which is deleted after it quits, so it can't be connected to the browsers
 #, machine
@@ -10287,12 +10287,12 @@
 #. text in phonebrowser.rs
 #. the phone's browser: a page's download MDM can't take (made by the page itself, a blob: or data: address)
 #, machine
-	This download is made by the page itself, and can't be handed to Mister Download Manager.	ଏହି ଡାଉନଲୋଡ୍ ପୃଷ୍ଠା ଦ୍ୱାରା ନିଜେ ତିଆରି ହୋଇଛି, ଏବଂ Mister Download Managerକୁ ହସ୍ତାନ୍ତର କରାଯାଇପାରିବ ନାହିଁ।
+	This download is made by the page itself, and can't be handed to Files Download Manager.	ଏହି ଡାଉନଲୋଡ୍ ପୃଷ୍ଠା ଦ୍ୱାରା ନିଜେ ତିଆରି ହୋଇଛି, ଏବଂ Files Download Managerକୁ ହସ୍ତାନ୍ତର କରାଯାଇପାରିବ ନାହିଁ।
 #. text in listbackup.rs
 #. Import download list: the file was saved by a newer version of MDM whose list this one can't read; {version} = that version, like 0.9.0
 #. {version} = a version number (keep the braces as they are)
 #, machine
-	This download list was saved by a newer Mister Download Manager ({version}), and this version can't read its downloads. Update MDM, then import it again.	ଏହି ଡାଉନଲୋଡ୍ ତାଲିକା ଏକ ନୂତନ Mister Download Manager ({version}) ଦ୍ୱାରା ସେଭ୍ କରାଯାଇଥିଲା, ଏବଂ ଏହି ସଂସ୍କରଣ ଏହାର ଡାଉନଲୋଡ୍ ପଢ଼ିପାରିବ ନାହିଁ। MDM ଅପଡେଟ୍ କରନ୍ତୁ, ତା'ପରେ ଏହାକୁ ପୁଣି ଇମ୍ପୋର୍ଟ କରନ୍ତୁ।
+	This download list was saved by a newer Files Download Manager ({version}), and this version can't read its downloads. Update MDM, then import it again.	ଏହି ଡାଉନଲୋଡ୍ ତାଲିକା ଏକ ନୂତନ Files Download Manager ({version}) ଦ୍ୱାରା ସେଭ୍ କରାଯାଇଥିଲା, ଏବଂ ଏହି ସଂସ୍କରଣ ଏହାର ଡାଉନଲୋଡ୍ ପଢ଼ିପାରିବ ନାହିଁ। MDM ଅପଡେଟ୍ କରନ୍ତୁ, ତା'ପରେ ଏହାକୁ ପୁଣି ଇମ୍ପୋର୍ଟ କରନ୍ତୁ।
 #. text in rssdlg.rs
 #. RSS feeds window: in the empty list of articles of a feed that has none
 #, machine
@@ -10328,11 +10328,11 @@
 #. text in listbackup.rs
 #. Import download list: the file picked is something else than a download list saved with Tasks → Export → Download list backup...
 #, machine
-	This file isn't a Mister Download Manager download list. Save one with Tasks → Export → Download list backup... in the other MDM.	ଏହି ଫାଇଲ୍‌ଟି ଏକ Mister Download Manager ଡାଉନଲୋଡ୍ ତାଲିକା ନୁହେଁ। ଅନ୍ୟ MDM ରେ କାର୍ଯ୍ୟ → ଏକ୍ସପୋର୍ଟ → ଡାଉନଲୋଡ୍ ତାଲିକା ବ୍ୟାକଅପ୍... ବ୍ୟବହାର କରି ଗୋଟିଏ ସେଭ୍ କରନ୍ତୁ।
+	This file isn't a Files Download Manager download list. Save one with Tasks → Export → Download list backup... in the other MDM.	ଏହି ଫାଇଲ୍‌ଟି ଏକ Files Download Manager ଡାଉନଲୋଡ୍ ତାଲିକା ନୁହେଁ। ଅନ୍ୟ MDM ରେ କାର୍ଯ୍ୟ → ଏକ୍ସପୋର୍ଟ → ଡାଉନଲୋଡ୍ ତାଲିକା ବ୍ୟାକଅପ୍... ବ୍ୟବହାର କରି ଗୋଟିଏ ସେଭ୍ କରନ୍ତୁ।
 #. text in partpack.rs
 #. Import unfinished download: the file picked isn't one (not made by Export unfinished download, or cut short while it was copied)
 #, machine
-	This file isn't an unfinished download exported by Mister Download Manager, or it is cut short.	ଏହି ଫାଇଲ୍‌ଟି Mister Download Manager ଦ୍ୱାରା ଏକ୍ସପୋର୍ଟ କରାଯାଇଥିବା ଅସମ୍ପୂର୍ଣ୍ଣ ଡାଉନଲୋଡ୍ ନୁହେଁ, କିମ୍ବା ଏହା ଅଧାରୁ କଟିଯାଇଛି।
+	This file isn't an unfinished download exported by Files Download Manager, or it is cut short.	ଏହି ଫାଇଲ୍‌ଟି Files Download Manager ଦ୍ୱାରା ଏକ୍ସପୋର୍ଟ କରାଯାଇଥିବା ଅସମ୍ପୂର୍ଣ୍ଣ ଡାଉନଲୋଡ୍ ନୁହେଁ, କିମ୍ବା ଏହା ଅଧାରୁ କଟିଯାଇଛି।
 #. text in torrent downloads
 #. Rename inside a torrent: the file or folder isn't in it (any more)
 #, machine
@@ -10341,7 +10341,7 @@
 #. Import unfinished download: the file was made by a newer MDM; {version} is its version number (like 0.7.0)
 #. {version} = a version number (keep the braces as they are)
 #, machine
-	This file was exported by a newer Mister Download Manager ({version}): update this one to import it.	ଏହି ଫାଇଲ୍‌ଟି ଏକ ନୂତନ Mister Download Manager ({version}) ଦ୍ୱାରା ଏକ୍ସପୋର୍ଟ କରାଯାଇଥିଲା: ଏହାକୁ ଇମ୍ପୋର୍ଟ କରିବା ପାଇଁ ଏହି MDM ଅପଡେଟ୍ କରନ୍ତୁ।
+	This file was exported by a newer Files Download Manager ({version}): update this one to import it.	ଏହି ଫାଇଲ୍‌ଟି ଏକ ନୂତନ Files Download Manager ({version}) ଦ୍ୱାରା ଏକ୍ସପୋର୍ଟ କରାଯାଇଥିଲା: ଏହାକୁ ଇମ୍ପୋର୍ଟ କରିବା ପାଇଁ ଏହି MDM ଅପଡେଟ୍ କରନ୍ତୁ।
 #. message or event log entry in the main window
 #. a download's log: its folder can't be written, so it goes on in another folder; {folder} = that folder
 #, machine
@@ -10364,7 +10364,7 @@
 #. text in the Link grabber window
 #. Link grabber, the hover tip of a Google Drive folder's status: the folder isn't shared with everyone; how to send it with the browser's sign-in (the browser's right-click command, keep its name as the browser extension shows it)
 #, machine
-	This Google Drive folder needs you to sign in: sign in to Google in your browser, then right-click the folder's link there and choose Download with Mister Download Manager.	ଏହି Google Drive ଫୋଲ୍ଡର୍ ପାଇଁ ଆପଣଙ୍କୁ ସାଇନ୍ ଇନ୍ କରିବାକୁ ପଡ଼ିବ: ଆପଣଙ୍କ ବ୍ରାଉଜର୍‌ରେ Google ଆକାଉଣ୍ଟରେ ସାଇନ୍ ଇନ୍ କରନ୍ତୁ, ତା’ପରେ ସେଠାରେ ଫୋଲ୍ଡର୍‌ର ଲିଙ୍କ୍ ଉପରେ ରାଇଟ୍-କ୍ଲିକ୍ କରନ୍ତୁ ଏବଂ Mister Download Manager ସହିତ ଡାଉନଲୋଡ୍ ବାଛନ୍ତୁ।
+	This Google Drive folder needs you to sign in: sign in to Google in your browser, then right-click the folder's link there and choose Download with Files Download Manager.	ଏହି Google Drive ଫୋଲ୍ଡର୍ ପାଇଁ ଆପଣଙ୍କୁ ସାଇନ୍ ଇନ୍ କରିବାକୁ ପଡ଼ିବ: ଆପଣଙ୍କ ବ୍ରାଉଜର୍‌ରେ Google ଆକାଉଣ୍ଟରେ ସାଇନ୍ ଇନ୍ କରନ୍ତୁ, ତା’ପରେ ସେଠାରେ ଫୋଲ୍ଡର୍‌ର ଲିଙ୍କ୍ ଉପରେ ରାଇଟ୍-କ୍ଲିକ୍ କରନ୍ତୁ ଏବଂ Files Download Manager ସହିତ ଡାଉନଲୋଡ୍ ବାଛନ୍ତୁ।
 #. text in errors.rs
 #. a download's error: the address is a Google Drive folder, which isn't one file
 #, machine
@@ -10382,15 +10382,15 @@
 	This is the installed copy, not a portable one	ଏହା ସ୍ଥାପିତ କପି, ପୋର୍ଟେବଲ୍ ନୁହେଁ
 #. text in settingsio.rs
 #, machine
-	This is too large to be Mister Download Manager settings.	ଏହା Mister Download Manager ସେଟିଂସ୍ ହେବା ପାଇଁ ଖୁବ୍ ବଡ଼।
+	This is too large to be Files Download Manager settings.	ଏହା Files Download Manager ସେଟିଂସ୍ ହେବା ପାଇଁ ଖୁବ୍ ବଡ଼।
 #. text in errors.rs
 #. Zip preview (#1775): the address isn't a ZIP archive whose list of files MDM can read on the server
 #, machine
 	this isn't a ZIP archive MDM can look inside on the server: download the whole file	ଏହା ଏକ ZIP ଆର୍କାଇଭ୍ ନୁହେଁ ଯାହାକୁ MDM ସର୍ଭରରେ ଦେଖିପାରିବ: ସମଗ୍ର ଫାଇଲ୍ ଡାଉନଲୋଡ୍ କରନ୍ତୁ
 #. text in settingsio.rs
-#. Options → Export / Import settings: what was pasted or picked is something else than settings copied or exported from Mister Download Manager
+#. Options → Export / Import settings: what was pasted or picked is something else than settings copied or exported from Files Download Manager
 #, machine
-	This isn't Mister Download Manager settings. Copy them with Copy as text, or save them with Export to a file, in the other MDM.	ଏହା Mister Download Manager ସେଟିଂସ୍ ନୁହେଁ। ଅନ୍ୟ MDM ରେ ‘ଟେକ୍ସଟ୍ ଭାବେ କପି କରନ୍ତୁ’ ଦ୍ୱାରା କପି କରନ୍ତୁ, କିମ୍ବା ‘ଫାଇଲ୍‌କୁ ଏକ୍ସପୋର୍ଟ କରନ୍ତୁ’ ଦ୍ୱାରା ସେଭ୍ କରନ୍ତୁ।
+	This isn't Files Download Manager settings. Copy them with Copy as text, or save them with Export to a file, in the other MDM.	ଏହା Files Download Manager ସେଟିଂସ୍ ନୁହେଁ। ଅନ୍ୟ MDM ରେ ‘ଟେକ୍ସଟ୍ ଭାବେ କପି କରନ୍ତୁ’ ଦ୍ୱାରା କପି କରନ୍ତୁ, କିମ୍ବା ‘ଫାଇଲ୍‌କୁ ଏକ୍ସପୋର୍ଟ କରନ୍ତୁ’ ଦ୍ୱାରା ସେଭ୍ କରନ୍ତୁ।
 #. text in playlistdlg.rs
 #. in Download video, a playlist or channel that lists no video
 #, machine
@@ -10507,7 +10507,7 @@
 #. why the Google Play version of MDM doesn't download an address; {site} = the site ("youtube.com")
 #. {site} = a web site's name such as "example.com" (keep the braces as they are)
 #, machine
-	This version of Mister Download Manager, from Google Play, doesn't download from {site}.	Google Play ରୁ Mister Download Managerର ଏହି ସଂସ୍କରଣ {site} ରୁ ଡାଉନଲୋଡ୍ କରେ ନାହିଁ।
+	This version of Files Download Manager, from Google Play, doesn't download from {site}.	Google Play ରୁ Files Download Managerର ଏହି ସଂସ୍କରଣ {site} ରୁ ଡାଉନଲୋଡ୍ କରେ ନାହିଁ।
 #. text in errors.rs
 #, machine
 	this version's helpers come with the app and are updated with it	ଏହି ସଂସ୍କରଣର ସହାୟକମାନେ ଆପ୍ ସହିତ ଆସନ୍ତି ଏବଂ ଏହା ସହିତ ଅପଡେଟ୍ ହୁଅନ୍ତି
@@ -10635,7 +10635,7 @@
 #. text in phonesystem.rs
 #. the phone's dialog after a queue's start time is set, when Android's "Alarms & reminders" doesn't allow MDM's alarms; "Alarms & reminders" is the name of Android's setting
 #, machine
-	To start the queue at its start time while Mister Download Manager is closed, Android needs it allowed in Alarms & reminders. Without it, the queue starts by itself only while the app is open; otherwise a notice around the start time lets you start it.	Mister Download Manager ବନ୍ଦ ଥିବା ସମୟରେ ଧାଡ଼ିକୁ ଏହାର ନିର୍ଦ୍ଧାରିତ ସମୟରେ ଆରମ୍ଭ କରିବା ପାଇଁ, Android ର ‘Alarms & reminders’ ରେ ଏହା ଅନୁମୋଦିତ ହେବା ଆବଶ୍ୟକ। ଏହା ବିନା, ଆପ୍ ଖୋଲା ଥିବା ବେଳେ ହିଁ ଧାଡ଼ି ନିଜେ ଆରମ୍ଭ ହୁଏ; ଅନ୍ୟଥା ଆରମ୍ଭ ସମୟ ଆଖପାଖରେ ଏକ ସୂଚନା ଆପଣଙ୍କୁ ଏହା ଆରମ୍ଭ କରିବାକୁ ଦିଏ।
+	To start the queue at its start time while Files Download Manager is closed, Android needs it allowed in Alarms & reminders. Without it, the queue starts by itself only while the app is open; otherwise a notice around the start time lets you start it.	Files Download Manager ବନ୍ଦ ଥିବା ସମୟରେ ଧାଡ଼ିକୁ ଏହାର ନିର୍ଦ୍ଧାରିତ ସମୟରେ ଆରମ୍ଭ କରିବା ପାଇଁ, Android ର ‘Alarms & reminders’ ରେ ଏହା ଅନୁମୋଦିତ ହେବା ଆବଶ୍ୟକ। ଏହା ବିନା, ଆପ୍ ଖୋଲା ଥିବା ବେଳେ ହିଁ ଧାଡ଼ି ନିଜେ ଆରମ୍ଭ ହୁଏ; ଅନ୍ୟଥା ଆରମ୍ଭ ସମୟ ଆଖପାଖରେ ଏକ ସୂଚନା ଆପଣଙ୍କୁ ଏହା ଆରମ୍ଭ କରିବାକୁ ଦିଏ।
 #. text in the Batch download window; text in batchphone.rs
 #, machine
 	To:	ଏଥିପାଇଁ:
@@ -10851,7 +10851,7 @@
 #. text in extension.rs
 #. step 8 of turning on the Safari extension
 #, machine
-	Turn on "Mister Download Manager" and allow it on all websites.	"Mister Download Manager" ଚାଲୁ କରନ୍ତୁ ଏବଂ ଏହାକୁ ସମସ୍ତ ୱେବସାଇଟ୍‌ରେ ଅନୁମତି ଦିଅନ୍ତୁ।
+	Turn on "Files Download Manager" and allow it on all websites.	"Files Download Manager" ଚାଲୁ କରନ୍ତୁ ଏବଂ ଏହାକୁ ସମସ୍ତ ୱେବସାଇଟ୍‌ରେ ଅନୁମତି ଦିଅନ୍ତୁ।
 #. text in extension.rs
 #. step 4 of turning on the Safari extension; the quoted switch name is what Safari's settings show in this language: use Apple's own words for it, or keep the English name when unsure
 #, machine
@@ -11030,7 +11030,7 @@
 #. text in phone.rs
 #. the phone's Browser page, under "The browser is coming soon"
 #, machine
-	Until then, share a link from any browser to Mister Download Manager, or copy it and tap Add link.	ସେପର୍ଯ୍ୟନ୍ତ, ଯେକୌଣସି ବ୍ରାଉଜର୍‌ରୁ Mister Download Managerକୁ ଏକ ଲିଙ୍କ୍ ସେୟାର୍ କରନ୍ତୁ, କିମ୍ବା ଏହାକୁ କପି କରି ଲିଙ୍କ୍ ଯୋଡ଼ନ୍ତୁ ଉପରେ ଟ୍ୟାପ୍ କରନ୍ତୁ।
+	Until then, share a link from any browser to Files Download Manager, or copy it and tap Add link.	ସେପର୍ଯ୍ୟନ୍ତ, ଯେକୌଣସି ବ୍ରାଉଜର୍‌ରୁ Files Download Managerକୁ ଏକ ଲିଙ୍କ୍ ସେୟାର୍ କରନ୍ତୁ, କିମ୍ବା ଏହାକୁ କପି କରି ଲିଙ୍କ୍ ଯୋଡ଼ନ୍ତୁ ଉପରେ ଟ୍ୟାପ୍ କରନ୍ତୁ।
 #. button in the Options window; text in phoneoptions.rs
 #. button (short): move the account up the list (accounts are asked in the list's order)
 #, machine
@@ -11538,7 +11538,7 @@
 #. text in phonesystem.rs; text in setup.rs
 #. title of the first start's setup window (the language, the video helpers, the browser extension)
 #, machine
-	Welcome to Mister Download Manager	Mister Download Managerକୁ ସ୍ୱାଗତ
+	Welcome to Files Download Manager	Files Download Managerକୁ ସ୍ୱାଗତ
 #. text in countries.rs
 #. a country's name (where a download's server is)
 #, machine
@@ -11704,9 +11704,9 @@
 #, machine
 	Windows says {kb} isn't for this computer, so it wasn't installed.	Windows କହୁଛି ଯେ {kb} ଏହି କମ୍ପ୍ୟୁଟର ପାଇଁ ନୁହେଁ, ତେଣୁ ଏହା ଇନଷ୍ଟଲ୍ ହୋଇନାହିଁ।
 #. message or event log entry in the main window
-#. after ticking "Open magnet links and .torrent files with Mister Download Manager", when Windows' Default apps keeps another app; {apps}: their names. "MAGNET" as Windows' Default apps lists it
+#. after ticking "Open magnet links and .torrent files with Files Download Manager", when Windows' Default apps keeps another app; {apps}: their names. "MAGNET" as Windows' Default apps lists it
 #, machine
-	Windows still opens magnet links or .torrent files with {apps}, chosen in Windows' Default apps, where only you can change it. Settings opens there now: pick Mister Download Manager for MAGNET and .torrent.	Windows ଏବେ ମଧ୍ୟ magnet ଲିଙ୍କ୍ କିମ୍ବା .torrent ଫାଇଲ୍‌କୁ {apps} ସହିତ ଖୋଲୁଛି, ଯାହା Windows ର Default apps ରେ ବଛାଯାଇଛି, ଯେଉଁଠାରେ କେବଳ ଆପଣ ଏହାକୁ ପରିବର୍ତ୍ତନ କରିପାରିବେ। ସେଟିଂସ୍ ବର୍ତ୍ତମାନ ସେଠାରେ ଖୋଲୁଛି: MAGNET ଏବଂ .torrent ପାଇଁ Mister Download Manager ବାଛନ୍ତୁ।
+	Windows still opens magnet links or .torrent files with {apps}, chosen in Windows' Default apps, where only you can change it. Settings opens there now: pick Files Download Manager for MAGNET and .torrent.	Windows ଏବେ ମଧ୍ୟ magnet ଲିଙ୍କ୍ କିମ୍ବା .torrent ଫାଇଲ୍‌କୁ {apps} ସହିତ ଖୋଲୁଛି, ଯାହା Windows ର Default apps ରେ ବଛାଯାଇଛି, ଯେଉଁଠାରେ କେବଳ ଆପଣ ଏହାକୁ ପରିବର୍ତ୍ତନ କରିପାରିବେ। ସେଟିଂସ୍ ବର୍ତ୍ତମାନ ସେଠାରେ ଖୋଲୁଛି: MAGNET ଏବଂ .torrent ପାଇଁ Files Download Manager ବାଛନ୍ତୁ।
 #. text in the Scheduler window
 #. the Scheduler, under "Wake the computer to run this queue" (Windows): its power option "Allow wake timers" is off
 #, machine
@@ -11797,7 +11797,7 @@
 #. text in the Help menu's windows (About, updates, shortcuts, Tell a friend); text in phonesystem.rs
 #. {version} = a version number (keep the braces as they are)
 #, machine
-	You have the latest version of Mister Download Manager ({version}).	ଆପଣଙ୍କ ପାଖରେ Mister Download Manager ({version}) ର ସର୍ବଶେଷ ସଂସ୍କରଣ ଅଛି।
+	You have the latest version of Files Download Manager ({version}).	ଆପଣଙ୍କ ପାଖରେ Files Download Manager ({version}) ର ସର୍ବଶେଷ ସଂସ୍କରଣ ଅଛି।
 #. text in the Help menu's windows (About, updates, shortcuts, Tell a friend)
 #. Check for updates, under the new version's line, when MDM was installed by the Linux system's package manager (pacman, ...), which MDM can't update itself
 #. {version} = a version number (keep the braces as they are)
@@ -12129,7 +12129,7 @@
 #. Import unfinished download: what the file holds; {file} = the download's name; {so_far} = like "1.20 GB of 2.00 GB (60%)"; {site} = the site it comes from (like example.com); {version} = the MDM that exported it (like 0.6.0)
 #. {site} = a web site's name such as "example.com"; {version} = a version number (keep the braces as they are)
 #, machine
-	{file}: {so_far} downloaded from {site}, exported by Mister Download Manager {version}.	{file}: {site} ରୁ {so_far} ଡାଉନଲୋଡ୍ ହୋଇଛି, Mister Download Manager {version} ଦ୍ୱାରା ଏକ୍ସପୋର୍ଟ ହୋଇଛି।
+	{file}: {so_far} downloaded from {site}, exported by Files Download Manager {version}.	{file}: {site} ରୁ {so_far} ଡାଉନଲୋଡ୍ ହୋଇଛି, Files Download Manager {version} ଦ୍ୱାରା ଏକ୍ସପୋର୍ଟ ହୋଇଛି।
 #. text in partpack.rs
 #. Export unfinished download: the download and how much of it is on the disk; {file} = its name; {so_far} = like "1.20 GB of 2.00 GB (60%)"
 #, machine
@@ -12471,7 +12471,7 @@
 #. text in helpers.rs
 #. Video helpers: MDM's own Node.js is the JavaScript runtime; {runtime} = "Node.js" and its version
 #, machine
-	{runtime}, Mister Download Manager's own copy	{runtime}, Mister Download Manager ର ନିଜସ୍ୱ କପି
+	{runtime}, Files Download Manager's own copy	{runtime}, Files Download Manager ର ନିଜସ୍ୱ କପି
 #. text in helpers.rs
 #. Video helpers: the JavaScript runtime the person chose; {runtime} = its name and version ("Node.js 24.11.0"), {path} = where it is
 #, machine
@@ -12713,9 +12713,9 @@ column	Transfer rate	ସ୍ଥାନାନ୍ତର ହାର
 #, machine
 column	Upload speed	ଅପଲୋଡ୍ ଗତି
 #. text in the browser extension
-#. in the menu under the download button over a video: the page is a list of videos (a playlist), whose videos are chosen in the app's window; keep the name Mister Download Manager as it is
+#. in the menu under the download button over a video: the page is a list of videos (a playlist), whose videos are chosen in the app's window; keep the name Files Download Manager as it is
 #, machine
-extension	A list of videos: choose them in Mister Download Manager	ଭିଡିଓଗୁଡ଼ିକର ଏକ ତାଲିକା: Mister Download Managerରେ ସେଗୁଡ଼ିକୁ ବାଛନ୍ତୁ
+extension	A list of videos: choose them in Files Download Manager	ଭିଡିଓଗୁଡ଼ିକର ଏକ ତାଲିକା: Files Download Managerରେ ସେଗୁଡ଼ିକୁ ବାଛନ୍ତୁ
 #. text in the browser extension
 #. link after popup_by_hand_firefox in the toolbar button's popup: opens the add-on's page on addons.mozilla.org (Firefox's add-ons store), whose copy Firefox keeps and updates; keep addons.mozilla.org as it is
 #, machine
@@ -12733,7 +12733,7 @@ extension	Added to MDM	MDMକୁ ଯୋଡ଼ାଗଲା
 #, machine
 extension	Added to the queue	କ୍ୟୁରେ ଯୋଡ଼ାଗଲା
 #. text in the browser extension
-#. filter in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads): every download; short
+#. filter in the Downloads tab of the toolbar button's popup (the list of Files Download Manager's newest downloads): every download; short
 #. chip in the menu of the download button over a video, filtering the list of qualities: show every quality (or any file type, any codec); short, one word
 #, machine
 extension	All	ସମସ୍ତ
@@ -12747,9 +12747,9 @@ extension	All qualities and subtitles...	ସମସ୍ତ ଗୁଣବତ୍ତ�
 #, machine
 extension	Allow on all sites	ସମସ୍ତ ସାଇଟ୍‌ରେ ଅନୁମତି ଦିଅନ୍ତୁ
 #. text in the browser extension
-#. choice under Send downloads to: an MDM running on another computer of the network, such as a home server; keep the name Mister Download Manager as it is
+#. choice under Send downloads to: an MDM running on another computer of the network, such as a home server; keep the name Files Download Manager as it is
 #, machine
-extension	Another Mister Download Manager (a server)	ଅନ୍ୟ ଏକ Mister Download Manager (ଏକ ସର୍ଭର)
+extension	Another Files Download Manager (a server)	ଅନ୍ୟ ଏକ Files Download Manager (ଏକ ସର୍ଭର)
 #. text in the browser extension
 #. tab above the list of qualities in the menu under the download button over a video: the choices that are sound only (MP3, Opus and the like); short, one word
 #, machine
@@ -12771,7 +12771,7 @@ extension	best	ସର୍ବୋତ୍ତମ
 #, machine
 extension	Browser extension	ବ୍ରାଉଜର୍ ଏକ୍ସଟେନ୍ସନ୍
 #. text in the browser extension
-#. menu command of the download button over a video: opens its settings in Mister Download Manager
+#. menu command of the download button over a video: opens its settings in Files Download Manager
 #. the trailing ... means it is still going on: keep it
 #, machine
 extension	Button settings...	ବଟନ୍ ସେଟିଙ୍ଗ୍ସ...
@@ -12780,13 +12780,13 @@ extension	Button settings...	ବଟନ୍ ସେଟିଙ୍ଗ୍ସ...
 #, machine
 extension	can't be saved	ସେଭ୍ କରିହେବ ନାହିଁ
 #. text in the browser extension
-#. in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads) when the browser can't reach the app (why is said below it); keep the name Mister Download Manager as it is
+#. in the Downloads tab of the toolbar button's popup (the list of Files Download Manager's newest downloads) when the browser can't reach the app (why is said below it); keep the name Files Download Manager as it is
 #, machine
-extension	Can't reach Mister Download Manager	Mister Download Manager ନିକଟରେ ପହଞ୍ଚିପାରୁ ନାହିଁ
+extension	Can't reach Files Download Manager	Files Download Manager ନିକଟରେ ପହଞ୍ଚିପାରୁ ନାହିଁ
 #. text in the browser extension
-#. in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads) when the other Mister Download Manager (a server) doesn't answer; keep the name Mister Download Manager as it is
+#. in the Downloads tab of the toolbar button's popup (the list of Files Download Manager's newest downloads) when the other Files Download Manager (a server) doesn't answer; keep the name Files Download Manager as it is
 #, machine
-extension	Can't reach the Mister Download Manager at {server}	{server} ରେ ଥିବା Mister Download Manager ନିକଟରେ ପହଞ୍ଚିପାରୁ ନାହିଁ
+extension	Can't reach the Files Download Manager at {server}	{server} ରେ ଥିବା Files Download Manager ନିକଟରେ ପହଞ୍ଚିପାରୁ ନାହିଁ
 #. text in the browser extension
 #. shown briefly on the download button when nothing on the page says which video the player is playing, so nothing was sent
 #, machine
@@ -12796,19 +12796,19 @@ extension	Can't tell which video this is: open its own page and try there	ଏହ
 #, machine
 extension	Cancel	ବାତିଲ୍ କରନ୍ତୁ
 #. text in the browser extension
-#. in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads) when the other Mister Download Manager (a server) doesn't answer; Settings, Send downloads to and Open it are the names of a tab, a section and a button of the popup
+#. in the Downloads tab of the toolbar button's popup (the list of Files Download Manager's newest downloads) when the other Files Download Manager (a server) doesn't answer; Settings, Send downloads to and Open it are the names of a tab, a section and a button of the popup
 #, machine
 extension	Check that it's running, and that this browser accepts its certificate (Settings → Send downloads to → Open it).	ଏହା ଚାଲୁଛି କି ନାହିଁ ଏବଂ ଏହି ବ୍ରାଉଜର୍ ଏହାର ସାର୍ଟିଫିକେଟ୍ ଗ୍ରହଣ କରୁଛି କି ନାହିଁ ଯାଞ୍ଚ କରନ୍ତୁ (ସେଟିଂସ୍ → ଡାଉନଲୋଡ୍‌ଗୁଡ଼ିକୁ ପଠାନ୍ତୁ → ଏହାକୁ ଖୋଲନ୍ତୁ) ।
 #. text in the browser extension
-#. button of the question in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads): takes the finished downloads off the list; verb
+#. button of the question in the Downloads tab of the toolbar button's popup (the list of Files Download Manager's newest downloads): takes the finished downloads off the list; verb
 #, machine
 extension	Clear	ସଫା କରନ୍ତୁ
 #. text in the browser extension
-#. button in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads): takes the finished downloads off the list (their files stay); short
+#. button in the Downloads tab of the toolbar button's popup (the list of Files Download Manager's newest downloads): takes the finished downloads off the list (their files stay); short
 #, machine
 extension	Clear finished	ସମାପ୍ତ ହୋଇଥିବା ସଫା କରନ୍ତୁ
 #. text in the browser extension
-#. title of the question in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads) before the finished downloads are taken off the list
+#. title of the question in the Downloads tab of the toolbar button's popup (the list of Files Download Manager's newest downloads) before the finished downloads are taken off the list
 #, machine
 extension	Clear finished downloads?	ସମାପ୍ତ ହୋଇଥିବା ଡାଉନଲୋଡ୍‌ଗୁଡ଼ିକୁ ସଫା କରିବେ କି?
 #. text in the browser extension
@@ -12820,29 +12820,29 @@ extension	Codec	କୋଡେକ୍
 #, machine
 extension	Connected	ସଂଯୁକ୍ତ
 #. text in the browser extension
-#. the toolbar button's status when the browser reaches the app; keep the name Mister Download Manager as it is
+#. the toolbar button's status when the browser reaches the app; keep the name Files Download Manager as it is
 #, machine
-extension	Connected to Mister Download Manager	Mister Download Manager ସହିତ ସଂଯୁକ୍ତ
+extension	Connected to Files Download Manager	Files Download Manager ସହିତ ସଂଯୁକ୍ତ
 #. text in the browser extension
-#. the toolbar button's status when the browser reaches the app, with the app's version number; keep the name Mister Download Manager as it is
+#. the toolbar button's status when the browser reaches the app, with the app's version number; keep the name Files Download Manager as it is
 #. {version} = a version number (keep the braces as they are)
 #, machine
-extension	Connected to Mister Download Manager {version}	Mister Download Manager {version} ସହିତ ସଂଯୁକ୍ତ
+extension	Connected to Files Download Manager {version}	Files Download Manager {version} ସହିତ ସଂଯୁକ୍ତ
 #. text in the browser extension
 #. under the extension's name in the toolbar button's popup: the browser reaches the app; its version follows; short
 #. {version} = a version number (keep the braces as they are)
 #, machine
 extension	Connected · {version}	ସଂଯୁକ୍ତ · {version}
 #. text in the browser extension
-#. said briefly in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads) after Copy file
+#. said briefly in the Downloads tab of the toolbar button's popup (the list of Files Download Manager's newest downloads) after Copy file
 #, machine
 extension	Copied {file}. Paste it into a folder, a chat or a message.	{file} କପି ହେଲା। ଏହାକୁ ଏକ ଫୋଲ୍ଡର୍, ଏକ ଚାଟ୍ କିମ୍ବା ଏକ ମେସେଜ୍‌ରେ ପେଷ୍ଟ କରନ୍ତୁ।
 #. text in the browser extension
-#. command in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads): puts the file itself on the clipboard, to paste it into a folder, a chat or a message
+#. command in the Downloads tab of the toolbar button's popup (the list of Files Download Manager's newest downloads): puts the file itself on the clipboard, to paste it into a folder, a chat or a message
 #, machine
 extension	Copy file	ଫାଇଲ୍ କପି କରନ୍ତୁ
 #. text in the browser extension
-#. command in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads): copies the download's address
+#. command in the Downloads tab of the toolbar button's popup (the list of Files Download Manager's newest downloads): copies the download's address
 #, machine
 extension	Copy link	ଲିଙ୍କ୍ କପି କରନ୍ତୁ
 #. text in the browser extension
@@ -12850,21 +12850,21 @@ extension	Copy link	ଲିଙ୍କ୍ କପି କରନ୍ତୁ
 #, machine
 extension	Could not look it up	ଏହାକୁ ଖୋଜି ହେଲା ନାହିଁ
 #. text in the browser extension
-#. button of the question in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads): deletes the file; verb
+#. button of the question in the Downloads tab of the toolbar button's popup (the list of Files Download Manager's newest downloads): deletes the file; verb
 #, machine
 extension	Delete	ଡିଲିଟ୍ କରନ୍ତୁ
 #. text in the browser extension
-#. command in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads): takes the download off the list and deletes its file from the disk (it asks first)
+#. command in the Downloads tab of the toolbar button's popup (the list of Files Download Manager's newest downloads): takes the download off the list and deletes its file from the disk (it asks first)
 #. the trailing ... means it is still going on: keep it
 #, machine
 extension	Delete file...	ଫାଇଲ୍ ଡିଲିଟ୍ କରନ୍ତୁ...
 #. text in the browser extension
-#. title of the question in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads) before a download's file is deleted
+#. title of the question in the Downloads tab of the toolbar button's popup (the list of Files Download Manager's newest downloads) before a download's file is deleted
 #, machine
 extension	Delete the file?	ଫାଇଲ୍ ଡିଲିଟ୍ କରିବେ କି?
 #. text in the browser extension
-#. filter in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads): the finished downloads; short
-#. a download's line in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads): it has just finished; short
+#. filter in the Downloads tab of the toolbar button's popup (the list of Files Download Manager's newest downloads): the finished downloads; short
+#. a download's line in the Downloads tab of the toolbar button's popup (the list of Files Download Manager's newest downloads): it has just finished; short
 #, machine
 extension	Done	ସମାପ୍ତ
 #. text in the browser extension
@@ -12877,13 +12877,13 @@ extension	Download	ଡାଉନଲୋଡ୍ କରନ୍ତୁ
 #, machine
 extension	Download a part from here...	ଏଠାରୁ ଏକ ଅଂଶ ଡାଉନଲୋଡ୍ କରନ୍ତୁ...
 #. text in the browser extension
-#. command in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads): downloads the file again from the start
+#. command in the Downloads tab of the toolbar button's popup (the list of Files Download Manager's newest downloads): downloads the file again from the start
 #, machine
 extension	Download again	ପୁଣି ଡାଉନଲୋଡ୍ କରନ୍ତୁ
 #. text in the browser extension
-#. command in the browser's right-click menu on a page: download the links of the whole page; keep the name Mister Download Manager as it is
+#. command in the browser's right-click menu on a page: download the links of the whole page; keep the name Files Download Manager as it is
 #, machine
-extension	Download all links with Mister Download Manager	Mister Download Manager ସହିତ ସମସ୍ତ ଲିଙ୍କ୍ ଡାଉନଲୋଡ୍ କରନ୍ତୁ
+extension	Download all links with Files Download Manager	Files Download Manager ସହିତ ସମସ୍ତ ଲିଙ୍କ୍ ଡାଉନଲୋଡ୍ କରନ୍ତୁ
 #. text in the browser extension
 #. first line of the list under the download button over a video: downloads the best quality at once; the quality, its file type and size follow on the same line; short
 #, machine
@@ -12893,9 +12893,9 @@ extension	Download best	ସର୍ବୋତ୍ତମ ଡାଉନଲୋଡ୍ କ
 #, machine
 extension	Download button over videos	ଭିଡିଓ ଉପରେ ଡାଉନଲୋଡ୍ ବଟନ୍
 #. text in the browser extension
-#. command in the browser's right-click menu on selected text: download the links in the selection; keep the name Mister Download Manager as it is
+#. command in the browser's right-click menu on selected text: download the links in the selection; keep the name Files Download Manager as it is
 #, machine
-extension	Download selected links with Mister Download Manager	Mister Download Manager ସହିତ ଚୟନିତ ଲିଙ୍କ୍ ଡାଉନଲୋଡ୍ କରନ୍ତୁ
+extension	Download selected links with Files Download Manager	Files Download Manager ସହିତ ଚୟନିତ ଲିଙ୍କ୍ ଡାଉନଲୋଡ୍ କରନ୍ତୁ
 #. text in the browser extension
 #. first line of the tooltip of the download button over a video while the app is still finding its qualities
 #, machine
@@ -12905,15 +12905,15 @@ extension	Download the best quality	ସର୍ବୋତ୍ତମ ଗୁଣବତ�
 #, machine
 extension	Download video	ଭିଡିଓ ଡାଉନଲୋଡ୍ କରନ୍ତୁ
 #. text in the browser extension
-#. command in the browser's right-click menu on a link, picture, video or sound; keep the name Mister Download Manager as it is
+#. command in the browser's right-click menu on a link, picture, video or sound; keep the name Files Download Manager as it is
 #, machine
-extension	Download with Mister Download Manager	Mister Download Manager ସହିତ ଡାଉନଲୋଡ୍ କରନ୍ତୁ
+extension	Download with Files Download Manager	Files Download Manager ସହିତ ଡାଉନଲୋଡ୍ କରନ୍ତୁ
 #. text in the browser extension
 #. first line of the tooltip of the download button over a video: what one click downloads; $what$ is a quality, a file type and a size, e.g. '1080p MP4 · 412 MB'
 #, machine
 extension	Download {what}	{what} ଡାଉନଲୋଡ୍ କରନ୍ତୁ
 #. text in the browser extension
-#. said briefly in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads) after Download again
+#. said briefly in the Downloads tab of the toolbar button's popup (the list of Files Download Manager's newest downloads) after Download again
 #, machine
 extension	Downloading {file} again	{file} ପୁଣି ଡାଉନଲୋଡ୍ ହେଉଛି
 #. text in the browser extension
@@ -12922,7 +12922,7 @@ extension	Downloading {file} again	{file} ପୁଣି ଡାଉନଲୋଡ୍ 
 #, machine
 extension	Downloading: {count}	ଡାଉନଲୋଡ୍ ହେଉଛି: {count}
 #. text in the browser extension
-#. tab in the toolbar button's popup: the list of Mister Download Manager's newest downloads; noun, short
+#. tab in the toolbar button's popup: the list of Files Download Manager's newest downloads; noun, short
 #, machine
 extension	Downloads	ଡାଉନଲୋଡ୍‌ଗୁଡ଼ିକ
 #. text in the browser extension
@@ -12943,16 +12943,16 @@ extension	Drag the dots to move it to another corner, or outside the video	ଏ�
 #, machine
 extension	Enter its https:// address.	ଏହାର https:// ଠିକଣା ପ୍ରବେଶ କରନ୍ତୁ।
 #. text in the browser extension
-#. filter in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads): the downloads that failed; short
-#. a download's line in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads): it failed; short
+#. filter in the Downloads tab of the toolbar button's popup (the list of Files Download Manager's newest downloads): the downloads that failed; short
+#. a download's line in the Downloads tab of the toolbar button's popup (the list of Files Download Manager's newest downloads): it failed; short
 #, machine
 extension	Failed	ବିଫଳ
 #. text in the browser extension
-#. a download's line in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads): it failed, and why (the app's words)
+#. a download's line in the Downloads tab of the toolbar button's popup (the list of Files Download Manager's newest downloads): it failed, and why (the app's words)
 #, machine
 extension	Failed: {why}	ବିଫଳ: {why}
 #. text in the browser extension
-#. a finished download's line in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads) when its file is no longer where it was saved
+#. a finished download's line in the Downloads tab of the toolbar button's popup (the list of Files Download Manager's newest downloads) when its file is no longer where it was saved
 #, machine
 extension	File deleted or moved	ଫାଇଲ୍ ଡିଲିଟ୍ ହୋଇଛି କିମ୍ବା ସ୍ଥାନାନ୍ତରିତ ହୋଇଛି
 #. text in the browser extension
@@ -12968,7 +12968,7 @@ extension	Find images	ଛବି ଖୋଜନ୍ତୁ
 #, machine
 extension	Find this page's pictures at the largest size it lists, then send the ones you want to Link grabber.	ଏହି ପୃଷ୍ଠାରେ ତାଲିକାଭୁକ୍ତ ସବୁଠାରୁ ବଡ଼ ଆକାରର ଛବିଗୁଡ଼ିକୁ ଖୋଜନ୍ତୁ, ତା’ପରେ ଆପଣ ଚାହୁଁଥିବା ଛବିଗୁଡ଼ିକୁ ଲିଙ୍କ୍ ଗ୍ରାବର୍‌କୁ ପଠାନ୍ତୁ।
 #. text in the browser extension
-#. said briefly in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads) after Clear finished
+#. said briefly in the Downloads tab of the toolbar button's popup (the list of Files Download Manager's newest downloads) after Clear finished
 #, machine
 extension	Finished downloads cleared	ସମାପ୍ତ ହୋଇଥିବା ଡାଉନଲୋଡ୍‌ଗୁଡ଼ିକ ସଫା ହେଲା
 #. text in the browser extension
@@ -12980,9 +12980,9 @@ extension	Forget	ଭୁଲିଯାଆନ୍ତୁ
 #, machine
 extension	Get MDM	MDM ପାଆନ୍ତୁ
 #. text in the browser extension
-#. the extension's description in the browser's list of extensions; keep the name Mister Download Manager as it is
+#. the extension's description in the browser's list of extensions; keep the name Files Download Manager as it is
 #, machine
-extension	Hands downloads from the browser to Mister Download Manager.	ବ୍ରାଉଜରରୁ Mister Download Manager କୁ ଡାଉନଲୋଡ୍ ହସ୍ତାନ୍ତର କରେ।
+extension	Hands downloads from the browser to Files Download Manager.	ବ୍ରାଉଜରରୁ Files Download Manager କୁ ଡାଉନଲୋଡ୍ ହସ୍ତାନ୍ତର କରେ।
 #. text in the browser extension
 #. link in the toolbar button's popup to the help page
 #, machine
@@ -13020,9 +13020,9 @@ extension	It didn't work. Try again.	ଏହା କାମ କଲାନାହି�
 #, machine
 extension	It shows no code now: click Pair a device there first.	ଏହା ବର୍ତ୍ତମାନ କୌଣସି କୋଡ୍ ଦେଖାଉ ନାହିଁ: ପ୍ରଥମେ ସେଠାରେ ଏକ ଡିଭାଇସ୍ ଯୋଡ଼ନ୍ତୁ କ୍ଲିକ୍ କରନ୍ତୁ।
 #. text in the browser extension
-#. why a download stayed with the browser: it is a .torrent file and the app's Torrent settings don't open torrents with Mister Download Manager, so the browser keeps it for the user's own torrent program; keep the setting's name as the app shows it
+#. why a download stayed with the browser: it is a .torrent file and the app's Torrent settings don't open torrents with Files Download Manager, so the browser keeps it for the user's own torrent program; keep the setting's name as the app shows it
 #, machine
-extension	It's a torrent, and Open magnet links and .torrent files with Mister Download Manager is off in Torrent settings.	ଏହା ଏକ ଟୋରେଣ୍ଟ୍, ଏବଂ ଟୋରେଣ୍ଟ୍ ସେଟିଂସ୍‌ରେ Mister Download Manager ସହିତ ମ୍ୟାଗ୍ନେଟ୍ ଲିଙ୍କ୍ ଏବଂ .torrent ଫାଇଲ୍ ଖୋଲନ୍ତୁ ବନ୍ଦ ଅଛି।
+extension	It's a torrent, and Open magnet links and .torrent files with Files Download Manager is off in Torrent settings.	ଏହା ଏକ ଟୋରେଣ୍ଟ୍, ଏବଂ ଟୋରେଣ୍ଟ୍ ସେଟିଂସ୍‌ରେ Files Download Manager ସହିତ ମ୍ୟାଗ୍ନେଟ୍ ଲିଙ୍କ୍ ଏବଂ .torrent ଫାଇଲ୍ ଖୋଲନ୍ତୁ ବନ୍ଦ ଅଛି।
 #. text in the browser extension
 #. why a download stayed with the browser: the file is smaller than the app's minimum size setting
 #, machine
@@ -13036,7 +13036,7 @@ extension	Its address is in Options → File types, addresses left to the browse
 #, machine
 extension	Its downloads go to the browser until you turn this off or close the browser	ଆପଣ ଏହାକୁ ବନ୍ଦ ନ କରିବା କିମ୍ବା ବ୍ରାଉଜର୍ ବନ୍ଦ ନ କରିବା ପର୍ଯ୍ୟନ୍ତ ଏହାର ଡାଉନଲୋଡ୍ ବ୍ରାଉଜର୍‌କୁ ଯିବ
 #. text in the browser extension
-#. said briefly in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads) when a download's file can't be opened, copied or shared
+#. said briefly in the Downloads tab of the toolbar button's popup (the list of Files Download Manager's newest downloads) when a download's file can't be opened, copied or shared
 #, machine
 extension	Its file is no longer where it was saved (moved or deleted).	ଏହାର ଫାଇଲ୍ ଆଉ ସେହି ସ୍ଥାନରେ ନାହିଁ ଯେଉଁଠାରେ ଏହା ସେଭ୍ ହୋଇଥିଲା (ସ୍ଥାନାନ୍ତରିତ କିମ୍ବା ଡିଲିଟ୍ ହୋଇଛି)।
 #. text in the browser extension
@@ -13048,11 +13048,11 @@ extension	Its site is in Options → File types, sites left to the browser.	ଏ�
 #, machine
 extension	Its type isn't in Options → File types.	ଏହାର ପ୍ରକାର ବିକଳ୍ପ → ଫାଇଲ୍ ପ୍ରକାରରେ ନାହିଁ।
 #. text in the browser extension
-#. a finished download's line in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads): it finished less than a minute ago; lower case where the language allows
+#. a finished download's line in the Downloads tab of the toolbar button's popup (the list of Files Download Manager's newest downloads): it finished less than a minute ago; lower case where the language allows
 #, machine
 extension	just now	ଏବେ
 #. text in the browser extension
-#. in the This page tab in the toolbar button's popup, under the switch Never take downloads from this site, when a pattern in Mister Download Manager's Options excludes the site (the switch can't be turned off here)
+#. in the This page tab in the toolbar button's popup, under the switch Never take downloads from this site, when a pattern in Files Download Manager's Options excludes the site (the switch can't be turned off here)
 #, machine
 extension	Left to the browser by a rule in Options	ବିକଳ୍ପରେ ଥିବା ଏକ ନିୟମ ଦ୍ୱାରା ବ୍ରାଉଜର୍‌କୁ ଛଡ଼ାଯାଇଛି
 #. text in the browser extension
@@ -13061,7 +13061,7 @@ extension	Left to the browser by a rule in Options	ବିକଳ୍ପରେ ଥ�
 #, machine
 extension	Left to the browser: {name}	ବ୍ରାଉଜରକୁ ଛଡାଯାଇଛି: {name}
 #. text in the browser extension
-#. said briefly in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads) after Copy link
+#. said briefly in the Downloads tab of the toolbar button's popup (the list of Files Download Manager's newest downloads) after Copy link
 #, machine
 extension	Link copied	ଲିଙ୍କ୍ କପି ହେଲା
 #. text in the browser extension
@@ -13091,7 +13091,7 @@ extension	Links sent: {sent}, {left} left out	ଲିଙ୍କ୍ ପଠାଗଲ
 #, machine
 extension	Live	ଲାଇଭ୍
 #. text in the browser extension
-#. in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads), while it asks the app for them
+#. in the Downloads tab of the toolbar button's popup (the list of Files Download Manager's newest downloads), while it asks the app for them
 #. the trailing ... means it is still going on: keep it
 #, machine
 extension	Looking for downloads...	ଡାଉନଲୋଡ୍ ଖୋଜୁଛି...
@@ -13112,64 +13112,64 @@ extension	MDM didn't answer	MDM ଉତ୍ତର ଦେଲା ନାହିଁ
 #, machine
 extension	Media on this page	ଏହି ପୃଷ୍ଠାରେ ଥିବା ମିଡିଆ
 #. text in the browser extension
-#. the extension's name in the browser's list of extensions and on its toolbar button; keep the name Mister Download Manager as it is
+#. the extension's name in the browser's list of extensions and on its toolbar button; keep the name Files Download Manager as it is
 #, machine
-extension	Mister Download Manager	Mister Download Manager
+extension	Files Download Manager	Files Download Manager
 #. text in the browser extension
-#. said briefly in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads) when the app didn't answer in time; keep the name Mister Download Manager as it is
+#. said briefly in the Downloads tab of the toolbar button's popup (the list of Files Download Manager's newest downloads) when the app didn't answer in time; keep the name Files Download Manager as it is
 #, machine
-extension	Mister Download Manager didn't answer in time. Try again.	Mister Download Manager ସମୟରେ ଉତ୍ତର ଦେଲା ନାହିଁ। ପୁଣି ଚେଷ୍ଟା କରନ୍ତୁ।
+extension	Files Download Manager didn't answer in time. Try again.	Files Download Manager ସମୟରେ ଉତ୍ତର ଦେଲା ନାହିଁ। ପୁଣି ଚେଷ୍ଟା କରନ୍ତୁ।
 #. text in the browser extension
-#. status when the app was started for a download but didn't answer in time; keep the name Mister Download Manager as it is
+#. status when the app was started for a download but didn't answer in time; keep the name Files Download Manager as it is
 #, machine
-extension	Mister Download Manager didn't start in time	Mister Download Manager ଠିକ୍ ସମୟରେ ଆରମ୍ଭ ହେଲା ନାହିଁ
+extension	Files Download Manager didn't start in time	Files Download Manager ଠିକ୍ ସମୟରେ ଆରମ୍ଭ ହେଲା ନାହିଁ
 #. text in the browser extension
-#. status when the app refuses this copy of the extension (another copy is installed, or it came from another store); keep the name Mister Download Manager as it is
+#. status when the app refuses this copy of the extension (another copy is installed, or it came from another store); keep the name Files Download Manager as it is
 #, machine
-extension	Mister Download Manager doesn't accept this copy of the extension	Mister Download Manager ଏକ୍ସଟେନ୍ସନ୍‌ର ଏହି କପିକୁ ଗ୍ରହଣ କରୁନାହିଁ
+extension	Files Download Manager doesn't accept this copy of the extension	Files Download Manager ଏକ୍ସଟେନ୍ସନ୍‌ର ଏହି କପିକୁ ଗ୍ରହଣ କରୁନାହିଁ
 #. text in the browser extension
-#. in the menu under the download button over a video: the app is already looking up other videos and can't look this one up now; keep the name Mister Download Manager as it is
+#. in the menu under the download button over a video: the app is already looking up other videos and can't look this one up now; keep the name Files Download Manager as it is
 #, machine
-extension	Mister Download Manager is busy with other videos	Mister Download Manager ଅନ୍ୟ ଭିଡିଓଗୁଡ଼ିକରେ ବ୍ୟସ୍ତ ଅଛି
+extension	Files Download Manager is busy with other videos	Files Download Manager ଅନ୍ୟ ଭିଡିଓଗୁଡ଼ିକରେ ବ୍ୟସ୍ତ ଅଛି
 #. text in the browser extension
-#. in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads) when the app didn't answer in time; keep the name Mister Download Manager as it is
+#. in the Downloads tab of the toolbar button's popup (the list of Files Download Manager's newest downloads) when the app didn't answer in time; keep the name Files Download Manager as it is
 #. the trailing ... means it is still going on: keep it
 #, machine
-extension	Mister Download Manager is busy. Trying again...	Mister Download Manager ବ୍ୟସ୍ତ ଅଛି। ପୁଣି ଚେଷ୍ଟା କରୁଛି...
+extension	Files Download Manager is busy. Trying again...	Files Download Manager ବ୍ୟସ୍ତ ଅଛି। ପୁଣି ଚେଷ୍ଟା କରୁଛି...
 #. text in the browser extension
-#. shown briefly on the download button when the app could not be reached; keep the name Mister Download Manager as it is
+#. shown briefly on the download button when the app could not be reached; keep the name Files Download Manager as it is
 #, machine
-extension	Mister Download Manager isn't installed or didn't start	Mister Download Manager ସ୍ଥାପିତ ହୋଇନାହିଁ କିମ୍ବା ଆରମ୍ଭ ହୋଇନାହିଁ
+extension	Files Download Manager isn't installed or didn't start	Files Download Manager ସ୍ଥାପିତ ହୋଇନାହିଁ କିମ୍ବା ଆରମ୍ଭ ହୋଇନାହିଁ
 #. text in the browser extension
-#. status when the browser can't find the app's connection; keep the name Mister Download Manager as it is
+#. status when the browser can't find the app's connection; keep the name Files Download Manager as it is
 #, machine
-extension	Mister Download Manager isn't installed, or its browser integration isn't set up	Mister Download Manager ସ୍ଥାପିତ ହୋଇନାହିଁ, କିମ୍ବା ଏହାର ବ୍ରାଉଜର୍ ଇଣ୍ଟିଗ୍ରେସନ୍ ସେଟ୍ ଅପ୍ ହୋଇନାହିଁ
+extension	Files Download Manager isn't installed, or its browser integration isn't set up	Files Download Manager ସ୍ଥାପିତ ହୋଇନାହିଁ, କିମ୍ବା ଏହାର ବ୍ରାଉଜର୍ ଇଣ୍ଟିଗ୍ରେସନ୍ ସେଟ୍ ଅପ୍ ହୋଇନାହିଁ
 #. text in the browser extension
-#. in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads) when the app isn't running; keep the name Mister Download Manager as it is
+#. in the Downloads tab of the toolbar button's popup (the list of Files Download Manager's newest downloads) when the app isn't running; keep the name Files Download Manager as it is
 #, machine
-extension	Mister Download Manager isn't running	Mister Download Manager ଚାଲୁ ନାହିଁ
+extension	Files Download Manager isn't running	Files Download Manager ଚାଲୁ ନାହିଁ
 #. text in the browser extension
-#. said briefly in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads) when the app isn't running; keep the name Mister Download Manager as it is
+#. said briefly in the Downloads tab of the toolbar button's popup (the list of Files Download Manager's newest downloads) when the app isn't running; keep the name Files Download Manager as it is
 #, machine
-extension	Mister Download Manager isn't running.	Mister Download Manager ଚାଲୁ ନାହିଁ।
+extension	Files Download Manager isn't running.	Files Download Manager ଚାଲୁ ନାହିଁ।
 #. text in the browser extension
-#. in the menu under the download button over a video: the app needs the yt-dlp tool (a program's name, keep it as it is) to find this video's qualities, and it isn't installed; keep the name Mister Download Manager as it is
+#. in the menu under the download button over a video: the app needs the yt-dlp tool (a program's name, keep it as it is) to find this video's qualities, and it isn't installed; keep the name Files Download Manager as it is
 #, machine
-extension	Mister Download Manager needs yt-dlp for this video	ଏହି ଭିଡିଓ ପାଇଁ Mister Download Managerକୁ yt-dlp ଆବଶ୍ୟକ
+extension	Files Download Manager needs yt-dlp for this video	ଏହି ଭିଡିଓ ପାଇଁ Files Download Managerକୁ yt-dlp ଆବଶ୍ୟକ
 #. text in the browser extension
-#. tooltip of the switch Send downloads through this browser's proxy or VPN extension; keep the name Mister Download Manager as it is
+#. tooltip of the switch Send downloads through this browser's proxy or VPN extension; keep the name Files Download Manager as it is
 #, machine
-extension	Mister Download Manager then downloads through the same proxy as this browser. The browser asks you once to allow it; turning this off takes that back.	Mister Download Manager ଏହି ବ୍ରାଉଜର୍‌ର ସମାନ ପ୍ରକ୍ସି ମାଧ୍ୟମରେ ଡାଉନଲୋଡ୍ କରେ। ବ୍ରାଉଜର୍ ଆପଣଙ୍କୁ ଏହାକୁ ଅନୁମତି ଦେବା ପାଇଁ ଥରେ ପଚାରିବ; ଏହାକୁ ବନ୍ଦ କଲେ ସେହି ଅନୁମତି ଫେରାଇ ନିଆଯିବ।
+extension	Files Download Manager then downloads through the same proxy as this browser. The browser asks you once to allow it; turning this off takes that back.	Files Download Manager ଏହି ବ୍ରାଉଜର୍‌ର ସମାନ ପ୍ରକ୍ସି ମାଧ୍ୟମରେ ଡାଉନଲୋଡ୍ କରେ। ବ୍ରାଉଜର୍ ଆପଣଙ୍କୁ ଏହାକୁ ଅନୁମତି ଦେବା ପାଇଁ ଥରେ ପଚାରିବ; ଏହାକୁ ବନ୍ଦ କଲେ ସେହି ଅନୁମତି ଫେରାଇ ନିଆଯିବ।
 #. text in the browser extension
-#. tooltip of the switch Send downloads through this browser's proxy or VPN extension in Chrome, Edge and the other Chromium browsers (they ask for no permission at the switch); keep the name Mister Download Manager as it is
+#. tooltip of the switch Send downloads through this browser's proxy or VPN extension in Chrome, Edge and the other Chromium browsers (they ask for no permission at the switch); keep the name Files Download Manager as it is
 #, machine
-extension	Mister Download Manager then downloads through the same proxy as this browser. While this is off, the extension doesn't read the browser's proxy.	Mister Download Manager ତା’ପରେ ଏହି ବ୍ରାଉଜର୍ ଭଳି ସମାନ ପ୍ରକ୍ସି ମାଧ୍ୟମରେ ଡାଉନଲୋଡ୍ କରେ। ଏହା ବନ୍ଦ ଥିବାବେଳେ, ଏକ୍ସଟେନ୍ସନ୍ ବ୍ରାଉଜର୍‌ର ପ୍ରକ୍ସି ପଢ଼େ ନାହିଁ।
+extension	Files Download Manager then downloads through the same proxy as this browser. While this is off, the extension doesn't read the browser's proxy.	Files Download Manager ତା’ପରେ ଏହି ବ୍ରାଉଜର୍ ଭଳି ସମାନ ପ୍ରକ୍ସି ମାଧ୍ୟମରେ ଡାଉନଲୋଡ୍ କରେ। ଏହା ବନ୍ଦ ଥିବାବେଳେ, ଏକ୍ସଟେନ୍ସନ୍ ବ୍ରାଉଜର୍‌ର ପ୍ରକ୍ସି ପଢ଼େ ନାହିଁ।
 #. text in the browser extension
-#. tooltip of the ⋯ button of a download in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads): opens its menu
+#. tooltip of the ⋯ button of a download in the Downloads tab of the toolbar button's popup (the list of Files Download Manager's newest downloads): opens its menu
 #, machine
 extension	More actions	ଅଧିକ କାର୍ଯ୍ୟ
 #. text in the browser extension
-#. screen readers' name of the ⋯ button of a download in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads)
+#. screen readers' name of the ⋯ button of a download in the Downloads tab of the toolbar button's popup (the list of Files Download Manager's newest downloads)
 #, machine
 extension	More actions for {file}	{file} ପାଇଁ ଅଧିକ କାର୍ଯ୍ୟ
 #. text in the browser extension
@@ -13195,11 +13195,11 @@ extension	Never take downloads from {site}	{site}ରୁ ଆଉ ଡାଉନଲ�
 #, machine
 extension	No capturable links ({left} left out)	କୌଣସି କ୍ୟାପ୍‌ଚର୍ ଯୋଗ୍ୟ ଲିଙ୍କ୍ ନାହିଁ ({left}ଟି ଛାଡ଼ି ଦିଆଗଲା)
 #. text in the browser extension
-#. in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads) when no download matches the search; the words searched for follow
+#. in the Downloads tab of the toolbar button's popup (the list of Files Download Manager's newest downloads) when no download matches the search; the words searched for follow
 #, machine
 extension	No download's name or address has “{words}”.	କୌଣସି ଡାଉନଲୋଡ୍‌ର ନାମ କିମ୍ବା ଠିକଣାରେ “{words}” ନାହିଁ।
 #. text in the browser extension
-#. in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads) when the app has no downloads
+#. in the Downloads tab of the toolbar button's popup (the list of Files Download Manager's newest downloads) when the app has no downloads
 #, machine
 extension	No downloads yet	ଏପର୍ଯ୍ୟନ୍ତ କୌଣସି ଡାଉନଲୋଡ୍ ନାହିଁ
 #. text in the browser extension
@@ -13227,7 +13227,7 @@ extension	Not connected	ସଂଯୁକ୍ତ ନୁହେଁ
 #, machine
 extension	Not reached. Open its address once in this browser and accept its certificate, then try again.	ପହଞ୍ଚିଲା ନାହିଁ। ଏହି ବ୍ରାଉଜର୍‌ରେ ଥରେ ଏହାର ଠିକଣା ଖୋଲନ୍ତୁ ଏବଂ ଏହାର ସାର୍ଟିଫିକେଟ୍ ଗ୍ରହଣ କରନ୍ତୁ, ତା’ପରେ ପୁଣି ଚେଷ୍ଟା କରନ୍ତୁ।
 #. text in the browser extension
-#. in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads) when no download matches the search or the filter
+#. in the Downloads tab of the toolbar button's popup (the list of Files Download Manager's newest downloads) when no download matches the search or the filter
 #, machine
 extension	Nothing matches	କିଛି ମେଳ ଖାଉ ନାହିଁ
 #. text in the browser extension
@@ -13235,7 +13235,7 @@ extension	Nothing matches	କିଛି ମେଳ ଖାଉ ନାହିଁ
 #, machine
 extension	Off on this site	ଏହି ସାଇଟରେ ବନ୍ଦ ଅଛି
 #. text in the browser extension
-#. command in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads): opens the downloaded file; verb
+#. command in the Downloads tab of the toolbar button's popup (the list of Files Download Manager's newest downloads): opens the downloaded file; verb
 #, machine
 extension	Open	ଖୋଲନ୍ତୁ
 #. text in the browser extension
@@ -13247,13 +13247,13 @@ extension	Open it	ଏହାକୁ ଖୋଲନ୍ତୁ
 #, machine
 extension	Open its address once and accept its certificate, then enter a code from its Options, Remote, Pair a device (or misterdownloadmanager-cli pair).	ଏହାର ଠିକଣା ଥରେ ଖୋଲନ୍ତୁ ଏବଂ ଏହାର ସାର୍ଟିଫିକେଟ୍ ଗ୍ରହଣ କରନ୍ତୁ, ତା’ପରେ ଏହାର Options, Remote, Pair a device (କିମ୍ବା misterdownloadmanager-cli pair) ରୁ ଏକ କୋଡ୍ ପ୍ରବେଶ କରନ୍ତୁ।
 #. text in the browser extension
-#. button at the foot of the Downloads tab in the toolbar button's popup when downloads go to another Mister Download Manager (a server): opens that server's own web page
+#. button at the foot of the Downloads tab in the toolbar button's popup when downloads go to another Files Download Manager (a server): opens that server's own web page
 #, machine
 extension	Open its page	ଏହାର ପୃଷ୍ଠା ଖୋଲନ୍ତୁ
 #. text in the browser extension
-#. button in the toolbar button's popup; keep the name Mister Download Manager as it is
+#. button in the toolbar button's popup; keep the name Files Download Manager as it is
 #, machine
-extension	Open Mister Download Manager	Mister Download Manager ଖୋଲନ୍ତୁ
+extension	Open Files Download Manager	Files Download Manager ଖୋଲନ୍ତୁ
 #. text in the browser extension
 #. button on the download button over a video in a feed: opens the post the video belongs to in a new tab; verb; very short
 #, machine
@@ -13263,13 +13263,13 @@ extension	Open post	ପୋଷ୍ଟ ଖୋଲନ୍ତୁ
 #, machine
 extension	Open the post to download it	ଡାଉନଲୋଡ୍ କରିବାକୁ ପୋଷ୍ଟ ଖୋଲନ୍ତୁ
 #. text in the browser extension
-#. screen readers' name of a finished download's name in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads): clicking it opens the file
+#. screen readers' name of a finished download's name in the Downloads tab of the toolbar button's popup (the list of Files Download Manager's newest downloads): clicking it opens the file
 #, machine
 extension	Open {file}	{file} ଖୋଲନ୍ତୁ
 #. text in the browser extension
-#. the gear button at the top of in the toolbar button's popup: opens Mister Download Manager's Options window; keep the name Mister Download Manager as it is
+#. the gear button at the top of in the toolbar button's popup: opens Files Download Manager's Options window; keep the name Files Download Manager as it is
 #, machine
-extension	Options in Mister Download Manager	Mister Download Managerରେ ବିକଳ୍ପ
+extension	Options in Files Download Manager	Files Download Managerରେ ବିକଳ୍ପ
 #. text in the browser extension
 #. button in the toolbar button's popup: open the app's Options
 #. the trailing ... means it is still going on: keep it
@@ -13292,11 +13292,11 @@ extension	Pair	ଯୋଡ଼ନ୍ତୁ
 #, machine
 extension	Pairing code	ଯୋଡ଼ିବା କୋଡ୍
 #. text in the browser extension
-#. command in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads): stops a running download, to resume it later; verb
+#. command in the Downloads tab of the toolbar button's popup (the list of Files Download Manager's newest downloads): stops a running download, to resume it later; verb
 #, machine
 extension	Pause	ବିରତ କରନ୍ତୁ
 #. text in the browser extension
-#. said briefly in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads) when a running download can't be removed or downloaded again
+#. said briefly in the Downloads tab of the toolbar button's popup (the list of Files Download Manager's newest downloads) when a running download can't be removed or downloaded again
 #, machine
 extension	Pause it first.	ପ୍ରଥମେ ଏହାକୁ ବିରତ କରନ୍ତୁ।
 #. text in the browser extension
@@ -13305,12 +13305,12 @@ extension	Pause it first.	ପ୍ରଥମେ ଏହାକୁ ବିରତ କର
 #, machine
 extension	Pause on {site}	{site} ରେ ସ୍ଥଗିତ ରଖନ୍ତୁ
 #. text in the browser extension
-#. screen readers' name of a running download's Pause button in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads)
+#. screen readers' name of a running download's Pause button in the Downloads tab of the toolbar button's popup (the list of Files Download Manager's newest downloads)
 #, machine
 extension	Pause {file}	{file}କୁ ବିରତ କରନ୍ତୁ
 #. text in the browser extension
 #. under the extension's name in the toolbar button's popup: taking downloads from this browser is paused; short
-#. a download's line in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads): stopped by the user, can be resumed; short
+#. a download's line in the Downloads tab of the toolbar button's popup (the list of Files Download Manager's newest downloads): stopped by the user, can be resumed; short
 #, machine
 extension	Paused	ବିରତ ଅଛି
 #. text in the browser extension
@@ -13342,7 +13342,7 @@ extension	Protected video	ସୁରକ୍ଷିତ ଭିଡିଓ
 #, machine
 extension	Put the button back in its corner	ବଟନ୍‌କୁ ଏହାର କୋଣକୁ ଫେରାଇ ଆଣନ୍ତୁ
 #. text in the browser extension
-#. command in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads): takes the download off the list, its file stays
+#. command in the Downloads tab of the toolbar button's popup (the list of Files Download Manager's newest downloads): takes the download off the list, its file stays
 #, machine
 extension	Remove from list	ତାଲିକାରୁ ବାହାର କରନ୍ତୁ
 #. text in the browser extension
@@ -13350,11 +13350,11 @@ extension	Remove from list	ତାଲିକାରୁ ବାହାର କରନ୍
 #, machine
 extension	Reset	ରିସେଟ୍ କରନ୍ତୁ
 #. text in the browser extension
-#. command in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads): goes on with a paused, waiting or failed download; verb
+#. command in the Downloads tab of the toolbar button's popup (the list of Files Download Manager's newest downloads): goes on with a paused, waiting or failed download; verb
 #, machine
 extension	Resume	ପୁଣି ଆରମ୍ଭ କରନ୍ତୁ
 #. text in the browser extension
-#. screen readers' name of a download's Resume button in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads)
+#. screen readers' name of a download's Resume button in the Downloads tab of the toolbar button's popup (the list of Files Download Manager's newest downloads)
 #, machine
 extension	Resume {file}	{file} ପୁଣି ଆରମ୍ଭ କରନ୍ତୁ
 #. text in the browser extension
@@ -13362,11 +13362,11 @@ extension	Resume {file}	{file} ପୁଣି ଆରମ୍ଭ କରନ୍ତୁ
 #, machine
 extension	Retry	ପୁଣି ଚେଷ୍ଟା କରନ୍ତୁ
 #. text in the browser extension
-#. filter in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads): the downloads downloading now; short
+#. filter in the Downloads tab of the toolbar button's popup (the list of Files Download Manager's newest downloads): the downloads downloading now; short
 #, machine
 extension	Running	ଚାଲୁଛି
 #. text in the browser extension
-#. placeholder of the search box in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads); it finds downloads by their name or address
+#. placeholder of the search box in the Downloads tab of the toolbar button's popup (the list of Files Download Manager's newest downloads); it finds downloads by their name or address
 #, machine
 extension	Search downloads	ଡାଉନଲୋଡ୍ ଖୋଜନ୍ତୁ
 #. text in the browser extension
@@ -13382,12 +13382,12 @@ extension	Send downloads to	ଡାଉନଲୋଡ୍‌ଗୁଡ଼ିକୁ ଏ
 #, machine
 extension	Send to Link grabber	ଲିଙ୍କ୍ ଗ୍ରାବର୍‌କୁ ପଠାନ୍ତୁ
 #. text in the browser extension
-#. on the download button over a video right after it was clicked, while the download goes to the app; MDM is Mister Download Manager's short name, keep it as it is; short
+#. on the download button over a video right after it was clicked, while the download goes to the app; MDM is Files Download Manager's short name, keep it as it is; short
 #. the trailing ... means it is still going on: keep it
 #, machine
 extension	Sending to MDM...	MDMକୁ ପଠାଯାଉଛି...
 #. text in the browser extension
-#. under the extension's name in the toolbar button's popup: downloads go to another Mister Download Manager, a server, at this address; short
+#. under the extension's name in the toolbar button's popup: downloads go to another Files Download Manager, a server, at this address; short
 #, machine
 extension	Sending to {server}	{server}କୁ ପଠାଉଛି
 #. text in the browser extension
@@ -13395,9 +13395,9 @@ extension	Sending to {server}	{server}କୁ ପଠାଉଛି
 #, machine
 extension	Sent to Link grabber: tick the ones to download there.	ଲିଙ୍କ୍ ଗ୍ରାବର୍‌କୁ ପଠାଗଲା: ସେଠାରେ ଡାଉନଲୋଡ୍ କରିବାକୁ ଥିବା ଛବିଗୁଡ଼ିକୁ ଟିକ୍ କରନ୍ତୁ।
 #. text in the browser extension
-#. shown briefly on the download button after it was clicked; keep the name Mister Download Manager as it is
+#. shown briefly on the download button after it was clicked; keep the name Files Download Manager as it is
 #, machine
-extension	Sent to Mister Download Manager	Mister Download Managerକୁ ପଠାଗଲା
+extension	Sent to Files Download Manager	Files Download Managerକୁ ପଠାଗଲା
 #. text in the browser extension
 #. the toolbar button's status when the paired server does not answer
 #, machine
@@ -13407,22 +13407,22 @@ extension	Server not reached	ସର୍ଭରରେ ପହଞ୍ଚି ହେଲ�
 #, machine
 extension	Settings	ସେଟିଂସ୍
 #. text in the browser extension
-#. command in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads): opens the system's share sheet for the file
+#. command in the Downloads tab of the toolbar button's popup (the list of Files Download Manager's newest downloads): opens the system's share sheet for the file
 #. the trailing ... means it is still going on: keep it
 #, machine
 extension	Share...	ସେୟାର କରନ୍ତୁ...
 #. text in the browser extension
 #. button on the download button over a video after a download was added: shows that download in the app's window; verb; very short
-#. name of the row of filters in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads) (All, Running, Done, Failed), read by screen readers; verb
+#. name of the row of filters in the Downloads tab of the toolbar button's popup (the list of Files Download Manager's newest downloads) (All, Running, Done, Failed), read by screen readers; verb
 #. label read by screen readers for the row of chips (All, Video, Audio only) that filters the list of qualities in the menu of the download button over a video; a verb, short
 #, machine
 extension	Show	ଦେଖାନ୍ତୁ
 #. text in the browser extension
-#. button in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads): clears the search and the filter
+#. button in the Downloads tab of the toolbar button's popup (the list of Files Download Manager's newest downloads): clears the search and the filter
 #, machine
 extension	Show all downloads	ସମସ୍ତ ଡାଉନଲୋଡ୍ ଦେଖାନ୍ତୁ
 #. text in the browser extension
-#. command in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads): opens the file's folder with the file selected
+#. command in the Downloads tab of the toolbar button's popup (the list of Files Download Manager's newest downloads): opens the file's folder with the file selected
 #, machine
 extension	Show in folder	ଫୋଲ୍ଡର୍‌ରେ ଦେଖାନ୍ତୁ
 #. text in the browser extension
@@ -13430,7 +13430,7 @@ extension	Show in folder	ଫୋଲ୍ଡର୍‌ରେ ଦେଖାନ୍ତୁ
 #, machine
 extension	Show the download button over YouTube's miniplayer	YouTubeର ମିନିପ୍ଲେୟାର୍ ଉପରେ ଡାଉନଲୋଡ୍ ବଟନ୍ ଦେଖାନ୍ତୁ
 #. text in the browser extension
-#. screen readers' name of a download's Show in folder button in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads)
+#. screen readers' name of a download's Show in folder button in the Downloads tab of the toolbar button's popup (the list of Files Download Manager's newest downloads)
 #, machine
 extension	Show {file} in folder	{file}କୁ ଫୋଲ୍ଡର୍‌ରେ ଦେଖାନ୍ତୁ
 #. text in the browser extension
@@ -13451,15 +13451,15 @@ extension	Smallest size, in pixels	ପିକ୍ସେଲରେ ସର୍ବନ�
 #, machine
 extension	Smallest width, in pixels	ପିକ୍ସେଲରେ ସର୍ବନିମ୍ନ ପ୍ରସ୍ଥ
 #. text in the browser extension
-#. in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads) when the app isn't running
+#. in the Downloads tab of the toolbar button's popup (the list of Files Download Manager's newest downloads) when the app isn't running
 #, machine
 extension	Start it to see your downloads here.	ଆପଣଙ୍କ ଡାଉନଲୋଡ୍ ଏଠାରେ ଦେଖିବା ପାଇଁ ଏହାକୁ ଆରମ୍ଭ କରନ୍ତୁ।
 #. text in the browser extension
-#. button in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads) when the app isn't running; keep the name Mister Download Manager as it is
+#. button in the Downloads tab of the toolbar button's popup (the list of Files Download Manager's newest downloads) when the app isn't running; keep the name Files Download Manager as it is
 #, machine
-extension	Start Mister Download Manager	Mister Download Manager ଆରମ୍ଭ କରନ୍ତୁ
+extension	Start Files Download Manager	Files Download Manager ଆରମ୍ଭ କରନ୍ତୁ
 #. text in the browser extension
-#. a download's line in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads) when it has just started and nothing has come yet
+#. a download's line in the Downloads tab of the toolbar button's popup (the list of Files Download Manager's newest downloads) when it has just started and nothing has come yet
 #. the trailing ... means it is still going on: keep it
 #, machine
 extension	Starting...	ଆରମ୍ଭ ହେଉଛି...
@@ -13476,15 +13476,15 @@ extension	Support MDM	MDMକୁ ସମର୍ଥନ କରନ୍ତୁ
 #, machine
 extension	Take downloads from this browser	ଏହି ବ୍ରାଉଜର୍‌ରୁ ଡାଉନଲୋଡ୍ ନିଅନ୍ତୁ
 #. text in the browser extension
-#. said briefly in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads) when a button can't act on the download
+#. said briefly in the Downloads tab of the toolbar button's popup (the list of Files Download Manager's newest downloads) when a button can't act on the download
 #, machine
 extension	That can't be done to this download now.	ଏହି ଡାଉନଲୋଡ୍ ପାଇଁ ଏହା ବର୍ତ୍ତମାନ କରାଯାଇପାରିବ ନାହିଁ।
 #. text in the browser extension
-#. said briefly in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads) when a button's action failed
+#. said briefly in the Downloads tab of the toolbar button's popup (the list of Files Download Manager's newest downloads) when a button's action failed
 #, machine
 extension	That didn't work. Try again.	ତାହା କାମ କଲାନାହିଁ। ପୁଣି ଚେଷ୍ଟା କରନ୍ତୁ।
 #. text in the browser extension
-#. said briefly in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads) when a button's download was removed meanwhile
+#. said briefly in the Downloads tab of the toolbar button's popup (the list of Files Download Manager's newest downloads) when a button's download was removed meanwhile
 #, machine
 extension	That download is no longer in the list.	ସେହି ଡାଉନଲୋଡ୍ ଆଉ ତାଲିକାରେ ନାହିଁ।
 #. text in the browser extension
@@ -13496,9 +13496,9 @@ extension	The browser doesn't let add-ons read this page.	ବ୍ରାଉଜର�
 #, machine
 extension	The Chrome Web Store's rules keep this copy of the add-on away from this site's videos. Help says what you can do.	Chrome Web Storeର ନିୟମ ଯୋଗୁଁ ଏକ୍ସଟେନସନ୍‌ର ଏହି କପି ଏହି ସାଇଟ୍‌ର ଭିଡିଓରେ କାମ କରିପାରିବ ନାହିଁ। ଆପଣ କ'ଣ କରିପାରିବେ ତାହା ସହାୟତାରେ ଅଛି।
 #. text in the browser extension
-#. status when the connection to the app broke off (often security software blocking it); keep the name Mister Download Manager as it is
+#. status when the connection to the app broke off (often security software blocking it); keep the name Files Download Manager as it is
 #, machine
-extension	The connection to Mister Download Manager failed	Mister Download Manager ସହିତ ସଂଯୋଗ ବିଫଳ ହେଲା
+extension	The connection to Files Download Manager failed	Files Download Manager ସହିତ ସଂଯୋଗ ବିଫଳ ହେଲା
 #. text in the browser extension
 #. why a download stayed with the browser: the user limited the extension's access to web sites in the browser, so it can't pass the sign-in on
 #, machine
@@ -13508,22 +13508,22 @@ extension	The extension isn't allowed to read this site (the browser's site acce
 #, machine
 extension	The last download was left to the browser.	ଶେଷ ଡାଉନଲୋଡ୍ ବ୍ରାଉଜରକୁ ଛଡାଯାଇଥିଲା।
 #. text in the browser extension
-#. under the list in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads) when there are more downloads than it shows; keep the name Mister Download Manager as it is
+#. under the list in the Downloads tab of the toolbar button's popup (the list of Files Download Manager's newest downloads) when there are more downloads than it shows; keep the name Files Download Manager as it is
 #, machine
-extension	The newest {shown} of {total}. Mister Download Manager lists them all.	{total} ମଧ୍ୟରୁ ନୂଆ {shown}ଟି। Mister Download Manager ସେଗୁଡ଼ିକ ସବୁ ତାଲିକାଭୁକ୍ତ କରେ।
+extension	The newest {shown} of {total}. Files Download Manager lists them all.	{total} ମଧ୍ୟରୁ ନୂଆ {shown}ଟି। Files Download Manager ସେଗୁଡ଼ିକ ସବୁ ତାଲିକାଭୁକ୍ତ କରେ।
 #. text in the browser extension
-#. question in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads) before the finished downloads are taken off the list
+#. question in the Downloads tab of the toolbar button's popup (the list of Files Download Manager's newest downloads) before the finished downloads are taken off the list
 #. {count} = a number (keep the braces as they are)
 #, machine
 extension	The {count} finished downloads go off the list. Their files stay where they are.	{count}ଟି ସମାପ୍ତ ଡାଉନଲୋଡ୍ ତାଲିକାରୁ ବାହାରିଯିବ। ସେମାନଙ୍କ ଫାଇଲ୍ ଯେଉଁଠାରେ ଅଛି ସେଇଠାରେ ରହିବ।
 #. text in the browser extension
-#. note at the top of the list in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads) when downloads go to another Mister Download Manager (a server): the buttons that need the file on this computer are not offered; keep the name Mister Download Manager as it is
+#. note at the top of the list in the Downloads tab of the toolbar button's popup (the list of Files Download Manager's newest downloads) when downloads go to another Files Download Manager (a server): the buttons that need the file on this computer are not offered; keep the name Files Download Manager as it is
 #, machine
-extension	These are the downloads of the Mister Download Manager at {server}. Open their files there.	ଏଗୁଡ଼ିକ {server}ରେ ଥିବା Mister Download Managerର ଡାଉନଲୋଡ୍। ସେଠାରେ ସେମାନଙ୍କ ଫାଇଲ୍ ଖୋଲନ୍ତୁ।
+extension	These are the downloads of the Files Download Manager at {server}. Open their files there.	ଏଗୁଡ଼ିକ {server}ରେ ଥିବା Files Download Managerର ଡାଉନଲୋଡ୍। ସେଠାରେ ସେମାନଙ୍କ ଫାଇଲ୍ ଖୋଲନ୍ତୁ।
 #. text in the browser extension
-#. one line at the top of the toolbar button's popup when the extension isn't allowed to read all web sites (older Firefox asks for it after the install; or the user limited the extension's site access); followed by the button popup_access_allow; keep the name Mister Download Manager as it is
+#. one line at the top of the toolbar button's popup when the extension isn't allowed to read all web sites (older Firefox asks for it after the install; or the user limited the extension's site access); followed by the button popup_access_allow; keep the name Files Download Manager as it is
 #, machine
-extension	This browser doesn't let Mister Download Manager read web sites yet, so their downloads stay with the browser.	ଏହି ବ୍ରାଉଜର୍ ଏପର୍ଯ୍ୟନ୍ତ Mister Download Manager କୁ ୱେବ୍ ସାଇଟ୍ ପଢ଼ିବାକୁ ଅନୁମତି ଦେଉନାହିଁ, ତେଣୁ ସେଗୁଡ଼ିକର ଡାଉନଲୋଡ୍ ବ୍ରାଉଜର୍ ପାଖରେ ରହୁଛି।
+extension	This browser doesn't let Files Download Manager read web sites yet, so their downloads stay with the browser.	ଏହି ବ୍ରାଉଜର୍ ଏପର୍ଯ୍ୟନ୍ତ Files Download Manager କୁ ୱେବ୍ ସାଇଟ୍ ପଢ଼ିବାକୁ ଅନୁମତି ଦେଉନାହିଁ, ତେଣୁ ସେଗୁଡ଼ିକର ଡାଉନଲୋଡ୍ ବ୍ରାଉଜର୍ ପାଖରେ ରହୁଛି।
 #. text in the browser extension
 #. why a download stayed with the browser: the app's Options don't capture downloads from this browser (its box is unticked in the list of browsers)
 #, machine
@@ -13533,7 +13533,7 @@ extension	This browser isn't ticked in Options → General.	ଏହି ବ୍ର�
 #, machine
 extension	This choice expired. Choose a quality again.	ଏହି ପସନ୍ଦର ଅବଧି ସରିଯାଇଛି। ପୁଣିଥରେ ଏକ ଗୁଣବତ୍ତା ବାଛନ୍ତୁ।
 #. text in the browser extension
-#. choice under Send downloads to: the Mister Download Manager on this computer
+#. choice under Send downloads to: the Files Download Manager on this computer
 #, machine
 extension	This computer	ଏହି କମ୍ପ୍ୟୁଟର
 #. text in the browser extension
@@ -13561,11 +13561,11 @@ extension	This page	ଏହି ପୃଷ୍ଠା
 #, machine
 extension	This page's player streams its video in pieces, so there's no file to list. Point at the video and use its Download video button.	ଏହି ପୃଷ୍ଠାର ପ୍ଲେୟର୍ ଭିଡିଓକୁ ଖଣ୍ଡ ଖଣ୍ଡ କରି ଷ୍ଟ୍ରିମ୍ କରେ, ତେଣୁ ତାଲିକାଭୁକ୍ତ କରିବାକୁ କୌଣସି ଫାଇଲ୍ ନାହିଁ। ଭିଡିଓ ଉପରେ କର୍ସର୍ ରଖି ଏହାର ଭିଡିଓ ଡାଉନଲୋଡ୍ କରନ୍ତୁ ବଟନ୍ ବ୍ୟବହାର କରନ୍ତୁ।
 #. text in the browser extension
-#. said briefly in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads) when the system has no way to do it
+#. said briefly in the Downloads tab of the toolbar button's popup (the list of Files Download Manager's newest downloads) when the system has no way to do it
 #, machine
 extension	This system can't do that.	ଏହି ସିଷ୍ଟମ୍ ତାହା କରିପାରିବ ନାହିଁ।
 #. text in the browser extension
-#. in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads) when the app is too old to list its downloads here
+#. in the Downloads tab of the toolbar button's popup (the list of Files Download Manager's newest downloads) when the app is too old to list its downloads here
 #, machine
 extension	This version can't list its downloads here yet.	ଏହି ସଂସ୍କରଣ ଏପର୍ଯ୍ୟନ୍ତ ଏହାର ଡାଉନଲୋଡ୍ ଏଠାରେ ତାଲିକାଭୁକ୍ତ କରିପାରିବ ନାହିଁ।
 #. text in the browser extension
@@ -13573,14 +13573,14 @@ extension	This version can't list its downloads here yet.	ଏହି ସଂସ୍
 #, machine
 extension	Turn on	ଚାଲୁ କରନ୍ତୁ
 #. text in the browser extension
-#. under the extension's name in the toolbar button's popup: the app is older than the extension; keep the name Mister Download Manager as it is; short
-#. in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads) when the app is too old to list its downloads here; keep the name Mister Download Manager as it is
+#. under the extension's name in the toolbar button's popup: the app is older than the extension; keep the name Files Download Manager as it is; short
+#. in the Downloads tab of the toolbar button's popup (the list of Files Download Manager's newest downloads) when the app is too old to list its downloads here; keep the name Files Download Manager as it is
 #, machine
-extension	Update Mister Download Manager	Mister Download Manager ଅପଡେଟ୍ କରନ୍ତୁ
+extension	Update Files Download Manager	Files Download Manager ଅପଡେଟ୍ କରନ୍ତୁ
 #. text in the browser extension
-#. status when the app is older than the extension; keep the name Mister Download Manager as it is
+#. status when the app is older than the extension; keep the name Files Download Manager as it is
 #, machine
-extension	Update Mister Download Manager to use everything this extension offers	ଏହି ଏକ୍ସଟେନ୍ସନ୍‌ର ସମସ୍ତ ବୈଶିଷ୍ଟ୍ୟ ବ୍ୟବହାର କରିବାକୁ Mister Download Manager ଅପଡେଟ୍ କରନ୍ତୁ
+extension	Update Files Download Manager to use everything this extension offers	ଏହି ଏକ୍ସଟେନ୍ସନ୍‌ର ସମସ୍ତ ବୈଶିଷ୍ଟ୍ୟ ବ୍ୟବହାର କରିବାକୁ Files Download Manager ଅପଡେଟ୍ କରନ୍ତୁ
 #. text in the browser extension
 #. why a download stayed with the browser: the app's setting 'Use advanced browser integration' is off; keep the setting's name as the app shows it
 #, machine
@@ -13602,13 +13602,13 @@ extension	Video only, no sound	କେବଳ ଭିଡିଓ, ଶବ୍ଦ ନା
 #, machine
 extension	Wait a moment, then try again.	କିଛି ସମୟ ଅପେକ୍ଷା କରନ୍ତୁ, ତା’ପରେ ପୁଣି ଚେଷ୍ଟା କରନ୍ତୁ।
 #. text in the browser extension
-#. a download's line in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads): waiting in a queue, never started; short
+#. a download's line in the Downloads tab of the toolbar button's popup (the list of Files Download Manager's newest downloads): waiting in a queue, never started; short
 #, machine
 extension	Waiting	ଅପେକ୍ଷା କରୁଛି
 #. text in the browser extension
-#. in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads) when the app has no downloads; keep the name Mister Download Manager as it is
+#. in the Downloads tab of the toolbar button's popup (the list of Files Download Manager's newest downloads) when the app has no downloads; keep the name Files Download Manager as it is
 #, machine
-extension	What you download with Mister Download Manager shows up here.	ଆପଣ Mister Download Manager ସହିତ ଯାହା ଡାଉନଲୋଡ୍ କରନ୍ତି ତାହା ଏଠାରେ ଦେଖାଯାଏ।
+extension	What you download with Files Download Manager shows up here.	ଆପଣ Files Download Manager ସହିତ ଯାହା ଡାଉନଲୋଡ୍ କରନ୍ତି ତାହା ଏଠାରେ ଦେଖାଯାଏ।
 #. text in the browser extension
 #. toolbar button's popup, Settings: second line under 'Download button over videos', saying what Reset puts back: the places the user dragged the button to, and the filters chosen in its menu, remembered per web site
 #, machine
@@ -13627,20 +13627,20 @@ extension	Wrong code.	ଭୁଲ୍ କୋଡ୍।
 #, machine
 extension	{count} downloading now	ବର୍ତ୍ତମାନ {count}ଟି ଡାଉନଲୋଡ୍ ହେଉଛି
 #. text in the browser extension
-#. a running download's line in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads): how much has come of its size
+#. a running download's line in the Downloads tab of the toolbar button's popup (the list of Files Download Manager's newest downloads): how much has come of its size
 #. {size} = a file size such as "4.2 MB" (keep the braces as they are)
 #, machine
 extension	{done} of {size}	{size}ରୁ {done}
 #. text in the browser extension
-#. said briefly in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads) after Delete file
+#. said briefly in the Downloads tab of the toolbar button's popup (the list of Files Download Manager's newest downloads) after Delete file
 #, machine
 extension	{file} deleted	{file} ଡିଲିଟ୍ ହୋଇଗଲା
 #. text in the browser extension
-#. said briefly in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads) after Remove from list
+#. said briefly in the Downloads tab of the toolbar button's popup (the list of Files Download Manager's newest downloads) after Remove from list
 #, machine
 extension	{file} removed from the list	{file} ତାଲିକାରୁ ବାହାରିଗଲା
 #. text in the browser extension
-#. question in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads) before a download's file is deleted
+#. question in the Downloads tab of the toolbar button's popup (the list of Files Download Manager's newest downloads) before a download's file is deleted
 #, machine
 extension	{file} will be deleted from your computer, and the download taken off the list. This can't be undone.	{file} ଆପଣଙ୍କ କମ୍ପ୍ୟୁଟରରୁ ଡିଲିଟ୍ ହୋଇଯିବ, ଏବଂ ଡାଉନଲୋଡ୍ ତାଲିକାରୁ ବାହାରିଯିବ। ଏହାକୁ ପୂର୍ବ ଅବସ୍ଥାକୁ ଫେରାଇ ଆଣିହେବ ନାହିଁ।
 #. text in the browser extension
@@ -13648,7 +13648,7 @@ extension	{file} will be deleted from your computer, and the download taken off 
 #, machine
 extension	{shown} of {total} selected	{total} ମଧ୍ୟରୁ {shown}ଟି ଚୟନ କରାଯାଇଛି
 #. text in the browser extension
-#. a running download's line in the Downloads tab of the toolbar button's popup (the list of Mister Download Manager's newest downloads): the time left, as a clock (minutes:seconds)
+#. a running download's line in the Downloads tab of the toolbar button's popup (the list of Files Download Manager's newest downloads): the time left, as a clock (minutes:seconds)
 #. {time} = a time of day (keep the braces as they are)
 #, machine
 extension	{time} left	{time} ବାକି ଅଛି
@@ -13775,7 +13775,7 @@ key	Up / Down	Up / Down
 #. menu command in the main window
 #. & marks the keyboard shortcut letter: keep one & before a letter of the translation
 #, machine
-menu	&About Mister Download Manager	Mister Download Manager ବିଷୟରେ(&A)
+menu	&About Files Download Manager	Files Download Manager ବିଷୟରେ(&A)
 #. menu command in the main window
 #. & marks the keyboard shortcut letter: keep one & before a letter of the translation
 #, machine
@@ -14280,7 +14280,7 @@ menu	Mi&nimize	ଛୋ&ଟ କରନ୍ତୁ
 #. menu command in the main window
 #. & marks the keyboard shortcut letter: keep one & before a letter of the translation
 #, machine
-menu	Mister Download Manager &Home Page	Mister Download Manager ହୋମ୍ ପୃଷ୍ଠା(&H)
+menu	Files Download Manager &Home Page	Files Download Manager ହୋମ୍ ପୃଷ୍ଠା(&H)
 #. menu command in the main window
 #, machine
 menu	Move/Rename (Ctrl-M)	ସ୍ଥାନାନ୍ତର/ନାମ ପରିବର୍ତ୍ତନ (Ctrl-M)
@@ -14449,7 +14449,7 @@ menu	Share...	ସେୟାର୍...
 menu	Show &drop target	ଡ୍ରପ୍ ଟାର୍ଗେଟ୍ ଦେଖାନ୍ତୁ(&D)
 #. menu command in the main window
 #, machine
-menu	Show Mister Download Manager	Mister Download Manager ଦେଖାନ୍ତୁ
+menu	Show Files Download Manager	Files Download Manager ଦେଖାନ୍ତୁ
 #. menu command in the main window
 #. View → Draw with: a choice; the processor draws MDM's windows (a software renderer) instead of the graphics card, for a graphics driver that draws them wrongly
 #, machine

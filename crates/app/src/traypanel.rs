@@ -412,7 +412,7 @@ pub fn draw_rows(
 /// The button that opens the main window, at the bottom right from `y`.
 pub fn draw_open(ui: &mut egui::Ui, p: &egui::Painter, at: &Spot, y: f32, events: &mut Vec<Event>) {
     // i18n: the notification-area icon's panel (#1365): its button that opens the main window (also the tray menu's first item)
-    let open = crate::i18n::mark("Open Mister Download Manager");
+    let open = crate::i18n::mark("Open Files Download Manager");
     let rc = winui::button_rect_for(
         p,
         r(at.o, at.w - 12.0 - 200.0, y + 11.0, 200.0, 23.0),

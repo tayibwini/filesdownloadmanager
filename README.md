@@ -1,4 +1,4 @@
-# Mister Download Manager
+# Files Download Manager
 
 <p align="center">
   <img src="docs/images/logo.png" alt="Mister Download Manager's logo" width="160">

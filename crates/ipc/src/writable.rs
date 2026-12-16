@@ -179,7 +179,7 @@ pub fn app_places(sub: &str) -> Vec<PathBuf> {
     places
 }
 
-/// The places for a download whose folder can't be written: Downloads\Mister Download Manager,
+/// The places for a download whose folder can't be written: Downloads\Files Download Manager,
 /// then Documents. `MDM_TEST_DOWNLOAD_PLACES` (folders separated as in PATH) replaces them in
 /// test runs, which never write into the user's own folders.
 pub fn download_places() -> Vec<PathBuf> {
@@ -187,7 +187,7 @@ pub fn download_places() -> Vec<PathBuf> {
         return std::env::split_paths(&list).collect();
     }
     [
-        dirs::download_dir().map(|d| d.join("Mister Download Manager")),
+        dirs::download_dir().map(|d| d.join("Files Download Manager")),
         dirs::document_dir(),
     ]
     .into_iter()

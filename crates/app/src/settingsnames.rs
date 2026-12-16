@@ -310,7 +310,7 @@ pub const NAMES: &[(&str, &str, How)] = &[
     ),
     (
         "limiter_on_startup",
-        crate::i18n::mark("Always turn on Speed Limiter on Mister Download Manager startup"),
+        crate::i18n::mark("Always turn on Speed Limiter on Files Download Manager startup"),
         How::Plain,
     ),
     (
@@ -439,7 +439,7 @@ pub const NAMES: &[(&str, &str, How)] = &[
     ),
     (
         "launch_on_startup",
-        crate::i18n::mark("Launch Mister Download Manager on startup"),
+        crate::i18n::mark("Launch Files Download Manager on startup"),
         How::Plain,
     ),
     (

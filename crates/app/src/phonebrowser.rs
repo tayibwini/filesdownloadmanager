@@ -309,7 +309,7 @@ pub fn download(json: &str) -> Result<(), String> {
         || caught.url.starts_with("ftp://"))
     {
         // i18n: the phone's browser: a page's download MDM can't take (made by the page itself, a blob: or data: address)
-        return Err(crate::i18n::t("This download is made by the page itself, and can't be handed to Mister Download Manager.").to_owned());
+        return Err(crate::i18n::t("This download is made by the page itself, and can't be handed to Files Download Manager.").to_owned());
     }
     if let Some(why) = refused(&caught.url).or_else(|| caught.page.as_deref().and_then(refused)) {
         return Err(why);

@@ -25,7 +25,7 @@ pub fn embed(icon: &str, description: &str) {
         .set("FileVersion", &v.display())
         .set("ProductVersion", &v.display());
     res.set_icon(icon)
-        .set("ProductName", "Mister Download Manager")
+        .set("ProductName", "Files Download Manager")
         .set("FileDescription", description)
         .set("CompanyName", "Ahmed Nefzaoui")
         .set(

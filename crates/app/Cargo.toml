@@ -1,6 +1,6 @@
 [package]
 name = "mdm-app"
-description = "Mister Download Manager, desktop app (egui)"
+description = "Files Download Manager, desktop app (egui)"
 version.workspace = true
 edition.workspace = true
 rust-version.workspace = true

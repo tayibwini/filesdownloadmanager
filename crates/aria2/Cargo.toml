@@ -1,6 +1,6 @@
 [package]
 name = "mdm-aria2"
-description = "Mister Download Manager as an aria2 RPC server (#2171): aria2's JSON-RPC over HTTP and WebSocket, so aria2's programs hand their downloads to MDM"
+description = "Files Download Manager as an aria2 RPC server (#2171): aria2's JSON-RPC over HTTP and WebSocket, so aria2's programs hand their downloads to MDM"
 version.workspace = true
 edition.workspace = true
 rust-version.workspace = true

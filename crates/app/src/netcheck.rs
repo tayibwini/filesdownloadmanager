@@ -633,7 +633,7 @@ pub fn forced(spec: &str) -> Option<(Symptom, Facts)> {
         "rule" => (
             Symptom::Blocked,
             Facts {
-                rules: vec!["Block Mister Download Manager".into()],
+                rules: vec!["Block Files Download Manager".into()],
                 ..Facts::default()
             },
         ),
@@ -920,7 +920,7 @@ fn product_steps(found: Option<&Found>, program: &str) -> String {
         Some(Product::WindowsSecurity) => return windows(),
         // i18n: the network notice's steps (#2545) for Avast; Protection, Firewall, Settings, View Firewall rules, Application rules, Apps, Blocked, Unblock are Avast's own names
         Some(Product::Avast) => t(
-            "Open Avast → Protection → Firewall → Settings → View Firewall rules → Application rules, and let Mister Download Manager connect. If it is listed under Firewall → Apps → Blocked, choose Unblock.",
+            "Open Avast → Protection → Firewall → Settings → View Firewall rules → Application rules, and let Files Download Manager connect. If it is listed under Firewall → Apps → Blocked, choose Unblock.",
         ),
         // i18n: the network notice's steps (#2545) for AVG; Menu, Settings, Basic Protection, Enhanced Firewall, View Firewall Rules, Application Rules, More, Allow new app are AVG's own names; {program} = MDM's program file
         Some(Product::Avg) => t(
@@ -928,7 +928,7 @@ fn product_steps(found: Option<&Found>, program: &str) -> String {
         ),
         // i18n: the network notice's steps (#2545) for Kaspersky; Settings, Security settings, Firewall, Application rules, Details and rules, Allow are Kaspersky's own names
         Some(Product::Kaspersky) => t(
-            "Open Kaspersky → Settings → Security settings → Firewall → Application rules, find Mister Download Manager, open Details and rules, and set its network rules to Allow.",
+            "Open Kaspersky → Settings → Security settings → Firewall → Application rules, find Files Download Manager, open Details and rules, and set its network rules to Allow.",
         ),
         // i18n: the network notice's steps (#2545) for ESET; Advanced setup, Protections, Network access protection, Firewall, Rules, Edit, Add, Allow, Out, Application are ESET's own names; {program} = MDM's program file
         Some(Product::Eset) => t(
@@ -936,7 +936,7 @@ fn product_steps(found: Option<&Found>, program: &str) -> String {
         ),
         // i18n: the network notice's steps (#2545) for Norton; Security, Advanced Security, Network, Smart Firewall, Program Control, Allow are Norton's own names
         Some(Product::Norton) => t(
-            "Open Norton → Security → Advanced Security → Network → Smart Firewall → Program Control, choose Mister Download Manager and set its access to Allow.",
+            "Open Norton → Security → Advanced Security → Network → Smart Firewall → Program Control, choose Files Download Manager and set its access to Allow.",
         ),
         // i18n: the network notice's steps (#2545) for Bitdefender; Protection, Firewall, Settings, Rules, Add rule, Browse, Allow, Outbound, Save are Bitdefender's own names; {program} = MDM's program file
         Some(Product::Bitdefender) => t(
@@ -944,15 +944,15 @@ fn product_steps(found: Option<&Found>, program: &str) -> String {
         ),
         // i18n: the network notice's steps (#2545) for McAfee; Firewall, Settings, Internet Connections for Programs, Add are McAfee's own names; {program} = MDM's program file
         Some(Product::McAfee) => t(
-            "Open McAfee → Firewall → Settings → Internet Connections for Programs, and give Mister Download Manager full access (or Add {program}).",
+            "Open McAfee → Firewall → Settings → Internet Connections for Programs, and give Files Download Manager full access (or Add {program}).",
         ),
         // i18n: the network notice's steps (#2545) for Little Snitch (macOS); Network Monitor and Allow are its own names
         Some(Product::LittleSnitch) => t(
-            "In Little Snitch, allow Mister Download Manager: choose Allow for its connections in Network Monitor, or add a rule (+) for it with Allow.",
+            "In Little Snitch, allow Files Download Manager: choose Allow for its connections in Network Monitor, or add a rule (+) for it with Allow.",
         ),
         // i18n: the network notice's steps (#2545) for LuLu (macOS); Rules, Show..., Edit Rule, Allow are LuLu's own names
         Some(Product::LuLu) => t(
-            "Click LuLu's icon in the menu bar → Rules → Show..., find Mister Download Manager, and edit its rule (Edit Rule) to Allow.",
+            "Click LuLu's icon in the menu bar → Rules → Show..., find Files Download Manager, and edit its rule (Edit Rule) to Allow.",
         ),
         // i18n: the network notice's steps (#2545) for OpenSnitch (Linux); {program} = MDM's program file
         Some(Product::OpenSnitch) => t(
@@ -1717,7 +1717,7 @@ mod tests {
     /// A rule counts only when it is on, outgoing, blocking and for MDM's own program.
     #[test]
     fn rules_for_this_program() {
-        let exe = Path::new(r"C:\Program Files\Mister Download Manager\misterdownloadmanager.exe");
+        let exe = Path::new(r"C:\Program Files\Files Download Manager\misterdownloadmanager.exe");
         let rule = |program: &str, enabled, outbound, block| RuleSeen {
             name: "r".into(),
             enabled,
@@ -1737,8 +1737,8 @@ mod tests {
         ));
         let vars = |n: &str| (n == "ProgramFiles").then(|| r"C:\Program Files".to_owned());
         assert_eq!(
-            expand_vars(r"%ProgramFiles%\Mister Download Manager\x.exe", vars),
-            r"C:\Program Files\Mister Download Manager\x.exe"
+            expand_vars(r"%ProgramFiles%\Files Download Manager\x.exe", vars),
+            r"C:\Program Files\Files Download Manager\x.exe"
         );
         assert_eq!(expand_vars(r"%NotSet%\a", vars), r"%NotSet%\a");
         assert_eq!(expand_vars("50% off", vars), "50% off");

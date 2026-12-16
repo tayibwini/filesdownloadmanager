@@ -49,7 +49,7 @@ pub fn refused(address: &str) -> Option<String> {
     Some(crate::i18n::fmt(
         // i18n: why the Google Play version of MDM doesn't download an address; {site} = the site ("youtube.com")
         crate::i18n::t(
-            "This version of Mister Download Manager, from Google Play, doesn't download from {site}.",
+            "This version of Files Download Manager, from Google Play, doesn't download from {site}.",
         ),
         &[("site", &crate::i18n::ltr(&site))],
     ))

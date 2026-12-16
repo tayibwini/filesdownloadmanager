@@ -331,7 +331,7 @@ impl Mini {
     fn menu(&self, ctx: &egui::Context, at: Pos2) -> PopupResult<MenuCmd> {
         let entries = [
             MenuEntry::Item(
-                crate::i18n::mark("Open Mister Download Manager"),
+                crate::i18n::mark("Open Files Download Manager"),
                 MenuCmd::Open,
                 true,
                 false,

@@ -790,7 +790,7 @@ impl OptionsDialog {
                 .map_or("General", |(_, l)| *l)
         } else {
             // i18n: window title: the Options window
-            "Mister Download Manager Configuration"
+            "Files Download Manager Configuration"
         };
         let outcome = window(ctx, "options", title, client, false, LIGHT_BG(), |ui, o| {
             if listing {
@@ -1137,7 +1137,7 @@ impl OptionsDialog {
                         o.y + 100.0 + grown,
                         // i18n: Options → Export / Import settings: above Import from a file... and Paste text
                         crate::i18n::t(
-                            "Bring settings from another Mister Download Manager: choose its file, or copy its text there and paste it here. You see every change before it is made.",
+                            "Bring settings from another Files Download Manager: choose its file, or copy its text there and paste it here. You see every change before it is made.",
                         ),
                         LIGHT_TEXT(),
                         o.x + 416.0,
@@ -1284,7 +1284,7 @@ impl OptionsDialog {
                         o.y + 22.0 + 14.0 * lines as f32,
                         // i18n: Import settings: the settings were exported by a newer version of MDM
                         crate::i18n::t(
-                            "They come from a newer Mister Download Manager: what this version doesn't know is kept for when it is updated.",
+                            "They come from a newer Files Download Manager: what this version doesn't know is kept for when it is updated.",
                         ),
                         LIGHT_TEXT(),
                         o.x + 606.0,
@@ -1532,7 +1532,7 @@ impl OptionsDialog {
         let checks = [
             (
                 &mut s.launch_on_startup,
-                crate::i18n::mark("Launch Mister Download Manager on startup"),
+                crate::i18n::mark("Launch Files Download Manager on startup"),
             ),
             (
                 &mut s.clipboard_autostart,
@@ -1629,7 +1629,7 @@ impl OptionsDialog {
             // Where a start with the session leaves the window (#226).
             if i == 0 && enabled && check.hovered() {
                 check.on_hover_text(if crate::can_start_in_tray() {
-                    // i18n: tooltip of "Launch Mister Download Manager on startup": started with the computer, MDM's window stays hidden, its icon in the notification area (system tray)
+                    // i18n: tooltip of "Launch Files Download Manager on startup": started with the computer, MDM's window stays hidden, its icon in the notification area (system tray)
                     crate::i18n::t("Started with the computer, it waits in the notification area")
                 } else {
                     // i18n: the same tooltip where no notification area (system tray) shows MDM's icon (some Linux desktops): its window starts minimized instead
@@ -2415,7 +2415,7 @@ impl OptionsDialog {
             o.x + 30.0,
             o.y + 432.0,
             crate::i18n::t(
-                "Mister Download Manager writes every connection straight into the final\nfile (a sparse part file next to it), so no temporary directory and no\nassembling step are needed.",
+                "Files Download Manager writes every connection straight into the final\nfile (a sparse part file next to it), so no temporary directory and no\nassembling step are needed.",
             ),
             LIGHT_TEXT(),
             o.x + 392.0,
@@ -4642,7 +4642,7 @@ impl OptionsDialog {
             102.0,
             383.0,
             299.0,
-            "Select sounds for Mister Download Manager events",
+            "Select sounds for Files Download Manager events",
         );
         let list_on_screen = r(o, 33.0, 112.0, 366.0, 250.0);
         list_frame(&p, list_on_screen);
@@ -6834,7 +6834,7 @@ impl OptionsDialog {
                             o.x + 14.0,
                             o.y + 22.0,
                             crate::i18n::t(
-                                "Hold Alt while clicking a link to let the browser download it instead of Mister Download Manager.",
+                                "Hold Alt while clicking a link to let the browser download it instead of Files Download Manager.",
                             ),
                             LIGHT_TEXT(),
                             o.x + 386.0,
