@@ -30,8 +30,8 @@ radius = 6
 "radius.popup" = 8
 border = 1
 "focus-line" = 2
-"list.row" = 32
-"list.header" = 30
+"list.row" = 44
+"list.header" = 36
 
 [seeds.light]
 background = "#f3f3f3"

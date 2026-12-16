@@ -540,6 +540,10 @@ pub fn main() -> std::process::ExitCode {
     // not. Linux and macOS have no such switch, only their own fixed limits (naming::Limits).
     #[cfg(windows)]
     mdm_engine::naming::set_long_paths(win32::long_paths_enabled());
+    // The same AppUserModelID as the Start menu's shortcut (mdm.iss): its notifications and
+    // its taskbar button belong to the shortcut's app.
+    #[cfg(windows)]
+    win32::set_app_id();
     // filesdownloadmanager-cli's commands (crates/cli): its launcher starts this program for
     // them. Nothing of the app's runs: no window, instance, crash monitor or crash log.
     // `filesdownloadmanager --version` (or `--help`) alone is the command line's too: it prints

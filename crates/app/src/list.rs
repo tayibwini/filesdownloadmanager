@@ -1170,6 +1170,8 @@ pub fn show(
     for k in 0..visible {
         let idx = first + k;
         let top = body_top + k as f32 * row_h() - offset;
+        // A row's 16-point line (icons, text) centred in its taller cell (Files Download Manager).
+        let ct = top + ((row_h() - 16.0) / 2.0).floor();
         if let Some(row) = row_at(idx) {
             let picked = selected.get(idx).copied().unwrap_or(false);
             expose_row(idx, row, picked);
@@ -1219,7 +1221,7 @@ pub fn show(
             for (c, x0, x1) in &cols {
                 // The file-type icon sits in the File Name column, wherever it is.
                 let tx = if *c == 0 {
-                    icons.paint_in(ui, &bp, row.icon.clone(), pos2(x0 + 4.0, top));
+                    icons.paint_in(ui, &bp, row.icon.clone(), pos2(x0 + 4.0, ct));
                     x0 + 22.0
                 } else if *c == STATUS {
                     let cell = Rect::from_min_max(pos2(*x0, top), pos2(*x1 - 1.0, top + row_h()));
@@ -1239,26 +1241,38 @@ pub fn show(
                             ui,
                             &clip,
                             crate::icons::private_mark(ink),
-                            screen(Rect::from_min_size(pos2(x, top), egui::vec2(16.0, 16.0))),
+                            screen(Rect::from_min_size(pos2(x, ct), egui::vec2(16.0, 16.0))),
                         );
                         x += 18.0;
                     }
                     // Its status icon before the text (#2008), in every theme; a warning's
                     // mark where it completed with one (#2064).
+                    // With a bar under it (below), the status line sits higher in the row.
+                    let sy = if row.progress.is_some() { ct - 6.0 } else { ct };
                     if row.warned {
-                        winui::status_mark(ui, &clip, crate::icons::Mark::Warn, pos2(x, top), sel);
+                        winui::status_mark(ui, &clip, crate::icons::Mark::Warn, pos2(x, sy), sel);
                     } else {
-                        winui::status_icon(ui, &clip, row.status_icon, pos2(x, top), sel);
+                        winui::status_icon(ui, &clip, row.status_icon, pos2(x, sy), sel);
                     }
                     // Files Download Manager: a thin bar under the status while a download is
                     // under way (Windows 11's lists show progress so), in the accent.
-                    if let Some(f) = row.progress.filter(|f| *f < 1.0) {
-                        let w = (x1 - 8.0 - (x0 + 4.0)).max(0.0);
-                        let y = top + row_h() - 6.0;
-                        let track = Rect::from_min_size(pos2(x0 + 4.0, y), egui::vec2(w, 3.0));
-                        clip.rect_filled(screen(track), 1.5, crate::theme::colors().progress_track);
-                        let done = Rect::from_min_size(pos2(x0 + 4.0, y), egui::vec2(w * f.clamp(0.0, 1.0) as f32, 3.0));
-                        clip.rect_filled(screen(done), 1.5, crate::theme::colors().accent);
+                    // Under every download with a known size: the accent while it runs, grey while
+                    // it waits, green once complete (as the mockup's list).
+                    if let Some(f) = row.progress {
+                        let c = crate::theme::colors();
+                        let w = (x1 - 12.0 - (x0 + 4.0)).max(0.0);
+                        let y = ct + 15.0;
+                        let track = Rect::from_min_size(pos2(x0 + 4.0, y), egui::vec2(w, 4.0));
+                        clip.rect_filled(screen(track), 2.0, c.progress_track);
+                        let ink = if f >= 1.0 {
+                            c.success
+                        } else if !row.cells[RATE].is_empty() {
+                            c.accent
+                        } else {
+                            c.muted
+                        };
+                        let done = Rect::from_min_size(pos2(x0 + 4.0, y), egui::vec2(w * f.clamp(0.0, 1.0) as f32, 4.0));
+                        clip.rect_filled(screen(done), 2.0, ink);
                     }
                     x + 18.0
                 } else {
@@ -1269,7 +1283,7 @@ pub fn show(
                         ui,
                         &bp,
                         IconKey::Silk("page_white_stack"),
-                        pos2(x0 + 2.0, top),
+                        pos2(x0 + 2.0, ct),
                     );
                 }
                 let cell = Rect::from_min_max(pos2(*x0, top), pos2(*x1 - 1.0, top + row_h()));
@@ -1278,7 +1292,7 @@ pub fn show(
                         &bp.with_clip_rect(screen(cell.intersect(body))),
                         &font,
                         (*x0, *x1),
-                        top,
+                        ct,
                         &row.cells[*c],
                     );
                     let hovered = resp
@@ -1290,7 +1304,13 @@ pub fn show(
                     }
                     continue;
                 }
-                let value = cell_text(*c, &row.cells[*c]);
+                // A finished download whose file is gone (deleted or moved): its Status says so.
+                let value = if *c == STATUS && row.missing {
+                    // i18n: the download list's Status cell when the finished download's file was deleted or moved
+                    crate::i18n::t("File not found").to_owned()
+                } else {
+                    cell_text(*c, &row.cells[*c])
+                };
                 let s = winui::ellipsize(&bp, &font, &value, x1 - tx - 3.0);
                 // A cut cell shows its whole text on hover (Windows' list label tip); the
                 // Status cell shows the download's recent events.
@@ -1341,10 +1361,14 @@ pub fn show(
                     MUTED()
                 } else if failed {
                     winui::ERROR()
+                } else if *c == STATUS && row.progress.is_some_and(|f| f >= 1.0) {
+                    // Complete, in green (Files Download Manager).
+                    crate::theme::colors().success
                 } else {
                     TEXT()
                 };
-                text_font(&clip, font.clone(), tx, top + 12.0, &s, ink);
+                let ty = if *c == STATUS && row.progress.is_some() { ct + 6.0 } else { ct + 12.0 };
+                text_font(&clip, font.clone(), tx, ty, &s, ink);
             }
         }
         // The grid line is the item's own last row (top + 16), so icons are not clipped; in

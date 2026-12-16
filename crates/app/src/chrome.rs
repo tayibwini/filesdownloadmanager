@@ -2508,13 +2508,42 @@ pub fn toolbar(
         |icon: &Icon| matches!(icon, Icon::StartQueue | Icon::StopQueue | Icon::AddTorrent);
     // A toolbar wider than the window (long translations): the longest labels give way first,
     // cut with "..." and whole on hover, so every button stays on screen.
+    // Labelled where the window has room: the everyday buttons (as the mockup's command bar);
+    // the rest are icon buttons with their names in a tip. Too narrow for that: only Add URL
+    // and Add Torrent keep their labels.
+    let everyday = |icon: &Icon| {
+        matches!(
+            icon,
+            Icon::AddUrl
+                | Icon::AddTorrent
+                | Icon::Resume
+                | Icon::Stop
+                | Icon::StopAll
+                | Icon::Delete
+                | Icon::Options
+                | Icon::Scheduler
+        )
+    };
+    let rich_w: f32 = all
+        .iter()
+        .map(|(icon, label, ..)| {
+            let ext = text_width_font(&p, font.clone(), crate::i18n::tc("toolbar", label)).round();
+            (if everyday(icon) { ext + 44.0 } else { 36.0 }) + if is_dropdown(icon) { 15.0 } else { 0.0 }
+        })
+        .sum();
+    let rich = rich_w <= width - 40.0;
+    let labelled: Vec<bool> = all
+        .iter()
+        .enumerate()
+        .map(|(i, (icon, ..))| i < 2 || (rich && everyday(icon)))
+        .collect();
     let natural: Vec<(f32, f32)> = all
         .iter()
         .enumerate()
         .map(|(i, (icon, label, ..))| {
             let ext = text_width_font(&p, font.clone(), crate::i18n::tc("toolbar", label)).round();
-            // An icon button (all but the first two) is 36 wide whatever its label.
-            let ext = if i >= 2 { 24.0 } else { ext + 22.0 };
+            // An icon button is 36 wide whatever its label.
+            let ext = if labelled[i] { ext + 32.0 } else { 24.0 };
             (ext, if is_dropdown(icon) { 15.0 } else { 0.0 })
         })
         .collect();
@@ -2550,15 +2579,15 @@ pub fn toolbar(
         let full_ext = text_width_font(&p, font.clone(), full).round();
         // Only Add URL and Add Torrent keep their labels; the others are icon buttons (their
         // names in a tip), as Windows 11's command bars have most of theirs.
-        let iconic = i >= 2;
+        let iconic = !labelled[i];
         let bw = if iconic {
             36.0
         } else {
-            base_w.max((full_ext + 34.0).min(cap))
+            base_w.max((full_ext + 44.0).min(cap))
         };
-        let cut = !iconic && full_ext + 34.0 > bw;
+        let cut = !iconic && full_ext + 44.0 > bw;
         let shown = if cut {
-            winui::ellipsize(&p, &font, full, bw - 34.0)
+            winui::ellipsize(&p, &font, full, bw - 44.0)
         } else {
             full.to_owned()
         };
@@ -2959,7 +2988,7 @@ pub fn categories(
     ) {
         event = Some(TreeEvent::Close);
     }
-    let tree = Rect::from_min_max(pos2(o.x + 8.0, y0 + 18.0), pos2(right - 3.0, bottom - 9.0));
+    let tree = Rect::from_min_max(pos2(o.x + 8.0, y0 + 26.0), pos2(right - 3.0, bottom - 9.0));
     p.rect_filled(winui::rect(tree), 0.0, winui::BG());
 
     // Scroll bars (notes/ui-spec/scrollbars.md "Categories tree"): by rows vertically, by

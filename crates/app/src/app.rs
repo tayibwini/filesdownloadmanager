@@ -8487,11 +8487,9 @@ impl App {
                     continue;
                 }
                 // The panel's double click: the window (the click before it opened the panel).
+                // Files Download Manager: a double click does nothing more (the panel the first
+                // click opened stays); the window opens from the panel's Open app or the menu.
                 TrayCmd::DoubleClick => {
-                    if self.settings.tray_panel {
-                        self.tray_panel = None;
-                        self.show_window(ctx);
-                    }
                     continue;
                 }
                 TrayCmd::Click(..) if cfg!(target_os = "macos") => continue, // AppKit opened the native menu.
@@ -15247,9 +15245,37 @@ impl App {
         if self.group_finished.remove(&id) {
             return;
         }
+        // Files Download Manager: a Windows notification for every finished download (the
+        // Download complete box stays an option, off by default).
+        if !early.contains(&id) {
+            self.finished_notice(id);
+        }
         if self.settings.show_complete && this_file {
             self.complete_window(id);
         }
+    }
+
+    /// A finished download's notification (Windows' own, in its Notification Center): its name
+    /// and its size.
+    fn finished_notice(&mut self, id: u64) {
+        let Some(item) = self.items.iter().find(|i| i.id == id) else {
+            return;
+        };
+        if item.status != Status::Complete {
+            return;
+        }
+        // i18n: a Windows notification's title when a download has finished
+        let title = crate::i18n::t("Download complete").to_owned();
+        let body = format!(
+            "{}\n{}",
+            item.file_name,
+            crate::model::size3(item.size.filter(|s| *s > 0).unwrap_or(item.downloaded))
+        );
+        #[cfg(windows)]
+        crate::win32::toast(&title, &body);
+        // Elsewhere the Download complete box (or the tray's tip) tells it; no notification yet.
+        #[cfg(not(windows))]
+        let _ = (title, body);
     }
 
     /// Download complete for `id`, unless it is snoozed (#741): then the tray icon's tip counts

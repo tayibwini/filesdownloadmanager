@@ -180,8 +180,9 @@ Source: "{#Root}\ATTRIBUTION.md"; DestDir: "{app}"; DestName: "ATTRIBUTION.txt";
 Source: "{#Ffmpeg}"; DestDir: "{app}\ffmpeg"; DestName: "ffmpeg.zip"; Flags: ignoreversion
 
 [Icons]
-Name: "{autoprograms}\{#AppName}"; Filename: "{app}\{#AppExe}"
-Name: "{autodesktop}\{#AppName}"; Filename: "{app}\{#AppExe}"; Tasks: desktopicon
+; AppUserModelID: Windows shows the app's notifications (win32.rs `toast`) under its name.
+Name: "{autoprograms}\{#AppName}"; Filename: "{app}\{#AppExe}"; AppUserModelID: "FilesDownloadManager.App"
+Name: "{autodesktop}\{#AppName}"; Filename: "{app}\{#AppExe}"; Tasks: desktopicon; AppUserModelID: "FilesDownloadManager.App"
 
 [Registry]
 ; The language chosen in the wizard ({language}: "lang_" + a languages.tsv code with "_" for "-",

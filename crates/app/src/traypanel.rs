@@ -617,12 +617,11 @@ fn icon_button(
             p.add(egui::Shape::line(pts.to_vec(), s));
         }
         Glyph::Gear => {
-            p.circle_stroke(m, 2.4, s);
-            for k in 0..8 {
-                let a = k as f32 * std::f32::consts::FRAC_PI_4;
-                let (sn, cs) = a.sin_cos();
-                p.line_segment([egui::pos2(m.x + cs * 4.5, m.y + sn * 4.5), egui::pos2(m.x + cs * 6.5, m.y + sn * 6.5)], s);
-            }
+            // The toolbar's own Options gear, in the text's colour.
+            crate::icons::Icon::Options
+                .image(true)
+                .tint(ink)
+                .paint_at(ui, Rect::from_center_size(m, vec2(16.0, 16.0)));
         }
     }
     winui::expose(&resp, egui::Role::Button, tip, true, None);

@@ -14469,3 +14469,52 @@ pub fn network_state() -> Option<crate::metered::NetState> {
 pub fn network_state() -> Option<crate::metered::NetState> {
     None
 }
+
+/// The app's ID in Windows' notifications: the installer gives its Start menu shortcut this
+/// AppUserModelID (mdm.iss), which Windows needs to show a desktop app's notifications.
+const NOTIFY_APP_ID: &str = "FilesDownloadManager.App";
+
+/// A Windows notification (a toast in the Notification Center) with `title` and `body`
+/// (Files Download Manager: a finished download's). On a thread of its own: WinRT's calls may
+/// block a moment, and the UI thread must not wait. A failure (no shortcut with the ID: a
+/// portable copy) is logged and nothing shows.
+pub fn toast(title: &str, body: &str) {
+    fn esc(s: &str) -> String {
+        s.replace('&', "&amp;")
+            .replace('<', "&lt;")
+            .replace('>', "&gt;")
+            .replace('"', "&quot;")
+    }
+    let xml = format!(
+        "<toast><visual><binding template=\"ToastGeneric\"><text>{}</text><text>{}</text></binding></visual></toast>",
+        esc(title),
+        esc(body)
+    );
+    let _ = std::thread::Builder::new()
+        .name("toast".into())
+        .spawn(move || {
+            let shown = (|| -> windows::core::Result<()> {
+                use windows::Data::Xml::Dom::XmlDocument;
+                use windows::UI::Notifications::{ToastNotification, ToastNotificationManager};
+                let doc = XmlDocument::new()?;
+                doc.LoadXml(&windows::core::HSTRING::from(xml.as_str()))?;
+                let note = ToastNotification::CreateToastNotification(&doc)?;
+                ToastNotificationManager::CreateToastNotifierWithId(&windows::core::HSTRING::from(
+                    NOTIFY_APP_ID,
+                ))?
+                .Show(&note)
+            })();
+            if let Err(e) = shown {
+                tracing::warn!("notification not shown: {e}");
+            }
+        });
+}
+
+/// This process's AppUserModelID: [`NOTIFY_APP_ID`], the Start menu shortcut's.
+pub fn set_app_id() {
+    let id: Vec<u16> = NOTIFY_APP_ID.encode_utf16().chain(Some(0)).collect();
+    // SAFETY: a NUL-terminated wide string that outlives the call.
+    unsafe {
+        windows_sys::Win32::UI::Shell::SetCurrentProcessExplicitAppUserModelID(id.as_ptr());
+    }
+}
