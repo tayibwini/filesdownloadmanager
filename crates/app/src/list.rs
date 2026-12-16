@@ -170,9 +170,11 @@ const DEFAULT_ORDER: [usize; COLS] = [
 ];
 /// Default visibility by data slot: every column shown except Download duration (#2116) and
 /// Average speed (#2433).
+// Files Download Manager: Name, Size, Status, Time left and Transfer rate by default (the
+// others stay one right-click on the header away).
 const DEFAULT_VISIBLE: [bool; COLS] = [
-    true, true, true, true, true, true, true, true, true, true, true, true, true, true, false,
-    false,
+    true, false, true, true, true, true, false, false, false, false, false, false, false, false,
+    false, false,
 ];
 
 use crate::columns::MIN_WIDTH;

@@ -2457,7 +2457,7 @@ pub enum ToolbarEvent {
 /// Paint the etch (y 20, 21) and the toolbar band (y 22–91).
 /// Client y where the panes (Categories, list) start: below the toolbar band, in both modes.
 pub fn pane_top() -> f32 {
-    70.0
+    46.0
 }
 
 /// The main toolbar: `buttons` (icon, English label, enabled), `toggle` a toggle button at its
@@ -2497,7 +2497,9 @@ pub fn toolbar(
     );
     // Both modes (light-main.md; dark changes only colours): Tahoma labels, 66 px buttons, a
     // 68 px band.
-    let (font, base_w, band_h) = (winui::tahoma(), 66.0f32, 68.0);
+    // Files Download Manager: a Windows 11 command bar: 16-point icons with their labels
+    // beside them, 36-point buttons in a 44-point band, the first (Add URL) in the accent.
+    let (font, base_w, band_h) = (winui::tahoma(), 0.0f32, 44.0);
     let band = Rect::from_min_size(pos2(o.x, top + 2.0), vec2(width, band_h));
     p.rect_filled(band, 0.0, WINDOW_BG());
     let mut x = o.x;
@@ -2508,8 +2510,11 @@ pub fn toolbar(
     // cut with "..." and whole on hover, so every button stays on screen.
     let natural: Vec<(f32, f32)> = all
         .iter()
-        .map(|(icon, label, ..)| {
+        .enumerate()
+        .map(|(i, (icon, label, ..))| {
             let ext = text_width_font(&p, font.clone(), crate::i18n::tc("toolbar", label)).round();
+            // An icon button (all but the first two) is 36 wide whatever its label.
+            let ext = if i >= 2 { 24.0 } else { ext + 22.0 };
             (ext, if is_dropdown(icon) { 15.0 } else { 0.0 })
         })
         .collect();
@@ -2543,10 +2548,17 @@ pub fn toolbar(
         // IDM's buttons are 66 px; ours grow only when a full label needs it (user
         // decision), up to the cap that keeps the toolbar inside the window.
         let full_ext = text_width_font(&p, font.clone(), full).round();
-        let bw = base_w.max((full_ext + 12.0).min(cap));
-        let cut = full_ext + 12.0 > bw;
+        // Only Add URL and Add Torrent keep their labels; the others are icon buttons (their
+        // names in a tip), as Windows 11's command bars have most of theirs.
+        let iconic = i >= 2;
+        let bw = if iconic {
+            36.0
+        } else {
+            base_w.max((full_ext + 34.0).min(cap))
+        };
+        let cut = !iconic && full_ext + 34.0 > bw;
         let shown = if cut {
-            winui::ellipsize(&p, &font, full, bw - 12.0)
+            winui::ellipsize(&p, &font, full, bw - 34.0)
         } else {
             full.to_owned()
         };
@@ -2562,11 +2574,11 @@ pub fn toolbar(
         // Laid out in English from the leading edge; each part made where it is on screen (the
         // first button at the right in RTL, a drop-down's arrow after its button).
         let rc = winui::rect(Rect::from_min_size(
-            pos2(x, band.top()),
-            vec2(total, band_h),
+            pos2(x, band.top() + 4.0),
+            vec2(total, 36.0),
         ));
         let resp = bar_ui.interact(rc, egui::Id::unique(("tb", i)), winui::pointer_only());
-        let resp = if cut { resp.on_hover_text(full) } else { resp };
+        let resp = if cut || iconic { resp.on_hover_text(full) } else { resp };
         // A button named as its whole label, greyed or not; a drop-down's arrow is its Expand
         // (its menu); a screen reader can move its focus to it (the toolbar takes the keys).
         winui::expose(&resp, egui::Role::Button, full, *enabled, None);
@@ -2587,7 +2599,7 @@ pub fn toolbar(
                 n.set_expanded(false);
             });
             if ui.input(|inp| inp.has_accesskit_action_request(resp.id, Action::Expand)) {
-                event = Some(ToolbarEvent::Drop(i, pos2(winui::mx(x), o.y + 85.0)));
+                event = Some(ToolbarEvent::Drop(i, pos2(winui::mx(x), band.bottom())));
             }
         }
         if winui::focus_target(ui.ctx(), resp.id) {
@@ -2597,16 +2609,20 @@ pub fn toolbar(
         // The toggle while on: pushed in, as a checked toolbar button is (a hover lights it as
         // any button's, below).
         if *on == Some(true) && !resp.hovered() {
-            let rc = winui::rect(Rect::from_min_size(pos2(x, band.top()), vec2(bw, 65.0)));
-            p.rect_filled(rc, 0.0, c.toolbar_pressed);
-            p.rect_stroke(
-                rc,
-                0.0,
-                egui::Stroke::new(1.0, c.toolbar_hot_border),
-                egui::StrokeKind::Inside,
-            );
+            let rc = winui::rect(Rect::from_min_size(pos2(x, band.top() + 4.0), vec2(bw, 36.0)));
+            p.rect_filled(rc, 6.0, c.toolbar_pressed);
         }
-        if *enabled && resp.hovered() {
+        let accent_button = i == 0;
+        if accent_button {
+            let rc = winui::rect(Rect::from_min_size(pos2(x, band.top() + 4.0), vec2(bw, 36.0)));
+            let face = if resp.hovered() {
+                c.button_accent.gamma_multiply(0.9)
+            } else {
+                c.button_accent
+            };
+            p.rect_filled(rc, 6.0, face);
+        }
+        if *enabled && resp.hovered() && !accent_button {
             // Hover (IDM 6.42, captured 2026-10-30): the button's own width, from the band's top,
             // square. Dark: a flat #33414d. Light: Windows' hot button, #e5f3ff with a 1 px
             // #cce8ff border. As much room under the label as above the icon (user request
@@ -2614,7 +2630,7 @@ pub fn toolbar(
             // band. Beyond IDM (which lights only the button part, user
             // request 2026-10-29): a drop-down is a split button — the part under the pointer is
             // lit (pressed while the mouse is down), the other part faintly, a 1 px divider between.
-            let h = 65.0;
+            let h = 36.0;
             let (hot_c, faint_c, down_c, edge_c, border_c) = (
                 c.toolbar_hot,
                 c.toolbar_hot_faint,
@@ -2624,10 +2640,10 @@ pub fn toolbar(
             );
             let on_arrow = dropdown && resp.hover_pos().is_some_and(past_button);
             let down = resp.is_pointer_button_down_on();
-            let main = winui::rect(Rect::from_min_size(pos2(x, band.top()), vec2(bw, h)));
+            let main = winui::rect(Rect::from_min_size(pos2(x, band.top() + 4.0), vec2(bw, h)));
             // The arrow part starts on the button's last column: their borders share one line.
             let arrow = winui::rect(Rect::from_min_size(
-                pos2(x + bw - 1.0, band.top()),
+                pos2(x + bw - 1.0, band.top() + 4.0),
                 vec2(total - bw + 1.0, h),
             ));
             let lit = |r: Rect, under: bool| {
@@ -2636,14 +2652,8 @@ pub fn toolbar(
                     (true, false) => hot_c,
                     (false, _) => faint_c,
                 };
-                p.rect_filled(r, 0.0, c);
-                // None in the dark look (a transparent border isn't drawn).
-                p.rect_stroke(
-                    r,
-                    0.0,
-                    egui::Stroke::new(1.0, border_c),
-                    egui::StrokeKind::Inside,
-                );
+                p.rect_filled(r, 6.0, c);
+                let _ = border_c;
             };
             lit(main, !on_arrow);
             if dropdown {
@@ -2652,46 +2662,37 @@ pub fn toolbar(
                 winui::fill_l(
                     &p,
                     x + bw - 1.0,
-                    band.top(),
+                    band.top() + 4.0,
                     x + bw - 1.0,
-                    band.top() + h - 1.0,
+                    band.top() + 4.0 + h - 1.0,
                     edge_c,
                 );
             }
         }
-        let cx = x + bw / 2.0;
-        let icon_rect = Rect::from_min_size(
-            pos2(cx - 16.0, top + 9.5 + 20.0 - 20.0 + 0.0),
-            vec2(32.0, 32.0),
-        )
-        .translate(vec2(0.0, 0.0));
-        let icon_rect = Rect::from_center_size(pos2(cx, top + 25.5), icon_rect.size());
+        let mid = band.top() + 4.0 + 18.0;
+        let icon_rect = Rect::from_min_size(pos2(x + 10.0, mid - 8.0), vec2(16.0, 16.0));
+        let label: &str = if iconic { "" } else { label };
         // Placed, not mirrored: an icon keeps its look.
         icon.image(*enabled).paint_at(ui, winui::rect(icon_rect));
-        // Label: x = btn.x + floor((w − ext)/2), +1 for drop-downs, last ink row 58. Every label
-        // on one line (IDM draws the drop-downs' 1 px lower: in one row it read as a mistake).
-        let mut lx = x + ((bw - ext) / 2.0).floor();
-        if dropdown {
-            lx += 1.0;
-        }
-        let ly = top + 58.0;
-        text_font(
-            &p,
-            font.clone(),
-            lx,
-            ly,
-            label,
-            if *enabled { TEXT() } else { TB_DISABLED() },
-        );
+        let lx = x + 32.0;
+        let ink = if accent_button {
+            c.button_accent_text
+        } else if *enabled {
+            TEXT()
+        } else {
+            TB_DISABLED()
+        };
+        text_font(&p, font.clone(), lx, mid + 4.0, label, ink);
+        let _ = ext;
         if dropdown {
             let ax = x + bw + 4.0;
-            let ay = top + 31.0;
+            let ay = band.top() + 4.0 + 16.0;
             // The split's divider at rest (user choice 2026-10-29, "B"): a classic etched
             // toolbar separator — a shadow line and a highlight beside it — 24 px tall, centred
             // on the arrow; the hover draws the full divider instead.
             if !(*enabled && resp.hovered()) {
                 let (shadow, light) = (c.toolbar_split_shadow, c.toolbar_split_light);
-                let (y0, y1) = (ay - 10.0, ay + 13.0);
+                let (y0, y1) = (ay - 8.0, ay + 10.0);
                 winui::fill_l(&p, x + bw - 1.0, y0, x + bw - 1.0, y1, shadow);
                 winui::fill_l(&p, x + bw, y0, x + bw, y1, light);
             }
@@ -2717,7 +2718,7 @@ pub fn toolbar(
             // The drop-down menu's top-left is the button's left edge at client y 85; in RTL its
             // top-right at the button's right edge.
             event = Some(if on_arrow {
-                ToolbarEvent::Drop(i, pos2(winui::mx(x), o.y + 85.0))
+                ToolbarEvent::Drop(i, pos2(winui::mx(x), band.bottom()))
             } else {
                 ToolbarEvent::Click(i)
             });
@@ -2727,7 +2728,7 @@ pub fn toolbar(
         // use (winui::focus_ring).
         if keys == Some(i) {
             winui::keys_with(ui.ctx(), resp.id);
-            let square = Rect::from_min_size(pos2(x, band.top()), vec2(total, 65.0));
+            let square = Rect::from_min_size(pos2(x, band.top() + 4.0), vec2(total, 36.0));
             winui::focus_ring(&p, winui::rect(square.shrink(3.0)));
         }
         x += total;
@@ -2737,7 +2738,7 @@ pub fn toolbar(
     {
         let enabled = all.get(k).is_some_and(|b| b.2);
         let dropdown = all.get(k).is_some_and(|b| is_dropdown(&b.0));
-        let at = pos2(winui::mx(lefts.get(k).copied().unwrap_or(o.x)), o.y + 85.0);
+        let at = pos2(winui::mx(lefts.get(k).copied().unwrap_or(o.x)), band.bottom());
         event = ui.input_mut(|i| toolbar_keys(i, k, all.len(), enabled, dropdown, at));
     }
     event
@@ -2851,10 +2852,13 @@ pub struct TreeDrop<'a> {
     pub over: Option<usize>,
 }
 
-/// A tree node's count, after its label: "(7)".
+/// A tree node's count, at its row's end: "7".
 fn count_text(n: usize) -> String {
-    format!("({})", crate::i18n::integer(n as u64))
+    crate::i18n::integer(n as u64)
 }
+
+/// The Categories pane's row height (Windows 11's navigation items; the classic tree's was 16).
+const TREE_ROW: f32 = 30.0;
 
 pub enum TreeEvent {
     Select(usize),
@@ -2957,7 +2961,7 @@ pub fn categories(
 
     // Scroll bars (notes/ui-spec/scrollbars.md "Categories tree"): by rows vertically, by
     // pixels horizontally; each shows when the content overflows (Win32 rule).
-    let content_h = rows.len() as f32 * 16.0;
+    let content_h = rows.len() as f32 * TREE_ROW;
     let content_w = rows
         .iter()
         .map(|r| {
@@ -2989,9 +2993,9 @@ pub fn categories(
         .ctx()
         .data(|d| d.get_temp::<(f32, f32)>(scroll_id))
         .unwrap_or_default();
-    let page_rows = (area.height() / 16.0).floor().max(1.0);
+    let page_rows = (area.height() / TREE_ROW).floor().max(1.0);
     if ui.rect_contains_pointer(winui::rect(tree)) {
-        vpos += winui::wheel_rows(ui, 16.0, page_rows);
+        vpos += winui::wheel_rows(ui, TREE_ROW, page_rows);
         hpos -= ui.input(|i| i.smooth_scroll_delta.x);
     }
     // A node newly chosen (the keys, a screen reader) out of view is brought into it: a screen
@@ -3014,7 +3018,7 @@ pub fn categories(
     // Everything below is laid out from a horizontally scrolled origin.
     let o = pos2(o.x - hpos, o.y);
     let tp = p.with_clip_rect(winui::rect(area));
-    let row_top = |k: usize| area.top() + 16.0 * (k as f32 - first_row);
+    let row_top = |k: usize| area.top() + TREE_ROW * (k as f32 - first_row);
     // Blank space (registered first, so the rows sit above it): the selected node's menu, at
     // the pointer (IDM places it beside the node; user decision: at the pointer).
     let blank = ui.interact(
@@ -3050,59 +3054,21 @@ pub fn categories(
     // Where the selected row is, for its menu from the keyboard (Shift+F10, the Menu key).
     let mut selected_at: Option<(usize, Pos2)> = None;
 
-    // Connector dots (#6d6d6d, every other pixel), painted first; expander boxes cover them.
-    let roots: Vec<usize> = (0..rows.len()).filter(|&k| rows[k].level == 0).collect();
-    if let (Some(&first), Some(&last)) = (roots.first(), roots.last()) {
-        let mut y = row_top(first);
-        while y <= row_top(last) + 8.0 {
-            if (y - tree.top()) as i32 % 2 == 0 {
-                winui::px_l(&tp, o.x + 19.0, y, TREE_LINES());
-            }
-            y += 1.0;
-        }
-        for &k in &roots {
-            let mut x = o.x + 19.0;
-            while x <= o.x + 29.0 {
-                winui::px_l(&tp, x, row_top(k) + 8.0, TREE_LINES());
-                x += 2.0;
-            }
-        }
-    }
-    for (k, r) in rows.iter().enumerate() {
-        if r.level == 1 {
-            let mut x = o.x + 38.0;
-            while x <= o.x + 48.0 {
-                winui::px_l(&tp, x, row_top(k) + 8.0, TREE_LINES());
-                x += 2.0;
-            }
-            let is_last = rows.get(k + 1).is_none_or(|n| n.level == 0);
-            let start = row_top(k);
-            let end = if is_last {
-                row_top(k) + 8.0
-            } else {
-                row_top(k) + 15.0
-            };
-            let mut y = start;
-            while y <= end {
-                if (y - tree.top()) as i32 % 2 == 0 {
-                    winui::px_l(&tp, o.x + 38.0, y, TREE_LINES());
-                }
-                y += 1.0;
-            }
-        }
-    }
+    // No connector dots: a Windows 11 navigation pane (Files Download Manager).
 
     for (k, r) in rows.iter().enumerate() {
-        let top = row_top(k);
+        let cell = row_top(k);
         // Rows outside the viewport (icons are not clipped by `tp`).
-        if top < area.top() || top >= area.bottom() {
+        if cell < area.top() || cell >= area.bottom() {
             continue;
         }
+        // The row's 16-point line (expander, icon, label) centred in its taller cell.
+        let top = cell + ((TREE_ROW - 16.0) / 2.0).floor();
         let icon_x = o.x + if r.level == 0 { 30.0 } else { 49.0 };
         let text_x = o.x + if r.level == 0 { 51.0 } else { 70.0 };
         let ext = text_width_font(&p, winui::tahoma(), crate::i18n::t(&r.label));
         let row = winui::rect(
-            Rect::from_min_size(pos2(area.left(), top), vec2(area.width(), 16.0)).intersect(area),
+            Rect::from_min_size(pos2(area.left(), cell), vec2(area.width(), TREE_ROW)).intersect(area),
         );
         // Downloads dragged over this row: it is the drop target when it takes them.
         let target = drop.as_deref_mut().is_some_and(|d| {
@@ -3114,26 +3080,23 @@ pub fn categories(
             }
             under && (d.takes)(k)
         });
+        // A Windows 11 navigation item: the whole row's width, rounded; the chosen one with a
+        // short accent bar at its leading edge.
+        let pill = winui::rect(Rect::from_min_max(
+            pos2(area.left() + 4.0, cell + 2.0),
+            pos2(area.right() - 4.0, cell + TREE_ROW - 2.0),
+        ));
         if target {
-            winui::fill_l(
-                &tp,
-                text_x - 2.0,
-                top,
-                text_x + ext + 1.0,
-                top + 15.0,
-                crate::theme::colors().selection,
-            );
+            tp.rect_filled(pill, 6.0, crate::theme::colors().selection);
         } else if r.selected {
-            // The inactive selection grey behind the label, in both modes (#f0f0f0 on the white
-            // tree could not be seen).
-            winui::fill_l(
-                &tp,
-                text_x - 2.0,
-                top,
-                text_x + ext + 1.0,
-                top + 15.0,
-                winui::SELECTED_INACTIVE(),
-            );
+            tp.rect_filled(pill, 6.0, winui::SELECTED_INACTIVE());
+            let bar = winui::rect(Rect::from_min_size(
+                pos2(area.left() + 4.0, cell + TREE_ROW / 2.0 - 8.0),
+                vec2(3.0, 16.0),
+            ));
+            tp.rect_filled(bar, 1.5, crate::theme::colors().accent);
+        } else if ui.rect_contains_pointer(row) {
+            tp.rect_filled(pill, 6.0, crate::theme::colors().subtle_hot);
         }
         if let Some(open) = r.expander {
             if crate::theme::colors().tree_chevrons {
@@ -3180,15 +3143,9 @@ pub fn categories(
             );
         }
         if let Some(n) = r.count {
+            // The count at the row's trailing end, as Windows 11's navigation shows a badge.
             let count = count_text(n);
-            text_font(
-                &tp,
-                winui::tahoma(),
-                text_x + ext + 5.0,
-                top + 11.0,
-                &count,
-                winui::MUTED(),
-            );
+            winui::text_right(&tp, area.right() - 12.0, top + 11.0, &count, winui::MUTED());
         }
 
         let resp = rows_ui.interact(

@@ -16716,11 +16716,12 @@ impl App {
         // Silk icons in IDM's roles: folder, folder + green arrow, folder + tick, page stacks.
         let mut branch =
             |label, open: bool, icon, badge, view: View, b: Branch, child: fn(Category) -> View| {
-                rows.push((
-                    row(0, label, Some(open), icon, badge, Some(view)),
-                    Some(view),
-                    b,
-                ));
+                // Files Download Manager: All Downloads always open, with its categories under
+                // it; Unfinished and Finished plain items (their lists filter by category in
+                // the list itself), as a Windows 11 navigation pane has them.
+                let all = matches!(b, Branch::All);
+                let open = all;
+                rows.push((row(0, label, None, icon, badge, Some(view)), Some(view), b));
                 if open {
                     for c in Category::named() {
                         let v = child(c);
@@ -16805,9 +16806,7 @@ impl App {
         // Each top node's downloads, as its list would show them (before column filters):
         // the pane is narrow, its children's names fill it already.
         for (row, view, _) in &mut rows {
-            if row.level == 0
-                && let Some(v) = view
-            {
+            if let Some(v) = view {
                 let n = self.items.iter().filter(|i| self.in_view(*v, i)).count();
                 row.count = (n > 0).then_some(n);
             }
@@ -17459,7 +17458,39 @@ impl App {
         if winui::rtl() {
             toggle.0 = Icon::PreviewPaneLeft;
         }
-        match chrome::toolbar(ui, o, w, &tb, Some(toggle), tb_keys) {
+        // Files Download Manager: a search box at the command bar's end, as File Explorer has,
+        // filtering the list by name (the File Name column's text filter). Only when the window
+        // has room for it beside the buttons.
+        let search_w = if w >= 1100.0 { 240.0 } else { 0.0 };
+        if search_w > 0.0 {
+            let id = egui::Id::unique("fdm-search-box");
+            let mut q: String = match &self.list.filters[0] {
+                Some(list::Filter::Text(t)) => t.clone(),
+                _ => String::new(),
+            };
+            let before = q.clone();
+            let rc = winui::rect(egui::Rect::from_min_size(
+                pos2(o.x + w - search_w - 12.0, o.y + chrome::MENU_H + 2.0 + 7.0),
+                egui::vec2(search_w, 30.0),
+            ));
+            // i18n: the search box at the end of the main window's toolbar: it shows only the downloads whose name has what is typed
+            let hint = crate::i18n::t("Search downloads");
+            ui.put(
+                rc,
+                egui::TextEdit::singleline(&mut q)
+                    .id(id)
+                    .hint_text(hint)
+                    .margin(egui::vec2(10.0, 6.0)),
+            );
+            if q != before {
+                self.list.filters[0] = if q.trim().is_empty() {
+                    None
+                } else {
+                    Some(list::Filter::Text(q))
+                };
+            }
+        }
+        match chrome::toolbar(ui, o, w - search_w - if search_w > 0.0 { 16.0 } else { 0.0 }, &tb, Some(toggle), tb_keys) {
             Some(ToolbarEvent::Click(k)) if k == buttons.len() => {
                 chosen = Some((Cmd::TogglePreview, None));
             }
