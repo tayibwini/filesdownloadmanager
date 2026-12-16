@@ -18314,6 +18314,8 @@ impl App {
 
     /// The tray icon's downloads panel while it shows (#1365), and what was asked in it.
     fn show_tray_panel(&mut self, ctx: &egui::Context) {
+        // The panel lists every download that ran this session, finished or paused ones too.
+        crate::traypanel::note_running(&self.items);
         let Some(panel) = &mut self.tray_panel else {
             return;
         };
@@ -18332,6 +18334,46 @@ impl App {
                         p.forget(id);
                     }
                     self.panel_download(event);
+                }
+                Event::CheckProgress(id) => {
+                    // Its progress window, shown (never minimized: it was asked for).
+                    if !self.progress.iter().any(|p| p.id == id) {
+                        let p = Progress::new(id, self.settings.show_complete)
+                            .details_from(self.settings.progress_details);
+                        self.progress.push(p);
+                    }
+                    self.tray_panel = None;
+                    ctx.request_ui_pass(egui::ViewportId::ROOT);
+                    return;
+                }
+                Event::Open(id) => {
+                    self.tray_panel = None;
+                    self.run(Cmd::Open, Some(id), ctx);
+                    return;
+                }
+                Event::OpenFolder(id) => {
+                    self.tray_panel = None;
+                    self.run(Cmd::OpenFolder, Some(id), ctx);
+                    return;
+                }
+                Event::Dismiss(id) => {
+                    crate::traypanel::dismiss(id);
+                    if let Some(p) = &mut self.tray_panel {
+                        p.forget(id);
+                    }
+                }
+                Event::PauseAll => {
+                    if let Some(p) = &mut self.tray_panel {
+                        for i in self.items.iter().filter(|i| i.live.is_some()) {
+                            p.paused(i.id);
+                        }
+                    }
+                    self.stop_all();
+                }
+                Event::Settings => {
+                    self.tray_panel = None;
+                    self.run(Cmd::Options, None, ctx);
+                    return;
                 }
                 Event::OpenMain => {
                     self.tray_panel = None;
@@ -18361,7 +18403,7 @@ impl App {
             Event::Pause(id) => self.stop_by_hand(id),
             Event::Resume(id) => self.start(id, false),
             Event::Cancel(id) => self.cancel_download(id),
-            Event::OpenMain | Event::Close => {}
+            _ => {}
         }
     }
 
@@ -18427,6 +18469,8 @@ impl App {
                             self.set_mini_mode(false, ctx);
                             return;
                         }
+                        // The tray panel's own (mini mode has none of them).
+                        _ => {}
                     }
                     self.panel_download(asked);
                 }

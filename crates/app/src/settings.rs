@@ -959,7 +959,9 @@ impl Default for Settings {
             set_creation_date: false,
             mark_downloads: true,
             show_start_dialog: true,
-            show_progress: true,
+            // Files Download Manager: a download's progress window opens only from the tray
+            // panel's Check Progress (or the list), not when it starts.
+            show_progress: false,
             show_progress_minimized: false,
             stack_download_windows: true,
             progress_details: true,
