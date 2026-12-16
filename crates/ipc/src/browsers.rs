@@ -1549,9 +1549,9 @@ mod tests {
         assert!(temporary(&at(temp), &temps));
         // An archive tool's folder outside the temporary folder (WinRAR's own setting).
         assert!(temporary(&at(&format!("{home}/rt/Rar$EXa1.2")), &temps));
-        assert!(!temporary(&at(&format!("{home}/MDM")), &temps));
-        assert!(!temporary(&at(&format!("{home}/Temporary/MDM")), &temps));
-        assert!(!temporary(&at(&format!("{temp}x/MDM")), &temps));
+        assert!(!temporary(&at(&format!("{home}/FDM")), &temps));
+        assert!(!temporary(&at(&format!("{home}/Temporary/FDM")), &temps));
+        assert!(!temporary(&at(&format!("{temp}x/FDM")), &temps));
         if cfg!(windows) {
             let upper = r"C:\USERS\X\APPDATA\LOCAL\TEMP\mdm";
             assert!(temporary(&at(upper), &temps), "Windows' paths ignore case");
@@ -1618,7 +1618,7 @@ mod tests {
                 .join("browser-host")
                 .join("filesdownloadmanager-nmhost");
             program(&copy);
-            let image = d.path().join("MDM.AppImage");
+            let image = d.path().join("FDM.AppImage");
             program(&image);
             std::fs::write(
                 copy.with_file_name("app-path"),
@@ -1668,7 +1668,7 @@ mod tests {
     /// first; at a start it gets the user an entry of their own.
     #[test]
     fn a_32_bit_entry_read_first_is_found_in_the_way() {
-        let ours = Holder::Alive(PathBuf::from(r"I:\MDM\filesdownloadmanager-nmhost.exe"));
+        let ours = Holder::Alive(PathBuf::from(r"I:\FDM\filesdownloadmanager-nmhost.exe"));
         let other = Holder::Alive(PathBuf::from(r"C:\Old\filesdownloadmanager-nmhost.exe"));
         let gone = Holder::ManifestGone(PathBuf::from(
             r"C:\Gone\com.filesdownloadmanager.host.json",
@@ -1709,11 +1709,11 @@ mod tests {
         assert_eq!(RegView::User.shown(key), format!(r"HKCU\{key}"));
         assert!(names_manifest(
             r#" "i:\mdm\COM.filesdownloadmanager.host.json" "#,
-            Path::new(r"I:\MDM\com.filesdownloadmanager.host.json")
+            Path::new(r"I:\FDM\com.filesdownloadmanager.host.json")
         ));
         assert!(!names_manifest(
             r"C:\Gone\com.filesdownloadmanager.host.json",
-            Path::new(r"I:\MDM\com.filesdownloadmanager.host.json")
+            Path::new(r"I:\FDM\com.filesdownloadmanager.host.json")
         ));
     }
 

@@ -1437,7 +1437,7 @@ mod tests {
         configure(reqwest::Client::builder())
             .build()
             .expect("the system's verifier takes Mozilla's roots");
-        crate::ftp::client_config(&[]).expect("so does MDM's own TLS configuration");
+        crate::ftp::client_config(&[]).expect("so does FDM's own TLS configuration");
     }
 
     /// #2640: the system's CA bundle is read once, not for every client: clients made one

@@ -219,7 +219,7 @@ pub(crate) fn certificate_of(
     ca.not_after = now + time::Duration::days(365);
     ca.is_ca = IsCa::Ca(BasicConstraints::Unconstrained);
     ca.distinguished_name
-        .push(DnType::CommonName, "MDM lab test CA");
+        .push(DnType::CommonName, "FDM lab test CA");
     ca.key_usages = vec![
         KeyUsagePurpose::KeyCertSign,
         KeyUsagePurpose::CrlSign,
@@ -389,7 +389,7 @@ where
     let mut lines = BufReader::new(read).lines();
     if greet
         && write
-            .write_all(reply(220, "MDM lab FTP").as_bytes())
+            .write_all(reply(220, "FDM lab FTP").as_bytes())
             .await
             .is_err()
     {

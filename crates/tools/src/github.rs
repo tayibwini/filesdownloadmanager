@@ -422,7 +422,7 @@ mod tests {
         ])
         .await;
         let net = crate::net(mdm_engine::Proxy::None);
-        let api = lab.url(&format!("/gh/api/repos/{MDM}/releases/latest"));
+        let api = lab.url(&format!("/gh/api/repos/{FDM}/releases/latest"));
         let web = lab.url("/gh/web");
         let names = ["SHA256SUMS.txt", "SHA256SUMS.txt.sig", ZIP, SETUP];
         let found = latest_release(&net, &api, &web, MDM, &names).await.unwrap();
@@ -431,7 +431,7 @@ mod tests {
             found.files[2],
             (
                 ZIP.to_owned(),
-                format!("{web}/{MDM}/releases/download/v9.9.9/{ZIP}")
+                format!("{web}/{FDM}/releases/download/v9.9.9/{ZIP}")
             )
         );
         // The API first, then the release's page by its redirect, never the page itself.
@@ -439,8 +439,8 @@ mod tests {
         assert_eq!(
             paths,
             [
-                format!("/gh/api/repos/{MDM}/releases/latest"),
-                format!("/gh/web/{MDM}/releases/latest"),
+                format!("/gh/api/repos/{FDM}/releases/latest"),
+                format!("/gh/web/{FDM}/releases/latest"),
             ]
         );
         // Downloaded and checked as Update now does: the signed list, then the file.

@@ -698,17 +698,17 @@ fn shown_name(f: &Found) -> String {
     ltr(&f.name)
 }
 
-/// The cause in a few words, for a download's error line ("… : Avast may be blocking MDM").
+/// The cause in a few words, for a download's error line ("… : Avast may be blocking FDM").
 pub fn short(c: &Cause) -> String {
     match c {
         // i18n: added to a download's error (#2545): a Windows Firewall rule stops MDM's connections
-        Cause::Rule { .. } => t("a Windows Firewall rule blocks MDM").to_owned(),
+        Cause::Rule { .. } => t("a Windows Firewall rule blocks FDM").to_owned(),
         Cause::Security {
             found: Some(f),
             sure: true,
         } => fmt(
             // i18n: added to a download's error (#2545): {program} = a security program (Avast, Kaspersky...) that stops MDM's connections
-            t("{program} blocks MDM"),
+            t("{program} blocks FDM"),
             &[("program", &shown_name(f))],
         ),
         Cause::Security {
@@ -716,12 +716,12 @@ pub fn short(c: &Cause) -> String {
             sure: false,
         } => fmt(
             // i18n: added to a download's error (#2545): {program} = a security program installed here (Avast, Kaspersky...) that is the likely reason
-            t("{program} may be blocking MDM"),
+            t("{program} may be blocking FDM"),
             &[("program", &shown_name(f))],
         ),
         Cause::Security { found: None, .. } => {
             // i18n: added to a download's error (#2545): the system itself refused MDM's connection
-            t("a firewall or security program blocks MDM").to_owned()
+            t("a firewall or security program blocks FDM").to_owned()
         }
         Cause::Proxy { address, .. } => fmt(
             // i18n: added to a download's error (#2545): {proxy} = the proxy's address (host:port)
@@ -755,7 +755,7 @@ pub fn short(c: &Cause) -> String {
 /// A download's error line with the cause added.
 pub fn with_cause(problem: &str, c: &Cause) -> String {
     fmt(
-        // i18n: a download's error ({problem}, such as "cannot connect to the server") and its likely cause on this computer ({cause}, such as "Avast may be blocking MDM"), #2545
+        // i18n: a download's error ({problem}, such as "cannot connect to the server") and its likely cause on this computer ({cause}, such as "Avast may be blocking FDM"), #2545
         t("{problem}: {cause}"),
         &[("problem", problem), ("cause", &short(c))],
     )
@@ -766,7 +766,7 @@ pub fn headline(c: &Cause) -> String {
     match c {
         Cause::Rule { rules } => fmt(
             // i18n: the network notice's headline (#2545): Windows Firewall rules ({rules}: their names) block MDM's outgoing connections
-            t("A Windows Firewall rule blocks MDM's connections ({rules})."),
+            t("A Windows Firewall rule blocks FDM's connections ({rules})."),
             &[("rules", &ltr(&rules.join(", ")))],
         ),
         Cause::Security {
@@ -774,7 +774,7 @@ pub fn headline(c: &Cause) -> String {
             sure: true,
         } => fmt(
             // i18n: the network notice's headline (#2545): {program} = the security program (Avast Premium Security...) that stops MDM's connections; the browser still connects
-            t("{program} is blocking MDM's connections to the internet."),
+            t("{program} is blocking FDM's connections to the internet."),
             &[("program", &shown_name(f))],
         ),
         Cause::Security {
@@ -782,29 +782,29 @@ pub fn headline(c: &Cause) -> String {
             sure: false,
         } => fmt(
             // i18n: the network notice's headline (#2545): servers don't answer MDM, and {program} (a security program installed here) is the likely reason
-            t("MDM gets no answer from servers, and {program} may be blocking it."),
+            t("FDM gets no answer from servers, and {program} may be blocking it."),
             &[("program", &shown_name(f))],
         ),
         Cause::Security { found: None, .. } => {
             let text = if cfg!(windows) {
                 // i18n: the network notice's headline (#2545): Windows itself refused MDM's connection (error 10013), as a security program's or a firewall's block does
                 t(
-                    "Windows refused MDM's connection: a security program or a firewall is blocking MDM.",
+                    "Windows refused FDM's connection: a security program or a firewall is blocking FDM.",
                 )
             } else {
                 // i18n: the network notice's headline (#2545) on Linux and macOS: the system itself refused MDM's connection, as a firewall's block does
-                t("This computer refused MDM's connection: a firewall is blocking MDM.")
+                t("This computer refused FDM's connection: a firewall is blocking FDM.")
             };
             text.to_owned()
         }
         Cause::Proxy { address, system } => fmt(
             if *system {
                 // i18n: the network notice's headline (#2545): {proxy} = the system's proxy (host:port) that every connection goes through
-                t("MDM's connections go through the system's proxy {proxy}, which doesn't answer.")
+                t("FDM's connections go through the system's proxy {proxy}, which doesn't answer.")
             } else {
                 // i18n: the network notice's headline (#2545): {proxy} = the proxy set in MDM's Options (host:port)
                 t(
-                    "MDM's connections go through the proxy {proxy} set in Options, which doesn't answer.",
+                    "FDM's connections go through the proxy {proxy} set in Options, which doesn't answer.",
                 )
             },
             &[("proxy", &ltr(address))],
@@ -816,7 +816,7 @@ pub fn headline(c: &Cause) -> String {
         ),
         Cause::Vpn { adapter } => fmt(
             // i18n: the network notice's headline (#2545): {vpn} = a VPN's network adapter that is connected
-            t("MDM gets no answer from servers while the VPN {vpn} is connected."),
+            t("FDM gets no answer from servers while the VPN {vpn} is connected."),
             &[("vpn", &ltr(adapter))],
         ),
         Cause::Intercepted { found: Some(f) } => fmt(
@@ -830,7 +830,7 @@ pub fn headline(c: &Cause) -> String {
         }
         Cause::NoName => {
             // i18n: the network notice's headline (#2545): servers' names (such as github.com) can't be turned into addresses
-            t("MDM can't find servers' addresses.").to_owned()
+            t("FDM can't find servers' addresses.").to_owned()
         }
     }
 }
@@ -865,17 +865,17 @@ pub fn steps(c: &Cause, program: &str) -> String {
         .to_owned(),
         Cause::Vpn { .. } => t(
             // i18n: the network notice's steps (#2545) when a VPN may be in the way; split tunneling = a VPN's setting for which programs go through it
-            "Disconnect the VPN once and try again. If MDM connects then, let MDM through in the VPN's settings (its split tunneling or allowed apps).",
+            "Disconnect the VPN once and try again. If FDM connects then, let FDM through in the VPN's settings (its split tunneling or allowed apps).",
         )
         .to_owned(),
         Cause::Intercepted { found: Some(f) } => fmt(
             // i18n: the network notice's steps (#2545) when an antivirus's HTTPS scanning may break MDM's secure connections; {program} = the antivirus
-            t("In {program}, add MDM ({program_file}) to the exceptions of its web or HTTPS scanning."),
+            t("In {program}, add FDM ({program_file}) to the exceptions of its web or HTTPS scanning."),
             &[("program", &shown_name(f)), ("program_file", &program)],
         ),
         Cause::Intercepted { found: None } => t(
             // i18n: the network notice's steps (#2545) when the proxy may break MDM's secure connections
-            "Turn the proxy off once and try again, or ask whoever runs it to let MDM through.",
+            "Turn the proxy off once and try again, or ask whoever runs it to let FDM through.",
         )
         .to_owned(),
         Cause::NoName => t(
@@ -904,14 +904,14 @@ fn product_steps(found: Option<&Found>, program: &str) -> String {
             fmt(
                 // i18n: the network notice's steps (#2545) when no security program is known: {windows} = the steps for Windows' own firewall; {program} = MDM's program file
                 t(
-                    "Allow MDM ({program}) in your security program's firewall (its application rules or exceptions). {windows}",
+                    "Allow FDM ({program}) in your security program's firewall (its application rules or exceptions). {windows}",
                 ),
                 &[("program", program), ("windows", &windows())],
             )
         } else {
             with(t(
                 // i18n: the network notice's steps (#2545) on Linux and macOS when the firewall isn't known; {program} = MDM's program file
-                "Allow MDM's outgoing connections ({program}) in this computer's firewall, or ask whoever set it up.",
+                "Allow FDM's outgoing connections ({program}) in this computer's firewall, or ask whoever set it up.",
             ))
         };
     };
@@ -966,7 +966,7 @@ fn product_steps(found: Option<&Found>, program: &str) -> String {
             return fmt(
                 // i18n: the network notice's steps (#2545) for a security program MDM has no steps for; {name} = its name; {program} = MDM's program file
                 t(
-                    "Open {name} and allow MDM ({program}) in its firewall's application rules (or exceptions).",
+                    "Open {name} and allow FDM ({program}) in its firewall's application rules (or exceptions).",
                 ),
                 &[("name", &name), ("program", program)],
             );
@@ -1353,7 +1353,7 @@ impl Notice {
             // i18n: the network notice (#2545) while Windows asks for permission to turn off the firewall rule that blocks MDM
             Unblocking::Waiting(_) => Some(t("Waiting for Windows' permission...").to_owned()),
             // i18n: the network notice (#2545) once the Windows Firewall rule that blocked MDM is off
-            Unblocking::Done => Some(t("The rule is off: MDM can connect again.").to_owned()),
+            Unblocking::Done => Some(t("The rule is off: FDM can connect again.").to_owned()),
             Unblocking::Failed(why) if why == "cancelled" => {
                 // i18n: the network notice (#2545): the user answered No to Windows' permission prompt
                 Some(t("The rule wasn't changed: Windows' permission was not given.").to_owned())
@@ -1376,7 +1376,7 @@ impl Notice {
             ctx,
             ID,
             // i18n: the window's title (#2545): why MDM can't connect to servers, and what to do
-            "Why MDM can't connect",
+            "Why FDM can't connect",
             [W, 112.0 + extra],
             false,
             winui::BG(),
@@ -1583,7 +1583,7 @@ mod tests {
     /// Every known program has its own steps, and the generic text names the program found.
     #[test]
     fn every_product_has_steps() {
-        let program = r"C:\Programs\MDM\filesdownloadmanager.exe";
+        let program = r"C:\Programs\FDM\filesdownloadmanager.exe";
         let mut seen = HashSet::new();
         for name in [
             "Avast Premium Security",

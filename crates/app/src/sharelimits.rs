@@ -178,7 +178,7 @@ impl ShareLimits {
                         crate::i18n::fmt(
                             // i18n: asked once, when "Remove it and its files" is chosen in Share limits; {name} is the torrent's name
                             crate::i18n::t(
-                                "When {name} reaches a share limit, it will be taken off the list and the files MDM made for it deleted from the disk. Files that were already there stay. Do that?",
+                                "When {name} reaches a share limit, it will be taken off the list and the files FDM made for it deleted from the disk. Files that were already there stay. Do that?",
                             ),
                             &[("name", &crate::i18n::isolate(&self.name))],
                         ),

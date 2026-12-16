@@ -1705,7 +1705,7 @@ fn kill_group(group: u32) {
     if let Some(pid) = i32::try_from(group)
         .ok()
         .and_then(rustix::process::Pid::from_raw)
-        // Never "every process MDM may signal" (`kill(-1)`).
+        // Never "every process FDM may signal" (`kill(-1)`).
         .filter(|pid| *pid != rustix::process::Pid::INIT)
     {
         let _ = rustix::process::kill_process_group(pid, rustix::process::Signal::KILL);
@@ -3920,7 +3920,7 @@ foreach ($d in $env:PATH.Split(';')) {
         assert!(!stale.0.exists(), "an old one of ours goes");
         assert!(
             fresh.0.exists(),
-            "a newer one may be another MDM's, running"
+            "a newer one may be another FDM's, running"
         );
         assert!(other.exists(), "never another file");
     }

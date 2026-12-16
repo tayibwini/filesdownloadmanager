@@ -1166,7 +1166,7 @@ impl About {
                     &p,
                     o.x + 80.0,
                     y,
-                    "Support MDM on GitHub Sponsors",
+                    "Support FDM on GitHub Sponsors",
                     "support",
                 ) {
                     support();

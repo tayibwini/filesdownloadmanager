@@ -869,7 +869,7 @@ fn finish(
         SystemTime::now(),
         if engine > 0 {
             format!(
-                "MDM saved {engine} files, gallery-dl {saved} ({} already there)",
+                "FDM saved {engine} files, gallery-dl {saved} ({} already there)",
                 there.saturating_sub(engine)
             )
         } else {

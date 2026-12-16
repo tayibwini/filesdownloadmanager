@@ -717,7 +717,7 @@ fn row_text(t: Tool, ffmpeg_here: bool) -> (Icon, &'static str, String) {
                     .to_owned()
                 } else {
                     crate::i18n::t(
-                        "Sites send their best quality as separate video and audio, and ffmpeg joins them. On this system MDM uses yours: install ffmpeg with your package manager.",
+                        "Sites send their best quality as separate video and audio, and ffmpeg joins them. On this system FDM uses yours: install ffmpeg with your package manager.",
                     )
                     .to_owned()
                 },
@@ -746,7 +746,7 @@ fn promise(node: bool) -> (Icon, &'static str, &'static str) {
             "Free, open source and checked",
             crate::i18n::t(
                 // i18n: the first start's helpers window in MDM's Windows 7 version: yt-dlp's own builds no longer run on Windows 7, so MDM gets a yt-dlp built for Windows 7 (with QuickJS, the JavaScript runtime YouTube needs) and ffmpeg, and checks each file against the list of checked builds MDM publishes and signs (yt-dlp, ffmpeg and QuickJS are program names)
-                "Both are open source. MDM gets ffmpeg and a yt-dlp built for Windows 7 (with QuickJS for YouTube) with its own downloader and checks each file against MDM's signed list before it runs. About 30 MB, once.",
+                "Both are open source. FDM gets ffmpeg and a yt-dlp built for Windows 7 (with QuickJS for YouTube) with its own downloader and checks each file against FDM's signed list before it runs. About 30 MB, once.",
             ),
         );
     }
@@ -756,11 +756,11 @@ fn promise(node: bool) -> (Icon, &'static str, &'static str) {
         "Free, official and checked",
         if node {
             crate::i18n::t(
-                "All three are open source. MDM gets them from their official releases with its own downloader and checks each file's signature before it runs. About 140 MB, once.",
+                "All three are open source. FDM gets them from their official releases with its own downloader and checks each file's signature before it runs. About 140 MB, once.",
             )
         } else {
             crate::i18n::t(
-                "Both are open source. MDM gets them from their official releases with its own downloader and checks each file's signature before it runs. About 100 MB, once.",
+                "Both are open source. FDM gets them from their official releases with its own downloader and checks each file's signature before it runs. About 100 MB, once.",
             )
         },
     )
@@ -944,11 +944,11 @@ impl OwnButton {
     }
 
     /// Its label (translated by the button): "Install yt-dlp" (or its tool's) where there is
-    /// nothing yet, else "Use MDM's own copy".
+    /// nothing yet, else "Use FDM's own copy".
     fn label(self, t: Tool) -> &'static str {
         if self != (OwnButton::Install { first: true }) {
             // i18n: Video helpers: button: go back to the copy MDM downloads and checks itself
-            return crate::i18n::mark("Use MDM's own copy");
+            return crate::i18n::mark("Use FDM's own copy");
         }
         match t {
             // i18n: button: download and install the yt-dlp program
@@ -973,11 +973,11 @@ fn downloading_own(dir: Option<&std::path::Path>, tool: Tool) -> String {
     {
         Some(f) => fmt(
             // i18n: Helpers: MDM's own copy of a helper is being downloaded (where there was none, or in place of the system's); {percent} = how far, a number
-            t("Downloading MDM's own copy... {percent}%"),
+            t("Downloading FDM's own copy... {percent}%"),
             &[("percent", &format!("{:.0}", f * 100.0))],
         ),
         // i18n: Video helpers: MDM's own yt-dlp is being downloaded
-        None => t("Downloading MDM's own copy...").to_owned(),
+        None => t("Downloading FDM's own copy...").to_owned(),
     }
 }
 
@@ -1346,7 +1346,7 @@ impl Programs {
         }
         if state.failed.is_some() {
             // i18n: Helpers: the last update check failed (no network...); MDM checks again later by itself
-            return Some(t("Couldn't check for updates: MDM tries again later").to_owned());
+            return Some(t("Couldn't check for updates: FDM tries again later").to_owned());
         }
         match &state.latest {
             Some(latest) if mdm_tools::autoupdate::is_newer(latest, &current.version) => {
@@ -1415,7 +1415,7 @@ impl Programs {
                 (Some(old), _) => crate::i18n::fmt(
                     // i18n: Video helpers: the person's own gallery-dl is too old and not used; {version} = its version, {oldest} = the oldest MDM can use
                     crate::i18n::t(
-                        "Your own program ({version}) is too old: MDM needs {oldest} or newer",
+                        "Your own program ({version}) is too old: FDM needs {oldest} or newer",
                     ),
                     &[
                         ("version", &old.version),
@@ -1448,7 +1448,7 @@ impl Programs {
                 }
                 // i18n: Video helpers: MDM can't download this helper on this Windows (ffmpeg on 32-bit Windows); "Use another program" is the button below
                 (None, None) => crate::i18n::t(
-                    "MDM has no copy for this system: install it, or use another program",
+                    "FDM has no copy for this system: install it, or use another program",
                 )
                 .to_owned(),
             };
@@ -1557,14 +1557,14 @@ impl Programs {
                 false,
                 None,
             );
-            // "Use MDM's own copy" on every row: said with its helper's name (#1407); the
+            // "Use FDM's own copy" on every row: said with its helper's name (#1407); the
             // Install labels already carry it.
-            if own_label == "Use MDM's own copy" {
+            if own_label == "Use FDM's own copy" {
                 winui::name(
                     &own_b,
                     &crate::i18n::fmt(
-                        // i18n: Helpers: the "Use MDM's own copy" button's name for a screen reader; {name} = the helper (yt-dlp, ffmpeg, gallery-dl)
-                        crate::i18n::t("Use MDM's own copy of {name}"),
+                        // i18n: Helpers: the "Use FDM's own copy" button's name for a screen reader; {name} = the helper (yt-dlp, ffmpeg, gallery-dl)
+                        crate::i18n::t("Use FDM's own copy of {name}"),
                         &[("name", h.name())],
                     ),
                 );
@@ -1603,7 +1603,7 @@ impl Programs {
             o + egui::vec2(14.0, 332.0),
             &mut auto,
             // i18n: Helpers: checkbox: MDM checks for and installs newer versions of its own yt-dlp, ffmpeg, gallery-dl and Node.js by itself
-            "Keep MDM's helpers up to date automatically",
+            "Keep FDM's helpers up to date automatically",
             enabled,
         );
         if auto != self.updates.auto
@@ -1620,7 +1620,7 @@ impl Programs {
                 ui,
                 o + egui::vec2(32.0, 350.0),
                 &mut on_metered,
-                // i18n: Helpers: checkbox under "Keep MDM's helpers up to date automatically": also check and update on a connection the system marks as metered (a phone's hotspot, a capped data plan)
+                // i18n: Helpers: checkbox under "Keep FDM's helpers up to date automatically": also check and update on a connection the system marks as metered (a phone's hotspot, a capped data plan)
                 "Also on a metered connection",
                 enabled && auto,
             );
@@ -1941,7 +1941,7 @@ impl Programs {
                 (Origin::Own, _) => crate::i18n::fmt(
                     // i18n: Video helpers: the Deno an earlier version of MDM installed, still used until MDM's own Node.js replaces it (by the next update, or Use MDM's own copy); {runtime} = "Deno" and its version
                     crate::i18n::t(
-                        "{runtime}, MDM's earlier copy: Node.js takes its place at the next update",
+                        "{runtime}, FDM's earlier copy: Node.js takes its place at the next update",
                     ),
                     &[("runtime", &named(r))],
                 ),
@@ -1950,11 +1950,11 @@ impl Programs {
             crate::i18n::t("Not installed yet").to_owned()
         } else if mdm_tools::update::WINDOWS_7 {
             // i18n: Helpers, Windows 7: no JavaScript runtime yet; MDM's yt-dlp for Windows 7 brings QuickJS (a program's name) with it
-            crate::i18n::t("QuickJS comes with MDM's yt-dlp for Windows 7").to_owned()
+            crate::i18n::t("QuickJS comes with FDM's yt-dlp for Windows 7").to_owned()
         } else {
             // i18n: Video helpers: MDM can't download Node.js on this system (an unusual processor); Node.js and Deno are program names; "Use another program" is the button below
             crate::i18n::t(
-                "MDM has no copy for this system: install Node.js or Deno, or use another program",
+                "FDM has no copy for this system: install Node.js or Deno, or use another program",
             )
             .to_owned()
         };
@@ -2048,14 +2048,14 @@ impl Programs {
             false,
             None,
         );
-        // "Use MDM's own copy" on every row: said with its helper's name (#1407); the
+        // "Use FDM's own copy" on every row: said with its helper's name (#1407); the
         // Install labels already carry it.
-        if own_label == "Use MDM's own copy" {
+        if own_label == "Use FDM's own copy" {
             winui::name(
                 &own_b,
                 &crate::i18n::fmt(
-                    // i18n: Helpers: the "Use MDM's own copy" button's name for a screen reader; {name} = the helper (Node.js)
-                    crate::i18n::t("Use MDM's own copy of {name}"),
+                    // i18n: Helpers: the "Use FDM's own copy" button's name for a screen reader; {name} = the helper (Node.js)
+                    crate::i18n::t("Use FDM's own copy of {name}"),
                     // Windows 7's own: the QuickJS that comes with its yt-dlp.
                     &[(
                         "name",
@@ -2237,7 +2237,7 @@ mod tests {
         assert_eq!(install.label(Tool::Ffmpeg), "Install ffmpeg");
         assert_eq!(install.label(Tool::Node), "Install Node.js");
         for b in [Install { first: false }, Forget, Off] {
-            assert_eq!(b.label(Tool::GalleryDl), "Use MDM's own copy");
+            assert_eq!(b.label(Tool::GalleryDl), "Use FDM's own copy");
         }
     }
 
@@ -2290,11 +2290,11 @@ mod tests {
         let dir = tempfile::tempdir().unwrap();
         assert_eq!(
             downloading_own(Some(dir.path()), Tool::GalleryDl),
-            "Downloading MDM's own copy..."
+            "Downloading FDM's own copy..."
         );
         assert_eq!(
             downloading_own(None, Tool::Node),
-            "Downloading MDM's own copy..."
+            "Downloading FDM's own copy..."
         );
     }
 }

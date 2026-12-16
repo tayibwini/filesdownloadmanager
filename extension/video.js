@@ -61,11 +61,11 @@
     video_drag_dots: "Drag the dots to move it to another corner, or outside the video",
     video_tip: "Download $1",
     video_tip_best: "Download the best quality",
-    video_sending: "Sending to MDM...",
-    video_added: "Added to MDM",
+    video_sending: "Sending to FDM...",
+    video_added: "Added to FDM",
     video_show: "Show",
-    video_no_answer: "MDM didn't answer",
-    video_get_mdm: "Get MDM",
+    video_no_answer: "FDM didn't answer",
+    video_get_mdm: "Get FDM",
     video_retry: "Retry",
     video_turn_on: "Turn on",
     video_best: "best",
@@ -3189,7 +3189,7 @@ button:focus-visible { outline: none; }
     setStatus({ state: "err", text: t("video_no_answer"), acts: [["get", t("video_get_mdm")], ["retry", t("video_retry")]], again: { row: j.row, toWindow: j.toWindow } }, 9000);
   }
 
-  // A status's buttons: "Show", "Open post", "Get MDM", "Retry", "Turn on". Only the user's own.
+  // A status's buttons: "Show", "Open post", "Get FDM", "Retry", "Turn on". Only the user's own.
   let lastShow = "";
   acts.addEventListener("click", async (e) => {
     if (!e.isTrusted) return;

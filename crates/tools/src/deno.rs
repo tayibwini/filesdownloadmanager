@@ -25,16 +25,16 @@ pub(crate) fn remove_own(dir: &Path) -> bool {
         return false;
     };
     let Some(_alone) = crate::autoupdate::alone(&root) else {
-        tracing::info!("MDM's own Deno is in use: removed once its runs end");
+        tracing::info!("FDM's own Deno is in use: removed once its runs end");
         return false;
     };
     match std::fs::remove_dir_all(&root) {
         Ok(()) => {
-            tracing::info!("MDM's own Deno removed: its Node.js takes its place");
+            tracing::info!("FDM's own Deno removed: its Node.js takes its place");
             true
         }
         Err(e) => {
-            tracing::warn!("MDM's own Deno: couldn't remove {}: {e}", root.display());
+            tracing::warn!("FDM's own Deno: couldn't remove {}: {e}", root.display());
             false
         }
     }
@@ -94,7 +94,7 @@ mod tests {
         .unwrap();
         // A look-up uses it: kept.
         let hold = crate::autoupdate::Hold::of([exe.as_path()]);
-        assert_eq!(hold.tools().len(), 0, "Deno is no tool MDM updates");
+        assert_eq!(hold.tools().len(), 0, "Deno is no tool FDM updates");
         assert!(hold.holds(&root));
         assert!(!remove_own(dir.path()));
         assert!(exe.is_file());

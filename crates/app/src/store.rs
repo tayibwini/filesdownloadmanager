@@ -1028,7 +1028,7 @@ mod tests {
         let s = load_from(&p, empty()).settings;
         assert_eq!(s.auto_types, mdm_ipc::capture::DEFAULT_AUTO_TYPES);
         assert!(
-            mdm_ipc::capture::type_listed(&s.auto_types, "MDM-0.3.0.dmg")
+            mdm_ipc::capture::type_listed(&s.auto_types, "FDM-0.3.0.dmg")
                 && mdm_ipc::capture::type_listed(&s.auto_types, "mdm_0.3.0_amd64.deb")
         );
         let edited = format!("{old} NZB");
@@ -1180,7 +1180,7 @@ mod tests {
     fn vault_on(mem: &Arc<Memory>) -> Arc<Vault> {
         Arc::new(Vault::new(
             Box::new(mem.clone()),
-            "MDM-test-unit",
+            "FDM-test-unit",
             "cafe0001",
             true,
             false,

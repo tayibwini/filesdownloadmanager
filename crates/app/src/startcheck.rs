@@ -142,7 +142,7 @@ pub fn explain(id: &str, lack: &Lack, folder: Option<&Path>) -> Option<Explained
         ("helpers", "not-writable") => (
             fmt(
                 // i18n: the helpers' folder window, at a start where MDM can't make or write its helpers' folder; {folder} = the folder's path
-                t("MDM can't save files in its helpers' folder ({folder}), so it can't download or update yt-dlp, ffmpeg and its other helpers there, and videos may not download. Check that your user may write there and that its drive has free space, then choose Check again."),
+                t("FDM can't save files in its helpers' folder ({folder}), so it can't download or update yt-dlp, ffmpeg and its other helpers there, and videos may not download. Check that your user may write there and that its drive has free space, then choose Check again."),
                 &[("folder", &folder)],
             ),
             vec![Fix::Again, Fix::OpenFolder, Fix::Help(HELPERS_HELP), Fix::Close],
@@ -150,14 +150,14 @@ pub fn explain(id: &str, lack: &Lack, folder: Option<&Path>) -> Option<Explained
         ("helpers", "noexec") => (
             fmt(
                 // i18n: the helpers' folder window (Linux, macOS), at a start where the folder is on a drive mounted "noexec" (keep the word): no program can run from it; {folder} = the folder's path; MDM_DATA_DIR = keep the name
-                t("MDM's helpers' folder ({folder}) is on a drive that doesn't let programs run (mounted noexec), so yt-dlp, ffmpeg and MDM's other helpers can't start, and videos won't download. Mount the drive without noexec, or start MDM with its data folder on another drive (MDM_DATA_DIR), then choose Check again."),
+                t("FDM's helpers' folder ({folder}) is on a drive that doesn't let programs run (mounted noexec), so yt-dlp, ffmpeg and FDM's other helpers can't start, and videos won't download. Mount the drive without noexec, or start FDM with its data folder on another drive (MDM_DATA_DIR), then choose Check again."),
                 &[("folder", &folder)],
             ),
             vec![Fix::Again, Fix::Help(HELPERS_HELP), Fix::Close],
         ),
         ("helpers", "no-data-folder") => (
             // i18n: the helpers' folder window, at a start where the system names no folder for MDM's data (the user's application data)
-            t("MDM found no folder for its data (your user folder's application data), so it has nowhere to keep yt-dlp, ffmpeg and its other helpers, and videos won't download. Check that your user folder is there and can be written to, then choose Check again.").to_owned(),
+            t("FDM found no folder for its data (your user folder's application data), so it has nowhere to keep yt-dlp, ffmpeg and its other helpers, and videos won't download. Check that your user folder is there and can be written to, then choose Check again.").to_owned(),
             vec![Fix::Again, Fix::Help(HELPERS_HELP), Fix::Close],
         ),
         _ => return None,
@@ -181,7 +181,7 @@ impl Shown {
         let e = explain(need.id, lack, folder.as_deref())?;
         let text = if still {
             // i18n: added under the text of the window that says what MDM found missing at its start, when Check again found it still missing
-            format!("{}\n\n{}", e.text, t("MDM checked again: it is still so."))
+            format!("{}\n\n{}", e.text, t("FDM checked again: it is still so."))
         } else {
             e.text
         };
@@ -276,7 +276,7 @@ impl StartCheck {
     pub fn sample_notice(kind: &str) -> Self {
         let data = mdm_ipc::data_dir().unwrap_or_default();
         let notice = if kind == "portable" {
-            crate::moved::Notice::portable(Path::new(r"E:\MDM\data"), &data)
+            crate::moved::Notice::portable(Path::new(r"E:\FDM\data"), &data)
         } else {
             crate::moved::Notice::helpers(
                 &data.join("tools"),
@@ -597,7 +597,7 @@ mod tests {
         assert_eq!((used, tell), (None, None));
         assert!(matches!(found, Found::Missing(_)));
         // No data folder at all: nothing to move.
-        let mut none = Lack::missing("no-data-folder", "MDM has no data folder");
+        let mut none = Lack::missing("no-data-folder", "FDM has no data folder");
         let (used, _) = place_helpers(
             &mut none,
             Path::new("orig"),

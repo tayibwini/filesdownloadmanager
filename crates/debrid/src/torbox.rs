@@ -107,7 +107,7 @@ fn read(status: u16, body: &[u8], retry: Option<u64>) -> Result<Value, Fault> {
         return Err(Fault::Service(if status >= 500 {
             F::ServiceDown
         } else {
-            F::Other("an answer MDM can't read".into())
+            F::Other("an answer FDM can't read".into())
         }));
     };
     match e.error.filter(|c| !c.is_empty()) {
@@ -120,7 +120,7 @@ fn read(status: u16, body: &[u8], retry: Option<u64>) -> Result<Value, Fault> {
 fn data<T: serde::de::DeserializeOwned>(v: Value) -> Result<T, Fault> {
     serde_json::from_value(v).map_err(|_| {
         Fault::Service(mdm_engine::ServiceFault::Other(
-            "an answer MDM can't read".into(),
+            "an answer FDM can't read".into(),
         ))
     })
 }
@@ -354,7 +354,7 @@ pub(crate) async fn link(
     let d = call(http, http.get(&u)).await?;
     d.as_str().and_then(|l| Url::parse(l).ok()).ok_or_else(|| {
         Fault::Service(mdm_engine::ServiceFault::Other(
-            "the service gave a link MDM can't read".into(),
+            "the service gave a link FDM can't read".into(),
         ))
     })
 }
@@ -397,7 +397,7 @@ pub(crate) async fn delete(http: &Http, key: &str, kind: Kind, id: u64) -> Resul
 pub(crate) fn torrent_id(t: &str) -> Result<u64, Fault> {
     t.parse().map_err(|_| {
         Fault::Service(mdm_engine::ServiceFault::Other(
-            "the service gave an id MDM can't use".into(),
+            "the service gave an id FDM can't use".into(),
         ))
     })
 }

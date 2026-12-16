@@ -379,7 +379,7 @@ const CLIPBOARD_WAIT: std::time::Duration = std::time::Duration::from_millis(500
 fn clipboard_lock() -> Option<egui_winit::clipboard::SystemClipboardLock> {
     let lock = egui_winit::clipboard::lock_system_clipboard(CLIPBOARD_WAIT);
     if lock.is_none() {
-        tracing::warn!("clipboard: still in use elsewhere in MDM, not read or written");
+        tracing::warn!("clipboard: still in use elsewhere in FDM, not read or written");
     }
     lock
 }

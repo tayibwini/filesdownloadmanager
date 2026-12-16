@@ -126,7 +126,7 @@
     "message": "Ajuda"
   },
   "popup_support": {
-    "message": "Dona suport a MDM"
+    "message": "Dona suport a FDM"
   },
   "popup_fix": {
     "message": "Com solucionar-ho"
@@ -385,19 +385,19 @@
     "message": "Baixa la millor qualitat"
   },
   "video_sending": {
-    "message": "S’està enviant a MDM..."
+    "message": "S’està enviant a FDM..."
   },
   "video_added": {
-    "message": "Afegit a MDM"
+    "message": "Afegit a FDM"
   },
   "video_show": {
     "message": "Mostra"
   },
   "video_no_answer": {
-    "message": "MDM no ha respost"
+    "message": "FDM no ha respost"
   },
   "video_get_mdm": {
-    "message": "Obtén MDM"
+    "message": "Obtén FDM"
   },
   "video_retry": {
     "message": "Torna-ho a provar"

@@ -2681,7 +2681,7 @@ fn read_shortcut(s: &str) -> Shortcut {
         Ok(u) if u.scheme().len() > 1 => Shortcut::Refused(crate::i18n::fmt(
             crate::i18n::t(
                 // i18n: a dropped internet shortcut points to an address MDM won't download; {item} is its file name, {scheme} the address's kind as written ("file:", "javascript:")
-                "Not added: the shortcut {item} points to a {scheme} address. MDM downloads only http, https, ftp and magnet links.",
+                "Not added: the shortcut {item} points to a {scheme} address. FDM downloads only http, https, ftp and magnet links.",
             ),
             &[
                 ("item", &crate::i18n::isolate(&name)),
@@ -2690,7 +2690,7 @@ fn read_shortcut(s: &str) -> Shortcut {
         )),
         _ => refused(crate::i18n::t(
             // i18n: a dropped internet shortcut's address isn't a web address at all; {item} is its file name
-            "Not added: the shortcut {item} doesn't point to a web address. MDM downloads only http, https, ftp and magnet links.",
+            "Not added: the shortcut {item} doesn't point to a web address. FDM downloads only http, https, ftp and magnet links.",
         )),
     }
 }
@@ -4506,7 +4506,7 @@ impl App {
                 if self.notice.is_none() {
                     self.notice = Some((
                         // i18n: the window's title (#2545): why MDM can't connect to servers, and what to do
-                        crate::i18n::mark("Why MDM can't connect"),
+                        crate::i18n::mark("Why FDM can't connect"),
                         notice.text(),
                     ));
                 }
@@ -4529,7 +4529,7 @@ impl App {
             crate::i18n::fmt(
                 // i18n: the notice shown once, the first time a download comes from a browser's private (incognito) window: it stays in MDM's list like any other, after a restart too; where to turn that off. {options} = the Options window, {general} = its General tab, {checkbox} = the checkbox "Keep private-window downloads in the list"
                 crate::i18n::t(
-                    "Downloads from a browser's private window stay in MDM's list like any other, also after MDM restarts; their cookies are never saved. To keep them in memory only, untick {options} → {general} → {checkbox}.",
+                    "Downloads from a browser's private window stay in FDM's list like any other, also after FDM restarts; their cookies are never saved. To keep them in memory only, untick {options} → {general} → {checkbox}.",
                 ),
                 &[
                     ("options", crate::i18n::t("Options")),
@@ -8453,7 +8453,7 @@ impl App {
         if self.hidden && self.tray_wait.is_none() && self.tray.as_ref().is_some_and(|t| t.rescue())
         {
             tracing::info!(
-                "hidden, and the shell has no tray icon of MDM's: back in the taskbar, minimized"
+                "hidden, and the shell has no tray icon of FDM's: back in the taskbar, minimized"
             );
             self.hidden = false;
             ctx.send_viewport_cmd(egui::ViewportCommand::Visible(true));
@@ -9710,7 +9710,7 @@ impl App {
                 (None, true) => item.note(crate::i18n::fmt(
                     // i18n: event log, at start: MDM was closed while this download was being moved to another folder; {folder} is where its file is now
                     crate::i18n::t(
-                        "A move was cut short when MDM closed: the download is in {folder}",
+                        "A move was cut short when FDM closed: the download is in {folder}",
                     ),
                     &[("folder", &folder)],
                 )),
@@ -11054,7 +11054,7 @@ impl App {
             item.note(crate::i18n::fmt(
                 // i18n: event log: a torrent goes through the user's debrid account, not to peers; {service} its name ("Real-Debrid")
                 crate::i18n::t(
-                    "Through {service}: the service downloads the torrent, then MDM its files",
+                    "Through {service}: the service downloads the torrent, then FDM its files",
                 ),
                 &[("service", service.name())],
             ));
@@ -12632,7 +12632,7 @@ impl App {
             .ok()
             .filter(mdm_engine::supported)
         else {
-            return fail("unsupported", "not an address MDM downloads");
+            return fail("unsupported", "not an address FDM downloads");
         };
         // Already in the list: no one at the computer to ask, so Options' choice, with "ask"
         // taken as "add it again" (under a numbered name).
@@ -13074,7 +13074,7 @@ impl App {
             };
             if self.torrent_hashes().contains(&meta.info_hash) {
                 tracing::info!("{}: this torrent is in the list already", meta.name);
-                looked(self, Err("this torrent is in MDM's list already".into()));
+                looked(self, Err("this torrent is in FDM's list already".into()));
                 continue;
             }
             let category = category.unwrap_or_else(|| crate::torrentdlg::category_of(&meta));
@@ -13762,16 +13762,16 @@ impl App {
                     item.note(crate::i18n::fmt(note, &[("folder", &folder)]));
                 }
                 dialogs::DraggedOut::MovedAway => {
-                    tracing::info!("drag out: download {id}'s file moved where MDM can't follow");
+                    tracing::info!("drag out: download {id}'s file moved where FDM can't follow");
                     item.moved_away = true;
                     missing.invalidate(&old);
                     item.note(match dragged_from {
                         DraggedFrom::Complete => crate::i18n::t(
-                            "Dragged out of Download complete and moved to a place MDM couldn't learn",
+                            "Dragged out of Download complete and moved to a place FDM couldn't learn",
                         ),
                         DraggedFrom::List => crate::i18n::t(
                             // i18n: a download's note: its file was dragged out of the download list and moved somewhere MDM can't tell (a program took it, the Recycle Bin)
-                            "Dragged out of the list and moved to a place MDM couldn't learn",
+                            "Dragged out of the list and moved to a place FDM couldn't learn",
                         ),
                     });
                 }
@@ -14813,7 +14813,7 @@ impl App {
         for id in close {
             self.close_finished(id, &early);
         }
-        // Options → Downloads: "Exit MDM when all downloads finish" (#2487): one has just
+        // Options → Downloads: "Exit FDM when all downloads finish" (#2487): one has just
         // finished and nothing is left, so MDM ends as a queue's "Exit when done" ends it.
         if one_finished && self.settings.exit_when_all_done && self.all_done() {
             tracing::info!("exit when all downloads finish: nothing is left");
@@ -15441,7 +15441,7 @@ impl App {
                             crate::i18n::mark("Files Download Manager"),
                             crate::i18n::fmt(
                                 crate::i18n::t(
-                                    "The download list could not be saved: {error}. Changes are kept while MDM runs.",
+                                    "The download list could not be saved: {error}. Changes are kept while FDM runs.",
                                 ),
                                 &[("error", &e)],
                             ),
@@ -15780,7 +15780,7 @@ impl App {
                 I("&About Files Download Manager", Cmd::About, true, false),
                 I("Tell a &friend", Cmd::TellFriend, true, false),
                 // MDM's, not IDM's: the creator's GitHub Sponsors page, asked for only.
-                I("Support &MDM", Cmd::Support, true, false),
+                I("Support &FDM", Cmd::Support, true, false),
             ],
         };
         // View → Theme (MDM's, #45), after Always dark; then Draw with (#89, #206), where wgpu is
@@ -16036,7 +16036,7 @@ impl App {
                 // i18n: View → Draw with: a greyed note under Software; no software renderer could start on this computer, so the graphics card draws MDM's windows (the log says why)
                 off("No software renderer started here: the graphics card draws")
             } else {
-                off("Applies the next time MDM starts")
+                off("Applies the next time FDM starts")
             });
             if software && !offered {
                 items.extend(Self::software_renderer_items());
@@ -16045,7 +16045,7 @@ impl App {
             items.push(Sep);
             // i18n: View → Draw with: a greyed note; what draws the windows: Mesa's software renderer, llvmpipe (keep the name), because no graphics card here has a driver MDM can draw with
             items.push(off(
-                "Software (llvmpipe): no graphics card here has a driver for MDM",
+                "Software (llvmpipe): no graphics card here has a driver for FDM",
             ));
         } else if active.is_some_and(|a| a != chosen) || software {
             items.push(Sep);
@@ -16084,12 +16084,12 @@ impl App {
                 (None, None) if software => items.push(software_note),
                 (None, None) if unfit.is_some() => {}
                 // i18n: View → Draw with: a greyed note under the choices; the choice takes effect when MDM is started again
-                (None, None) => notes.push(off("Applies the next time MDM starts")),
+                (None, None) => notes.push(off("Applies the next time FDM starts")),
             }
             if let Some(why) = unfit {
                 notes.push(match why {
                     // i18n: View → Draw with: a greyed note; this computer's OpenGL (its graphics driver) is too old, so MDM doesn't draw with it
-                    Why::TooOld => off("OpenGL here is too old to draw MDM"),
+                    Why::TooOld => off("OpenGL here is too old to draw FDM"),
                     // i18n: View → Draw with: a greyed note; why MDM no longer draws with OpenGL: its window froze inside the graphics card's driver while OpenGL drew
                     Why::FrozeInDriver => off("OpenGL froze inside the graphics driver here"),
                     // i18n: View → Draw with: a greyed note; why MDM no longer draws with OpenGL: MDM crashed inside the graphics card's driver while OpenGL drew ("its": OpenGL's)
@@ -16160,15 +16160,15 @@ impl App {
         };
         let template = match (a.next_start, a.at, a.on_update) {
             // i18n: View → Draw with: a greyed note under why a graphics system ("it": Direct3D, Vulkan, Metal or OpenGL) doesn't draw MDM; {date}: the day that was found; MDM tries that graphics system again when it next starts
-            (true, ..) => t("Since {date}: MDM tries it again at its next start"),
+            (true, ..) => t("Since {date}: FDM tries it again at its next start"),
             (false, Some(_), true) => {
                 // i18n: View → Draw with: a greyed note under why a graphics system ("it": Direct3D, Vulkan, Metal or OpenGL) doesn't draw MDM; {date}: the day that was found; {retry}: the day MDM tries it again, unless the graphics driver is updated before
-                t("Since {date}: MDM tries it again on {retry}, or after a driver update")
+                t("Since {date}: FDM tries it again on {retry}, or after a driver update")
             }
             // i18n: View → Draw with: a greyed note under why a graphics system ("it": Direct3D, Vulkan, Metal or OpenGL) doesn't draw MDM; {date}: the day that was found; {retry}: the day MDM tries it again
-            (false, Some(_), false) => t("Since {date}: MDM tries it again on {retry}"),
+            (false, Some(_), false) => t("Since {date}: FDM tries it again on {retry}"),
             // i18n: View → Draw with: a greyed note under why a graphics system ("it": Direct3D, Vulkan, Metal or OpenGL) doesn't draw MDM; {date}: the day that was found; MDM tries it again once the graphics driver is updated
-            (false, None, true) => t("Since {date}: MDM tries it again after a driver update"),
+            (false, None, true) => t("Since {date}: FDM tries it again after a driver update"),
             // i18n: View → Draw with: a greyed note under why a graphics system doesn't draw MDM; {date}: the day that was found
             (false, None, false) => t("Since {date}"),
         };
@@ -16216,7 +16216,7 @@ impl App {
         ];
         if pick.is_some_and(|p| (p == P::Wayland) != ws.wayland) {
             // i18n: View → Draw with: a greyed note under the choices; the choice takes effect when MDM is started again
-            items.push(off("Applies the next time MDM starts"));
+            items.push(off("Applies the next time FDM starts"));
         }
         // i18n: View menu: submenu choosing the window system MDM's windows use on Linux (X11 through XWayland, or Wayland)
         Sub("&Window system", true, items)
@@ -17508,11 +17508,30 @@ impl App {
             ));
             // i18n: the search box at the end of the main window's toolbar: it shows only the downloads whose name has what is typed
             let hint = crate::i18n::t("Search downloads");
+            // Its box drawn here, one even 1 px line all round (egui's own frame drew its top
+            // and bottom unlike), the bottom in the accent while it has the keys.
+            let c = crate::theme::colors();
+            let focused = ui.ctx().memory(|m| m.has_focus(id));
+            ui.painter().rect_filled(rc, 6.0, c.field);
+            ui.painter().rect_stroke(
+                rc,
+                6.0,
+                egui::Stroke::new(1.0, c.field_border),
+                egui::StrokeKind::Inside,
+            );
+            if focused {
+                ui.painter().hline(
+                    rc.x_range().shrink(4.0),
+                    rc.bottom() - 1.0,
+                    egui::Stroke::new(2.0, c.accent),
+                );
+            }
             ui.put(
                 rc,
                 egui::TextEdit::singleline(&mut q)
                     .id(id)
                     .hint_text(hint)
+                    .frame(egui::Frame::NONE)
                     .margin(egui::vec2(10.0, 6.0)),
             );
             if q != before {
@@ -21268,7 +21287,7 @@ impl App {
                 };
                 if self.settings.settle_torrent_handler(installer, registered) {
                     tracing::info!(
-                        "torrents: Open magnet links and .torrent files with MDM settled {}",
+                        "torrents: Open magnet links and .torrent files with FDM settled {}",
                         if self.settings.torrent_associations == Some(true) {
                             "on"
                         } else {
@@ -23300,7 +23319,7 @@ fn send_error(e: &mdm_remote::client::Error) -> String {
         Error::NotLocal => t("it is not on the local network."),
         // i18n: Send to device: why it was not sent: the paired device didn't answer
         Error::Unreachable => {
-            t("it does not answer. Check that MDM runs there, on the same network.")
+            t("it does not answer. Check that FDM runs there, on the same network.")
         }
         // i18n: Send to device: why it was not sent: the device's certificate is not the one it had when paired (another device may be pretending to be it)
         Error::CertChanged => {

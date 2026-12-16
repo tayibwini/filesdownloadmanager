@@ -154,7 +154,7 @@ impl Programs {
             ui,
             // i18n: the phone's Helpers: what the page is about
             crate::i18n::t(
-                "MDM downloads its own copies of these programs, checked against their publishers' signatures, and keeps them up to date.",
+                "FDM downloads its own copies of these programs, checked against their publishers' signatures, and keeps them up to date.",
             ),
             Type::BodyMedium.font(),
             t.on_surface_variant,

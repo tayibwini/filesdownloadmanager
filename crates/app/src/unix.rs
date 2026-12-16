@@ -395,7 +395,7 @@ fn hear_signals(
     for why in SessionEnd::ALL {
         let Some(sig) = why.signal() else { continue };
         if ignored(sig) {
-            tracing::info!("{why:?}: its signal is ignored, as when MDM was started");
+            tracing::info!("{why:?}: its signal is ignored, as when FDM was started");
             continue;
         }
         let wake = wake.clone();
@@ -419,7 +419,7 @@ fn hear_signals(
 fn end_asked(why: SessionEnd, wake: &dyn Fn(), grace: Option<std::time::Duration>) {
     if !ask_end(why) {
         if again_ends_now(why) {
-            tracing::warn!("asked again to end ({why:?}): MDM ends now");
+            tracing::warn!("asked again to end ({why:?}): FDM ends now");
             end_now();
         }
         tracing::info!("asked again to end ({why:?}): the end is under way");
@@ -447,7 +447,7 @@ fn wait_for_the_window(wake: &dyn Fn(), grace: Option<std::time::Duration>) {
         .name("session end".into())
         .spawn(move || {
             std::thread::sleep(grace);
-            tracing::warn!("the window didn't end within {grace:?}: MDM ends without it");
+            tracing::warn!("the window didn't end within {grace:?}: FDM ends without it");
             end_now();
         });
 }
@@ -4959,7 +4959,7 @@ pub fn tray_icon_name() -> Option<&'static str> {
             Some(TRAY_SYMBOLIC)
         }
         Some(why) => {
-            tracing::info!("tray icon: MDM's colour icon, not {TRAY_SYMBOLIC}: {why} ({desktop})");
+            tracing::info!("tray icon: FDM's colour icon, not {TRAY_SYMBOLIC}: {why} ({desktop})");
             None
         }
     }
@@ -5534,7 +5534,7 @@ pub mod open_events {
         };
         if magnet != 0 || file != 0 {
             tracing::info!(
-                "torrents: Launch Services didn't take MDM for magnet links ({magnet}) or                  .torrent files ({file})"
+                "torrents: Launch Services didn't take FDM for magnet links ({magnet}) or                  .torrent files ({file})"
             );
         }
     }
@@ -6960,7 +6960,7 @@ pub fn macos_step_back_if_lifted() {
             LiftedWatch::StepBack => {
                 LIFTED.store(0, Ordering::Relaxed);
                 let _: () = msg_send![app, deactivate];
-                tracing::info!("a window lifted over another app closed: MDM steps back");
+                tracing::info!("a window lifted over another app closed: FDM steps back");
             }
         }
     }
@@ -8194,14 +8194,14 @@ mod host_copy_tests {
         let t = tempfile::tempdir().unwrap();
         let from = program(t.path(), "mount-host", "echo one");
         let dir = t.path().join("data/browser-host");
-        let image = Path::new("/home/u/Apps/MDM.AppImage");
+        let image = Path::new("/home/u/Apps/FDM.AppImage");
         let copy = install_host_copy(&from, &dir, image).unwrap();
         assert_eq!(copy, dir.join(HOST));
         assert!(runs(&copy));
         assert_eq!(std::fs::read(&copy).unwrap(), std::fs::read(&from).unwrap());
         assert_eq!(
             std::fs::read_to_string(dir.join("app-path")).unwrap(),
-            "/home/u/Apps/MDM.AppImage"
+            "/home/u/Apps/FDM.AppImage"
         );
         // Moved by an AppImage manager, and the copy deleted: both put right.
         std::fs::remove_file(&copy).unwrap();
@@ -8681,7 +8681,7 @@ mod startup_tests {
         let replaced = format!("{exe}{DELETED}");
         let text = startup_entry(Path::new(&replaced), false);
         assert_eq!(state(&text, exe, false), StartupState::Stale, "{text}");
-        let moved = "/home/ana/Apps/MDM-0.5.1.AppImage";
+        let moved = "/home/ana/Apps/FDM-0.5.1.AppImage";
         let gone = |p: &str| (p != moved).then(|| PathBuf::from(p));
         for macos in [false, true] {
             let text = startup_entry(Path::new(moved), macos);
@@ -10033,7 +10033,7 @@ fn macos_drawn_chrome(id: isize, drawn: bool) -> bool {
     }
     tracing::info!(
         "macOS: the title bar is {}",
-        if drawn { "MDM's" } else { "AppKit's" }
+        if drawn { "FDM's" } else { "AppKit's" }
     );
     true
 }

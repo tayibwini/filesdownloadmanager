@@ -1223,12 +1223,12 @@ mod tests {
         // #1891: a settings file's path keeps its case; the window's name doesn't.
         let c = parse_args(&[
             "/show".into(),
-            "Options:Import:/home/Ann/MDM Settings.json".into(),
+            "Options:Import:/home/Ann/FDM Settings.json".into(),
         ])
         .unwrap();
         assert_eq!(
             c.show.as_deref(),
-            Some("options:import:/home/Ann/MDM Settings.json")
+            Some("options:import:/home/Ann/FDM Settings.json")
         );
         let c = parse_args(&[
             "/show".into(),

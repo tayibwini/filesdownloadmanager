@@ -126,7 +126,7 @@
     "message": "সহায়তা"
   },
   "popup_support": {
-    "message": "MDM-কে সহায়তা করুন"
+    "message": "FDM-কে সহায়তা করুন"
   },
   "popup_fix": {
     "message": "কীভাবে ঠিক করবেন"
@@ -385,19 +385,19 @@
     "message": "সেরা মান ডাউনলোড করুন"
   },
   "video_sending": {
-    "message": "MDM-এ পাঠানো হচ্ছে..."
+    "message": "FDM-এ পাঠানো হচ্ছে..."
   },
   "video_added": {
-    "message": "MDM-এ যোগ করা হয়েছে"
+    "message": "FDM-এ যোগ করা হয়েছে"
   },
   "video_show": {
     "message": "দেখান"
   },
   "video_no_answer": {
-    "message": "MDM সাড়া দেয়নি"
+    "message": "FDM সাড়া দেয়নি"
   },
   "video_get_mdm": {
-    "message": "MDM পান"
+    "message": "FDM পান"
   },
   "video_retry": {
     "message": "পুনরায় চেষ্টা করুন"

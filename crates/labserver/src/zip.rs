@@ -18,7 +18,7 @@ use std::io::Write as _;
 use std::sync::OnceLock;
 
 /// The comment at each ZIP's end (a reader finds the end record before it).
-const COMMENT: &[u8] = b"made by the MDM lab server";
+const COMMENT: &[u8] = b"made by the FDM lab server";
 
 /// Where the end record of `z` (one of `build`'s) begins.
 fn end_of(z: &[u8]) -> usize {

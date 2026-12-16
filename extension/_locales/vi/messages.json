@@ -126,7 +126,7 @@
     "message": "Trợ giúp"
   },
   "popup_support": {
-    "message": "Hỗ trợ MDM"
+    "message": "Hỗ trợ FDM"
   },
   "popup_fix": {
     "message": "Cách khắc phục"
@@ -385,19 +385,19 @@
     "message": "Tải xuống chất lượng tốt nhất"
   },
   "video_sending": {
-    "message": "Đang gửi đến MDM..."
+    "message": "Đang gửi đến FDM..."
   },
   "video_added": {
-    "message": "Đã thêm vào MDM"
+    "message": "Đã thêm vào FDM"
   },
   "video_show": {
     "message": "Hiển thị"
   },
   "video_no_answer": {
-    "message": "MDM không phản hồi"
+    "message": "FDM không phản hồi"
   },
   "video_get_mdm": {
-    "message": "Tải MDM"
+    "message": "Tải FDM"
   },
   "video_retry": {
     "message": "Thử lại"

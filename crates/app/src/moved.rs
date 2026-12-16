@@ -73,7 +73,7 @@ impl Notice {
         let text = fmt(
             // i18n: a start's notice: MDM's helpers' folder can't be written, so its helper programs are kept in another folder; nothing is wrong otherwise; {folder} and {place} = folders' paths
             t(
-                "MDM can't write to its helpers' folder ({folder}), so it keeps yt-dlp, ffmpeg and its other helpers in {place} instead. Everything works as before, and MDM goes back to its own folder once it can write there again.",
+                "FDM can't write to its helpers' folder ({folder}), so it keeps yt-dlp, ffmpeg and its other helpers in {place} instead. Everything works as before, and FDM goes back to its own folder once it can write there again.",
             ),
             &[("folder", &shown(original)), ("place", &shown(place))],
         );
@@ -92,7 +92,7 @@ impl Notice {
         let text = fmt(
             // i18n: a start's notice in a portable copy (one that keeps its list and settings in a "data" folder next to it): that folder can't be written (a write-protected USB stick, or a folder such as Program Files); {folder} and {place} = folders' paths
             t(
-                "This portable copy can't write to its data folder ({folder}): the drive may be write-protected, or the folder is one only administrators can change, such as Program Files. MDM keeps its list and settings in {place} for now. To keep them next to MDM, move it to a folder you can write to, or turn off the drive's write protection.",
+                "This portable copy can't write to its data folder ({folder}): the drive may be write-protected, or the folder is one only administrators can change, such as Program Files. FDM keeps its list and settings in {place} for now. To keep them next to FDM, move it to a folder you can write to, or turn off the drive's write protection.",
             ),
             &[("folder", &shown(original)), ("place", &shown(place))],
         );
@@ -116,7 +116,7 @@ impl Notice {
     ) -> Self {
         let text = fmt(
             // i18n: a notice when a download's folder can't be written (no permission, a read-only drive): the download goes on in another folder; {name} = the file's name, {folder} and {place} = folders' paths
-            t("MDM can't save into {folder}, so {name} is downloading to {place} instead."),
+            t("FDM can't save into {folder}, so {name} is downloading to {place} instead."),
             &[
                 ("name", &crate::i18n::isolate(name)),
                 ("folder", &shown(original)),

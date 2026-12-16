@@ -126,7 +126,7 @@
     "message": "Abi"
   },
   "popup_support": {
-    "message": "Toeta MDM-i"
+    "message": "Toeta FDM-i"
   },
   "popup_fix": {
     "message": "Kuidas seda parandada"
@@ -385,19 +385,19 @@
     "message": "Laadi alla parim kvaliteet"
   },
   "video_sending": {
-    "message": "Saadan MDM-i..."
+    "message": "Saadan FDM-i..."
   },
   "video_added": {
-    "message": "MDM-i lisatud"
+    "message": "FDM-i lisatud"
   },
   "video_show": {
     "message": "Näita"
   },
   "video_no_answer": {
-    "message": "MDM ei vastanud"
+    "message": "FDM ei vastanud"
   },
   "video_get_mdm": {
-    "message": "Hangi MDM"
+    "message": "Hangi FDM"
   },
   "video_retry": {
     "message": "Proovi uuesti"

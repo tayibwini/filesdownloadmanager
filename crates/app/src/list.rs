@@ -1194,7 +1194,7 @@ pub fn show(
             if sel || has_focus {
                 // The row above its grid line; the focused row has a dotted outline (every other
                 // pixel), in the fill's inverse on a selected row. Both modes alike.
-                let (right, bottom) = (last_right - 1.0, top + row_h() - 2.0);
+                let (right, bottom) = (rr - 1.0, top + row_h() - 2.0);
                 if sel {
                     fill(&bp, cl, top, right, bottom, SELECTED());
                 }
@@ -1214,7 +1214,7 @@ pub fn show(
                     &bp,
                     cl,
                     top,
-                    last_right - 1.0,
+                    rr - 1.0,
                     bottom,
                     winui::SELECTED_INACTIVE(),
                 );

@@ -126,7 +126,7 @@
     "message": "Ayuda"
   },
   "popup_support": {
-    "message": "Apoyar a MDM"
+    "message": "Apoyar a FDM"
   },
   "popup_fix": {
     "message": "Cómo solucionarlo"
@@ -385,19 +385,19 @@
     "message": "Descargar la mejor calidad"
   },
   "video_sending": {
-    "message": "Enviando a MDM..."
+    "message": "Enviando a FDM..."
   },
   "video_added": {
-    "message": "Agregado a MDM"
+    "message": "Agregado a FDM"
   },
   "video_show": {
     "message": "Mostrar"
   },
   "video_no_answer": {
-    "message": "MDM no respondió"
+    "message": "FDM no respondió"
   },
   "video_get_mdm": {
-    "message": "Obtener MDM"
+    "message": "Obtener FDM"
   },
   "video_retry": {
     "message": "Reintentar"

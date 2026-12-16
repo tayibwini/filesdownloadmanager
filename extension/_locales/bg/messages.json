@@ -126,7 +126,7 @@
     "message": "Помощ"
   },
   "popup_support": {
-    "message": "Подкрепете MDM"
+    "message": "Подкрепете FDM"
   },
   "popup_fix": {
     "message": "Как да го поправите"
@@ -385,19 +385,19 @@
     "message": "Изтеглете най-доброто качество"
   },
   "video_sending": {
-    "message": "Изпращане към MDM..."
+    "message": "Изпращане към FDM..."
   },
   "video_added": {
-    "message": "Добавено към MDM"
+    "message": "Добавено към FDM"
   },
   "video_show": {
     "message": "Покажете"
   },
   "video_no_answer": {
-    "message": "MDM не отговори"
+    "message": "FDM не отговори"
   },
   "video_get_mdm": {
-    "message": "Вземете MDM"
+    "message": "Вземете FDM"
   },
   "video_retry": {
     "message": "Опитайте отново"

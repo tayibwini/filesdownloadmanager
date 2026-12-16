@@ -126,7 +126,7 @@
     "message": "Pomocník"
   },
   "popup_support": {
-    "message": "Podporte MDM"
+    "message": "Podporte FDM"
   },
   "popup_fix": {
     "message": "Ako to opraviť"
@@ -385,19 +385,19 @@
     "message": "Stiahnuť najlepšiu kvalitu"
   },
   "video_sending": {
-    "message": "Odosiela sa do MDM..."
+    "message": "Odosiela sa do FDM..."
   },
   "video_added": {
-    "message": "Pridané do MDM"
+    "message": "Pridané do FDM"
   },
   "video_show": {
     "message": "Zobraziť"
   },
   "video_no_answer": {
-    "message": "MDM neodpovedal"
+    "message": "FDM neodpovedal"
   },
   "video_get_mdm": {
-    "message": "Získať MDM"
+    "message": "Získať FDM"
   },
   "video_retry": {
     "message": "Znova"

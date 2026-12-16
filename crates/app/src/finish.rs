@@ -31,7 +31,7 @@ impl SnoozeFor {
         // i18n: Snooze menu of the Download complete window: show no Download complete window for this long
         crate::i18n::mark("For 8 hours"),
         // i18n: Snooze menu of the Download complete window: show no Download complete window until MDM is started again
-        crate::i18n::mark("Until MDM restarts"),
+        crate::i18n::mark("Until FDM restarts"),
     ];
 
     /// Its length in seconds; none for `Restart`.
@@ -56,7 +56,7 @@ pub enum Until {
 
 /// Download complete snoozed, or not. The "Show download complete dialog" setting stays as it is;
 /// a snooze ends by itself. A timed one is saved (it holds across a restart until its time), one
-/// "until MDM restarts" is not.
+/// "until FDM restarts" is not.
 #[derive(Clone, Copy, Debug, Default, PartialEq, Eq)]
 pub struct Snooze(Option<Until>);
 

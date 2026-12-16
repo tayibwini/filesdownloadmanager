@@ -164,10 +164,10 @@ fn dir_refused(dir: &Path, local: bool, roots: &[PathBuf]) -> Option<&'static st
         (Some(Root::Device), _) => Some("dir: a device's path isn't a folder"),
         (Some(_), false) => Some("dir: a network share isn't taken from here"),
         (Some(Root::Share), true) if !ours => {
-            Some("dir: a network share must be one of MDM's download folders")
+            Some("dir: a network share must be one of FDM's download folders")
         }
         (_, false) if !ours => Some(
-            "dir: from a web page, a browser add-on or the local network, it must be one of MDM's download folders",
+            "dir: from a web page, a browser add-on or the local network, it must be one of FDM's download folders",
         ),
         _ => None,
     }
@@ -213,7 +213,7 @@ impl App {
     /// The aria2 RPC's question `ask`, answered as JSON ([`Answer`]); refused while it is off.
     pub(super) fn aria2_answer(&mut self, ask: &Ask) -> String {
         let answer = if !self.settings.aria2_on {
-            Answer::Error("the aria2 RPC is off in MDM".into())
+            Answer::Error("the aria2 RPC is off in FDM".into())
         } else {
             match ask {
                 Ask::List => Answer::Snapshot(self.aria2_snapshot()),
@@ -464,7 +464,7 @@ impl App {
             .and_then(|u| url::Url::parse(u.trim()).ok())
             .filter(mdm_engine::supported)
         else {
-            return fail("not an address MDM downloads");
+            return fail("not an address FDM downloads");
         };
         // Its own request: a Referer or User-Agent given as a header goes where those go.
         let mut headers = Vec::new();
@@ -700,7 +700,7 @@ impl App {
         };
         let done = |r: Result<mdm_ipc::api::ActAnswer, mdm_ipc::api::ErrorAnswer>| match r {
             Ok(a) if a.done.contains(&id) => Ok(()),
-            _ => Err("MDM could not do it now"),
+            _ => Err("FDM could not do it now"),
         };
         match (act, status) {
             (Act::Pause, "active") => done(self.act("pause", &[id])),

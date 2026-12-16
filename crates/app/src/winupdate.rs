@@ -229,7 +229,7 @@ pub fn start(rt: &tokio::runtime::Handle, ctx: &egui::Context) {
         let text = crate::i18n::fmt(
             // i18n: the confirmation before MDM installs Microsoft's update on Windows 7; {kb} = its number (KB3063858)
             crate::i18n::t(
-                "yt-dlp needs Microsoft's update {kb} for Windows 7. MDM downloads it from Microsoft, checks it, and opens Windows' own installer for it. Windows asks for administrator rights, and may need to restart the computer afterwards.\n\nInstall it?",
+                "yt-dlp needs Microsoft's update {kb} for Windows 7. FDM downloads it from Microsoft, checks it, and opens Windows' own installer for it. Windows asks for administrator rights, and may need to restart the computer afterwards.\n\nInstall it?",
             ),
             &[("kb", package.kb)],
         );

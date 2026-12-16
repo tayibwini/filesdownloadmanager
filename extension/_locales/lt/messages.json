@@ -126,7 +126,7 @@
     "message": "Žinynas"
   },
   "popup_support": {
-    "message": "Palaikykite MDM"
+    "message": "Palaikykite FDM"
   },
   "popup_fix": {
     "message": "Kaip tai ištaisyti"
@@ -385,19 +385,19 @@
     "message": "Atsisiųsti geriausią kokybę"
   },
   "video_sending": {
-    "message": "Siunčiama į MDM..."
+    "message": "Siunčiama į FDM..."
   },
   "video_added": {
-    "message": "Pridėta į MDM"
+    "message": "Pridėta į FDM"
   },
   "video_show": {
     "message": "Rodyti"
   },
   "video_no_answer": {
-    "message": "MDM neatsakė"
+    "message": "FDM neatsakė"
   },
   "video_get_mdm": {
-    "message": "Gauti MDM"
+    "message": "Gauti FDM"
   },
   "video_retry": {
     "message": "Bandyti dar kartą"

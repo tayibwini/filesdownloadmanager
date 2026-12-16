@@ -512,7 +512,7 @@ impl<'a> Calls<'a> {
             match self.backend.ask(Ask::List) {
                 Some(Answer::Snapshot(s)) => *self.snap.borrow_mut() = Some(s),
                 Some(Answer::Error(e)) => return Err(Fault::aria2(e)),
-                _ => return Err(Fault::aria2("MDM didn't answer in time")),
+                _ => return Err(Fault::aria2("FDM didn't answer in time")),
             }
         }
         Ok(std::cell::Ref::map(self.snap.borrow(), |s| {
@@ -597,7 +597,7 @@ impl<'a> Calls<'a> {
                 Ok(u) if matches!(u.scheme(), "http" | "https" | "ftp" | "ftps") => {}
                 _ => {
                     return Err(Fault::aria2(
-                        "MDM downloads http, https, ftp and magnet addresses",
+                        "FDM downloads http, https, ftp and magnet addresses",
                     ));
                 }
             }
@@ -676,7 +676,7 @@ impl<'a> Calls<'a> {
         match got {
             Some(Answer::Gid(g)) => Ok(Value::String(g)),
             Some(Answer::Error(e)) => Err(Fault::aria2(e)),
-            _ => Err(Fault::aria2("MDM didn't answer in time")),
+            _ => Err(Fault::aria2("FDM didn't answer in time")),
         }
     }
 
@@ -687,7 +687,7 @@ impl<'a> Calls<'a> {
             Some(Answer::Acted(a)) => Ok(a),
             Some(Answer::Ok) => Ok(Default::default()),
             Some(Answer::Error(e)) => Err(Fault::aria2(e)),
-            _ => Err(Fault::aria2("MDM didn't answer in time")),
+            _ => Err(Fault::aria2("FDM didn't answer in time")),
         }
     }
 
@@ -711,7 +711,7 @@ impl<'a> Calls<'a> {
         match got {
             Some(Answer::Ok) => Ok(json!("OK")),
             Some(Answer::Error(e)) => Err(Fault::aria2(e)),
-            _ => Err(Fault::aria2("MDM didn't answer in time")),
+            _ => Err(Fault::aria2("FDM didn't answer in time")),
         }
     }
 }

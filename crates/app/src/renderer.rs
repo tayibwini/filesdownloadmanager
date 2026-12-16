@@ -357,7 +357,7 @@ impl Because {
             Because::Chosen => "chosen in View → Draw with".into(),
             Because::Default => "the default here".into(),
             Because::Override => "the testing override (/renderer, MDM_RENDERER)".into(),
-            Because::OpenGlUnfit => format!("OpenGL can't draw MDM here: {}", said(Way::OpenGl)),
+            Because::OpenGlUnfit => format!("OpenGL can't draw FDM here: {}", said(Way::OpenGl)),
             Because::FailedBefore => format!("{api} failed here before: {}", said(Way::Card)),
             Because::Software => "software drawing, chosen in View → Draw with".into(),
             Because::SoftwareSwitch => "software drawing, --software-drawing".into(),
@@ -479,7 +479,7 @@ pub fn plan_for(
             ..known
         });
         if all.is_empty() {
-            tracing::warn!("software drawing asked, but no software renderer draws MDM here");
+            tracing::warn!("software drawing asked, but no software renderer draws FDM here");
         } else {
             fallback.because = Because::SoftwareFailed;
         }
@@ -1710,8 +1710,8 @@ pub fn remember_gl_crashed(module: &str, llvmpipe: bool) {
         return;
     }
     let (way, name) = gl_way(llvmpipe);
-    let details = format!("MDM crashed inside {module} as {name} drew");
-    tracing::warn!("{name} can't draw MDM here: {details}; passed over from the next start");
+    let details = format!("FDM crashed inside {module} as {name} drew");
+    tracing::warn!("{name} can't draw FDM here: {details}; passed over from the next start");
     remember_failure(way, Why::CrashedInDriver, &details);
 }
 
@@ -1725,7 +1725,7 @@ pub fn remember_gl_froze(module: &str, seconds: u64, llvmpipe: bool) {
     }
     let (way, name) = gl_way(llvmpipe);
     let details = format!("the window froze for {seconds} s inside {module} as {name} drew");
-    tracing::warn!("{name} can't draw MDM here: {details}; passed over from the next start");
+    tracing::warn!("{name} can't draw FDM here: {details}; passed over from the next start");
     remember_failure(way, Why::FrozeInDriver, &details);
 }
 
@@ -1767,7 +1767,7 @@ pub fn remember_d3d_froze(module: &str, seconds: u64) {
     }
     let name = Way::Card.name();
     let details = format!("the window froze for {seconds} s inside {module} as {name} drew");
-    tracing::warn!("{name} can't draw MDM here: {details}; passed over from the next start");
+    tracing::warn!("{name} can't draw FDM here: {details}; passed over from the next start");
     remember_failure(Way::Card, Why::FrozeInDriver, &details);
 }
 
@@ -1819,7 +1819,7 @@ fn crash_test() {
     {
         return;
     }
-    tracing::warn!("testing: MDM crashes while OpenGL draws");
+    tracing::warn!("testing: FDM crashes while OpenGL draws");
     // WATCH_GL is Windows' only (above): no other system gets here.
     #[cfg(windows)]
     crate::win32::crash_now();
@@ -1868,7 +1868,7 @@ fn check_gl(gl: &eframe::glow::Context, checked: bool, driver: &str) {
     };
     let known = GL_FAILED_WHY.lock().is_ok_and(|u| u.is_some());
     if known || !checked || GPU.is_none() {
-        tracing::warn!("{why}: it may draw MDM wrong, but nothing else could start");
+        tracing::warn!("{why}: it may draw FDM wrong, but nothing else could start");
         return;
     }
     let details = format!("{why} ({driver})");
@@ -1878,7 +1878,7 @@ fn check_gl(gl: &eframe::glow::Context, checked: bool, driver: &str) {
         let _ = std::fs::remove_file(starting);
     }
     #[cfg(gpu)]
-    start_again(&format!("OpenGL can't draw MDM here: {details}"));
+    start_again(&format!("OpenGL can't draw FDM here: {details}"));
 }
 
 /// A test's failure asked for (`name`=1), honoured only by off-screen test copies.
@@ -2124,7 +2124,7 @@ fn gl_paint_failed(main: bool, error: &str, in_a_row: u32, failing_for: std::tim
         // Mesa's llvmpipe drew (#476): its own failure, and WARP draws next.
         if llvmpipe() {
             tracing::warn!(
-                "{LLVMPIPE_NAME} can't draw MDM here: {details}; passed over from the next start"
+                "{LLVMPIPE_NAME} can't draw FDM here: {details}; passed over from the next start"
             );
             remember_failure(Way::Llvmpipe, Why::LostTwice, &details);
             start_again(&why);
@@ -2133,7 +2133,7 @@ fn gl_paint_failed(main: bool, error: &str, in_a_row: u32, failing_for: std::tim
             tracing::error!("{details}: not started again (it would draw with OpenGL again)");
             return;
         }
-        tracing::warn!("OpenGL can't draw MDM here: {details}; passed over from the next start");
+        tracing::warn!("OpenGL can't draw FDM here: {details}; passed over from the next start");
         remember_failure(Way::OpenGl, Why::LostTwice, &details);
     } else if let Some(f) = &file {
         let _ = std::fs::write(f, now.to_string());
@@ -2144,7 +2144,7 @@ fn gl_paint_failed(main: bool, error: &str, in_a_row: u32, failing_for: std::tim
 /// End this copy and start MDM again: the new one waits for this one to be gone (as after
 /// an update), and draws as the failure markers now say.
 pub fn start_again(why: &str) -> ! {
-    tracing::warn!("{why}: starting MDM again");
+    tracing::warn!("{why}: starting FDM again");
     // The downloads aren't the window's: those running go on in the next copy (#2278). Each
     // resumes from its last saved state; the list said them stopped at the next start before.
     crate::interrupted::note_running();
@@ -2162,7 +2162,7 @@ pub fn start_again(why: &str) -> ! {
             .ok()
     });
     if started.is_none() {
-        tracing::error!("MDM couldn't start again");
+        tracing::error!("FDM couldn't start again");
     }
     crate::crash::clean_exit();
     // The window thread may be stuck in the driver: end at once, without unwinding.
@@ -2204,11 +2204,11 @@ fn pacing_known(cc: &eframe::CreationContext<'_>) {
     };
     if gl && swaps == Swaps::MainOnly {
         tracing::info!(
-            "frame pacing ({vendor}, {system}): only the main window waits for the screen's refresh, while it's shown; while it isn't, MDM spaces the frames itself, {at_most} a second at most"
+            "frame pacing ({vendor}, {system}): only the main window waits for the screen's refresh, while it's shown; while it isn't, FDM spaces the frames itself, {at_most} a second at most"
         );
     } else {
         tracing::info!(
-            "frame pacing ({vendor}, {system}): frames don't wait for the screen's refresh; MDM spaces them itself, {at_most} a second at most"
+            "frame pacing ({vendor}, {system}): frames don't wait for the screen's refresh; FDM spaces them itself, {at_most} a second at most"
         );
     }
 }
@@ -3060,7 +3060,7 @@ mod gpu {
             }
         }));
         setup.device_descriptor = Arc::new(|_adapter| wgpu::DeviceDescriptor {
-            label: Some("MDM"),
+            label: Some("FDM"),
             required_limits: wgpu::Limits {
                 // As eframe asks: windows as large as 4K and more.
                 max_texture_dimension_2d: 8192,

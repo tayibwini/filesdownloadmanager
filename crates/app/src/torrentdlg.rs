@@ -718,7 +718,7 @@ impl TorrentDialog {
                     self.error = Some(crate::i18n::fmt(
                         crate::i18n::t(
                             // i18n: Add torrent: the chosen folder can't be written (read-only, no permission); {error} is the system's reason
-                            "MDM can't write to this folder ({error}). Choose another folder.",
+                            "FDM can't write to this folder ({error}). Choose another folder.",
                         ),
                         &[("error", why)],
                     ));
@@ -1875,7 +1875,7 @@ impl TorrentSettings {
                 )
                 .on_hover_text(crate::i18n::t(
                     // i18n: Torrent settings: the hover text of "Stop sharing once other seeds reach"
-                    "Seeds are peers that have the whole torrent. MDM counts them from what the trackers report and from the peers it meets.",
+                    "Seeds are peers that have the whole torrent. FDM counts them from what the trackers report and from the peers it meets.",
                 ));
                 winui::edit_right(
                     ui,
@@ -2016,7 +2016,7 @@ impl TorrentSettings {
                 } else {
                     utp.on_hover_text(crate::i18n::t(
                         // i18n: Torrent settings: the hover text of "Connect over uTP too (UDP)"
-                        "Many peers take only uTP. Without it, MDM can't reach them.",
+                        "Many peers take only uTP. Without it, FDM can't reach them.",
                     ));
                 }
                 // #1663: whether Windows Firewall lets other peers connect to MDM, and Allow...

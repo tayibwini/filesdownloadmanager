@@ -2502,7 +2502,8 @@ pub fn toolbar(
     let (font, base_w, band_h) = (winui::tahoma(), 0.0f32, 44.0);
     let band = Rect::from_min_size(pos2(o.x, top + 2.0), vec2(width, band_h));
     p.rect_filled(band, 0.0, WINDOW_BG());
-    let mut x = o.x;
+    // Inset from the window's edge as the list's panel is (Files Download Manager).
+    let mut x = o.x + 8.0;
     let mut event = None;
     let is_dropdown =
         |icon: &Icon| matches!(icon, Icon::StartQueue | Icon::StopQueue | Icon::AddTorrent);

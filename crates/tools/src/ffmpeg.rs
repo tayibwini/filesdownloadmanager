@@ -56,7 +56,7 @@ pub enum ListError {
     #[error("it couldn't be downloaded ({0})")]
     Unavailable(Box<Error>),
     /// Its signature isn't by MDM's release key, or it has none.
-    #[error("it isn't signed by MDM's release key")]
+    #[error("it isn't signed by FDM's release key")]
     Unsigned,
     /// An older list than one already seen: never gone back to.
     #[error("it is older than one already seen (number {got}, {seen} before)")]
@@ -210,7 +210,7 @@ pub(crate) fn parse(text: &str) -> Result<List, ListError> {
         .filter(|l| !l.is_empty() && !l.starts_with('#'));
     let head = lines.next().unwrap_or_default();
     if head.split_whitespace().ne(FORMAT.split_whitespace()) {
-        return Err(bad("not a list of ffmpeg builds this MDM reads".into()));
+        return Err(bad("not a list of ffmpeg builds this FDM reads".into()));
     }
     let mut sequence = None;
     let mut builds: Vec<Build> = Vec::new();
@@ -301,7 +301,7 @@ impl List {
         let btbn = build_for(os, arch).ok_or_else(none)?;
         if let Some(own) = self.own.iter().find(|b| b.os == os && b.arch == arch) {
             let version = own_version(&own.name, btbn).ok_or_else(|| {
-                ListError::Unreadable(format!("{} isn't MDM's build for {btbn}", own.name))
+                ListError::Unreadable(format!("{} isn't FDM's build for {btbn}", own.name))
             })?;
             if own.version != version {
                 return Err(ListError::Unreadable(format!(
@@ -470,7 +470,7 @@ pub(crate) async fn install_with(
             }
             Ok(None) => {}
             Err(e) => tracing::warn!(
-                "the ffmpeg that came with MDM wasn't used ({e}): it is downloaded instead"
+                "the ffmpeg that came with FDM wasn't used ({e}): it is downloaded instead"
             ),
         }
     }
@@ -548,7 +548,7 @@ async fn install_from(
     };
     let _ = std::fs::remove_file(&zip_path);
     let exe = res?;
-    tracing::info!("ffmpeg {version} verified against MDM's signed list and installed");
+    tracing::info!("ffmpeg {version} verified against FDM's signed list and installed");
     let settled = Some(crate::autoupdate::settle(
         &root,
         Installed {
@@ -589,7 +589,7 @@ pub fn place_bundled(dir: &Path) -> Option<Installed> {
         ),
         Err(e) => {
             tracing::warn!(
-                "the ffmpeg that came with MDM wasn't placed ({e}): it is downloaded when needed"
+                "the ffmpeg that came with FDM wasn't placed ({e}): it is downloaded when needed"
             );
             None
         }
@@ -638,7 +638,7 @@ fn place_from(
     } else {
         unpack(zip, &root, &version, &build.url)?
     };
-    tracing::info!("ffmpeg {version} that came with MDM checked against its list: placed");
+    tracing::info!("ffmpeg {version} that came with FDM checked against its list: placed");
     let settled = crate::autoupdate::settle(&root, Installed { version, exe })?;
     Ok(Some(settled))
 }
@@ -1040,7 +1040,7 @@ mod tests {
         };
         for arch in ["x86_64", "aarch64", "x86"] {
             let build = list.build_for("windows", arch).unwrap();
-            assert!(list.own.contains(build), "{arch}: not MDM's own");
+            assert!(list.own.contains(build), "{arch}: not FDM's own");
             let (repo, tag) = release(build);
             assert_eq!(repo, "anefzaoui/mdm-ffmpeg");
             assert_eq!(
@@ -1123,7 +1123,7 @@ mod tests {
         let files = tempfile::tempdir().unwrap();
         let f = files.path();
         let name = "mdm-ffmpeg-9.1-20261203-win32.zip";
-        zip_of(&f.join(name), "MDM's own build");
+        zip_of(&f.join(name), "FDM's own build");
         let lab = mdm_labserver::LabServer::start(mdm_labserver::Config {
             files: Some(f.to_owned()),
             ..Default::default()
@@ -1152,7 +1152,7 @@ mod tests {
         assert_eq!(now.version, "9.1.20261203");
         assert_eq!(
             std::fs::read_to_string(&now.exe).unwrap(),
-            "MDM's own build"
+            "FDM's own build"
         );
     }
 
@@ -1462,7 +1462,7 @@ mod tests {
     fn places_the_build_that_came_with_mdm() {
         let files = tempfile::tempdir().unwrap();
         let zip = files.path().join("ffmpeg.zip");
-        zip_of(&zip, "the build that came with MDM");
+        zip_of(&zip, "the build that came with FDM");
         let url = "https://github.com/anefzaoui/mdm-ffmpeg/releases/download/9.1-20261207/mdm-ffmpeg-9.1-20261207-win64.zip";
         let list = format!(
             "{FORMAT}\nsequence 4\n{}",
@@ -1485,7 +1485,7 @@ mod tests {
         );
         assert_eq!(
             std::fs::read_to_string(&now.exe).unwrap(),
-            "the build that came with MDM"
+            "the build that came with FDM"
         );
         assert!(now.exe.with_file_name("avcodec-62.dll").is_file());
         // The automatic updates see it as theirs.
@@ -1525,7 +1525,7 @@ mod tests {
         let files = tempfile::tempdir().unwrap();
         let f = files.path();
         let bundled = f.join("ffmpeg.zip");
-        zip_of(&bundled, "the build that came with MDM");
+        zip_of(&bundled, "the build that came with FDM");
         let old_url = "https://github.com/anefzaoui/mdm-ffmpeg/releases/download/9.1-20261207/mdm-ffmpeg-9.1-20261207-win64.zip";
         let built_with = format!(
             "{FORMAT}\nsequence 4\n{}",
@@ -1579,7 +1579,7 @@ mod tests {
         let list = parse(BUILT_WITH).unwrap();
         for arch in ["x86_64", "aarch64", "x86"] {
             let build = list.build_for("windows", arch).unwrap();
-            assert!(list.own.contains(build), "{arch}: not MDM's own");
+            assert!(list.own.contains(build), "{arch}: not FDM's own");
         }
         let [folder, file] = BUNDLED;
         let ps1 = include_str!("../../../tools/installer/build.ps1").replace("\r\n", "\n");

@@ -126,7 +126,7 @@
     "message": "Hjälp"
   },
   "popup_support": {
-    "message": "Stöd MDM"
+    "message": "Stöd FDM"
   },
   "popup_fix": {
     "message": "Så här åtgärdar du det"
@@ -385,19 +385,19 @@
     "message": "Ladda ned bästa kvalitet"
   },
   "video_sending": {
-    "message": "Skickar till MDM..."
+    "message": "Skickar till FDM..."
   },
   "video_added": {
-    "message": "Tillagd i MDM"
+    "message": "Tillagd i FDM"
   },
   "video_show": {
     "message": "Visa"
   },
   "video_no_answer": {
-    "message": "MDM svarade inte"
+    "message": "FDM svarade inte"
   },
   "video_get_mdm": {
-    "message": "Skaffa MDM"
+    "message": "Skaffa FDM"
   },
   "video_retry": {
     "message": "Försök igen"

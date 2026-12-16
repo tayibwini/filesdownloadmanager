@@ -126,7 +126,7 @@
     "message": "Palīdzība"
   },
   "popup_support": {
-    "message": "Atbalstīt MDM"
+    "message": "Atbalstīt FDM"
   },
   "popup_fix": {
     "message": "Kā to labot"
@@ -385,19 +385,19 @@
     "message": "Lejupielādēt labāko kvalitāti"
   },
   "video_sending": {
-    "message": "Sūta uz MDM..."
+    "message": "Sūta uz FDM..."
   },
   "video_added": {
-    "message": "Pievienots MDM"
+    "message": "Pievienots FDM"
   },
   "video_show": {
     "message": "Rādīt"
   },
   "video_no_answer": {
-    "message": "MDM neatbildēja"
+    "message": "FDM neatbildēja"
   },
   "video_get_mdm": {
-    "message": "Iegūt MDM"
+    "message": "Iegūt FDM"
   },
   "video_retry": {
     "message": "Mēģināt vēlreiz"

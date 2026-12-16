@@ -126,7 +126,7 @@
     "message": "Tulong"
   },
   "popup_support": {
-    "message": "Suportahan ang MDM"
+    "message": "Suportahan ang FDM"
   },
   "popup_fix": {
     "message": "Paano ito ayusin"
@@ -385,19 +385,19 @@
     "message": "I-download ang pinakamahusay na kalidad"
   },
   "video_sending": {
-    "message": "Ipinapadala sa MDM..."
+    "message": "Ipinapadala sa FDM..."
   },
   "video_added": {
-    "message": "Idinagdag sa MDM"
+    "message": "Idinagdag sa FDM"
   },
   "video_show": {
     "message": "Ipakita"
   },
   "video_no_answer": {
-    "message": "Hindi sumagot ang MDM"
+    "message": "Hindi sumagot ang FDM"
   },
   "video_get_mdm": {
-    "message": "Kunin ang MDM"
+    "message": "Kunin ang FDM"
   },
   "video_retry": {
     "message": "Subukang muli"

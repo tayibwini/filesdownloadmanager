@@ -486,7 +486,7 @@ pub fn apply_all_staged(dir: &Path) {
 pub fn go_back(dir: &Path, tool: Tool) -> Result<Settled, Error> {
     let root = tool.root(dir);
     let current =
-        own(dir, tool).ok_or_else(|| Error::Missing(format!("{} of MDM's own", tool.name())))?;
+        own(dir, tool).ok_or_else(|| Error::Missing(format!("{} of FDM's own", tool.name())))?;
     let previous = previous_in(&root)
         .filter(|p| newer(&current.version, &p.version))
         .ok_or_else(|| Error::Missing("an earlier version to go back to".into()))?;
@@ -506,7 +506,7 @@ pub fn go_back(dir: &Path, tool: Tool) -> Result<Settled, Error> {
 /// `<tools>/updates.json`.
 #[derive(Clone, Debug, Serialize, Deserialize, PartialEq, Eq)]
 pub struct State {
-    /// "Keep MDM's helpers up to date automatically" (Helpers), on unless turned off.
+    /// "Keep FDM's helpers up to date automatically" (Helpers), on unless turned off.
     #[serde(default = "yes")]
     pub auto: bool,
     /// "Also on a metered connection" (Helpers, #2486): off (the default), the automatic checks
@@ -906,7 +906,7 @@ pub async fn install_own_with(
     let got = match install(dir, net, Some(progress.as_ref()), None).await {
         Ok(got) => got,
         Err(e) => {
-            tracing::warn!("{}: installing MDM's own copy failed: {e}", tool.name());
+            tracing::warn!("{}: installing FDM's own copy failed: {e}", tool.name());
             return Err(e);
         }
     };
@@ -1190,7 +1190,7 @@ mod tests {
             crate::jsruntime::own(d).unwrap().kind,
             crate::jsruntime::Kind::Node
         );
-        assert!(!deno_root.exists(), "MDM's own Deno removed");
+        assert!(!deno_root.exists(), "FDM's own Deno removed");
         assert_eq!(std::fs::read(&their_deno).unwrap(), b"theirs");
         assert_eq!(own(d, Tool::Node).unwrap().version, "26.13.1");
     }

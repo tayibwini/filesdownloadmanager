@@ -126,7 +126,7 @@
     "message": "Help"
   },
   "popup_support": {
-    "message": "Steun MDM"
+    "message": "Steun FDM"
   },
   "popup_fix": {
     "message": "Oplossen"
@@ -385,19 +385,19 @@
     "message": "De beste kwaliteit downloaden"
   },
   "video_sending": {
-    "message": "Verzenden naar MDM..."
+    "message": "Verzenden naar FDM..."
   },
   "video_added": {
-    "message": "Toegevoegd aan MDM"
+    "message": "Toegevoegd aan FDM"
   },
   "video_show": {
     "message": "Weergeven"
   },
   "video_no_answer": {
-    "message": "MDM reageerde niet"
+    "message": "FDM reageerde niet"
   },
   "video_get_mdm": {
-    "message": "MDM ophalen"
+    "message": "FDM ophalen"
   },
   "video_retry": {
     "message": "Opnieuw proberen"

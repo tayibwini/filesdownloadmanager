@@ -641,7 +641,7 @@ async fn update_helpers(json: bool) -> anyhow::Result<()> {
                 "not-ours",
                 None,
                 format!(
-                    "{name}: not MDM's own copy (yours or the system's to update, or not installed)"
+                    "{name}: not FDM's own copy (yours or the system's to update, or not installed)"
                 ),
             ),
             Ok(Checked::UpToDate { now, .. }) => (
@@ -1473,21 +1473,21 @@ async fn run(cmd: Cmd, json: bool, accounts: Option<&dyn Accounts>) -> anyhow::R
             // A gallery-dl of the person's too old for MDM is passed over (#236), said plainly.
             let old = mdm_tools::gallery::chosen_too_old(&dir).map(|old| {
                 format!(
-                    "your gallery-dl {} ({}) is too old: MDM needs {} or newer",
+                    "your gallery-dl {} ({}) is too old: FDM needs {} or newer",
                     old.version,
                     old.exe.display(),
                     mdm_tools::gallery::OLDEST
                 )
             });
             let tool = mdm_tools::gallery::installed(&dir).ok_or_else(|| match &old {
-                Some(why) => anyhow::anyhow!("{why}; run install-gallery-dl for MDM's own copy"),
+                Some(why) => anyhow::anyhow!("{why}; run install-gallery-dl for FDM's own copy"),
                 None => anyhow::anyhow!("gallery-dl is not installed: run install-gallery-dl"),
             })?;
             if let Some(why) = &old {
                 if tool.is_system() {
                     eprintln!("{why}: using the system's, {}", tool.exe.display());
                 } else {
-                    eprintln!("{why}: using MDM's own copy, {}", tool.version);
+                    eprintln!("{why}: using FDM's own copy, {}", tool.version);
                 }
             }
             if !mdm_tools::gallery::handles(&tool, &url)? {

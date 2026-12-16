@@ -464,7 +464,7 @@ pub struct Settings {
     pub queue_panel_later: bool,
     pub queue_panel_batch: bool,
     pub ignore_mtime: bool,
-    /// Options → Downloads: "Exit MDM when all downloads finish" (#2487): once a download finishes
+    /// Options → Downloads: "Exit FDM when all downloads finish" (#2487): once a download finishes
     /// and nothing is left to download, MDM exits (torrents only sharing don't keep it open).
     /// Off.
     pub exit_when_all_done: bool,

@@ -126,7 +126,7 @@
     "message": "ヘルプ"
   },
   "popup_support": {
-    "message": "MDM をサポート"
+    "message": "FDM をサポート"
   },
   "popup_fix": {
     "message": "修正方法"
@@ -385,19 +385,19 @@
     "message": "最高品質をダウンロード"
   },
   "video_sending": {
-    "message": "MDM に送信しています..."
+    "message": "FDM に送信しています..."
   },
   "video_added": {
-    "message": "MDM に追加済み"
+    "message": "FDM に追加済み"
   },
   "video_show": {
     "message": "表示"
   },
   "video_no_answer": {
-    "message": "MDM が応答しません"
+    "message": "FDM が応答しません"
   },
   "video_get_mdm": {
-    "message": "MDM を入手"
+    "message": "FDM を入手"
   },
   "video_retry": {
     "message": "再試行"

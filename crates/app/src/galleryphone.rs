@@ -137,7 +137,7 @@ impl GalleryDialog {
             } else if cfg!(target_os = "android") {
                 // i18n: the phone's Download a gallery: gallery-dl has no copy for Android that MDM can install
                 crate::i18n::t(
-                    "Galleries need gallery-dl, which MDM can't install on a phone yet. Add the pictures as files instead (Add link).",
+                    "Galleries need gallery-dl, which FDM can't install on a phone yet. Add the pictures as files instead (Add link).",
                 )
             } else {
                 crate::i18n::t(

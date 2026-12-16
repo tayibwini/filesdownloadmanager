@@ -158,8 +158,8 @@
     "description": "link in the toolbar button's popup to the help page"
   },
   "popup_support": {
-    "message": "Support MDM",
-    "description": "link at the foot of the toolbar button's popup to the creator's GitHub Sponsors page (MDM is free; this is an optional donation)"
+    "message": "Support FDM",
+    "description": "link at the foot of the toolbar button's popup to the creator's GitHub Sponsors page (FDM is free; this is an optional donation)"
   },
   "popup_fix": {
     "message": "How to fix it",
@@ -333,19 +333,19 @@
   },
   "popup_send_remote": {
     "message": "Another Files Download Manager (a server)",
-    "description": "choice under Send downloads to: an MDM running on another computer of the network, such as a home server; keep the name Files Download Manager as it is"
+    "description": "choice under Send downloads to: an FDM running on another computer of the network, such as a home server; keep the name Files Download Manager as it is"
   },
   "popup_remote_code": {
     "message": "Pairing code",
-    "description": "placeholder of the box for the 8-digit code the other MDM shows"
+    "description": "placeholder of the box for the 8-digit code the other FDM shows"
   },
   "popup_remote_open": {
     "message": "Open it",
-    "description": "button: open the other MDM's address in a tab (to accept its certificate once)"
+    "description": "button: open the other FDM's address in a tab (to accept its certificate once)"
   },
   "popup_remote_pair": {
     "message": "Pair",
-    "description": "button: pair this browser with the other MDM using the code"
+    "description": "button: pair this browser with the other FDM using the code"
   },
   "popup_remote_help": {
     "message": "Open its address once and accept its certificate, then enter a code from its Options, Remote, Pair a device (or filesdownloadmanager-cli pair).",
@@ -353,7 +353,7 @@
   },
   "status_remote": {
     "message": "Downloads go to $address$",
-    "description": "the toolbar button's status while downloads go to another MDM",
+    "description": "the toolbar button's status while downloads go to another FDM",
     "placeholders": {
       "address": {
         "content": "$1",
@@ -367,7 +367,7 @@
   },
   "remote_unreachable": {
     "message": "Not reached. Open its address once in this browser and accept its certificate, then try again.",
-    "description": "pairing failed: the other MDM didn't answer"
+    "description": "pairing failed: the other FDM didn't answer"
   },
   "remote_wrong_code": {
     "message": "Wrong code.",
@@ -375,7 +375,7 @@
   },
   "remote_no_code": {
     "message": "It shows no code now: click Pair a device there first.",
-    "description": "pairing failed: the other MDM shows no pairing code; Pair a device is its button"
+    "description": "pairing failed: the other FDM shows no pairing code; Pair a device is its button"
   },
   "remote_too_soon": {
     "message": "Wait a moment, then try again.",
@@ -387,7 +387,7 @@
   },
   "remote_device_name": {
     "message": "Browser extension",
-    "description": "the name this browser gets in the other MDM's list of paired devices"
+    "description": "the name this browser gets in the other FDM's list of paired devices"
   },
   "popup_media_title_name": {
     "message": "Prefix media file names with the page title",
@@ -492,24 +492,24 @@
     "description": "first line of the tooltip of the download button over a video while the app is still finding its qualities"
   },
   "video_sending": {
-    "message": "Sending to MDM...",
-    "description": "on the download button over a video right after it was clicked, while the download goes to the app; MDM is Files Download Manager's short name, keep it as it is; short"
+    "message": "Sending to FDM...",
+    "description": "on the download button over a video right after it was clicked, while the download goes to the app; FDM is Files Download Manager's short name, keep it as it is; short"
   },
   "video_added": {
-    "message": "Added to MDM",
-    "description": "on the download button (green) over a video after the app added and started the download; a quality may follow ('· 1080p') and a 'Show' button; MDM is the app's short name, keep it; short"
+    "message": "Added to FDM",
+    "description": "on the download button (green) over a video after the app added and started the download; a quality may follow ('· 1080p') and a 'Show' button; FDM is the app's short name, keep it; short"
   },
   "video_show": {
     "message": "Show",
     "description": "button on the download button over a video after a download was added: shows that download in the app's window; verb; very short"
   },
   "video_no_answer": {
-    "message": "MDM didn't answer",
-    "description": "on the download button (red) over a video when the app isn't installed or didn't start; 'Get MDM' and 'Retry' buttons follow; MDM is the app's short name, keep it; short"
+    "message": "FDM didn't answer",
+    "description": "on the download button (red) over a video when the app isn't installed or didn't start; 'Get FDM' and 'Retry' buttons follow; FDM is the app's short name, keep it; short"
   },
   "video_get_mdm": {
-    "message": "Get MDM",
-    "description": "button on the download button over a video when the app didn't answer: opens the app's download page; MDM is the app's short name, keep it; very short"
+    "message": "Get FDM",
+    "description": "button on the download button over a video when the app didn't answer: opens the app's download page; FDM is the app's short name, keep it; very short"
   },
   "video_retry": {
     "message": "Retry",
@@ -1107,7 +1107,7 @@
   },
   "status_links_sent": {
     "message": "Links sent: $count$",
-    "description": "the toolbar button's status: links sent to another MDM",
+    "description": "the toolbar button's status: links sent to another FDM",
     "placeholders": {
       "count": {
         "content": "$1",
@@ -1117,7 +1117,7 @@
   },
   "status_links_cut": {
     "message": "Links sent: $sent$, $left$ left out",
-    "description": "the toolbar button's status: links sent to another MDM, some left out by cap or filter",
+    "description": "the toolbar button's status: links sent to another FDM, some left out by cap or filter",
     "placeholders": {
       "sent": {
         "content": "$1",
@@ -1131,7 +1131,7 @@
   },
   "status_links_partial": {
     "message": "Links sent: $sent$, refused: $refused$",
-    "description": "the toolbar button's status: some links refused by another MDM",
+    "description": "the toolbar button's status: some links refused by another FDM",
     "placeholders": {
       "sent": {
         "content": "$1",
@@ -1163,7 +1163,7 @@
   },
   "status_links_refused": {
     "message": "Links refused: $count$",
-    "description": "the toolbar button's status: all links refused by another MDM",
+    "description": "the toolbar button's status: all links refused by another FDM",
     "placeholders": {
       "count": {
         "content": "$1",

@@ -917,7 +917,7 @@ fn refused_now(registration: &Registration) -> Option<Refused> {
     }
 }
 
-/// What macOS refusing a folder means, in a line: "macOS keeps MDM out of Google Chrome's folder".
+/// What macOS refusing a folder means, in a line: "macOS keeps FDM out of Google Chrome's folder".
 fn refused_line(refused: &Refused) -> String {
     if refused.browser.is_empty() {
         // i18n: a check of Test browser integration, and the browser extension's window (macOS): macOS refused to let MDM read or write a browser's folder (where the browser finds MDM's helper)
@@ -1188,7 +1188,7 @@ pub fn checks(advanced: bool) -> Vec<Check> {
         Registration::NoBrowser => check(
             false,
             // i18n: a check of Test browser integration (Linux, macOS): MDM found no browser it can connect to (one installed as a Flatpak isn't found)
-            "No browser MDM can connect to was found",
+            "No browser FDM can connect to was found",
             Some("not-installed"),
         ),
         Registration::HelperMissing(path) => {

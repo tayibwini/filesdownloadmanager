@@ -126,7 +126,7 @@
     "message": "Hjælp"
   },
   "popup_support": {
-    "message": "Støt MDM"
+    "message": "Støt FDM"
   },
   "popup_fix": {
     "message": "Sådan løser du det"
@@ -385,19 +385,19 @@
     "message": "Download den bedste kvalitet"
   },
   "video_sending": {
-    "message": "Sender til MDM..."
+    "message": "Sender til FDM..."
   },
   "video_added": {
-    "message": "Tilføjet til MDM"
+    "message": "Tilføjet til FDM"
   },
   "video_show": {
     "message": "Vis"
   },
   "video_no_answer": {
-    "message": "MDM svarede ikke"
+    "message": "FDM svarede ikke"
   },
   "video_get_mdm": {
-    "message": "Hent MDM"
+    "message": "Hent FDM"
   },
   "video_retry": {
     "message": "Prøv igen"

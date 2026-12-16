@@ -126,7 +126,7 @@
     "message": "உதவி"
   },
   "popup_support": {
-    "message": "MDM-ஐ ஆதரிக்கவும்"
+    "message": "FDM-ஐ ஆதரிக்கவும்"
   },
   "popup_fix": {
     "message": "எப்படிச் சரிசெய்வது"
@@ -385,19 +385,19 @@
     "message": "சிறந்த தரத்தைப் பதிவிறக்கவும்"
   },
   "video_sending": {
-    "message": "MDM-க்கு அனுப்புகிறது..."
+    "message": "FDM-க்கு அனுப்புகிறது..."
   },
   "video_added": {
-    "message": "MDM இல் சேர்க்கப்பட்டது"
+    "message": "FDM இல் சேர்க்கப்பட்டது"
   },
   "video_show": {
     "message": "காட்டு"
   },
   "video_no_answer": {
-    "message": "MDM பதிலளிக்கவில்லை"
+    "message": "FDM பதிலளிக்கவில்லை"
   },
   "video_get_mdm": {
-    "message": "MDM ஐப் பெறவும்"
+    "message": "FDM ஐப் பெறவும்"
   },
   "video_retry": {
     "message": "மீண்டும் முயற்சி"

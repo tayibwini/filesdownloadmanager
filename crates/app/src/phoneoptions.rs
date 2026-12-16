@@ -294,7 +294,7 @@ impl App {
         kit::section_header(ui, crate::i18n::t("Network"));
         let ua = if s.user_agent.trim().is_empty() {
             // i18n: the phone's Settings → Connection: no User-Agent of the user's own is set (MDM's own is sent)
-            crate::i18n::t("MDM's own").to_owned()
+            crate::i18n::t("FDM's own").to_owned()
         } else {
             s.user_agent.trim().to_owned()
         };
@@ -1438,7 +1438,7 @@ impl App {
                 ui,
                 &crate::i18n::fmt(
                     crate::i18n::t(
-                        "Type this code at {page} and allow MDM; waiting for you (the code expires in {time}).",
+                        "Type this code at {page} and allow FDM; waiting for you (the code expires in {time}).",
                     ),
                     &[
                         ("page", &crate::i18n::ltr(page)),

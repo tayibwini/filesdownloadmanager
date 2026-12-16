@@ -4164,7 +4164,7 @@ fn prepare_part(
     if server.is_some() {
         note(
             progress,
-            "ffmpeg reads the part through MDM's connections".into(),
+            "ffmpeg reads the part through FDM's connections".into(),
         );
     }
     let mut p = progress.lock().unwrap();

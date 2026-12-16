@@ -1013,7 +1013,7 @@ impl VideoDialog {
                     ui,
                     id.with("sign-in"),
                     // i18n: the phone's Download video page, under "this site lets only signed-in viewers have this video": opens the site in MDM's own browser to sign in there
-                    crate::i18n::t("Sign in with MDM's browser"),
+                    crate::i18n::t("Sign in with FDM's browser"),
                     kit::Style::Primary,
                     true,
                     false,
@@ -1029,7 +1029,7 @@ impl VideoDialog {
                 let words = crate::i18n::fmt(
                     // i18n: the phone's Download video page while the user signs in to a site in MDM's browser; {site} the site (instagram.com). MDM never sees the password
                     crate::i18n::t(
-                        "Sign in to {site} in MDM's browser, then come back and tap Signed in, try again. MDM takes only that site's cookies, never your password.",
+                        "Sign in to {site} in FDM's browser, then come back and tap Signed in, try again. FDM takes only that site's cookies, never your password.",
                     ),
                     &[("site", &crate::i18n::ltr(&site))],
                 );
@@ -1081,7 +1081,7 @@ impl VideoDialog {
             .unwrap_or_default();
         match crate::signin::save(page, &header) {
             Ok(n) if n > 0 => {
-                tracing::info!("signed in to {site} in MDM's browser: {n} cookies kept for it");
+                tracing::info!("signed in to {site} in FDM's browser: {n} cookies kept for it");
                 self.phone_ui.signing = None;
                 self.phone_ui.sign_in_error = false;
                 self.error = None;
@@ -1093,7 +1093,7 @@ impl VideoDialog {
                 self.error = Some(crate::i18n::fmt(
                     // i18n: the phone's Download video page: "Signed in, try again" found no sign-in for the site in MDM's browser; {site} the site
                     crate::i18n::t(
-                        "MDM's browser isn't signed in to {site} yet. Sign in there, then tap Signed in, try again.",
+                        "FDM's browser isn't signed in to {site} yet. Sign in there, then tap Signed in, try again.",
                     ),
                     &[("site", &crate::i18n::ltr(site))],
                 ));

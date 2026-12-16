@@ -4696,7 +4696,7 @@ async function videoPick(m, sender) {
 }
 
 const isWeb = (u) => typeof u === "string" && /^https?:\/\//i.test(u);
-// Where the button's "Get MDM" goes.
+// Where the button's "Get FDM" goes.
 const GET_MDM = "https://misterdownloadmanager.com/download";
 // A new tab next to `tab`, opened from it.
 const beside = (tab) => ({
@@ -4813,7 +4813,7 @@ async function pageMessage(m, sender) {
     for (const k of [...panelCache.keys()]) if (k.split(" ").includes(host)) panelCache.delete(k);
     return { ok: Boolean((await native({ showSite: host })).ok) };
   }
-  // The button's "Get MDM" (MDM didn't answer): its download page, beside this tab.
+  // The button's "Get FDM" (MDM didn't answer): its download page, beside this tab.
   if (m.type === "get-mdm") {
     await ext.tabs.create({ url: GET_MDM, ...beside(tab) });
     return { ok: true };

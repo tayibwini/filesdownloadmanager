@@ -37,7 +37,7 @@ fn session(os_version: &str, renderer: &str) -> Session {
         language: "ar".into(),
         dark: true,
         pid: 4242,
-        exe: format!(r"{HOME}\AppData\Local\Programs\MDM\filesdownloadmanager.exe"),
+        exe: format!(r"{HOME}\AppData\Local\Programs\FDM\filesdownloadmanager.exe"),
         started: 1_764_700_000,
         renderer: renderer.into(),
     }

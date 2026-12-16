@@ -1945,7 +1945,7 @@ fn settled_message() -> u32 {
     use windows_sys::Win32::UI::WindowsAndMessaging::RegisterWindowMessageW;
     static ID: std::sync::OnceLock<u32> = std::sync::OnceLock::new();
     *ID.get_or_init(|| {
-        let name: Vec<u16> = "MDM.caption-less.settled\0".encode_utf16().collect();
+        let name: Vec<u16> = "FDM.caption-less.settled\0".encode_utf16().collect();
         // SAFETY: a NUL-terminated string read during the call.
         unsafe { RegisterWindowMessageW(name.as_ptr()) }
     })
@@ -5402,7 +5402,7 @@ pub fn popup_window(title: &str, kind: Popup) -> bool {
     // the DWM attributes are read from locals during the calls.
     unsafe {
         // Done once (comctl32 5.8, which MDM links, has no GetWindowSubclass to ask by).
-        let done: Vec<u16> = "MDM.popup\0".encode_utf16().collect();
+        let done: Vec<u16> = "FDM.popup\0".encode_utf16().collect();
         if !GetPropW(hwnd, done.as_ptr()).is_null() {
             return false;
         }
@@ -13465,7 +13465,7 @@ impl ShareAnchor {
             RegisterClassW, SW_SHOW, SetLayeredWindowAttributes, ShowWindow, WNDCLASSW,
             WS_EX_LAYERED, WS_EX_TOPMOST, WS_POPUP,
         };
-        let class: Vec<u16> = "MDM share sheet".encode_utf16().chain(Some(0)).collect();
+        let class: Vec<u16> = "FDM share sheet".encode_utf16().chain(Some(0)).collect();
         // SAFETY: a window class of plain defaults, registered once per process (a second
         // registration fails harmlessly); the window is ours, checked before use.
         unsafe {

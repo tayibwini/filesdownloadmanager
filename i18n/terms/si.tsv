@@ -14,7 +14,7 @@ stop	නතර කරන්න	stopping a download
 cancel	අවලංගු කරන්න	cancelling an action
 options	විකල්ප	Options dialog / settings
 settings	සැකසුම්	configuration settings
-scheduler	කාලසටහන	MDM Scheduler
+scheduler	කාලසටහන	FDM Scheduler
 speed	වේගය	download speed
 size	ප්‍රමාණය	file size
 status	තත්ත්වය	download status

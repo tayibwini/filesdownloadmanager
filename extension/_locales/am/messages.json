@@ -385,19 +385,19 @@
     "message": "ምርጡን ጥራት ያውርዱ"
   },
   "video_sending": {
-    "message": "ወደ MDM በመላክ ላይ..."
+    "message": "ወደ FDM በመላክ ላይ..."
   },
   "video_added": {
-    "message": "ወደ MDM ታክሏል"
+    "message": "ወደ FDM ታክሏል"
   },
   "video_show": {
     "message": "አሳይ"
   },
   "video_no_answer": {
-    "message": "MDM ምላሽ አልሰጠም"
+    "message": "FDM ምላሽ አልሰጠም"
   },
   "video_get_mdm": {
-    "message": "MDM ያግኙ"
+    "message": "FDM ያግኙ"
   },
   "video_retry": {
     "message": "እንደገና ይሞክሩ"

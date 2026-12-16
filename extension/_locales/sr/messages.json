@@ -126,7 +126,7 @@
     "message": "Помоћ"
   },
   "popup_support": {
-    "message": "Подржите MDM"
+    "message": "Подржите FDM"
   },
   "popup_fix": {
     "message": "Како да решите проблем"
@@ -385,19 +385,19 @@
     "message": "Преузми најбољи квалитет"
   },
   "video_sending": {
-    "message": "Шаље се у MDM..."
+    "message": "Шаље се у FDM..."
   },
   "video_added": {
-    "message": "Додато у MDM"
+    "message": "Додато у FDM"
   },
   "video_show": {
     "message": "Прикажи"
   },
   "video_no_answer": {
-    "message": "MDM није одговорио"
+    "message": "FDM није одговорио"
   },
   "video_get_mdm": {
-    "message": "Преузми MDM"
+    "message": "Преузми FDM"
   },
   "video_retry": {
     "message": "Покушај поново"

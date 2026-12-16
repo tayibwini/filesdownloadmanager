@@ -126,7 +126,7 @@
     "message": "උදවු"
   },
   "popup_support": {
-    "message": "MDM වෙත සහය වන්න"
+    "message": "FDM වෙත සහය වන්න"
   },
   "popup_fix": {
     "message": "එය විසඳන්නේ කෙසේද"
@@ -385,19 +385,19 @@
     "message": "හොඳම ගුණාත්මක භාවය බාගන්න"
   },
   "video_sending": {
-    "message": "MDM වෙත යවමින්..."
+    "message": "FDM වෙත යවමින්..."
   },
   "video_added": {
-    "message": "MDM වෙත එක් කරන ලදී"
+    "message": "FDM වෙත එක් කරන ලදී"
   },
   "video_show": {
     "message": "පෙන්වන්න"
   },
   "video_no_answer": {
-    "message": "MDM පිළිතුරු දුන්නේ නැත"
+    "message": "FDM පිළිතුරු දුන්නේ නැත"
   },
   "video_get_mdm": {
-    "message": "MDM ලබා ගන්න"
+    "message": "FDM ලබා ගන්න"
   },
   "video_retry": {
     "message": "නැවත උත්සාහ කරන්න"

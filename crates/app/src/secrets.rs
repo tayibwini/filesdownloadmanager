@@ -582,7 +582,7 @@ fn scope() -> String {
 fn service() -> String {
     std::env::var("MDM_KEYCHAIN_SERVICE")
         .ok()
-        .filter(|s| s.starts_with("MDM-test-") && !s.contains('/'))
+        .filter(|s| s.starts_with("FDM-test-") && !s.contains('/'))
         .unwrap_or_else(|| SERVICE.to_owned())
 }
 
@@ -778,7 +778,7 @@ mod tests {
     fn vault_on(mem: &Arc<Memory>, scope: &str) -> Arc<Vault> {
         Arc::new(Vault::new(
             Box::new(mem.clone()),
-            "MDM-test-unit",
+            "FDM-test-unit",
             scope,
             true,
             false,
@@ -835,11 +835,11 @@ mod tests {
                 assert!(!second.contains(secret), "{second}");
             }
             assert_eq!(
-                second.matches("keychain:MDM-test-unit/aaaa0001/").count(),
+                second.matches("keychain:FDM-test-unit/aaaa0001/").count(),
                 3,
                 "{second}"
             );
-            assert!(second.contains("keychain:MDM-test-unit/aaaa0001/debrid/1"));
+            assert!(second.contains("keychain:FDM-test-unit/aaaa0001/debrid/1"));
             assert!(!v.pending());
             // The next session reads them back from the keychain.
             let next = vault_on(&mem, "aaaa0001");
@@ -941,11 +941,11 @@ mod tests {
             let mut e = mem.entries.lock().unwrap();
             // Another data folder's (a test copy), and another service's.
             e.insert(
-                ("MDM-test-unit".into(), "bbbb0001/debrid/1".into()),
+                ("FDM-test-unit".into(), "bbbb0001/debrid/1".into()),
                 ("x".into(), "other".into()),
             );
             e.insert(
-                ("MDM-test-other".into(), "aaaa0005/debrid/1".into()),
+                ("FDM-test-other".into(), "aaaa0005/debrid/1".into()),
                 ("x".into(), "other".into()),
             );
         }
@@ -968,9 +968,9 @@ mod tests {
             v.run_once();
             let e = mem.entries.lock().unwrap();
             assert_eq!(e.len(), 4);
-            assert!(!e.contains_key(&("MDM-test-unit".into(), "aaaa0005/debrid/1".into())));
-            assert!(e.contains_key(&("MDM-test-unit".into(), "bbbb0001/debrid/1".into())));
-            assert!(e.contains_key(&("MDM-test-other".into(), "aaaa0005/debrid/1".into())));
+            assert!(!e.contains_key(&("FDM-test-unit".into(), "aaaa0005/debrid/1".into())));
+            assert!(e.contains_key(&("FDM-test-unit".into(), "bbbb0001/debrid/1".into())));
+            assert!(e.contains_key(&("FDM-test-other".into(), "aaaa0005/debrid/1".into())));
         });
     }
 
@@ -990,7 +990,7 @@ mod tests {
             let _ = on_disk(&loaded);
             copy.run_once();
             let json = on_disk(&loaded);
-            assert_eq!(json.matches("keychain:MDM-test-unit/cccc0006/").count(), 3);
+            assert_eq!(json.matches("keychain:FDM-test-unit/cccc0006/").count(), 3);
             copy.after_write();
             copy.run_once();
         });
@@ -1003,7 +1003,7 @@ mod tests {
         let mem = Arc::new(Memory::default());
         let v = Arc::new(Vault::new(
             Box::new(mem.clone()),
-            "MDM-test-unit",
+            "FDM-test-unit",
             "aaaa0007",
             false,
             false,
@@ -1027,7 +1027,7 @@ mod tests {
         with_vault(&v, || {
             v.run_once();
             for odd in [
-                "keychain:MDM-test-unit/aaaa0008/proxy",
+                "keychain:FDM-test-unit/aaaa0008/proxy",
                 "plain:keychain:x/y/z",
                 "plain:x",
             ] {
@@ -1063,7 +1063,7 @@ mod tests {
         });
         let next = Arc::new(Vault::new(
             Box::new(slow.clone()),
-            "MDM-test-unit",
+            "FDM-test-unit",
             "aaaa0011",
             true,
             false,
@@ -1100,7 +1100,7 @@ mod tests {
         });
         let v = Arc::new(Vault::new(
             Box::new(slow.clone()),
-            "MDM-test-unit",
+            "FDM-test-unit",
             "aaaa0012",
             true,
             false,
@@ -1185,7 +1185,7 @@ mod tests {
             .map_or(0, |d| d.as_nanos()) as u64
             ^ u64::from(std::process::id());
         let service = format!(
-            "MDM-test-{:08x}",
+            "FDM-test-{:08x}",
             crate::settings::fnv(&nonce.to_string()) as u32
         );
         let sys = System;

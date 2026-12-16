@@ -361,7 +361,7 @@ mod tests {
     /// A dark scheme in the classic layout (Gruvbox-like, colours of our own picking).
     const DARK_CLASSIC: &str = r##"
 scheme: "Test Dark Classic"
-author: "MDM's tests"
+author: "FDM's tests"
 base00: "282828" # ----
 base01: "3c3836" # ---
 base02: "504945"
@@ -385,7 +385,7 @@ base0F: "d65d0e"
 name: "Test Light"
 slug: "test-light"
 scheme: "Old name"
-author: "MDM's tests (https://example.org/tests)"
+author: "FDM's tests (https://example.org/tests)"
 description: >
   A folded text over two lines,
   which MDM passes over.

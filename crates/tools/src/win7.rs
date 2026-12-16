@@ -325,7 +325,7 @@ async fn install_from(
     forget(&fetched);
     let exe = placed?;
     tracing::info!(
-        "yt-dlp {version} for Windows 7 verified against MDM's signed list and installed"
+        "yt-dlp {version} for Windows 7 verified against FDM's signed list and installed"
     );
     let settled = Some(crate::autoupdate::settle(
         &root,

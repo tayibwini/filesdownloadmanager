@@ -223,7 +223,7 @@ impl std::fmt::Display for Error {
                 to.display(),
                 left.display()
             ),
-            Error::Unsupported => write!(f, "not an archive MDM extracts"),
+            Error::Unsupported => write!(f, "not an archive FDM extracts"),
             Error::Cancelled => write!(f, "cancelled"),
             Error::Io(e) => write!(f, "{e}"),
         }
@@ -299,7 +299,7 @@ pub fn extract(archive: &Path, policy: &mut Policy<'_>) -> Result<Report, Error>
         }
         if unfinished {
             tracing::warn!(
-                "extract: {} has a HatchZip progress file MDM didn't write: extracted as usual",
+                "extract: {} has a HatchZip progress file FDM didn't write: extracted as usual",
                 archive.display()
             );
         }

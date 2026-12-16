@@ -126,7 +126,7 @@
     "message": "도움말"
   },
   "popup_support": {
-    "message": "MDM 지원"
+    "message": "FDM 지원"
   },
   "popup_fix": {
     "message": "해결 방법"
@@ -397,7 +397,7 @@
     "message": "MDM이 응답하지 않음"
   },
   "video_get_mdm": {
-    "message": "MDM 받기"
+    "message": "FDM 받기"
   },
   "video_retry": {
     "message": "다시 시도"

@@ -126,7 +126,7 @@
     "message": "Ohje"
   },
   "popup_support": {
-    "message": "Tue MDM:ää"
+    "message": "Tue FDM:ää"
   },
   "popup_fix": {
     "message": "Miten korjata"
@@ -385,19 +385,19 @@
     "message": "Lataa paras laatu"
   },
   "video_sending": {
-    "message": "Lähetetään MDM:ään..."
+    "message": "Lähetetään FDM:ään..."
   },
   "video_added": {
-    "message": "Lisätty MDM:ään"
+    "message": "Lisätty FDM:ään"
   },
   "video_show": {
     "message": "Näytä"
   },
   "video_no_answer": {
-    "message": "MDM ei vastannut"
+    "message": "FDM ei vastannut"
   },
   "video_get_mdm": {
-    "message": "Hanki MDM"
+    "message": "Hanki FDM"
   },
   "video_retry": {
     "message": "Yritä uudelleen"

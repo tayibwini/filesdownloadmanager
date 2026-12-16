@@ -126,7 +126,7 @@
     "message": "Nápověda"
   },
   "popup_support": {
-    "message": "Podpořte MDM"
+    "message": "Podpořte FDM"
   },
   "popup_fix": {
     "message": "Jak to opravit"
@@ -385,19 +385,19 @@
     "message": "Stáhnout nejlepší kvalitu"
   },
   "video_sending": {
-    "message": "Odesílání do MDM..."
+    "message": "Odesílání do FDM..."
   },
   "video_added": {
-    "message": "Přidáno do MDM"
+    "message": "Přidáno do FDM"
   },
   "video_show": {
     "message": "Zobrazit"
   },
   "video_no_answer": {
-    "message": "MDM neodpověděl"
+    "message": "FDM neodpověděl"
   },
   "video_get_mdm": {
-    "message": "Získat MDM"
+    "message": "Získat FDM"
   },
   "video_retry": {
     "message": "Zkusit znovu"

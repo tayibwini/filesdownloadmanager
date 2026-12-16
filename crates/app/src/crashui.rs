@@ -83,7 +83,7 @@ pub fn monitor_main(m: MonitorArgs) -> eframe::Result {
                 if !clean && notes.session.is_some() {
                     // Kept for a later look, without a window (a shutdown can look the same).
                     let made = report::make(None, Kind::Exit, notes, &m.data, &[]);
-                    tracing::warn!("MDM ended unexpectedly: {}", made.path.display());
+                    tracing::warn!("FDM ended unexpectedly: {}", made.path.display());
                 }
                 return Ok(());
             }
@@ -713,11 +713,11 @@ impl ReportWindow {
             Mode::Browser => None,
             // i18n: crash report window, under the note box, when Send automatically is offered: what an automatic report holds
             Mode::Offer => Some(crate::i18n::t(
-                "Send automatically sends where in MDM's code this happened and which MDM and system it ran on, and your note privately. Nothing personal.",
+                "Send automatically sends where in FDM's code this happened and which FDM and system it ran on, and your note privately. Nothing personal.",
             )),
             // i18n: crash report window, under the note box when reports are sent automatically: the note isn't public
             Mode::Auto => Some(crate::i18n::t(
-                "Your note stays private: only MDM's developer reads it, it is never posted on GitHub.",
+                "Your note stays private: only FDM's developer reads it, it is never posted on GitHub.",
             )),
         };
         let report_top = match under_note {
@@ -881,10 +881,10 @@ impl ReportWindow {
         let frozen = self.job.kind == Kind::Freeze && alive && !self.recovered;
         let restart_label = if frozen {
             // i18n: crash report window button: end the frozen MDM and start it again
-            "End and restart MDM"
+            "End and restart FDM"
         } else {
             // i18n: crash report window button: start MDM again
-            "Restart MDM"
+            "Restart FDM"
         };
         let offer = mode == Mode::Offer;
         // In the row's order; the restart's place kept while it isn't shown, as before.

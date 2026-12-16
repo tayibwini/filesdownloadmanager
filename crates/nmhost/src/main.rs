@@ -440,7 +440,7 @@ fn links_command(m: &Message) -> Result<mdm_ipc::Command, (&'static str, &'stati
     // A part goes to the app even with nothing in it MDM downloads: the list is complete only
     // with all its parts.
     if links.is_empty() && m.links_part.is_none() {
-        return Err(("refused", "no link MDM downloads"));
+        return Err(("refused", "no link FDM downloads"));
     }
     // The pictures on the page among the links handed over, each once.
     let listed: std::collections::HashSet<&str> = links.iter().map(String::as_str).collect();
@@ -1255,7 +1255,7 @@ fn to_command(m: Message) -> mdm_ipc::Command {
         post_type: m.post.as_ref().and(some(m.post_type)),
         post: m.post,
         private: m.private,
-        // The browser's own download handed over, not the user's explicit "Download with MDM"
+        // The browser's own download handed over, not the user's explicit "Download with FDM"
         // (right-click menu, toolbar list): that is an add of its own.
         browser_handoff: !m.explicit,
         proxy: m.proxy.as_deref().and_then(browser_proxy),

@@ -81,7 +81,7 @@ impl Guard {
                 } else {
                     let to = attempt.url().to_string();
                     attempt.error(format!(
-                        "a redirect to {to}, which MDM doesn't contact for torrents, wasn't followed"
+                        "a redirect to {to}, which FDM doesn't contact for torrents, wasn't followed"
                     ))
                 }
             }))

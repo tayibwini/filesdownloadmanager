@@ -26,7 +26,7 @@ pub fn probe(dir: &Path) -> Result<(), String> {
 pub fn try_write(dir: &Path) -> Result<(), (&'static str, std::io::Error)> {
     std::fs::create_dir_all(dir).map_err(|e| ("can't be made", e))?;
     let file = dir.join(format!(".mdm-write-check-{}", std::process::id()));
-    std::fs::write(&file, b"MDM").map_err(|e| ("takes no file", e))?;
+    std::fs::write(&file, b"FDM").map_err(|e| ("takes no file", e))?;
     let _ = std::fs::remove_file(&file);
     Ok(())
 }

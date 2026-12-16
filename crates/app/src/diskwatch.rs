@@ -191,7 +191,7 @@ fn our_frames(trace: &str) -> String {
         }
     }
     if out.is_empty() {
-        "  (no frames of MDM's: a debug build names them)".to_owned()
+        "  (no frames of FDM's: a debug build names them)".to_owned()
     } else {
         out.iter()
             .map(|l| format!("  {l}"))

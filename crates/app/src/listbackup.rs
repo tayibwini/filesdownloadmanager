@@ -181,7 +181,7 @@ impl Refused {
             Refused::Empty => crate::i18n::t("There is nothing to import: the file is empty.").into(),
             // i18n: Import download list: the file picked is something else than a download list saved with Tasks → Export → Download list backup...
             Refused::NotBackup => crate::i18n::t(
-                "This file isn't a Files Download Manager download list. Save one with Tasks → Export → Download list backup... in the other MDM.",
+                "This file isn't a Files Download Manager download list. Save one with Tasks → Export → Download list backup... in the other FDM.",
             )
             .into(),
             // i18n: Import download list: the file picked is far larger than a download list could be (over 512 MB)
@@ -191,7 +191,7 @@ impl Refused {
             Refused::Newer(version) => crate::i18n::fmt(
                 // i18n: Import download list: the file was saved by a newer version of MDM whose list this one can't read; {version} = that version, like 0.9.0
                 crate::i18n::t(
-                    "This download list was saved by a newer Files Download Manager ({version}), and this version can't read its downloads. Update MDM, then import it again.",
+                    "This download list was saved by a newer Files Download Manager ({version}), and this version can't read its downloads. Update FDM, then import it again.",
                 ),
                 &[("version", &crate::i18n::ltr(version))],
             ),
@@ -957,8 +957,8 @@ impl ImportWindow {
             out.push(tn(
                 self.incoming.unread as u64,
                 // i18n: Import download list: rows of a newer MDM's list this version can't read: left out
-                "{n} download was saved by a newer MDM in a way this version can't read: it is left out.",
-                "{n} downloads were saved by a newer MDM in a way this version can't read: they are left out.",
+                "{n} download was saved by a newer FDM in a way this version can't read: it is left out.",
+                "{n} downloads were saved by a newer FDM in a way this version can't read: they are left out.",
             ));
         }
         // i18n: Import download list: what an import never does

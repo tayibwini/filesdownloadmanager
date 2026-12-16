@@ -126,7 +126,7 @@
     "message": "Βοήθεια"
   },
   "popup_support": {
-    "message": "Υποστηρίξτε το MDM"
+    "message": "Υποστηρίξτε το FDM"
   },
   "popup_fix": {
     "message": "Πώς να το διορθώσετε"
@@ -385,19 +385,19 @@
     "message": "Λήψη της καλύτερης ποιότητας"
   },
   "video_sending": {
-    "message": "Αποστολή στο MDM..."
+    "message": "Αποστολή στο FDM..."
   },
   "video_added": {
-    "message": "Προστέθηκε στο MDM"
+    "message": "Προστέθηκε στο FDM"
   },
   "video_show": {
     "message": "Εμφάνιση"
   },
   "video_no_answer": {
-    "message": "Το MDM δεν απάντησε"
+    "message": "Το FDM δεν απάντησε"
   },
   "video_get_mdm": {
-    "message": "Λήψη MDM"
+    "message": "Λήψη FDM"
   },
   "video_retry": {
     "message": "Επανάληψη"

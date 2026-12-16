@@ -652,7 +652,7 @@ pub const NAMES: &[(&str, &str, How)] = &[
     ),
     (
         "exit_when_all_done",
-        crate::i18n::mark("Exit MDM when all downloads finish"),
+        crate::i18n::mark("Exit FDM when all downloads finish"),
         How::Plain,
     ),
     (
@@ -802,7 +802,7 @@ pub const NAMES: &[(&str, &str, How)] = &[
     ),
     (
         "remote_on",
-        crate::i18n::mark("Let phones and computers on the local network control MDM"),
+        crate::i18n::mark("Let phones and computers on the local network control FDM"),
         How::Plain,
     ),
     (
@@ -910,7 +910,7 @@ pub const NAMES: &[(&str, &str, How)] = &[
         // i18n: Import settings: Torrent settings: the address of the public trackers' list
         crate::i18n::mark("Public trackers list"),
         // i18n: Import settings: the public trackers' list MDM uses when none is typed
-        How::Text(crate::i18n::mark("MDM's default list")),
+        How::Text(crate::i18n::mark("FDM's default list")),
     ),
     (
         "torrent_extra_trackers",
@@ -1110,7 +1110,7 @@ pub const NAMES: &[(&str, &str, How)] = &[
         // i18n: Import settings: the setting Options → Archives → Use another program... chooses
         crate::i18n::mark("7-Zip program"),
         // i18n: Import settings: no 7-Zip program chosen: the one MDM finds
-        How::Text(crate::i18n::mark("The one MDM finds")),
+        How::Text(crate::i18n::mark("The one FDM finds")),
     ),
     (
         "extract_subfolder",

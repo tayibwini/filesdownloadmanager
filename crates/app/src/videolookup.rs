@@ -120,7 +120,7 @@ pub fn helpers_for(
 /// What the menu says when the helpers weren't known in time.
 fn no_helpers_yet() -> String {
     // i18n: the browser's video menu, when MDM had just started and couldn't find out in time whether yt-dlp is installed
-    crate::i18n::t("MDM couldn't check its helpers in time. Try again in a moment.").to_owned()
+    crate::i18n::t("FDM couldn't check its helpers in time. Try again in a moment.").to_owned()
 }
 
 /// yt-dlp's program, whether ffmpeg is there, and whether yt-dlp is the system's copy, from
@@ -1737,7 +1737,7 @@ mod tests {
         let (found, info) = fresh();
         settle(&found, &info, false, rt.handle(), reading("mine"), || {
             // yt-dlp answers once MDM's reading has written its answer.
-            until("MDM's reading", &|| {
+            until("FDM's reading", &|| {
                 !matches!(*lock(&found), Found::Looking)
             });
             ytdlp("yt-dlp's")
@@ -1753,7 +1753,7 @@ mod tests {
         });
         assert_eq!(title(&found), "yt-dlp's");
         go.send(()).unwrap();
-        until("MDM's reading to end", &|| {
+        until("FDM's reading to end", &|| {
             ended.load(Ordering::SeqCst) && rt.metrics().num_alive_tasks() == 0
         });
         assert_eq!(title(&found), "yt-dlp's", "stays");
@@ -1790,10 +1790,10 @@ mod tests {
             waited = Some(ended.load(Ordering::SeqCst));
             ytdlp("yt-dlp's")
         });
-        assert_eq!(waited, Some(false), "yt-dlp waited for MDM's reading");
+        assert_eq!(waited, Some(false), "yt-dlp waited for FDM's reading");
         assert!(
             !ended.load(Ordering::SeqCst),
-            "settled only once MDM's reading ended"
+            "settled only once FDM's reading ended"
         );
         assert_eq!(title(&found), "yt-dlp's");
         drop(go);
@@ -1993,7 +1993,7 @@ mod tests {
         assert_eq!(add.page.as_str(), SRC);
         assert_eq!(
             add.selector, "hls-2500/b[height=720][vcodec^=avc1]/b[height=720]",
-            "MDM's own, never the browser's"
+            "FDM's own, never the browser's"
         );
         assert_eq!(add.dest, folder.join("A talk_ in Lisbon.mp4"));
         assert_eq!(add.size, Some(60 * 2500 * 125));

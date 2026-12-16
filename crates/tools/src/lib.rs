@@ -109,13 +109,13 @@ pub enum Error {
     #[error("{0} is being installed or updated already")]
     Busy(String),
     /// MDM's list of the ffmpeg builds it checked let none in (`ffmpeg`).
-    #[error("MDM's list of checked ffmpeg builds: {0}")]
+    #[error("FDM's list of checked ffmpeg builds: {0}")]
     FfmpegList(ffmpeg::ListError),
     /// The same list let no build of Mesa's software renderer in (`mesa`, #476).
-    #[error("MDM's list of checked software renderers: {0}")]
+    #[error("FDM's list of checked software renderers: {0}")]
     MesaList(ffmpeg::ListError),
     /// The same list let no yt-dlp for Windows 7 in (`win7`).
-    #[error("MDM's list of checked yt-dlp builds for Windows 7: {0}")]
+    #[error("FDM's list of checked yt-dlp builds for Windows 7: {0}")]
     YtDlpList(ffmpeg::ListError),
     /// The helpers stay as the app ships them ([`freeze_helpers`]: the Google Play edition):
     /// none is downloaded.

@@ -529,7 +529,7 @@ impl crate::app::phone::BrowserSettings for SettingsRows {
     }
 }
 
-/// A page's address handed to MDM's Add link (the browser's menu, "Add to MDM").
+/// A page's address handed to MDM's Add link (the browser's menu, "Add to FDM").
 pub fn add_link(url: &str) {
     crate::android::links_given(url);
 }
@@ -605,7 +605,7 @@ pub fn texts_json() -> String {
         // i18n: the phone's browser's menu: open the page in another app (another browser)
         "Open in another app",
         // i18n: the phone's browser's menu: hand the page's address to MDM's Add link
-        "Add to MDM",
+        "Add to FDM",
         // i18n: the phone's browser's menu: copy the page's address
         "Copy address",
         // i18n: the phone's browser's menu: the pages seen

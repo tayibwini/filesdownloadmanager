@@ -410,7 +410,7 @@ impl Refused {
             Refused::Empty => crate::i18n::t("There is nothing to import: the text is empty."),
             // i18n: Options → Export / Import settings: what was pasted or picked is something else than settings copied or exported from Files Download Manager
             Refused::NotSettings => crate::i18n::t(
-                "This isn't Files Download Manager settings. Copy them with Copy as text, or save them with Export to a file, in the other MDM.",
+                "This isn't Files Download Manager settings. Copy them with Copy as text, or save them with Export to a file, in the other FDM.",
             ),
             // i18n: Options → Export / Import settings: the file picked or the text pasted is far larger than settings are (over 1 MB)
             Refused::TooLarge => {
@@ -784,15 +784,15 @@ impl Risk {
             // i18n: Import settings: what a changed setting does (the categories' folders)
             Risk::Folders => crate::i18n::t("Where downloads are saved"),
             // i18n: Import settings: what a changed setting does (the proxy, DNS, site rules)
-            Risk::Connections => crate::i18n::t("Where MDM's connections go"),
+            Risk::Connections => crate::i18n::t("Where FDM's connections go"),
             // i18n: Import settings: what a changed setting does (the browser whose cookies yt-dlp reads)
             Risk::Cookies => crate::i18n::t("Which browser's sign-ins yt-dlp uses"),
             // i18n: Import settings: what a changed setting does (remote control, aria2 RPC, incoming torrent connections)
-            Risk::Listens => crate::i18n::t("Lets other programs or devices reach MDM"),
+            Risk::Listens => crate::i18n::t("Lets other programs or devices reach FDM"),
             // i18n: Import settings: what a changed setting does (Click'n'Load and the sites allowed to use it)
-            Risk::Sites => crate::i18n::t("Which sites may send links to MDM"),
+            Risk::Sites => crate::i18n::t("Which sites may send links to FDM"),
             // i18n: Import settings: what a changed setting does (the start download dialog)
-            Risk::Asks => crate::i18n::t("Whether MDM asks before a download starts"),
+            Risk::Asks => crate::i18n::t("Whether FDM asks before a download starts"),
         }
     }
 }
@@ -1420,7 +1420,7 @@ impl Transfer {
         crate::copy_text(ctx, export(s));
         // i18n: Options → Export / Import settings: Copy as text put them on the clipboard
         self.say(
-            crate::i18n::t("Copied. Paste them in the other MDM with Paste text."),
+            crate::i18n::t("Copied. Paste them in the other FDM with Paste text."),
             false,
         );
     }
@@ -1546,7 +1546,7 @@ pub const PASTE_TEXT: &str = crate::i18n::mark("Paste text");
 // unticks its group's changes (#2600).
 pub const FIRST_GROUP: &str =
     // i18n: Import settings: heading over the changes listed first
-    crate::i18n::mark("Check these first: programs, folders, connections and access to MDM.");
+    crate::i18n::mark("Check these first: programs, folders, connections and access to FDM.");
 // i18n: Import settings: heading over the rest of the changes
 pub const OTHER_GROUP: &str = crate::i18n::mark("Other settings");
 

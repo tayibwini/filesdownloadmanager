@@ -621,7 +621,8 @@ fn icon_button(
             crate::icons::Icon::Options
                 .image(true)
                 .tint(ink)
-                .paint_at(ui, Rect::from_center_size(m, vec2(16.0, 16.0)));
+                // A point lower: on the line of the text beside it (Open app).
+                .paint_at(ui, Rect::from_center_size(m + vec2(0.0, 1.0), vec2(16.0, 16.0)));
         }
     }
     winui::expose(&resp, egui::Role::Button, tip, true, None);

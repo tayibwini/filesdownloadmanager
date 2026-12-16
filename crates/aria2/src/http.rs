@@ -190,7 +190,7 @@ async fn guard(s: S, req: Request, next: Next) -> Response {
     if matches!(from, Caller::Page(_)) && !s.pages {
         return refused(
             StatusCode::FORBIDDEN,
-            "web pages may not call MDM (Options → Remote → aria2 RPC)",
+            "web pages may not call FDM (Options → Remote → aria2 RPC)",
         );
     }
     let preflight = req.method() == Method::OPTIONS;

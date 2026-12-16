@@ -383,7 +383,7 @@ impl Http {
     ) -> Result<T, Fault> {
         if (200..300).contains(&status) {
             return serde_json::from_slice(&body).map_err(|_| {
-                Fault::Service(ServiceFault::Other("an answer MDM can't read".into()))
+                Fault::Service(ServiceFault::Other("an answer FDM can't read".into()))
             });
         }
         let f = fault(status, &body, retry_after);
@@ -670,7 +670,7 @@ pub(crate) fn plain_id(id: &str) -> Result<&str, Fault> {
         Ok(id)
     } else {
         Err(Fault::Service(ServiceFault::Other(
-            "the service gave an id MDM can't use".into(),
+            "the service gave an id FDM can't use".into(),
         )))
     }
 }

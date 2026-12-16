@@ -126,7 +126,7 @@
     "message": "Pomoč"
   },
   "popup_support": {
-    "message": "Podprite MDM"
+    "message": "Podprite FDM"
   },
   "popup_fix": {
     "message": "Kako odpraviti težavo"
@@ -385,19 +385,19 @@
     "message": "Prenesi najboljšo kakovost"
   },
   "video_sending": {
-    "message": "Pošiljanje v MDM..."
+    "message": "Pošiljanje v FDM..."
   },
   "video_added": {
-    "message": "Dodano v MDM"
+    "message": "Dodano v FDM"
   },
   "video_show": {
     "message": "Pokaži"
   },
   "video_no_answer": {
-    "message": "MDM se ni odzval"
+    "message": "FDM se ni odzval"
   },
   "video_get_mdm": {
-    "message": "Pridobi MDM"
+    "message": "Pridobi FDM"
   },
   "video_retry": {
     "message": "Poskusi znova"

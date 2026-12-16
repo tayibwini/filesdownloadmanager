@@ -126,7 +126,7 @@
     "message": "Bantuan"
   },
   "popup_support": {
-    "message": "Dukung MDM"
+    "message": "Dukung FDM"
   },
   "popup_fix": {
     "message": "Cara memperbaikinya"
@@ -385,19 +385,19 @@
     "message": "Unduh kualitas terbaik"
   },
   "video_sending": {
-    "message": "Mengirim ke MDM..."
+    "message": "Mengirim ke FDM..."
   },
   "video_added": {
-    "message": "Ditambahkan ke MDM"
+    "message": "Ditambahkan ke FDM"
   },
   "video_show": {
     "message": "Tampilkan"
   },
   "video_no_answer": {
-    "message": "MDM tidak menjawab"
+    "message": "FDM tidak menjawab"
   },
   "video_get_mdm": {
-    "message": "Dapatkan MDM"
+    "message": "Dapatkan FDM"
   },
   "video_retry": {
     "message": "Coba lagi"

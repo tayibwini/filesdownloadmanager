@@ -2545,7 +2545,7 @@ impl VideoDialog {
                 Some((
                     Tool::YtDlp,
                     // i18n: button in Download video: install MDM's own yt-dlp instead of the system's copy
-                    crate::i18n::mark("Use MDM's own copy"),
+                    crate::i18n::mark("Use FDM's own copy"),
                     outdated_system_ytdlp_note(),
                 ))
             }
@@ -2580,7 +2580,7 @@ impl VideoDialog {
                 "",
                 // i18n: in Download video, on 32-bit Windows (no button: no ffmpeg build MDM can check exists for it); Helpers... is the button below
                 crate::i18n::t(
-                    "The best qualities, MP3, Opus and FLAC need ffmpeg, which MDM has no copy of for 32-bit Windows: choose your own with Helpers...",
+                    "The best qualities, MP3, Opus and FLAC need ffmpeg, which FDM has no copy of for 32-bit Windows: choose your own with Helpers...",
                 ),
             )),
             (Some(_), None) => Some((
@@ -3676,7 +3676,7 @@ pub(crate) fn js_runtime_note() -> &'static str {
 /// window, and in the browser's quality menu.
 pub(crate) fn outdated_system_ytdlp_note() -> &'static str {
     // i18n: in Download video and the browser's video menu: the look-up failed with an error typical of an outdated yt-dlp, and MDM ran the computer's own copy (not MDM's auto-updated copy); yt-dlp is a program name
-    crate::i18n::t("Your system's yt-dlp may be out of date; MDM updates its own copy.")
+    crate::i18n::t("Your system's yt-dlp may be out of date; FDM updates its own copy.")
 }
 
 /// The title of the page the browser played video `v` on (`mdm_ipc::Command::video_title`,
@@ -4097,7 +4097,7 @@ pub(crate) fn lookup_error(
     {
         if cfg!(target_os = "android") {
             // i18n: the phone's Download video page: yt-dlp found no video on the page; "Video found" is the name of the button MDM's browser shows over a page that plays a video
-            "No video found on this page. Open it in MDM's browser, play the video, then tap Video found."
+            "No video found on this page. Open it in FDM's browser, play the video, then tap Video found."
         } else {
             // i18n: the Download video window: yt-dlp found no video on the page
             "No video found on this page. Play the video, then use the Download video button over it."
@@ -4133,7 +4133,7 @@ pub(crate) fn lookup_error(
     } else if cfg!(target_os = "android") && lower.contains("rate-limit reached or login required")
     {
         // i18n: the phone's Download video page: Instagram gave nothing, which it does both when it wants the viewer signed in and when it limits requests for a while
-        "Instagram didn't give this video: it may want you signed in, or it is limiting requests for a while. Sign in with MDM's browser, or look it up again later."
+        "Instagram didn't give this video: it may want you signed in, or it is limiting requests for a while. Sign in with FDM's browser, or look it up again later."
     } else if asks_sign_in(&lower) {
         if store.is_some() {
             // i18n: the Download video window: the site asked for a sign-in although yt-dlp had the cookies of the browser chosen in Options; {browser} = its name
@@ -4149,7 +4149,7 @@ pub(crate) fn lookup_error(
             "The site wants you signed in, and your cookie file has no working sign-in for it. Sign in to the site in your browser, export its cookies to that file again, then try again."
         } else if cfg!(target_os = "android") {
             // i18n: the Download video window on a phone: the site lets only signed-in viewers have this video; the button under it opens the site in MDM's browser to sign in
-            "This site lets only signed-in viewers have this video. Sign in to it with MDM's browser, then try again."
+            "This site lets only signed-in viewers have this video. Sign in to it with FDM's browser, then try again."
         } else {
             // i18n: the Download video window: the video needs the user to be signed in
             "This video needs you to be signed in. Use the Download video button over it in your browser, which passes your sign-in on, or choose your browser in Options → Sites Logins → Cookies for video sites."
@@ -5106,8 +5106,8 @@ mod tests {
         if mdm_tools::ytdlp_asset().is_some() {
             assert_eq!(
                 offered.map(|(tool, label, _)| (tool, label)),
-                Some((Tool::YtDlp, "Use MDM's own copy")),
-                "Use MDM's own copy is offered for an outdated system yt-dlp"
+                Some((Tool::YtDlp, "Use FDM's own copy")),
+                "Use FDM's own copy is offered for an outdated system yt-dlp"
             );
         }
         // MDM's own copy (kept up to date by MDM): never shows the system-copy note.
@@ -5681,7 +5681,7 @@ mod tests {
             })
         );
         assert_eq!(add.size, Some(3050), "half of 6100");
-        assert!(!add.named, "MDM's name, with the part's words");
+        assert!(!add.named, "FDM's name, with the part's words");
         assert!(add.subs.langs.is_empty());
         assert!(add.dest.ends_with("A talk (15s-45s).mp4"));
         // The times change: the name follows.
@@ -6026,7 +6026,7 @@ mod tests {
             add.dest.file_name().unwrap().to_string_lossy(),
             format!("{title}.mkv")
         );
-        assert!(!add.named, "the name MDM gave");
+        assert!(!add.named, "the name FDM gave");
         assert!(add.subs.embed, "an MKV holds them");
         // A sound alone: its own file, the choice kept for the next video.
         d.pick("audio only original m4a");

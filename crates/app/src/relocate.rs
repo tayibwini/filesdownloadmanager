@@ -111,7 +111,7 @@ impl Gate {
         let closed = self.0.lock().unwrap_or_else(|e| e.into_inner());
         if *closed {
             // Only in the log: MDM is quitting, nobody is shown this.
-            return Err("MDM is closing".into());
+            return Err("FDM is closing".into());
         }
         land()
     }

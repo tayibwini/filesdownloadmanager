@@ -155,7 +155,7 @@ pub const NEEDS: &[Need] = &[
     Need {
         id: "libraries",
         code: 11,
-        what: "the system libraries MDM's window needs",
+        what: "the system libraries FDM's window needs",
         // The app asks them itself before its window opens, and says what is missing (lib.rs).
         at_start: false,
         in_self_check: true,
@@ -164,7 +164,7 @@ pub const NEEDS: &[Need] = &[
     Need {
         id: "renderer",
         code: 12,
-        what: "a way to draw MDM's windows",
+        what: "a way to draw FDM's windows",
         at_start: false,
         in_self_check: true,
         check: renderer,
@@ -398,7 +398,7 @@ fn helpers() -> Found {
     // (startcheck.rs, mdm_ipc::writable).
     match mdm_tools::own_tools_dir() {
         Some(dir) => helpers_in(&dir),
-        None => Lack::missing("no-data-folder", "MDM has no data folder"),
+        None => Lack::missing("no-data-folder", "FDM has no data folder"),
     }
 }
 
@@ -417,7 +417,7 @@ pub fn helpers_in(dir: &std::path::Path) -> Found {
         return Lack::missing("not-writable", format!("{shown} can't be made: {e}"));
     }
     let probe = dir.join(format!(".mdm-write-check-{}", std::process::id()));
-    if let Err(e) = std::fs::write(&probe, b"MDM") {
+    if let Err(e) = std::fs::write(&probe, b"FDM") {
         return Lack::missing("not-writable", format!("{shown} takes no file: {e}"));
     }
     let _ = std::fs::remove_file(&probe);

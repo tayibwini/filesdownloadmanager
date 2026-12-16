@@ -1177,7 +1177,7 @@ mod tests {
         }
         .upgraded();
         for name in [
-            "MDM.dmg",
+            "FDM.dmg",
             "mdm_0.3.0_amd64.deb",
             "a.AppImage",
             "clip.webm",
